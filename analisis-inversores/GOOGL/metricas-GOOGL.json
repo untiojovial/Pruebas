@@ -1,0 +1,115 @@
+{
+ "ticker": "GOOGL",
+ "nombre": "Alphabet Inc.",
+ "precio": 285.825,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 20:29",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Formulario 10-Q del 3.er trimestre de 2026 (SEC) y Yahoo. Beneficio RECURRENTE estimado: beneficio operativo de 12 meses (121.042 M en 9 meses de 2026 + 35.934 M del 4.º trimestre de 2025 = 156.976 M) tras impuestos al 16,8 % (tipo de 2025) = 130.604 M; excluye las ganancias en participaciones (otros ingresos de 127.478 M en 9 meses, sobre todo SpaceX y Anthropic). El beneficio contable de 12 meses es de 235.310 M. Flujo libre de 12 meses: 179.551 M de caja operativa − 159.804 M de inversión = 19.747 M (cuadra con Yahoo). Acciones: 12.294 M (portada del 10-Q, 21-10-2026). Patrimonio a 30-09-2026: 677.549 M. Caja neta: caja 56.334 M + valores negociables 208.764 M − acciones de SpaceX 75.200 M − deuda a largo plazo 125.102 M = 64.796 M (no cuenta 135.230 M en participaciones no cotizadas). Crecimiento base del 15 %: Yahoo no da ventas; es el tope que el script aplica a crecimientos excepcionales y parte de un flujo libre deprimido por la inversión.",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 3513932550000.0,
+ "per": 26.9,
+ "bpa": 10.623,
+ "p_vc": 5.19,
+ "vc_por_accion": 55.11,
+ "roe_pct": 35.7,
+ "roe_historico_pct": [
+  23.4,
+  26.0,
+  30.8,
+  31.8
+ ],
+ "roic_pct": 28.3,
+ "anos": [],
+ "crec_beneficio_anual_pct": 30.1,
+ "cambio_acciones_pct": -5.9,
+ "crec_bpa_anual_pct": 32.8,
+ "peg": 1.08,
+ "deuda_neta": -64796000000,
+ "deuda_sobre_patrimonio": 0.09,
+ "liquidez_corriente": 2.01,
+ "rentab_fcf_pct": 0.6,
+ "ev_ebit": 22.0,
+ "fcf_sobre_beneficio_pct": [
+  100.1,
+  94.2,
+  72.7,
+  55.4
+ ],
+ "rentab_dividendo_pct": 0.4,
+ "pay_out_pct": 7.6,
+ "recompras_pct": 1.3,
+ "numero_graham": 114.77,
+ "margen_graham_pct": -149.0,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -7.6,
+  "rentabilidad_3a_pct": 111.7,
+  "rentabilidad_3a_anual_pct": 28.4,
+  "rentabilidad_5a_pct": 93.1,
+  "rentabilidad_5a_anual_pct": 14.1,
+  "volatilidad_anual_pct": 36.0,
+  "peor_caida_5a_pct": -41.5,
+  "peor_caida_5a_desde_hasta": "06-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  262.73,
+  408.61
+ ],
+ "desde_maximo_52s_pct": -30.0,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 34979000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 34455000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 62578000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 112107000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 26170000000.0
+  }
+ ]
+}

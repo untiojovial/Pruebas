@@ -1,0 +1,10 @@
+{
+ "acciones": 12294000000,
+ "beneficio_ttm": 130604000000,
+ "ebit_ttm": 156976000000,
+ "fcf_ttm": 73266000000,
+ "patrimonio": 677549000000,
+ "deuda_neta": -64796000000,
+ "crecimiento_5a_pct": 15,
+ "notas": "CONTRASTE, no valoración principal: igual que ajustes-GOOGL.json pero con el flujo libre del ejercicio 2025 (73.266 M, antes del salto de la inversión en IA) en lugar del de 12 meses (19.747 M)."
+}

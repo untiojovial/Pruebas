@@ -1,0 +1,10 @@
+{
+ "acciones": 12294000000,
+ "beneficio_ttm": 130604000000,
+ "ebit_ttm": 156976000000,
+ "fcf_ttm": 19747000000,
+ "patrimonio": 677549000000,
+ "deuda_neta": -64796000000,
+ "crecimiento_5a_pct": 15,
+ "notas": "Formulario 10-Q del 3.er trimestre de 2026 (SEC) y Yahoo. Beneficio RECURRENTE estimado: beneficio operativo de 12 meses (121.042 M en 9 meses de 2026 + 35.934 M del 4.º trimestre de 2025 = 156.976 M) tras impuestos al 16,8 % (tipo de 2025) = 130.604 M; excluye las ganancias en participaciones (otros ingresos de 127.478 M en 9 meses, sobre todo SpaceX y Anthropic). El beneficio contable de 12 meses es de 235.310 M. Flujo libre de 12 meses: 179.551 M de caja operativa − 159.804 M de inversión = 19.747 M (cuadra con Yahoo). Acciones: 12.294 M (portada del 10-Q, 21-10-2026). Patrimonio a 30-09-2026: 677.549 M. Caja neta: caja 56.334 M + valores negociables 208.764 M − acciones de SpaceX 75.200 M − deuda a largo plazo 125.102 M = 64.796 M (no cuenta 135.230 M en participaciones no cotizadas). Crecimiento base del 15 %: Yahoo no da ventas; es el tope que el script aplica a crecimientos excepcionales y parte de un flujo libre deprimido por la inversión."
+}
