@@ -1,0 +1,9 @@
+{
+ "beneficio_ttm": 74094000000,
+ "ebit_ttm": 89270000000,
+ "fcf_ttm": 46109000000,
+ "patrimonio": 272386000000,
+ "deuda_neta": -1527000000,
+ "crecimiento_5a_pct": 15,
+ "notas": "CONTRASTE, no valoración principal: igual que ajustes-META.json pero con el flujo libre del ejercicio 2025 (46.109 M, Yahoo) en lugar del de 12 meses (27.650 M)."
+}

@@ -1,0 +1,117 @@
+{
+ "ticker": "META",
+ "nombre": "Meta Platforms, Inc.",
+ "precio": 661.75,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 20:51",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Nota de prensa del 3.er trimestre de 2026 (21-10-2026) y del 4.º trimestre de 2025 (28-01-2026). Beneficio RECURRENTE estimado: beneficio operativo de 12 meses (54.635 M de 9 meses de 2026 + 24.745 M del 4.º trimestre de 2025 = 79.380 M) sin el cargo judicial de 9.890 M (acuerdo de agosto de 2026 con 52 fiscales generales) = 89.270 M, tras impuestos al 17 % (tipo sin el cargo que da Meta para el 3.er trimestre) = 74.094 M. El beneficio contable de 12 meses es 75.249 M (con el cargo, pero con impuestos anormalmente bajos en 2026: 1.028 M en 9 meses). Flujo libre de 12 meses con la definición de Meta: 11.049 M (9 meses de 2026) + 16.601 M (4.º trimestre de 2025) = 27.650 M. Caja neta a 30-09-2026: 82.449 M de caja y valores − 80.922 M de deuda a largo plazo = 1.527 M. Patrimonio: 272.386 M. Crecimiento base del 15 %: Yahoo no da ventas; tope que el script usa y punto de partida deprimido por la inversión. Ventas de 12 meses: 241.602 M.",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 1673988163554.0,
+ "per": 22.6,
+ "bpa": 29.29,
+ "p_vc": 6.15,
+ "vc_por_accion": 107.68,
+ "roe_pct": 30.2,
+ "roe_historico_pct": [
+  18.5,
+  25.5,
+  34.1,
+  27.8
+ ],
+ "roic_pct": 22.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 37.6,
+ "cambio_acciones_pct": -3.2,
+ "crec_bpa_anual_pct": 39.1,
+ "peg": 0.9,
+ "deuda_neta": -1527000000,
+ "deuda_sobre_patrimonio": 0.31,
+ "liquidez_corriente": 2.6,
+ "ncav_por_accion": -15.83,
+ "rentab_fcf_pct": 1.7,
+ "ev_ebit": 18.7,
+ "fcf_sobre_beneficio_pct": [
+  83.1,
+  112.7,
+  86.7,
+  76.3
+ ],
+ "rentab_dividendo_pct": 0.3,
+ "pay_out_pct": 8.8,
+ "recompras_pct": 1.6,
+ "numero_graham": 266.39,
+ "margen_graham_pct": -148.4,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 2.7,
+  "rentabilidad_3a_pct": 98.9,
+  "rentabilidad_3a_anual_pct": 25.8,
+  "rentabilidad_5a_pct": 100.7,
+  "rentabilidad_5a_anual_pct": 14.9,
+  "volatilidad_anual_pct": 45.5,
+  "peor_caida_5a_pct": -73.0,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  520.26,
+  779.82
+ ],
+ "desde_maximo_52s_pct": -15.1,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2709000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 22768000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 26773000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 15848000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 9860000000.0
+  }
+ ]
+}

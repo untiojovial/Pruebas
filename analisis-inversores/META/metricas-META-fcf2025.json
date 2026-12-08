@@ -1,0 +1,124 @@
+{
+ "ticker": "META",
+ "nombre": "Meta Platforms, Inc.",
+ "precio": 661.75,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 20:51",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: CONTRASTE, no valoración principal: igual que ajustes-META.json pero con el flujo libre del ejercicio 2025 (46.109 M, Yahoo) en lugar del de 12 meses (27.650 M)."
+ ],
+ "capitalizacion": 1673988163554.0,
+ "per": 22.6,
+ "bpa": 29.29,
+ "p_vc": 6.15,
+ "vc_por_accion": 107.68,
+ "roe_pct": 30.2,
+ "roe_historico_pct": [
+  18.5,
+  25.5,
+  34.1,
+  27.8
+ ],
+ "roic_pct": 22.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": 37.6,
+ "cambio_acciones_pct": -3.2,
+ "crec_bpa_anual_pct": 39.1,
+ "peg": 0.9,
+ "deuda_neta": -1527000000,
+ "deuda_sobre_patrimonio": 0.31,
+ "liquidez_corriente": 2.6,
+ "ncav_por_accion": -15.83,
+ "rentab_fcf_pct": 2.8,
+ "ev_ebit": 18.7,
+ "fcf_sobre_beneficio_pct": [
+  83.1,
+  112.7,
+  86.7,
+  76.3
+ ],
+ "rentab_dividendo_pct": 0.3,
+ "pay_out_pct": 8.8,
+ "recompras_pct": 1.6,
+ "numero_graham": 266.39,
+ "margen_graham_pct": -148.4,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 18.6,
+ "valor_por_accion": {
+  "prudente": 438.76,
+  "base": 545.36,
+  "optimista": 675.61
+ },
+ "margen_seguridad_pct": -21.3,
+ "precio_con_margen_30": 381.75,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 2.7,
+  "rentabilidad_3a_pct": 98.9,
+  "rentabilidad_3a_anual_pct": 25.8,
+  "rentabilidad_5a_pct": 100.7,
+  "rentabilidad_5a_anual_pct": 14.9,
+  "volatilidad_anual_pct": 45.5,
+  "peor_caida_5a_pct": -73.0,
+  "peor_caida_5a_desde_hasta": "27-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  520.26,
+  779.82
+ ],
+ "desde_maximo_52s_pct": -15.1,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 2709000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 22768000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 26773000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 15848000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 9860000000.0
+  }
+ ]
+}

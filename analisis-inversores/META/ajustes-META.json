@@ -1,0 +1,9 @@
+{
+ "beneficio_ttm": 74094000000,
+ "ebit_ttm": 89270000000,
+ "fcf_ttm": 27650000000,
+ "patrimonio": 272386000000,
+ "deuda_neta": -1527000000,
+ "crecimiento_5a_pct": 15,
+ "notas": "Nota de prensa del 3.er trimestre de 2026 (21-10-2026) y del 4.º trimestre de 2025 (28-01-2026). Beneficio RECURRENTE estimado: beneficio operativo de 12 meses (54.635 M de 9 meses de 2026 + 24.745 M del 4.º trimestre de 2025 = 79.380 M) sin el cargo judicial de 9.890 M (acuerdo de agosto de 2026 con 52 fiscales generales) = 89.270 M, tras impuestos al 17 % (tipo sin el cargo que da Meta para el 3.er trimestre) = 74.094 M. El beneficio contable de 12 meses es 75.249 M (con el cargo, pero con impuestos anormalmente bajos en 2026: 1.028 M en 9 meses). Flujo libre de 12 meses con la definición de Meta: 11.049 M (9 meses de 2026) + 16.601 M (4.º trimestre de 2025) = 27.650 M. Caja neta a 30-09-2026: 82.449 M de caja y valores − 80.922 M de deuda a largo plazo = 1.527 M. Patrimonio: 272.386 M. Crecimiento base del 15 %: Yahoo no da ventas; tope que el script usa y punto de partida deprimido por la inversión. Ventas de 12 meses: 241.602 M."
+}
