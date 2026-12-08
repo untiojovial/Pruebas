@@ -1,0 +1,126 @@
+{
+ "ticker": "MSFT",
+ "nombre": "Microsoft Corporation",
+ "precio": 476.88,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 21:00",
+ "ultimo_ejercicio": "2026-06-30",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: CONTRASTE del DCF: igual que ajustes-MSFT.json, pero con el flujo libre del ejercicio 2025 (julio 2024 - junio 2025: 71.611 M $, Yahoo Finance), antes del salto de la inversión en IA. Acciones: 7.427 M (balance a 30-09-2026, nota de resultados de Microsoft del 28-10-2026). Beneficio recurrente ESTIMADO: beneficio operativo de 12 meses (163.191 M $: 4 trimestres hasta septiembre de 2026) × (1 − 19,4 %, tipo fiscal del ejercicio 2026). El beneficio neto contable de 12 meses (142.631 M $) incluye ganancias y pérdidas de la participación en OpenAI (por ejemplo, +207 M en el 1.er trim. del ejercicio 2027 y una ganancia neta de unos 7.600 M en el trimestre de diciembre de 2025, según prensa). Flujo libre de 12 meses: 59.957 M $ (caja operativa menos compras de inmovilizado; NO resta los arrendamientos financieros, 7.400 M $ solo en el último trimestre). EBITDA estimado: beneficio operativo de 12 meses + amortizaciones del ejercicio 2026 (38.534 M $). Deuda y caja a 30-09-2026: caja e inversiones a corto 64.509 M $; deuda financiera 35.481 M $ (4.391 a corto + 31.090 a largo) → caja neta 29.028 M $, sin contar los pasivos por arrendamientos. Crecimiento a 5 años: Yahoo no trae ventas; las ventas del trimestre crecen un 19 %. Se usa el 15 %, el tope del cálculo."
+ ],
+ "capitalizacion": 3541787760000.0,
+ "per": 26.9,
+ "bpa": 17.71,
+ "p_vc": 7.53,
+ "vc_por_accion": 63.35,
+ "roe_pct": 34.0,
+ "roe_historico_pct": [
+  35.1,
+  32.8,
+  29.6,
+  30.2
+ ],
+ "roic_pct": 27.3,
+ "anos": [],
+ "crec_beneficio_anual_pct": 22.7,
+ "cambio_acciones_pct": -0.1,
+ "crec_bpa_anual_pct": 22.8,
+ "peg": 1.18,
+ "deuda_neta": -29028000000,
+ "deuda_sobre_patrimonio": 0.12,
+ "deuda_neta_ebitda": -0.14,
+ "liquidez_corriente": 1.23,
+ "ncav_por_accion": -14.58,
+ "rentab_fcf_pct": 2.0,
+ "ev_ebit": 21.5,
+ "ev_ebitda": 17.4,
+ "fcf_sobre_beneficio_pct": [
+  82.2,
+  84.0,
+  70.3,
+  50.1
+ ],
+ "rentab_dividendo_pct": 0.8,
+ "pay_out_pct": 19.8,
+ "recompras_pct": 0.6,
+ "numero_graham": 158.88,
+ "margen_graham_pct": -200.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 24.3,
+ "valor_por_accion": {
+  "prudente": 235.69,
+  "base": 292.07,
+  "optimista": 360.97
+ },
+ "margen_seguridad_pct": -63.3,
+ "precio_con_margen_30": 204.45,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -0.3,
+  "rentabilidad_3a_pct": 27.4,
+  "rentabilidad_3a_anual_pct": 8.4,
+  "rentabilidad_5a_pct": 39.2,
+  "rentabilidad_5a_anual_pct": 6.8,
+  "volatilidad_anual_pct": 36.9,
+  "peor_caida_5a_pct": -35.4,
+  "peor_caida_5a_desde_hasta": "06-12-2021 → 31-10-2022"
+ },
+ "rango_52_semanas": [
+  349.2,
+  559.15
+ ],
+ "desde_maximo_52s_pct": -14.7,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 27747000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 38458000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 31778000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 35766000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 36629000000.0
+  }
+ ]
+}

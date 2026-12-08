@@ -1,0 +1,12 @@
+{
+  "precio": 476.88,
+  "acciones": 7427000000,
+  "beneficio_ttm": 131532000000,
+  "fcf_ttm": 59957000000,
+  "ebit_ttm": 163191000000,
+  "ebitda_ttm": 201725000000,
+  "patrimonio": 470509000000,
+  "deuda_neta": -29028000000,
+  "crecimiento_5a_pct": 15,
+  "notas": "Acciones: 7.427 M (balance a 30-09-2026, nota de resultados de Microsoft del 28-10-2026). Beneficio recurrente ESTIMADO: beneficio operativo de 12 meses (163.191 M $: 4 trimestres hasta septiembre de 2026) × (1 − 19,4 %, tipo fiscal del ejercicio 2026). El beneficio neto contable de 12 meses (142.631 M $) incluye ganancias y pérdidas de la participación en OpenAI (por ejemplo, +207 M en el 1.er trim. del ejercicio 2027 y una ganancia neta de unos 7.600 M en el trimestre de diciembre de 2025, según prensa). Flujo libre de 12 meses: 59.957 M $ (caja operativa menos compras de inmovilizado; NO resta los arrendamientos financieros, 7.400 M $ solo en el último trimestre). EBITDA estimado: beneficio operativo de 12 meses + amortizaciones del ejercicio 2026 (38.534 M $). Deuda y caja a 30-09-2026: caja e inversiones a corto 64.509 M $; deuda financiera 35.481 M $ (4.391 a corto + 31.090 a largo) → caja neta 29.028 M $, sin contar los pasivos por arrendamientos. Crecimiento a 5 años: Yahoo no trae ventas; las ventas del trimestre crecen un 19 %. Se usa el 15 %, el tope del cálculo."
+}
