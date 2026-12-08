@@ -1,0 +1,7 @@
+{
+ "beneficio_ttm": 226257000000,
+ "fcf_ttm": 148723000000,
+ "deuda_neta": -21141000000,
+ "crecimiento_5a_pct": 15,
+ "notas": "Beneficio de 12 meses a 25-10-2026 = ejercicio 2026 (120.067 M) − 9 meses 2026 (77.107 M) + 9 meses 2027 (183.297 M) = 226.257 M USD, cuadra con Yahoo (nota de prensa de Nvidia del 17-11-2026). Flujo libre de 12 meses: Yahoo (148.723 M); la nota da 113.672 M en 9 meses. Deuda neta a 25-10-2026: deuda a largo plazo 32.371 M − caja 29.089 M − renta fija 24.423 M = −21.141 M (caja neta); no se cuentan 44.219 M en acciones de otras empresas. Crecimiento base del 15 % a 5 años: Yahoo no da ventas; es el tope que el script usa para crecimientos excepcionales (ventas de 12 meses unos 361.800 M, +103 % interanual en el último trimestre; previsión del 4.º trimestre 130.000 M ±3 %)."
+}

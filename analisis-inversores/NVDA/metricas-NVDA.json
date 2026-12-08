@@ -1,0 +1,123 @@
+{
+ "ticker": "NVDA",
+ "nombre": "NVIDIA Corporation",
+ "precio": 130.275,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 20:23",
+ "ultimo_ejercicio": "2026-01-31",
+ "banco": false,
+ "descuento_pct": 10.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "rentab_dividendo_pct": "dividendos de los últimos 12 meses ÷ precio",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)",
+  "margen_seguridad_pct": "1 − precio ÷ valor base",
+  "precio_con_margen_30": "valor base × 0,7 (margen de seguridad del 30 %)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Beneficio de 12 meses a 25-10-2026 = ejercicio 2026 (120.067 M) − 9 meses 2026 (77.107 M) + 9 meses 2027 (183.297 M) = 226.257 M USD, cuadra con Yahoo (nota de prensa de Nvidia del 17-11-2026). Flujo libre de 12 meses: Yahoo (148.723 M); la nota da 113.672 M en 9 meses. Deuda neta a 25-10-2026: deuda a largo plazo 32.371 M − caja 29.089 M − renta fija 24.423 M = −21.141 M (caja neta); no se cuentan 44.219 M en acciones de otras empresas. Crecimiento base del 15 % a 5 años: Yahoo no da ventas; es el tope que el script usa para crecimientos excepcionales (ventas de 12 meses unos 361.800 M, +103 % interanual en el último trimestre; previsión del 4.º trimestre 130.000 M ±3 %).",
+  "El beneficio por acción ha crecido un 203 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %."
+ ],
+ "capitalizacion": 3166203600000.0,
+ "per": 14.0,
+ "bpa": 9.309,
+ "p_vc": 20.13,
+ "vc_por_accion": 6.47,
+ "roe_pct": 101.5,
+ "roe_historico_pct": [
+  19.8,
+  69.2,
+  91.9,
+  76.3
+ ],
+ "roic_pct": 72.6,
+ "anos": [],
+ "crec_beneficio_anual_pct": 201.8,
+ "cambio_acciones_pct": -1.4,
+ "crec_bpa_anual_pct": 203.3,
+ "peg": 0.56,
+ "deuda_neta": -21141000000,
+ "deuda_sobre_patrimonio": 0.07,
+ "liquidez_corriente": 3.91,
+ "rentab_fcf_pct": 4.7,
+ "ev_ebit": 22.2,
+ "fcf_sobre_beneficio_pct": [
+  87.2,
+  90.8,
+  83.5,
+  80.5
+ ],
+ "rentab_dividendo_pct": 0.6,
+ "pay_out_pct": 0.8,
+ "recompras_pct": 1.3,
+ "numero_graham": 36.82,
+ "margen_graham_pct": -253.8,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 10.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": 11.3,
+ "valor_por_accion": {
+  "prudente": 128.13,
+  "base": 158.42,
+  "optimista": 195.36
+ },
+ "margen_seguridad_pct": 17.8,
+ "precio_con_margen_30": 110.89,
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": -25.6,
+  "rentabilidad_3a_pct": 174.2,
+  "rentabilidad_3a_anual_pct": 40.0,
+  "rentabilidad_5a_pct": 331.4,
+  "rentabilidad_5a_anual_pct": 34.0,
+  "volatilidad_anual_pct": 47.7,
+  "peor_caida_5a_pct": -62.8,
+  "peor_caida_5a_desde_hasta": "06-12-2021 → 10-10-2022"
+ },
+ "rango_52_semanas": [
+  124.5,
+  243.37
+ ],
+ "desde_maximo_52s_pct": -46.5,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-07-31",
+   "valor": 26422000000.0
+  },
+  {
+   "fecha": "2025-10-31",
+   "valor": 31910000000.0
+  },
+  {
+   "fecha": "2026-01-31",
+   "valor": 42960000000.0
+  },
+  {
+   "fecha": "2026-04-30",
+   "valor": 58321000000.0
+  },
+  {
+   "fecha": "2026-07-31",
+   "valor": 59688000000.0
+  }
+ ]
+}
