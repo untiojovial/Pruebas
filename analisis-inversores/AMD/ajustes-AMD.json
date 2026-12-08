@@ -1,0 +1,12 @@
+{
+  "precio": 418.96,
+  "acciones": 1636000000,
+  "beneficio_ttm": 7004000000,
+  "fcf_ttm": 7056000000,
+  "ebit_ttm": 8050000000,
+  "ebitda_ttm": 11050000000,
+  "patrimonio": 68389000000,
+  "deuda_neta": -8697000000,
+  "crecimiento_5a_pct": 15,
+  "notas": "Acciones: 1.636 M (media básica del 3.er trimestre de 2026, nota de resultados de AMD del 03-11-2026; 1.661 M diluidas). No incluye las hasta 160 M de acciones del warrant de OpenAI (precio de ejercicio 0,01 $). Beneficio recurrente ESTIMADO: beneficio operativo GAAP de 12 meses (8.050 M $; 4.º trim. 2025 + tres trimestres de 2026) × (1 − 13 %, tipo fiscal previsto por AMD para 2026). El beneficio neto publicado de 12 meses (7.619 M $) mezcla una pérdida de 1.097 M $ por el valor del warrant de OpenAI, ganancias en inversiones (550 M $) y un beneficio fiscal de 555 M $ en el 3.er trimestre. Flujo libre de 12 meses: 7.056 M $ (9 meses de 2026: 4.678 M $ según AMD; 4.º trim. 2025: 2.378 M $ de Yahoo Finance con operaciones totales). EBITDA estimado: beneficio operativo de 12 meses (8.050 M $) + amortizaciones de unos 3.000 M $ (3.004 M $ en 2025). Patrimonio y deuda a 26-09-2026: patrimonio 68.389 M $; deuda a largo plazo 7.079 M $; caja e inversiones a corto 15.776 M $ → caja neta 8.697 M $. Crecimiento a 5 años: Yahoo no trae ventas; las ventas de 9 meses crecen un 44,3 % (35.166 frente a 24.369 M $). Se usa el 15 %, el tope del cálculo."
+}

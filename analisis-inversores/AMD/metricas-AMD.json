@@ -1,0 +1,117 @@
+{
+ "ticker": "AMD",
+ "nombre": "Advanced Micro Devices, Inc.",
+ "precio": 418.96,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "peg": "PER ÷ crecimiento anual del beneficio por acción (Lynch) — crecimiento recortado al 25 %: el de estos años no se puede repetir",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Acciones: 1.636 M (media básica del 3.er trimestre de 2026, nota de resultados de AMD del 03-11-2026; 1.661 M diluidas). No incluye las hasta 160 M de acciones del warrant de OpenAI (precio de ejercicio 0,01 $). Beneficio recurrente ESTIMADO: beneficio operativo GAAP de 12 meses (8.050 M $; 4.º trim. 2025 + tres trimestres de 2026) × (1 − 13 %, tipo fiscal previsto por AMD para 2026). El beneficio neto publicado de 12 meses (7.619 M $) mezcla una pérdida de 1.097 M $ por el valor del warrant de OpenAI, ganancias en inversiones (550 M $) y un beneficio fiscal de 555 M $ en el 3.er trimestre. Flujo libre de 12 meses: 7.056 M $ (9 meses de 2026: 4.678 M $ según AMD; 4.º trim. 2025: 2.378 M $ de Yahoo Finance con operaciones totales). EBITDA estimado: beneficio operativo de 12 meses (8.050 M $) + amortizaciones de unos 3.000 M $ (3.004 M $ en 2025). Patrimonio y deuda a 26-09-2026: patrimonio 68.389 M $; deuda a largo plazo 7.079 M $; caja e inversiones a corto 15.776 M $ → caja neta 8.697 M $. Crecimiento a 5 años: Yahoo no trae ventas; las ventas de 9 meses crecen un 44,3 % (35.166 frente a 24.369 M $). Se usa el 15 %, el tope del cálculo.",
+  "El beneficio por acción ha crecido un 48 % al año: es excepcional y no sirve para proyectar. El PEG usa un 25 %.",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 685418560000.0,
+ "per": 97.9,
+ "bpa": 4.281,
+ "p_vc": 10.02,
+ "vc_por_accion": 41.8,
+ "roe_pct": 7.2,
+ "roe_historico_pct": [
+  2.4,
+  1.5,
+  2.9,
+  6.9
+ ],
+ "roic_pct": 9.0,
+ "anos": [],
+ "crec_beneficio_anual_pct": 48.6,
+ "cambio_acciones_pct": 1.1,
+ "crec_bpa_anual_pct": 48.1,
+ "peg": 3.92,
+ "deuda_neta": -8697000000,
+ "deuda_sobre_patrimonio": 0.06,
+ "deuda_neta_ebitda": -0.79,
+ "liquidez_corriente": 2.85,
+ "ncav_por_accion": 7.96,
+ "rentab_fcf_pct": 1.0,
+ "ev_ebit": 84.1,
+ "ev_ebitda": 61.2,
+ "fcf_sobre_beneficio_pct": [
+  236.0,
+  131.3,
+  146.6,
+  155.4
+ ],
+ "recompras_pct": 0.3,
+ "numero_graham": 63.46,
+ "margen_graham_pct": -560.2,
+ "anos_con_beneficio": "4 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 98.8,
+  "rentabilidad_3a_pct": 225.0,
+  "rentabilidad_3a_anual_pct": 48.1,
+  "rentabilidad_5a_pct": 202.4,
+  "rentabilidad_5a_anual_pct": 24.8,
+  "volatilidad_anual_pct": 67.3,
+  "peor_caida_5a_pct": -61.7,
+  "peor_caida_5a_desde_hasta": "20-12-2021 → 10-10-2022"
+ },
+ "rango_52_semanas": [
+  188.22,
+  658.52
+ ],
+ "desde_maximo_52s_pct": -36.4,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 1243000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 1511000000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 1383000000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 2297000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 2428000000.0
+  }
+ ]
+}
