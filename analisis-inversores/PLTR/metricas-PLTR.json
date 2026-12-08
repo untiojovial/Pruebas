@@ -1,0 +1,114 @@
+{
+ "ticker": "PLTR",
+ "nombre": "Palantir Technologies Inc.",
+ "precio": 184.42,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 21:00",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 9.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "ev_ebit": "(capitalización + deuda neta) ÷ beneficio de explotación",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "numero_graham": "√(22,5 × beneficio por acción × patrimonio por acción): lo máximo que pagaría Graham",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Acciones: 2.573,9 M DILUIDAS (media del 3.er trimestre de 2026, nota de resultados de Palantir del 02-11-2026; 2.405,7 M básicas). Se usan las diluidas porque Palantir paga mucho en acciones a sus empleados. Beneficio de 12 meses: 3.669 M $ contables (4.º trim. 2025 + tres trimestres de 2026), sin partidas extraordinarias; incluye unos 300 M $ de intereses de la caja y casi no paga impuestos (41 M $ en 9 meses). Con un impuesto normal del 21 % sería ≈ 2.880 M $. Flujo libre de 12 meses: 4.054 M $ (Yahoo Finance; caja operativa menos inversión). No resta el pago en acciones (785,7 M $ en 9 meses de 2026). EBITDA estimado: beneficio operativo + unos 34 M $ de amortizaciones. Balance a 30-09-2026: caja 3.619 M $ y valores negociables 6.942 M $, sin deuda financiera → caja neta 10.562 M $; patrimonio de Palantir 11.228 M $. Crecimiento a 5 años: Yahoo no trae ventas; las ventas del trimestre crecen un 96 %. Se usa el 15 %, el tope del cálculo.",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 474683432920.0,
+ "per": 129.4,
+ "bpa": 1.425,
+ "p_vc": 42.28,
+ "vc_por_accion": 4.36,
+ "roe_pct": 26.2,
+ "roe_historico_pct": [
+  -14.6,
+  6.0,
+  9.2,
+  22.0
+ ],
+ "roic_pct": 44.4,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 13.9,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -10561531000,
+ "deuda_sobre_patrimonio": 0.02,
+ "deuda_neta_ebitda": -3.14,
+ "liquidez_corriente": 7.11,
+ "ncav_por_accion": 2.7,
+ "rentab_fcf_pct": 0.9,
+ "ev_ebit": 139.5,
+ "ev_ebitda": 138.1,
+ "fcf_sobre_beneficio_pct": [
+  -49.2,
+  332.2,
+  246.9,
+  129.3
+ ],
+ "recompras_pct": 0.0,
+ "numero_graham": 11.83,
+ "margen_graham_pct": -1458.9,
+ "anos_con_beneficio": "3 de 4",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 11.0,
+   "base": 15.0,
+   "optimista": 19.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 9.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {
+  "rentabilidad_1a_pct": 0.5,
+  "rentabilidad_3a_pct": 937.8,
+  "rentabilidad_3a_anual_pct": 118.1,
+  "rentabilidad_5a_pct": 873.7,
+  "rentabilidad_5a_anual_pct": 57.6,
+  "volatilidad_anual_pct": 67.2,
+  "peor_caida_5a_pct": -67.0,
+  "peor_caida_5a_desde_hasta": "13-12-2021 → 19-12-2022"
+ },
+ "rango_52_semanas": [
+  106.37,
+  212.94
+ ],
+ "desde_maximo_52s_pct": -13.4,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": 475599000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": 608676000.0
+  },
+  {
+   "fecha": "2026-03-31",
+   "valor": 870527000.0
+  },
+  {
+   "fecha": "2026-06-30",
+   "valor": 1061890000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": 1128012000.0
+  }
+ ]
+}

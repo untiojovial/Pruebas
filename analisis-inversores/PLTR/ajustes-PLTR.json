@@ -1,0 +1,12 @@
+{
+  "precio": 184.42,
+  "acciones": 2573926000,
+  "beneficio_ttm": 3669000000,
+  "fcf_ttm": 4054000000,
+  "ebit_ttm": 3326000000,
+  "ebitda_ttm": 3360000000,
+  "patrimonio": 11227981000,
+  "deuda_neta": -10561531000,
+  "crecimiento_5a_pct": 15,
+  "notas": "Acciones: 2.573,9 M DILUIDAS (media del 3.er trimestre de 2026, nota de resultados de Palantir del 02-11-2026; 2.405,7 M básicas). Se usan las diluidas porque Palantir paga mucho en acciones a sus empleados. Beneficio de 12 meses: 3.669 M $ contables (4.º trim. 2025 + tres trimestres de 2026), sin partidas extraordinarias; incluye unos 300 M $ de intereses de la caja y casi no paga impuestos (41 M $ en 9 meses). Con un impuesto normal del 21 % sería ≈ 2.880 M $. Flujo libre de 12 meses: 4.054 M $ (Yahoo Finance; caja operativa menos inversión). No resta el pago en acciones (785,7 M $ en 9 meses de 2026). EBITDA estimado: beneficio operativo + unos 34 M $ de amortizaciones. Balance a 30-09-2026: caja 3.619 M $ y valores negociables 6.942 M $, sin deuda financiera → caja neta 10.562 M $; patrimonio de Palantir 11.228 M $. Crecimiento a 5 años: Yahoo no trae ventas; las ventas del trimestre crecen un 96 %. Se usa el 15 %, el tope del cálculo."
+}
