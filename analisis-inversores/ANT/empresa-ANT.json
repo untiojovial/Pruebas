@@ -1,0 +1,359 @@
+{
+ "ticker": "ANT",
+ "nombre": "Anthropic, PBC",
+ "bolsa": "NasdaqGS",
+ "moneda_cotizacion": "USD",
+ "moneda_informes": "USD",
+ "precio": 116.0,
+ "fecha_precio": "08-12-2026 20:41",
+ "max_52_semanas": 128.27,
+ "min_52_semanas": 73.85,
+ "acciones": 13086672591.0,
+ "capitalizacion": 1518054020556,
+ "dividendo_12m_por_accion": null,
+ "dividendos": [],
+ "cotizacion_5a": {},
+ "anual": {
+  "OperatingCashFlow": [
+   {
+    "fecha": "2023-12-31",
+    "valor": -1627000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -5692000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -2637000000.0
+   }
+  ],
+  "ResearchAndDevelopment": [
+   {
+    "fecha": "2023-12-31",
+    "valor": 422000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 2275000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 6338000000.0
+   }
+  ],
+  "StockholdersEquity": [
+   {
+    "fecha": "2024-12-31",
+    "valor": -9801000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -50505000000.0
+   }
+  ],
+  "TaxRateForCalcs": [
+   {
+    "fecha": "2023-12-31",
+    "valor": 0.2577
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 0.2563
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 0.0
+   }
+  ],
+  "CurrentLiabilities": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 374000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 2817000000.0
+   }
+  ],
+  "CapitalExpenditure": [
+   {
+    "fecha": "2023-12-31",
+    "valor": -2000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -15000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -185000000.0
+   }
+  ],
+  "TotalDebt": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 14168000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 41794000000.0
+   }
+  ],
+  "OperatingIncome": [
+   {
+    "fecha": "2023-12-31",
+    "valor": -551000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -2980000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -6560000000.0
+   }
+  ],
+  "TangibleBookValue": [
+   {
+    "fecha": "2024-12-31",
+    "valor": -9801000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -50659000000.0
+   }
+  ],
+  "CurrentAssets": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 5312000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 23746000000.0
+   }
+  ],
+  "NetDebt": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 10975000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 24289000000.0
+   }
+  ],
+  "TotalAssets": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 7752000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 24661000000.0
+   }
+  ],
+  "OrdinarySharesNumber": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 13086672591.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 13086672591.0
+   }
+  ],
+  "FreeCashFlow": [
+   {
+    "fecha": "2023-12-31",
+    "valor": -1629000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -5707000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -2822000000.0
+   }
+  ],
+  "EBIT": [
+   {
+    "fecha": "2023-12-31",
+    "valor": -551000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -2980000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -6560000000.0
+   }
+  ],
+  "RepurchaseOfCapitalStock": [
+   {
+    "fecha": "2023-12-31",
+    "valor": 0.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 0.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -149000000.0
+   }
+  ],
+  "GrossProfit": [
+   {
+    "fecha": "2023-12-31",
+    "valor": 15000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -366000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 1812000000.0
+   }
+  ],
+  "ReconciledDepreciation": [
+   {
+    "fecha": "2023-12-31",
+    "valor": 3000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": 21000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 40000000.0
+   }
+  ],
+  "InvestedCapital": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 4315000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -8828000000.0
+   }
+  ],
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2023-12-31",
+    "valor": -1531000000.0
+   },
+   {
+    "fecha": "2024-12-31",
+    "valor": -8309000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -32132000000.0
+   }
+  ],
+  "TotalLiabilitiesNetMinorityInterest": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 17553000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 75166000000.0
+   }
+  ],
+  "CashCashEquivalentsAndShortTermInvestments": [
+   {
+    "fecha": "2024-12-31",
+    "valor": 3141000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 20277000000.0
+   }
+  ]
+ },
+ "ttm": {
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2026-09-30",
+    "valor": -120897000000.0
+   }
+  ],
+  "OperatingCashFlow": [
+   {
+    "fecha": "2026-09-30",
+    "valor": 5956000000.0
+   }
+  ],
+  "OperatingIncome": [
+   {
+    "fecha": "2026-09-30",
+    "valor": -4096000000.0
+   }
+  ],
+  "FreeCashFlow": [
+   {
+    "fecha": "2026-09-30",
+    "valor": 3053000000.0
+   }
+  ]
+ },
+ "trimestres": {
+  "GrossProfit": [
+   {
+    "fecha": "2025-09-30",
+    "valor": 605000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": 1063000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": 14524000000.0
+   }
+  ],
+  "NetIncomeCommonStockholders": [
+   {
+    "fecha": "2025-09-30",
+    "valor": -12138000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -7025000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": -15237000000.0
+   }
+  ],
+  "OperatingIncome": [
+   {
+    "fecha": "2025-09-30",
+    "valor": -1589000000.0
+   },
+   {
+    "fecha": "2025-12-31",
+    "valor": -2836000000.0
+   },
+   {
+    "fecha": "2026-09-30",
+    "valor": -567000000.0
+   }
+  ]
+ },
+ "fuente": {
+  "nombre": "Yahoo Finance (cotización y series de los informes; fuente pública, no oficial)",
+  "enlace": "https://finance.yahoo.com/quote/ANT/",
+  "descargado": "08-12-2026 20:41"
+ },
+ "avisos": [],
+ "ultimo_ejercicio": "2025-12-31"
+}

@@ -1,0 +1,87 @@
+{
+ "ticker": "ANT",
+ "nombre": "Anthropic, PBC",
+ "precio": 116.0,
+ "moneda": "USD",
+ "fecha_precio": "08-12-2026 20:41",
+ "ultimo_ejercicio": "2025-12-31",
+ "banco": false,
+ "descuento_pct": 11.0,
+ "como": {
+  "capitalizacion": "precio × acciones",
+  "per": "precio ÷ beneficio por acción (últimos 12 meses o último año)",
+  "p_vc": "precio ÷ patrimonio por acción",
+  "roe_pct": "beneficio del último año ÷ patrimonio medio",
+  "roic_pct": "beneficio de explotación después de impuestos ÷ capital invertido",
+  "cambio_acciones_pct": "acciones de hoy frente a las del primer año (negativo = recompra)",
+  "deuda_sobre_patrimonio": "deuda total ÷ patrimonio",
+  "liquidez_corriente": "activo corriente ÷ pasivo corriente (Graham pide 2)",
+  "ncav_por_accion": "(activo corriente − todo el pasivo) ÷ acciones (el «net-net» de Graham)",
+  "rentab_fcf_pct": "flujo de caja libre ÷ capitalización",
+  "recompras_pct": "recompras del último año ÷ capitalización",
+  "crecimiento_que_descuenta_el_precio_pct": "crecimiento anual del flujo libre en 5 años que justifica el precio de hoy (DCF al revés)"
+ },
+ "avisos": [
+  "Ajustes comprobados: Folleto de salida a bolsa modificado (S-1/A, SEC, noviembre de 2026) según prensa, y Yahoo. El beneficio que se usa es el RESULTADO OPERATIVO de 12 meses (−4.096 M, Yahoo): la pérdida neta (−120.897 M en 12 meses; −104.000 M en 9 meses de 2026) está dominada por cambios de valor sin salida de caja de bonos convertibles, derivados y SAFE (94.300 M en 9 meses, según el folleto). Flujo libre de 12 meses: 3.053 M (Yahoo); caja operativa de 9 meses de 2026: +6.569 M. Caja: 95.600 M de efectivo + 36.300 M de inversiones a corto plazo a 30-09-2026 (análisis del S-1/A); no se resta la deuda, que no consta tras la salida a bolsa, y no se suman los 84.600 M netos captados en noviembre. Acciones tras la salida a bolsa: 13.086.672.593 (folleto previo a la fijación del precio); la valoración totalmente diluida es mayor.",
+  "El flujo de caja libre es pequeño para su tamaño (empresa que invierte mucho: eléctrica, infraestructuras…): el DCF no sirve aquí. Valora con EV/EBITDA, dividendo y PER frente a su historia."
+ ],
+ "capitalizacion": 1518054020788.0,
+ "per": null,
+ "bpa": -0.313,
+ "p_vc": null,
+ "vc_por_accion": -3.86,
+ "roe_pct": 106.6,
+ "roe_historico_pct": [
+  15.6,
+  16.5
+ ],
+ "roic_pct": 34.8,
+ "anos": [],
+ "crec_beneficio_anual_pct": null,
+ "cambio_acciones_pct": 0.0,
+ "crec_bpa_anual_pct": null,
+ "deuda_neta": -131900000000,
+ "deuda_sobre_patrimonio": -0.83,
+ "liquidez_corriente": 8.43,
+ "ncav_por_accion": -3.93,
+ "rentab_fcf_pct": 0.2,
+ "fcf_sobre_beneficio_pct": [
+  106.4,
+  68.7,
+  8.8
+ ],
+ "recompras_pct": 0.0,
+ "anos_con_beneficio": "0 de 3",
+ "supuestos_valor": {
+  "crecimiento_5a_pct": {
+   "prudente": 0.0,
+   "base": 4.0,
+   "optimista": 8.0
+  },
+  "crecimiento_final_pct": 2.0,
+  "rentabilidad_pedida_pct": 11.0,
+  "punto_de_partida": "flujo de caja libre de los últimos 12 meses"
+ },
+ "crecimiento_que_descuenta_el_precio_pct": null,
+ "valor_por_accion": {},
+ "cotizacion_5a": {},
+ "rango_52_semanas": [
+  73.85,
+  128.27
+ ],
+ "desde_maximo_52s_pct": -9.6,
+ "beneficio_trimestres": [
+  {
+   "fecha": "2025-09-30",
+   "valor": -12138000000.0
+  },
+  {
+   "fecha": "2025-12-31",
+   "valor": -7025000000.0
+  },
+  {
+   "fecha": "2026-09-30",
+   "valor": -15237000000.0
+  }
+ ]
+}
