@@ -3,143 +3,418 @@
   "titulo": "Nvidia ante los 13 inversores",
   "empresas": [
     {
-      "ticker": "NVDA", "nombre": "NVIDIA Corporation", "bolsa": "Nasdaq (EE. UU.)", "sector": "Semiconductores",
+      "ticker": "NVDA",
+      "nombre": "NVIDIA Corporation",
+      "bolsa": "Nasdaq (EE. UU.)",
+      "sector": "Semiconductores",
       "que_hace": "Diseña los chips y sistemas con los que se entrena y ejecuta la inteligencia artificial en los centros de datos, que ya son el 93 % de sus ventas.",
-      "precio": 130.28, "moneda": "USD", "fecha_precio": "08-12-2026",
+      "precio": 130.28,
+      "moneda": "USD",
+      "fecha_precio": "08-12-2026",
       "veredicto": "BUENA EMPRESA, PRECIO EXIGENTE",
       "conviccion": "MEDIA",
-      "frase": "Negocio extraordinario (rentabilidad del capital del 72,6 %), pero a 130 $ cuesta lo mismo que su valor prudente (128 $): nueve de trece esperan.",
-      "marcador": {"a_favor": 3, "a_la_espera": 9, "en_contra": 1, "nota": 58},
+      "frase": "Negocio extraordinario (ROIC del 72,6 %) y precio cercano a su valor prudente (128 $), pero Nvidia admite fallos de control interno con Huang bajo investigación.",
+      "marcador": {
+        "a_favor": 2,
+        "a_la_espera": 8,
+        "en_contra": 3,
+        "nota": 47
+      },
       "votos": [
-        {"inversor": "Benjamin Graham", "estilo": "Margen de seguridad", "voto": "EN CONTRA", "confianza": 75,
-         "frase": "Su número de Graham sale a 36,82 $ y la acción cuesta 130,28 $: se paga esperanza, no beneficios demostrados durante muchos años.",
-         "razones": ["Precio un 254 % por encima del número de Graham (36,82 $), aunque usa el patrimonio de enero, menor que el actual (metricas-NVDA.json).",
-                     "PER de 14,0 (cumple su tope de 15), pero PER × P/VC ≈ 282 frente a su límite de 22,5.",
-                     "El balance sí pasa: liquidez corriente de 3,91, caja neta de 21.141 M $ y beneficio los 4 últimos años."],
-         "cambiaria": "Un precio cercano a 37 $ (o al que dé el patrimonio actual) o varios años más de beneficios a este nivel.", "precio_que_pagaria": 36.82},
-        {"inversor": "Warren Buffett", "estilo": "Negocio maravilloso a precio razonable", "voto": "A LA ESPERA", "confianza": 55,
-         "frase": "Negocio magnífico, con rentabilidad sobre el patrimonio por encima del 69 % tres años seguidos, pero sin consejero delegado fijo y sin holgura a 130 $.",
-         "razones": ["Rentabilidad sobre el patrimonio de 69,2 / 91,9 / 76,3 % en los tres últimos ejercicios; foso por cuota dominante en chips de IA (cifras de cuota de medios secundarios, orientativas).",
-                     "Cuentas limpias: deuda/patrimonio de 0,07 y flujo libre de 148.723 M $ en 12 meses; devolvió 28.100 M $ al accionista en el trimestre.",
-                     "Precio de 130,28 $ frente a un valor prudente de 128,13 $ y uno base de 158,42 $: razonable, pero no una ganga."],
-         "cambiaria": "Un consejero delegado de peso, menos dependencia de pocos clientes en el próximo informe a la SEC y un precio cercano a 110 $.", "precio_que_pagaria": 128.13},
-        {"inversor": "Charlie Munger", "estilo": "Darle la vuelta al problema", "voto": "A LA ESPERA", "confianza": 45,
-         "frase": "Tres cosas podrían hundirla y dos siguen sin resolver: con el fundador fuera tras 33 años, va al montón de «demasiado difícil».",
-         "razones": ["Lo que la hundiría: que los grandes clientes dejen de invertir (cuatro sumaban el 61 % de las ventas en el informe de octubre de 2025, según un medio), que la competencia baje el margen (previsión del 71-72 % frente al 74,8 %) y el vacío de mando.",
-                     "Calidad alta: ROIC (rentabilidad del capital invertido) del 72,6 % y patrimonio de 22.101 a 157.293 M $ en cuatro años.",
-                     "El beneficio de 12 meses es el 95 % del operativo: puede incluir ganancias de participaciones (sin verificar)."],
-         "cambiaria": "Un consejero delegado permanente creíble y menos concentración de clientes; a EN CONTRA si el margen bruto baja del 70 %.", "precio_que_pagaria": null},
-        {"inversor": "Michael Burry", "estilo": "Caja barata que el mercado no quiere", "voto": "A LA ESPERA", "confianza": 55,
-         "frase": "Ha caído un 46,5 % desde su máximo, pero el flujo libre rinde solo un 4,7 %, lejos del 10 % que pide: aún no es ganga.",
-         "razones": ["Rentabilidad del flujo libre (caja que sobra frente a su precio) del 4,7 %; su método pide más del 10 %.",
-                     "EV/EBIT de ≈ 13,2 con el beneficio operativo de 12 meses (22,2 con el anual): por encima de su umbral de 8.",
-                     "Hay miedo, pero no pánico; los directivos han vendido acciones este año y no consta ninguna compra (agregadores de mercado, sin verificar en la SEC)."],
-         "cambiaria": "Un precio cercano a 95 $ (flujo libre de ≈ 6,5 %) o compras de los directivos en bolsa.", "precio_que_pagaria": null},
-        {"inversor": "Mohnish Pabrai", "estilo": "Primero el peor caso", "voto": "A LA ESPERA", "confianza": 60,
-         "frase": "Sobrevive de sobra con 21.141 M $ de caja neta, pero el precio iguala el valor prudente: sin descuento no hay apuesta.",
-         "razones": ["Peor caso: deuda a largo plazo de 32.371 M $ frente a 53.512 M $ de caja y renta fija. Se arriesga el precio, no la empresa.",
-                     "Margen de seguridad de solo el 17,8 % frente al valor base de 158,42 $; su método pide pagar el 50-70 % del valor (79-111 $).",
-                     "Beneficios en máximos de ciclo y dirección interina."],
-         "cambiaria": "Un precio de 111 $ o menos (margen del 30 %), y mejor hacia 79 $.", "precio_que_pagaria": 79.2},
-        {"inversor": "Francisco García Paramés", "estilo": "Valor con paciencia", "voto": "A LA ESPERA", "confianza": 50,
-         "frase": "Gran negocio con caja neta, pero 130,28 $ ya iguala el valor prudente de 128,13 $, y nadie sabe dónde estará el ciclo dentro de 10 años.",
-         "razones": ["Sin margen: valor prudente de 128,13 $ frente a un precio de 130,28 $.",
-                     "El PER de 14,0 se apoya en un beneficio por acción que ha crecido un 203 % al año y no se puede repetir.",
-                     "Balance sano (deuda/patrimonio de 0,07), pero dependencia de pocos clientes y de un ciclo de inversión."],
-         "cambiaria": "Un precio cercano a 90 $ (un 30 % por debajo del valor prudente) o un flujo libre que se sostenga cerca del 90 % del beneficio.", "precio_que_pagaria": 89.7},
-        {"inversor": "Peter Lynch", "estilo": "Crecimiento a precio razonable (PEG)", "voto": "A FAVOR", "confianza": 60,
-         "frase": "Crecimiento rápido con parte cíclica, pagando 14 años de beneficio: el PEG sale a 0,56 con un 25 % de crecimiento y a 0,93 con un 15 %.",
-         "razones": ["Categoría: crecimiento rápido (ventas del trimestre +103 %; ejercicio 2026 +65 %), con parte cíclica.",
-                     "PEG (PER entre crecimiento) por debajo de 1 incluso con un crecimiento del 15 %.",
-                     "Contra: un PER bajo en una cíclica puede descontar que el beneficio cae."],
-         "cambiaria": "Ventas del 4.º trimestre por debajo de la previsión (130.000 M $ ±3 %) o un crecimiento por debajo del 15 %.", "precio_que_pagaria": null},
-        {"inversor": "Philip Fisher", "estilo": "Los 15 puntos", "voto": "A LA ESPERA", "confianza": 55,
-         "frase": "Cumple con claridad unos 8 de sus 15 puntos: el producto es excelente, pero sin consejero delegado fijo la dirección queda en duda.",
-         "razones": ["Mercado grande, productos nuevos (plataforma Vera Rubin), inversión en desarrollo de 18.497 M $ en el ejercicio 2026 y margen bruto de 71,1 % a 74,8 %.",
-                     "Jensen Huang dejó el cargo el 12-11-2026 y Colette Kress es interina (8-K en la SEC y comunicado de la empresa): los puntos sobre la dirección quedan en duda.",
-                     "Sin dato para varios puntos: red de ventas, control de costes y relación con el accionista."],
-         "cambiaria": "Un nuevo consejero delegado de calidad y un equipo directivo claro.", "precio_que_pagaria": null},
-        {"inversor": "Cathie Wood", "estilo": "Innovación disruptiva", "voto": "A FAVOR", "confianza": 75,
-         "frase": "La IA transforma los centros de datos: las ventas crecen un 103 % y la empresa estima un mercado de 3-4 billones de dólares en 2030.",
-         "razones": ["Centros de datos: 107.600 M $ en el trimestre (+110 %).",
-                     "Mercado de 3-4 billones de $ en 2030 según la propia empresa; otras previsiones independientes son mucho menores.",
-                     "Contra: cuota cercana al 80 % que puede haber tocado techo frente a AMD, Broadcom y los chips propios de sus clientes."],
-         "cambiaria": "Un crecimiento de ventas por debajo del 25 % o pérdida de cuota demostrada.", "precio_que_pagaria": null},
-        {"inversor": "Stanley Druckenmiller", "estilo": "Tendencia y liquidez", "voto": "A LA ESPERA", "confianza": 55,
-         "frase": "Las ventas se aceleran (+103 %), pero el margen previsto baja del 74,8 % al 71-72 % y el precio ha caído un 46,5 %: el mercado ve un techo.",
-         "razones": ["Beneficio trimestral al alza: 42.960 / 58.321 / 59.688 / 65.287 M $ (+9,4 % en el último trimestre); previsión de ventas de 130.000 M $ ±3 %.",
-                     "Cambio de rumbo en el margen bruto: 71-72 % previsto frente al 74,8 % (nota de prensa del 17-11-2026).",
-                     "Entorno: dudas sobre el gasto en IA de los grandes clientes (contexto de medios); sin dato reciente de tipos de interés."],
-         "cambiaria": "Un margen bruto del 4.º trimestre por encima del 73 % o más pedidos para 2027; a EN CONTRA si las ventas quedan por debajo de 126.100 M $.", "precio_que_pagaria": null},
-        {"inversor": "Bill Ackman", "estilo": "Sencilla, dominante y con palanca", "voto": "A FAVOR", "confianza": 55,
-         "frase": "Negocio dominante que genera 148.723 M $ de caja libre y que puede recomprar un 7 % de sí mismo con 227.300 M $ autorizados.",
-         "razones": ["Sencilla y dominante: ROIC del 72,6 % y caja neta; pero no es predecible, porque depende del ciclo de pocos clientes.",
-                     "Palanca: autorización de recompra ampliada en 150.000 M $ (septiembre de 2026); quedan 227.300 M $, el 7,2 % de la capitalización.",
-                     "La salida del fundador es más un vacío que una palanca mientras no haya sucesor."],
-         "cambiaria": "Un sucesor sin credibilidad o un parón de las recompras con el precio bajo.", "precio_que_pagaria": null},
-        {"inversor": "Nassim Taleb", "estilo": "Frágil, robusta o antifrágil", "voto": "A LA ESPERA", "confianza": 60,
-         "frase": "Sin deuda que la ahogue, pero ya cayó un 62,8 % una vez y depende de pocos clientes: robusta en el balance, no antifrágil.",
-         "razones": ["Balance robusto: caja neta de 21.141 M $ y liquidez de 3,91; pero la deuda a largo plazo subió de unos 8.500 a 32.371 M $ en 2026.",
-                     "Fragilidades: 93 % de las ventas en centros de datos, clientes que diseñan sus propios chips, China fuera de las previsiones y dirección en transición.",
-                     "Volatilidad anual del 47,7 % y peor caída del −62,8 % en cinco años."],
-         "cambiaria": "Menos dependencia de los grandes clientes y un consejero delegado estable; a EN CONTRA si la deuda sigue subiendo mientras los pedidos se frenan.", "precio_que_pagaria": null},
-        {"inversor": "Aswath Damodaran", "estilo": "Valor con los supuestos a la vista", "voto": "A LA ESPERA", "confianza": 55,
-         "frase": "El precio de 130,28 $ pide un 11,3 % anual de flujo libre durante cinco años: creíble, pero partiendo de un año récord.",
-         "razones": ["Valor por flujos descontados: 128,13 $ (prudente), 158,42 $ (base) y 195,36 $ (optimista), con una rentabilidad pedida del 10 %.",
-                     "Crecer un 11,3 % al año desde un máximo de ciclo (margen bruto del 74,8 %, previsto 71-72 %) es más exigente de lo que parece.",
-                     "Frente a sus rivales parece barata (PER esperado de unas 13,5 veces frente a 22 de Broadcom y 40 de AMD), con datos de fuentes no oficiales."],
-         "cambiaria": "Un precio por debajo de 128 $ con el flujo libre intacto, o un margen del 4.º trimestre que no baje del 71 %.", "precio_que_pagaria": 128.13}
+        {
+          "inversor": "Benjamin Graham",
+          "estilo": "Margen de seguridad",
+          "voto": "EN CONTRA",
+          "confianza": 75,
+          "frase": "Su número de Graham sale a 36,82 $ y la acción cuesta 130,28 $: se paga esperanza, no beneficios demostrados durante muchos años.",
+          "razones": [
+            "Precio un 254 % por encima del número de Graham (36,82 $), aunque usa el patrimonio de enero, menor que el actual (metricas-NVDA.json).",
+            "PER de 14,0 (cumple su tope de 15), pero PER × P/VC ≈ 282 frente a su límite de 22,5.",
+            "El balance sí pasa: liquidez corriente de 3,91, caja neta de 21.141 M $ y beneficio los 4 últimos años."
+          ],
+          "cambiaria": "Un precio cercano a 37 $ (o al que dé el patrimonio actual) o varios años más de beneficios a este nivel.",
+          "precio_que_pagaria": 36.82
+        },
+        {
+          "inversor": "Warren Buffett",
+          "estilo": "Negocio maravilloso a precio razonable",
+          "voto": "A LA ESPERA",
+          "confianza": 50,
+          "frase": "Foso y rentabilidad sobre el patrimonio del 76 %, de primera; pero con la honradez de la dirección en duda y sin holgura a 130 $, espera.",
+          "razones": [
+            "Mantiene el voto y baja la confianza (55 → 50): Huang ha vuelto (23-11-2026), pero Nvidia admite ante la SEC que la alta dirección «no marcó el tono adecuado» (NT 10-Q, 04-12-2026).",
+            "Foso y cuentas intactos: rentabilidad sobre el patrimonio del 69,2 / 91,9 / 76,3 % y flujo libre de 148.723 M $; según la SEC, las debilidades no produjeron errores en las cuentas ya publicadas.",
+            "Con una investigación abierta (Megaspeed, controles de exportación) pide un margen del 30 %: 110,89 $."
+          ],
+          "cambiaria": "La investigación cerrada sin hallazgos graves, los controles corregidos y un precio hacia 111 $.",
+          "precio_que_pagaria": 110.89
+        },
+        {
+          "inversor": "Charlie Munger",
+          "estilo": "Darle la vuelta al problema",
+          "voto": "A LA ESPERA",
+          "confianza": 50,
+          "frase": "Se cerró el vacío de mando, pero un control interno débil y una investigación abierta siguen en el montón de «demasiado difícil».",
+          "razones": [
+            "Mantiene el voto (confianza 45 → 50): Huang ha vuelto, pero cambia el riesgo principal.",
+            "Tres cosas podrían hundirla: que los grandes clientes inviertan menos, un golpe legal o de exportaciones (la investigación lo examina, según la SEC) y un margen bruto que baje del 74,8 % al 71-72 %.",
+            "Calidad alta (ROIC del 72,6 %, caja neta de 21.141 M $), pero con el informe trimestral aún sin presentar no hay prisa."
+          ],
+          "cambiaria": "La investigación cerrada, un director de cumplimiento en el puesto y el informe trimestral presentado sin cambios; EN CONTRA si aparecen infracciones de exportación.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Michael Burry",
+          "estilo": "Caja barata que el mercado no quiere",
+          "voto": "A LA ESPERA",
+          "confianza": 55,
+          "frase": "Ha caído un 46,5 % desde su máximo, pero el flujo libre rinde solo un 4,7 %, lejos del 10 % que pide: aún no es ganga.",
+          "razones": [
+            "Rentabilidad del flujo libre (caja que sobra frente a su precio) del 4,7 %; su método pide más del 10 %.",
+            "EV/EBIT de ≈ 13,2 con el beneficio operativo de 12 meses (22,2 con el anual): por encima de su umbral de 8.",
+            "Hay miedo, pero no pánico; los directivos han vendido acciones este año y no consta ninguna compra (agregadores de mercado, sin verificar en la SEC)."
+          ],
+          "cambiaria": "Un precio cercano a 95 $ (flujo libre de ≈ 6,5 %) o compras de los directivos en bolsa.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Mohnish Pabrai",
+          "estilo": "Primero el peor caso",
+          "voto": "A LA ESPERA",
+          "confianza": 55,
+          "frase": "Primero el peor caso: la empresa aguanta con 21.141 M $ de caja neta, pero a 130,28 $ no hay descuento.",
+          "razones": [
+            "Mantiene el voto y baja la confianza (60 → 55): el peor caso ya no es una dirección interina, sino multas o límites a la exportación (sin cifra posible).",
+            "Sobrevive de sobra: 53.512 M $ de caja y renta fija frente a 32.371 M $ de deuda.",
+            "Margen del 17,8 % frente al valor base; su método pide pagar entre el 50 y el 70 % del valor (79-111 $)."
+          ],
+          "cambiaria": "Un precio de 111 $ o menos (mejor hacia 79 $), o la investigación cerrada sin sanciones.",
+          "precio_que_pagaria": 79.2
+        },
+        {
+          "inversor": "Francisco García Paramés",
+          "estilo": "Valor con paciencia",
+          "voto": "A LA ESPERA",
+          "confianza": 50,
+          "frase": "Gran negocio con caja neta, pero 130,28 $ ya iguala el valor prudente de 128,13 $, y nadie sabe dónde estará el ciclo dentro de 10 años.",
+          "razones": [
+            "Sin margen: valor prudente de 128,13 $ frente a un precio de 130,28 $.",
+            "El PER de 14,0 se apoya en un beneficio por acción que ha crecido un 203 % al año y no se puede repetir.",
+            "Balance sano (deuda/patrimonio de 0,07), pero dependencia de pocos clientes y de un ciclo de inversión."
+          ],
+          "cambiaria": "Un precio cercano a 90 $ (un 30 % por debajo del valor prudente) o un flujo libre que se sostenga cerca del 90 % del beneficio.",
+          "precio_que_pagaria": 89.7
+        },
+        {
+          "inversor": "Peter Lynch",
+          "estilo": "Crecimiento a precio razonable (PEG)",
+          "voto": "A FAVOR",
+          "confianza": 60,
+          "frase": "Crecimiento rápido con parte cíclica, pagando 14 años de beneficio: el PEG sale a 0,56 con un 25 % de crecimiento y a 0,93 con un 15 %.",
+          "razones": [
+            "Categoría: crecimiento rápido (ventas del trimestre +103 %; ejercicio 2026 +65 %), con parte cíclica.",
+            "PEG (PER entre crecimiento) por debajo de 1 incluso con un crecimiento del 15 %.",
+            "Contra: un PER bajo en una cíclica puede descontar que el beneficio cae."
+          ],
+          "cambiaria": "Ventas del 4.º trimestre por debajo de la previsión (130.000 M $ ±3 %) o un crecimiento por debajo del 15 %.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Philip Fisher",
+          "estilo": "Los 15 puntos",
+          "voto": "EN CONTRA",
+          "confianza": 50,
+          "frase": "Producto y márgenes (74,8 %) excelentes, pero la integridad de la dirección es el punto que no admite dudas.",
+          "razones": [
+            "CAMBIA de A LA ESPERA a EN CONTRA: el vacío de mando ya no existe, pero la SEC recoge que la alta dirección no declaró relaciones como exige el código de conducta y no escaló denuncias (NT 10-Q).",
+            "Los puntos de producto siguen firmes: ventas de 115.844 M $ en el trimestre (+103 %) y un margen bruto del 74,8 %.",
+            "La investigación sigue abierta y no hay culpa probada: vota por lo que la empresa ya ha reconocido."
+          ],
+          "cambiaria": "La investigación concluida sin infracciones graves, los controles corregidos y un director de cumplimiento independiente.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Cathie Wood",
+          "estilo": "Innovación disruptiva",
+          "voto": "A FAVOR",
+          "confianza": 75,
+          "frase": "La IA transforma los centros de datos: las ventas crecen un 103 % y la empresa estima un mercado de 3-4 billones de dólares en 2030.",
+          "razones": [
+            "Centros de datos: 107.600 M $ en el trimestre (+110 %).",
+            "Mercado de 3-4 billones de $ en 2030 según la propia empresa; otras previsiones independientes son mucho menores.",
+            "Contra: cuota cercana al 80 % que puede haber tocado techo frente a AMD, Broadcom y los chips propios de sus clientes."
+          ],
+          "cambiaria": "Un crecimiento de ventas por debajo del 25 % o pérdida de cuota demostrada.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Stanley Druckenmiller",
+          "estilo": "Tendencia y liquidez",
+          "voto": "A LA ESPERA",
+          "confianza": 55,
+          "frase": "Las ventas se aceleran (+103 %), pero el margen previsto baja del 74,8 % al 71-72 % y el precio ha caído un 46,5 %: el mercado ve un techo.",
+          "razones": [
+            "Beneficio trimestral al alza: 42.960 / 58.321 / 59.688 / 65.287 M $ (+9,4 % en el último trimestre); previsión de ventas de 130.000 M $ ±3 %.",
+            "Cambio de rumbo en el margen bruto: 71-72 % previsto frente al 74,8 % (nota de prensa del 17-11-2026).",
+            "Entorno: dudas sobre el gasto en IA de los grandes clientes (contexto de medios); sin dato reciente de tipos de interés."
+          ],
+          "cambiaria": "Un margen bruto del 4.º trimestre por encima del 73 % o más pedidos para 2027; a EN CONTRA si las ventas quedan por debajo de 126.100 M $.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Bill Ackman",
+          "estilo": "Sencilla, dominante y con palanca",
+          "voto": "A LA ESPERA",
+          "confianza": 50,
+          "frase": "Dominante y con 148.723 M $ de caja libre, pero con el fundador bajo investigación la palanca también es un riesgo.",
+          "razones": [
+            "CAMBIA de A FAVOR a A LA ESPERA: el consejo repuso por unanimidad a un consejero delegado cuya conducta investiga él mismo, y hay debilidades materiales de control (SEC).",
+            "A favor del gobierno corporativo: presidente no ejecutivo, un comité de Seguridad Nacional y Exportaciones solo de independientes y la búsqueda de un director de cumplimiento.",
+            "Palanca de recompras intacta: unos 227.300 M $ autorizados y un flujo libre del 4,7 % del precio."
+          ],
+          "cambiaria": "A FAVOR con la investigación cerrada sin infracciones y el informe trimestral presentado; EN CONTRA si no se refuerzan los controles.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Nassim Taleb",
+          "estilo": "Frágil, robusta o antifrágil",
+          "voto": "EN CONTRA",
+          "confianza": 55,
+          "frase": "Que una sola persona mueva la acción alrededor de un 30 % en un día es fragilidad, aunque el balance aguante.",
+          "razones": [
+            "CAMBIA de A LA ESPERA a EN CONTRA: con la vuelta de Huang la acción subió un 34,5 % a media mañana del 23-11 (Reuters, vía VentureBeat) y cayó casi un 8 % tras el aviso a la SEC (varios medios).",
+            "Riesgo de cola abierto: la investigación incluye los controles de exportación, y se revisan envíos de productos controlados en Taiwán (SEC).",
+            "Balance robusto (caja neta de 21.141 M $), pero una volatilidad del 47,7 % y una caída del −62,8 % en 5 años."
+          ],
+          "cambiaria": "Los controles corregidos, la investigación concluida y una sucesión clara que no dependa de una sola persona.",
+          "precio_que_pagaria": null
+        },
+        {
+          "inversor": "Aswath Damodaran",
+          "estilo": "Valor con los supuestos a la vista",
+          "voto": "A LA ESPERA",
+          "confianza": 55,
+          "frase": "El precio de 130,28 $ pide un 11,3 % anual de flujo libre durante cinco años: creíble, pero partiendo de un año récord.",
+          "razones": [
+            "Valor por flujos descontados: 128,13 $ (prudente), 158,42 $ (base) y 195,36 $ (optimista), con una rentabilidad pedida del 10 %.",
+            "Crecer un 11,3 % al año desde un máximo de ciclo (margen bruto del 74,8 %, previsto 71-72 %) es más exigente de lo que parece.",
+            "Frente a sus rivales parece barata (PER esperado de unas 13,5 veces frente a 22 de Broadcom y 40 de AMD), con datos de fuentes no oficiales."
+          ],
+          "cambiaria": "Un precio por debajo de 128 $ con el flujo libre intacto, o un margen del 4.º trimestre que no baje del 71 %.",
+          "precio_que_pagaria": 128.13
+        }
       ],
       "metricas_clave": [
-        {"que": "PER", "valor": "14,0", "explicacion": "años de beneficio que pagas", "pide": "15 como mucho", "quien": "Graham", "cumple": true},
-        {"que": "Número de Graham", "valor": "36,82 $", "explicacion": "precio máximo por su fórmula", "pide": "por encima del precio", "quien": "Graham", "cumple": false},
-        {"que": "ROIC", "valor": "72,6 %", "explicacion": "rentabilidad del capital invertido", "pide": "más del 15 %", "quien": "Buffett y Munger", "cumple": true},
-        {"que": "Deuda / patrimonio", "valor": "0,07 (caja neta de 21.141 M $)", "explicacion": "cuánto debe frente a lo suyo", "pide": "poca deuda", "quien": "Buffett y Paramés", "cumple": true},
-        {"que": "Rentabilidad del flujo libre", "valor": "4,7 %", "explicacion": "caja que sobra frente al precio", "pide": "más del 10 %", "quien": "Burry", "cumple": false},
-        {"que": "EV/EBIT (12 meses)", "valor": "≈ 13,2", "explicacion": "valor de la empresa frente a beneficio operativo", "pide": "menos de 8", "quien": "Burry", "cumple": false},
-        {"que": "Margen de seguridad", "valor": "17,8 %", "explicacion": "descuento frente al valor base", "pide": "30-50 %", "quien": "Pabrai y Graham", "cumple": false},
-        {"que": "PEG", "valor": "0,56", "explicacion": "PER entre crecimiento del beneficio", "pide": "menos de 1", "quien": "Lynch", "cumple": true},
-        {"que": "Crecimiento de las ventas", "valor": "+103 % en el trimestre", "explicacion": "ventas frente a un año antes", "pide": "más del 15-25 %", "quien": "Wood", "cumple": true},
-        {"que": "Margen bruto previsto", "valor": "71-72 % (frente al 74,8 %)", "explicacion": "lo que queda tras fabricar", "pide": "tendencia al alza", "quien": "Druckenmiller", "cumple": false},
-        {"que": "Crecimiento que descuenta el precio", "valor": "11,3 % anual", "explicacion": "lo que el precio ya da por hecho", "pide": "creíble con su historia", "quien": "Damodaran", "cumple": true}
+        {
+          "que": "PER",
+          "valor": "14,0",
+          "explicacion": "años de beneficio que pagas",
+          "pide": "15 como mucho",
+          "quien": "Graham",
+          "cumple": true
+        },
+        {
+          "que": "Número de Graham",
+          "valor": "36,82 $",
+          "explicacion": "precio máximo por su fórmula",
+          "pide": "por encima del precio",
+          "quien": "Graham",
+          "cumple": false
+        },
+        {
+          "que": "ROIC",
+          "valor": "72,6 %",
+          "explicacion": "rentabilidad del capital invertido",
+          "pide": "más del 15 %",
+          "quien": "Buffett y Munger",
+          "cumple": true
+        },
+        {
+          "que": "Deuda / patrimonio",
+          "valor": "0,07 (caja neta de 21.141 M $)",
+          "explicacion": "cuánto debe frente a lo suyo",
+          "pide": "poca deuda",
+          "quien": "Buffett y Paramés",
+          "cumple": true
+        },
+        {
+          "que": "Rentabilidad del flujo libre",
+          "valor": "4,7 %",
+          "explicacion": "caja que sobra frente al precio",
+          "pide": "más del 10 %",
+          "quien": "Burry",
+          "cumple": false
+        },
+        {
+          "que": "EV/EBIT (12 meses)",
+          "valor": "≈ 13,2",
+          "explicacion": "valor de la empresa frente a beneficio operativo",
+          "pide": "menos de 8",
+          "quien": "Burry",
+          "cumple": false
+        },
+        {
+          "que": "Margen de seguridad",
+          "valor": "17,8 %",
+          "explicacion": "descuento frente al valor base",
+          "pide": "30-50 %",
+          "quien": "Pabrai y Graham",
+          "cumple": false
+        },
+        {
+          "que": "PEG",
+          "valor": "0,56",
+          "explicacion": "PER entre crecimiento del beneficio",
+          "pide": "menos de 1",
+          "quien": "Lynch",
+          "cumple": true
+        },
+        {
+          "que": "Crecimiento de las ventas",
+          "valor": "+103 % en el trimestre",
+          "explicacion": "ventas frente a un año antes",
+          "pide": "más del 15-25 %",
+          "quien": "Wood",
+          "cumple": true
+        },
+        {
+          "que": "Margen bruto previsto",
+          "valor": "71-72 % (frente al 74,8 %)",
+          "explicacion": "lo que queda tras fabricar",
+          "pide": "tendencia al alza",
+          "quien": "Druckenmiller",
+          "cumple": false
+        },
+        {
+          "que": "Crecimiento que descuenta el precio",
+          "valor": "11,3 % anual",
+          "explicacion": "lo que el precio ya da por hecho",
+          "pide": "creíble con su historia",
+          "quien": "Damodaran",
+          "cumple": true
+        }
       ],
-      "valor": {"prudente": 128.13, "base": 158.42, "optimista": 195.36, "margen_pct": 17.8,
-                "supuestos": "Flujo libre de 12 meses de 148.723 M $, que crece un 11 / 15 / 19 % al año durante 5 años y luego un 2 %; rentabilidad pedida del 10 % por el riesgo añadido; caja neta de 21.141 M $.",
-                "crecimiento_que_descuenta_pct": 11.3},
-      "gestor": {
-        "razonado": "El consejo admira el negocio: rentabilidad del capital del 72,6 %, ventas que se duplican y caja neta de 21.141 M $. Pero a 130,28 $ la acción cuesta casi lo mismo que su valor prudente (128,13 $), y los métodos de valor piden un descuento que hoy no existe. Los de crecimiento (Lynch, Wood) y Ackman entrarían; nueve esperan por el precio, por unos beneficios en máximos de ciclo con margen a la baja y por la salida del fundador sin sucesor. Solo Graham la rechaza por sus números.",
-        "a_favor": ["Ventas del 3.er trimestre fiscal de 115.844 M $ (+103 %) y beneficio de 65.287 M $ (nota de prensa del 17-11-2026).",
-                    "PER de 14,0 y PEG de 0,56: barata si el crecimiento se mantiene.",
-                    "Caja neta de 21.141 M $ y 227.300 M $ autorizados para recomprar acciones."],
-        "en_contra": ["Margen de seguridad de solo el 17,8 % frente al valor base; el precio iguala el valor prudente.",
-                      "El margen bruto previsto baja del 74,8 % al 71-72 % y la previsión no incluye ventas de centros de datos a China.",
-                      "El flujo libre baja del 87 % al 81 % del beneficio, y el beneficio puede incluir ganancias de participaciones (sin verificar)."],
-        "riesgos": ["Ciclo de inversión en IA de unos pocos grandes clientes (cuatro sumaban el 61 % de las ventas en octubre de 2025, según un medio).",
-                    "Dirección: Jensen Huang dejó el cargo el 12-11-2026; Colette Kress es consejera delegada interina y se busca sucesor (comunicado de la empresa y 8-K en la SEC). La empresa no ha explicado los motivos.",
-                    "Volatilidad anual del 47,7 % y caída del 46,5 % desde el máximo de 52 semanas.",
-                    "Deuda a largo plazo de 32.371 M $, desde unos 8.500 M en enero."],
-        "que_cambiaria": ["Un precio por debajo de unos 110 $ (margen del 30 % sobre el valor base).",
-                          "Ventas del 4.º trimestre de 126.100 M $ o más y margen bruto del 71 % o más.",
-                          "El nombramiento de un consejero delegado permanente creíble."],
-        "precio_orientativo": "Por debajo de unos 110 $ la mayoría del consejo vería margen de seguridad (dato del análisis, no un consejo).",
-        "hitos": [{"fecha": "23-12-2026", "que": "Pago del dividendo de 0,25 $ por acción"},
-                  {"fecha": "Finales de febrero de 2027 (sin fecha publicada)", "que": "Resultados del 4.º trimestre y del ejercicio 2027"},
-                  {"fecha": "Sin fecha", "que": "Nombramiento del nuevo consejero delegado"}]
+      "valor": {
+        "prudente": 128.13,
+        "base": 158.42,
+        "optimista": 195.36,
+        "margen_pct": 17.8,
+        "supuestos": "Flujo libre de 12 meses de 148.723 M $, que crece un 11 / 15 / 19 % al año durante 5 años y luego un 2 %; rentabilidad pedida del 10 % por el riesgo añadido; caja neta de 21.141 M $.",
+        "crecimiento_que_descuenta_pct": 11.3
       },
-      "cotizacion": {"rentabilidad_1a_pct": -25.6, "rentabilidad_5a_anual_pct": 34.0, "volatilidad_anual_pct": 47.7, "peor_caida_5a_pct": -62.8, "max_52": 243.37, "min_52": 124.5}
+      "gestor": {
+        "razonado": "El consejo admira el negocio: rentabilidad del capital del 72,6 %, ventas que se duplican y caja neta de 21.141 M $. A 130,28 $ cuesta casi lo mismo que su valor prudente (128,13 $), pero los métodos de valor piden un descuento que hoy no existe. Corrección del 09-12-2026: Huang fue restituido el 23-11-2026, y el 04-12-2026 Nvidia comunicó a la SEC que retrasa su informe trimestral, que tiene debilidades materiales de control interno («la alta dirección no marcó el tono adecuado») y que la investigación sobre Huang sigue abierta. Por eso Fisher y Taleb pasan a EN CONTRA y Ackman a A LA ESPERA. Lynch y Wood entrarían; ocho esperan.",
+        "a_favor": [
+          "Ventas del 3.er trimestre fiscal de 115.844 M $ (+103 %) y beneficio de 65.287 M $ (nota de prensa del 17-11-2026).",
+          "PER de 14,0 y PEG de 0,56: barata si el crecimiento se mantiene.",
+          "Caja neta de 21.141 M $ y 227.300 M $ autorizados para recomprar acciones."
+        ],
+        "en_contra": [
+          "Margen de seguridad de solo el 17,8 % frente al valor base; el precio iguala el valor prudente.",
+          "El margen bruto previsto baja del 74,8 % al 71-72 % y la previsión no incluye ventas de centros de datos a China.",
+          "El flujo libre baja del 87 % al 81 % del beneficio, y el beneficio puede incluir ganancias de participaciones (sin verificar)."
+        ],
+        "riesgos": [
+          "Ciclo de inversión en IA de unos pocos grandes clientes (cuatro sumaban el 61 % de las ventas en octubre de 2025, según un medio).",
+          "Gobierno y control: Huang restituido el 23-11-2026 por unanimidad, pero con una investigación abierta (relación con una antigua directiva de Megaspeed, relaciones con empleados y posibles infracciones de exportación). Además hay debilidades materiales de control interno y el informe trimestral va con retraso (NT 10-Q del 04-12-2026). Según la SEC, las cuentas ya publicadas no tienen errores.",
+          "Volatilidad anual del 47,7 % y caída del 46,5 % desde el máximo de 52 semanas.",
+          "Deuda a largo plazo de 32.371 M $, desde unos 8.500 M en enero."
+        ],
+        "que_cambiaria": [
+          "Un precio por debajo de unos 110 $ (margen del 30 % sobre el valor base).",
+          "Ventas del 4.º trimestre de 126.100 M $ o más y margen bruto del 71 % o más.",
+          "La investigación cerrada sin infracciones graves, el informe trimestral presentado sin cambios y los controles corregidos."
+        ],
+        "precio_orientativo": "Por debajo de unos 110 $ la mayoría del consejo vería margen de seguridad (dato del análisis, no un consejo).",
+        "hitos": [
+          {
+            "fecha": "Hacia el 09-12-2026 (fin de la prórroga)",
+            "que": "Presentación a la SEC del informe trimestral (10-Q) del 3.er trimestre fiscal"
+          },
+          {
+            "fecha": "23-12-2026",
+            "que": "Pago del dividendo de 0,25 $ por acción"
+          },
+          {
+            "fecha": "Sin fecha",
+            "que": "Conclusiones de la investigación de los consejeros independientes"
+          },
+          {
+            "fecha": "Finales de febrero de 2027 (sin fecha publicada)",
+            "que": "Resultados del 4.º trimestre y del ejercicio 2027"
+          }
+        ]
+      },
+      "cotizacion": {
+        "rentabilidad_1a_pct": -25.6,
+        "rentabilidad_5a_anual_pct": 34.0,
+        "volatilidad_anual_pct": 47.7,
+        "peor_caida_5a_pct": -62.8,
+        "max_52": 243.37,
+        "min_52": 124.5
+      }
     }
   ],
   "fuentes": [
-    {"nombre": "Nvidia, resultados del 3.er trimestre fiscal 2027 (17-11-2026)", "enlace": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"},
-    {"nombre": "Nvidia, resultados del ejercicio 2026 (25-02-2026)", "enlace": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026"},
-    {"nombre": "Nvidia, transición de consejero delegado (comunicado)", "enlace": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"},
-    {"nombre": "SEC, formulario 8-K de Nvidia sobre la transición", "enlace": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"},
-    {"nombre": "Nvidia, ampliación de la autorización de recompra", "enlace": "https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase"},
-    {"nombre": "Yahoo Finance, cotización y cuentas de NVDA (08-12-2026)", "enlace": "https://finance.yahoo.com/quote/NVDA/"},
-    {"nombre": "Motley Fool, «Why Nvidia Stock Is Down Today» (20-11-2026)", "enlace": "https://fool.com/investing/2026/11/20/why-nvidia-stock-is-down-today"},
-    {"nombre": "Nasdaq/Motley Fool, concentración de clientes de Nvidia", "enlace": "https://www.nasdaq.com/articles/blackwell-sales-are-charts-nvidia-and-worryingly-so-its-customer-concentration"},
-    {"nombre": "Stocktwits, ventas de acciones de directivos de Nvidia (agregador, sin verificar en la SEC)", "enlace": "https://stocktwits.com/news-articles/markets/equity/will-nvidias-next-peak-take-time-insiders-have-sold-billions-even-as-earnings-keep-surpassing-expectations/cZTGRSFRIb4"},
-    {"nombre": "FourWeekMBA, múltiplos de Nvidia, Broadcom y AMD (no oficial)", "enlace": "https://fourweekmba.com/ai-nvidia-at-13-5x-forward-earnings-vs-broadcom-22x-amd-40x/"},
-    {"nombre": "San Francisco Standard, dimisión de Jensen Huang (12-11-2026)", "enlace": "https://sfstandard.com/2026/11/12/nvidia-ceo-jensen-huang-resigns/"}
+    {
+      "nombre": "Nvidia, resultados del 3.er trimestre fiscal 2027 (17-11-2026)",
+      "enlace": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "nombre": "Nvidia, resultados del ejercicio 2026 (25-02-2026)",
+      "enlace": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026"
+    },
+    {
+      "nombre": "Nvidia, el consejo restituye a Jensen Huang (23-11-2026)",
+      "enlace": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+      "nombre": "SEC, NT 10-Q de Nvidia (04-12-2026): retraso del informe y debilidades de control",
+      "enlace": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "nombre": "VentureBeat, reacción de la acción a la vuelta de Huang (cifras de Reuters, 23-11-2026)",
+      "enlace": "https://venturebeat.com/technology/nvidia-brings-back-jensen-huang-as-ceo-just-six-days-after-ruling-out-his-return"
+    },
+    {
+      "nombre": "Finimize, Nvidia incumple el plazo del 10-Q",
+      "enlace": "https://finimize.com/content/nvidia-missed-its-10-q-deadline-and-flagged-control-weaknesses"
+    },
+    {
+      "nombre": "Nvidia, transición de consejero delegado (comunicado)",
+      "enlace": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+    },
+    {
+      "nombre": "SEC, formulario 8-K de Nvidia sobre la transición",
+      "enlace": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    },
+    {
+      "nombre": "Nvidia, ampliación de la autorización de recompra",
+      "enlace": "https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase"
+    },
+    {
+      "nombre": "Yahoo Finance, cotización y cuentas de NVDA (08-12-2026)",
+      "enlace": "https://finance.yahoo.com/quote/NVDA/"
+    },
+    {
+      "nombre": "Motley Fool, «Why Nvidia Stock Is Down Today» (20-11-2026)",
+      "enlace": "https://fool.com/investing/2026/11/20/why-nvidia-stock-is-down-today"
+    },
+    {
+      "nombre": "Nasdaq/Motley Fool, concentración de clientes de Nvidia",
+      "enlace": "https://www.nasdaq.com/articles/blackwell-sales-are-charts-nvidia-and-worryingly-so-its-customer-concentration"
+    },
+    {
+      "nombre": "Stocktwits, ventas de acciones de directivos de Nvidia (agregador, sin verificar en la SEC)",
+      "enlace": "https://stocktwits.com/news-articles/markets/equity/will-nvidias-next-peak-take-time-insiders-have-sold-billions-even-as-earnings-keep-surpassing-expectations/cZTGRSFRIb4"
+    },
+    {
+      "nombre": "FourWeekMBA, múltiplos de Nvidia, Broadcom y AMD (no oficial)",
+      "enlace": "https://fourweekmba.com/ai-nvidia-at-13-5x-forward-earnings-vs-broadcom-22x-amd-40x/"
+    },
+    {
+      "nombre": "San Francisco Standard, dimisión de Jensen Huang (12-11-2026)",
+      "enlace": "https://sfstandard.com/2026/11/12/nvidia-ceo-jensen-huang-resigns/"
+    }
   ]
 }
