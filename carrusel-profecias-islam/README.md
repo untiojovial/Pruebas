@@ -1,15 +1,15 @@
 # Las profecías del islam: por qué un acierto no demuestra que el Corán venga de Dios
 
-Carrusel vertical de 10 láminas (1080 × 1920) para TikTok, en español de España.
+Carrusel vertical de 10 láminas más 4 extra (1080 × 1920) para TikTok, en español de España.
 
 ## Archivos
 
 | Archivo | Contenido |
 |---|---|
-| `laminas/01.png` … `laminas/10.png` | Las diez láminas numeradas |
+| `laminas/01.png` … `laminas/14.png` | Las catorce láminas numeradas (11–14 son extras) |
 | `carrusel-profecias-islam.pdf` | El carrusel en un PDF vectorial |
 | `carrusel-profecias-islam.pptx` | Original editable, con notas de fuentes en cada lámina |
-| `guion.md` | Guion para narrar en directo, por láminas (unas 1.980 palabras) |
+| `guion.md` | Guion para narrar en directo, por láminas (unas 1.980 palabras la parte principal, más las extras) |
 | `textos-para-publicar.md` | Descripción de TikTok, comentario fijado y bibliografía enlazada |
 | `src/carrusel.html` | HTML maestro: texto, maqueta y notas (`data-notes`) |
 | `src/render.js` | Genera los PNG, el PDF y `layout.json` (Playwright + Chromium), y avisa de desbordes |
@@ -28,6 +28,10 @@ Carrusel vertical de 10 láminas (1080 × 1920) para TikTok, en español de Espa
 8. El espejo con Jesús y el Templo (Mc 13,1–2)
 9. Dos doctrinas contradictorias ante el mismo criterio (Dt 13 y 18)
 10. Veredicto final
+11. Extra: «Me lo acaba de decir Gabriel» (Bujari 3329; Muslim 314 y 315; Bujari 130)
+12. Extra: el fallo, comprobado; objeciones y veredicto
+13. Extra: «¿Cómo va a tener un hijo?» (Corán 6:101 y 72:3; Bujari 7439)
+14. Extra: lo que confiesan los cristianos (Credo de 381, Lc 1,35, Catecismo 239)
 
 ## Regenerar
 

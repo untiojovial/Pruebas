@@ -2,7 +2,7 @@
 
 ## Descripción para TikTok
 
-¿Una profecía cumplida demuestra que el Corán viene de Dios? 🧭 Desliza las 10 láminas.
+¿Una profecía cumplida demuestra que el Corán viene de Dios? 🧭 Desliza las 14 láminas.
 
 El argumento circula mucho: «Mahoma predijo que los pastores de Arabia competirían construyendo edificios altos, y el Corán anunció una batalla en el punto más bajo de la Tierra; luego el islam es verdadero». Aquí no lo ridiculizo: lo presento en su mejor versión y empiezo concediendo los dos aciertos.
 
@@ -16,6 +16,7 @@ Lo que vas a ver:
 🌍 ¿El «punto más bajo»? Las traducciones y al-Qurṭubī leen «la tierra más cercana».
 🪞 El espejo cristiano: si la caída del Templo no te obliga a aceptar la Trinidad, ¿por qué un acierto me obligaría a aceptar el Corán entero?
 ⚖️ Una regla que da por verdaderas dos doctrinas que se contradicen no sirve como criterio.
+➕ Extras: un fallo claro («me lo acaba de decir Gabriel»: el parecido del hijo) y «¿cómo va a tener un hijo si no tiene compañera?».
 
 En cada lámina hay una referencia comprobable: Muslim, Bujari, Tirmidhī, al-Ṭabarī, al-Qurṭubī, Tesei (2018), Silverstein (2020) y la Biblia de la CEE. Las traducciones del árabe son propias, y donde la datación está discutida, lo digo.
 
@@ -75,8 +76,21 @@ Aunque te conceda que la predicción se cumplió exactamente, ¿qué premisa dem
 - Dt 13,2–4 (numeración hebrea de la CEE; 13,1–3 en la Vulgata) y Dt 18,21–22: <https://www.conferenciaepiscopal.es/biblia/deuteronomio/13/>
 - Datación de Marcos (en relación con la guerra de 66–74 y la destrucción del Templo en el año 70): <https://en.wikipedia.org/wiki/Gospel_of_Mark>
 
+### Láminas extra
+
+- Bujari 3329, «Gabriel me lo acaba de comunicar» (parecido del hijo): <https://sunnah.com/bukhari:3329> · paralelo en Bujari 3938: <https://sunnah.com/bukhari:3938>
+- Bujari 130, el «agua» de la mujer y el parecido: <https://sunnah.com/bukhari:130>
+- Muslim 314 (ʿĀʾisha: «se parece a sus tíos maternos»): <https://sunnah.com/muslim:314b> · Muslim 315 (Thawbān: varón o hembra): <https://sunnah.com/muslim:315>
+- MedlinePlus Genetics, dos copias de cada gen, una de cada progenitor: <https://medlineplus.gov/genetics/understanding/basics/gene/> · el cromosoma Y y el gen SRY: <https://medlineplus.gov/genetics/chromosome/y/>
+- Corán 6:100–101 y 72:3: <https://quran.com/6/100-101> · <https://quran.com/72/3>
+- al-Ṭabarī sobre 6:101 («والولد إنما يكون من الذكر والأنثى»): <https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya101.html>
+- Ibn Kathīr sobre 6:101 («متولدا عن شيئين متناسبين»): <https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya101.html>
+- Bujari 7439 (cristianos: «al Mesías, hijo de Dios»; «no ha tenido compañera ni hijo»): <https://sunnah.com/bukhari:7439> · Bujari 4581: <https://sunnah.com/bukhari:4581> · Muslim 183: <https://sunnah.com/muslim:183a>
+- Catecismo de la Iglesia Católica, 239 y 242: <https://www.vatican.va/archive/catechism_sp/p1s2c1p2_sp.html>
+- Lc 1,35 (CEE): <https://www.conferenciaepiscopal.es/biblia/lucas/1/>
+
 ### Notas de método
 
-- Las traducciones del árabe de las láminas 3, 5, 6 y 9 son propias. Las citas bíblicas son de la CEE.
+- Las traducciones del árabe de las láminas 3, 5, 6, 9, 11 y 13 son propias. Las citas bíblicas son de la CEE.
 - La datación tardía de Corán 30:2–4, posterior a 628 (Tesei), es una hipótesis discutida, no un consenso.
 - No se combinan las versiones del hadiz de las señales de la Hora: cada lámina cita la que nombra.

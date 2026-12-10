@@ -63,7 +63,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "1 / 10",
+      "t": "1 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -459,7 +459,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "2 / 10",
+      "t": "2 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -1096,7 +1096,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "3 / 10",
+      "t": "3 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -1691,7 +1691,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "4 / 10",
+      "t": "4 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -2246,7 +2246,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "5 / 10",
+      "t": "5 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -2705,7 +2705,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "6 / 10",
+      "t": "6 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -3312,7 +3312,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "7 / 10",
+      "t": "7 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -3985,7 +3985,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "8 / 10",
+      "t": "8 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -4512,7 +4512,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "9 / 10",
+      "t": "9 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -4949,7 +4949,7 @@
     "lh": 30,
     "runs": [
      {
-      "t": "10 / 10",
+      "t": "10 / 14",
       "font": "Source Serif 4",
       "size": 25,
       "bold": false,
@@ -5228,6 +5228,1712 @@
       "bold": false,
       "italic": true,
       "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "section": "Extra · Un fallo claro",
+  "notes": "Bujari 3329 (Kitāb Aḥādīth al-anbiyāʾ; libro 60, hadiz 4), de Anas; paralelo en Bujari 3938 («si el agua del hombre se adelanta al agua de la mujer, el hijo tira hacia él»). ʿAbd Allāh b. Salām pregunta tres cosas «que solo conoce un profeta»; Mahoma responde: «Gabriel me las acaba de comunicar» (khabbaranī bihinna ānifan Jibrīl). Muslim 314 (Kitāb al-Ḥayḍ; libro 3, hadiz 37), de ʿĀʾisha: la mujer que ve el «agua» tras un sueño erótico; «¿acaso viene el parecido de otra cosa? Si el agua de ella prevalece sobre la del hombre, el hijo se parece a sus tíos maternos; si la del hombre prevalece sobre la de ella, se parece a sus tíos paternos». Muslim 315 (libro 3, hadiz 38), de Thawbān: «el agua del hombre es blanca y la de la mujer, amarilla; si se juntan y el semen del hombre prevalece sobre el de la mujer, sale varón, con permiso de Dios; si el de la mujer prevalece, sale hembra»; y añade: «no tenía conocimiento de nada de ello hasta que Dios me lo trajo». Bujari 130, de Umm Salama: «¿y por qué, si no, se le parece su hijo?». Árabe de la réplica hadith-api; traducciones propias.",
+  "shapes": [
+   {
+    "cls": "shp arbox gap",
+    "x": 80,
+    "y": 542.546875,
+    "w": 850,
+    "h": 111.1875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp box ver",
+    "x": 80,
+    "y": 1088.171875,
+    "w": 850,
+    "h": 186.453125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 813.234375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 898.546875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 983.859375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1070.171875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1406.625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 844.9375,
+    "y": 214,
+    "w": 85.0625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "11 / 14",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "EXTRA 1 · UN FALLO CLARO · BUJARI 3329",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "«Me lo acaba de decir Gabriel»",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "ʿAbd Allāh b. Salām pone a prueba a Mahoma con tres preguntas «que solo conoce un profeta». Una: ¿por qué el hijo se parece al padre o a la madre?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar s",
+    "x": 104,
+    "y": 550.546875,
+    "w": 802,
+    "h": 97.1875,
+    "align": "right",
+    "rtl": true,
+    "lh": 48.6,
+    "runs": [
+     {
+      "t": "خَبَّرَنِي بِهِنَّ آنِفًا جِبْرِيلُ … فَإِنَّ الرَّجُلَ إِذَا غَشِيَ الْمَرْأَةَ فَسَبَقَهَا مَاؤُهُ كَانَ الشَّبَهُ لَهُ، وَإِذَا سَبَقَ مَاؤُهَا كَانَ الشَّبَهُ لَهَا",
+      "font": "Noto Naskh Arabic",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q gap",
+    "x": 80,
+    "y": 671.734375,
+    "w": 850,
+    "h": 127.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.5,
+    "runs": [
+     {
+      "t": "«Gabriel me lo acaba de comunicar… Cuando el hombre se une a la mujer y su fluido se adelanta, el parecido es para él; y si se adelanta el de ella, el parecido es para ella».",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 828.234375,
+    "w": 190,
+    "h": 62.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "MUSLIM 314",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 822.234375,
+    "w": 644,
+    "h": 68.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.16,
+    "runs": [
+     {
+      "t": "«Si el agua de ella prevalece sobre la del hombre, el hijo se parece a sus tíos maternos».",
+      "font": "EB Garamond",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 913.546875,
+    "w": 190,
+    "h": 62.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "MUSLIM 315",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 907.546875,
+    "w": 644,
+    "h": 68.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.16,
+    "runs": [
+     {
+      "t": "«Si el semen del hombre prevalece sobre el de la mujer, sale varón… No sabía nada de ello hasta que Dios me lo trajo».",
+      "font": "EB Garamond",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 998.859375,
+    "w": 190,
+    "h": 62.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "BUJARI 130",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 992.859375,
+    "w": 644,
+    "h": 68.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.16,
+    "runs": [
+     {
+      "t": "El «agua» de la mujer es el flujo que ve tras un sueño erótico: «¿y por qué, si no, se le parece su hijo?».",
+      "font": "EB Garamond",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 1108.171875,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "LO QUE SE AFIRMA",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 106,
+    "y": 1142.921875,
+    "w": 798,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Un mecanismo concreto, atribuido a Gabriel y a Dios: el fluido que llega antes o que prevalece decide a quién se parece el hijo; en Muslim 315, incluso su sexo.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1419.625,
+    "w": 850,
+    "h": 62.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "Traducciones propias. Bujari y Muslim, por cuatro narradores distintos: Anas, ʿĀʾisha, Umm Salama y Thawbān.",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "section": null,
+  "notes": "Genética básica (MedlinePlus Genetics, Biblioteca Nacional de Medicina de EE. UU.): «Typically, people have two copies of each gene, one inherited from each parent»; el sexo lo determina el gen SRY del cromosoma Y, que solo aporta el padre. El óvulo se libera en la ovulación, con independencia del coito; el flujo vaginal no transmite herencia. Objeción 1: sabaqa significaría «dominar» y aludiría a los genes dominantes. Respuesta: en Bujari 3329 la frase es «cuando el hombre cubre a la mujer y su fluido se le adelanta»: describe el orden en el acto; Muslim 314 usa ʿalā («prevalecer»), pero el «agua» de la mujer es el flujo visible del sueño erótico (Bujari 130; Muslim 314), y Muslim 315 la describe como amarilla. Y el parecido no es de un solo progenitor: cada hijo mezcla rasgos de ambos. Objeción 2: es un hadiz, no el Corán. Respuesta: el argumento original usa un hadiz (Muslim 8a) como prueba; el mismo estándar vale para los fallos. Objeción 3: habló según el saber de su época. Respuesta: entonces no era saber de Dios, y la prueba «que solo conoce un profeta» se habría superado con una respuesta falsa. Conexión con la lámina 3: la premisa (2), «todo lo que un profeta acreditado presenta como revelación lo es», queda refutada si el hadiz es auténtico.",
+  "shapes": [
+   {
+    "cls": "shp cell a",
+    "x": 80,
+    "y": 430.84375,
+    "w": 415,
+    "h": 205.875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell b",
+    "x": 511,
+    "y": 430.84375,
+    "w": 419,
+    "h": 205.875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1150.65625,
+    "w": 850,
+    "h": 226.875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 844.9375,
+    "y": 214,
+    "w": 85.0625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "12 / 14",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "EXTRA 1 · EL FALLO, COMPROBADO",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "Aquí el test sí funciona",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 100,
+    "y": 444.84375,
+    "w": 375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "LO QUE DICE EL HADIZ",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 100,
+    "y": 478.34375,
+    "w": 375,
+    "h": 105.28125,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Gana un fluido, y el hijo se parece a ese progenitor. En Muslim 315 decide el sexo.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 533,
+    "y": 446.84375,
+    "w": 375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "LO QUE SABEMOS",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 533,
+    "y": 480.34375,
+    "w": 375,
+    "h": 140.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Cada gen viene en dos copias, una de cada progenitor. El sexo lo fija el cromosoma Y del padre.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who",
+    "x": 80,
+    "y": 658.71875,
+    "w": 140,
+    "h": 29.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "OBJECIÓN",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 652.71875,
+    "w": 696,
+    "h": 35.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "«",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Sabaqa",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " significa “dominar”: habla de genes dominantes».",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who b",
+    "x": 80,
+    "y": 704.09375,
+    "w": 140,
+    "h": 100.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "RESPUESTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 698.09375,
+    "w": 696,
+    "h": 106.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "El texto describe quién llega antes en el acto. Y aun leyendo «prevalecer», el «agua» de ella es el flujo visible (Bujari 130), que no lleva herencia.",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who",
+    "x": 80,
+    "y": 820.21875,
+    "w": 140,
+    "h": 29.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "OBJECIÓN",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 814.21875,
+    "w": 696,
+    "h": 35.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "«Es un hadiz, no el Corán».",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who b",
+    "x": 80,
+    "y": 865.59375,
+    "w": 140,
+    "h": 100.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "RESPUESTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 859.59375,
+    "w": 696,
+    "h": 106.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "El argumento original usaba un hadiz (Muslim 8a). Si sus aciertos cuentan, sus fallos también. Y este se presenta como dictado de Gabriel.",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 983.71875,
+    "w": 850,
+    "h": 148.9375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Lo dijimos en la lámina 2: el cumplimiento es necesario, no suficiente. Por eso un acierto no basta para demostrar, pero un fallo en lo que se presenta como revelación sí basta para descalificar (Dt 18,22).",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1168.65625,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1203.40625,
+    "w": 798,
+    "h": 156.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "Aquí no hace falta pesar indicios: el hadiz atribuye a Gabriel un mecanismo falso. Si es auténtico, cae la premisa que necesitaba la lámina 3: «todo lo que Mahoma presentó como revelación lo es». Quien la mantenga debe explicar por qué este dictado falla.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s13",
+  "section": "Extra · Hijo y compañera",
+  "notes": "Corán 6:101: «badīʿu l-samāwāti wa-l-arḍi annā yakūnu lahu waladun wa-lam takun lahu ṣāḥibatun»; traducción propia; Isa García: «¿Cómo podría tener un hijo si no tiene compañera…?». Contexto: 6:100 reprocha a los idólatras atribuir a Dios «hijos e hijas». Corán 72:3: «mā ttakhadha ṣāḥibatan wa-lā waladan». Bujari 7439 (Kitāb al-Tawḥīd; libro 97, hadiz 65), de Abū Saʿīd al-Khudrī, y Bujari 4581 y Muslim 183 con la misma escena: el Día del Juicio se pregunta a los cristianos qué adoraban; responden «kunnā naʿbudu l-Masīḥa bna llāh» («al Mesías, hijo de Dios»: el texto dice al-Masīḥ, no ʿĪsā), y se les dice «kadhabtum, lam yakun li-llāhi ṣāḥibatun wa-lā walad». Al-Ṭabarī sobre 6:101: «والولد إنما يكون من الذكر والأنثى». Traducciones propias.",
+  "shapes": [
+   {
+    "cls": "shp arbox",
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "h": 68.390625,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp arbox",
+    "x": 80,
+    "y": 636.984375,
+    "w": 850,
+    "h": 111.1875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp box ver",
+    "x": 80,
+    "y": 1038,
+    "w": 850,
+    "h": 149.21875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1375.4375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 844.9375,
+    "y": 214,
+    "w": 85.0625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "13 / 14",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "EXTRA 2 · CORÁN 6:101 · BUJARI 7439",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "«¿Cómo va a tener un hijo?»",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 104,
+    "y": 420.84375,
+    "w": 802,
+    "h": 54.390625,
+    "align": "right",
+    "rtl": true,
+    "lh": 54.4,
+    "runs": [
+     {
+      "t": "أَنَّىٰ يَكُونُ لَهُ وَلَدٌ وَلَمْ تَكُن لَّهُ صَاحِبَةٌ",
+      "font": "Noto Naskh Arabic",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q gap",
+    "x": 80,
+    "y": 499.234375,
+    "w": 850,
+    "h": 85,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.5,
+    "runs": [
+     {
+      "t": "«¿Cómo va a tener un hijo, si no tiene compañera?» (6:101). «No ha tomado compañera ni hijo» (72:3).",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b gap",
+    "x": 80,
+    "y": 602.234375,
+    "w": 850,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "BUJARI 7439 · EL DÍA DEL JUICIO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb ar s",
+    "x": 104,
+    "y": 644.984375,
+    "w": 802,
+    "h": 97.1875,
+    "align": "right",
+    "rtl": true,
+    "lh": 48.6,
+    "runs": [
+     {
+      "t": "ثُمَّ يُقَالُ لِلنَّصَارَى مَا كُنْتُمْ تَعْبُدُونَ فَيَقُولُونَ كُنَّا نَعْبُدُ الْمَسِيحَ ابْنَ اللَّهِ. فَيُقَالُ كَذَبْتُمْ لَمْ يَكُنْ لِلَّهِ صَاحِبَةٌ وَلاَ وَلَدٌ",
+      "font": "Noto Naskh Arabic",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who",
+    "x": 80,
+    "y": 770.171875,
+    "w": 140,
+    "h": 29.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "PREGUNTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 764.171875,
+    "w": 696,
+    "h": 35.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "«¿Qué adorabais?».",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who",
+    "x": 80,
+    "y": 815.546875,
+    "w": 140.34375,
+    "h": 29.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "CRISTIANOS",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234.34375,
+    "y": 809.546875,
+    "w": 695.65625,
+    "h": 35.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "«Adorábamos al Mesías, hijo de Dios».",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who b",
+    "x": 80,
+    "y": 860.921875,
+    "w": 140,
+    "h": 29.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "RESPUESTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 854.921875,
+    "w": 696,
+    "h": 35.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.38,
+    "runs": [
+     {
+      "t": "«Mentís: Dios no ha tenido ",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "compañera",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " ni hijo».",
+      "font": "EB Garamond",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 908.296875,
+    "w": 850,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Al-Ṭabarī lo explica sin rodeos: «el hijo solo viene de un varón y una hembra». La razón que se da contra la filiación es que Dios no tiene esposa.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 1058,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "LA PREGUNTA",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 106,
+    "y": 1092.75,
+    "w": 798,
+    "h": 74.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "¿Han enseñado alguna vez los cristianos que Jesús es Hijo de Dios porque Dios tenga compañera?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1388.4375,
+    "w": 850,
+    "h": 93.5625,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "Traducciones propias. Misma escena en Bujari 4581 y Muslim 183, donde los judíos «adoraban a ʿUzayr, hijo de Dios» (cf. 9:30): el judaísmo tampoco confiesa eso.",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s14",
+  "section": null,
+  "notes": "Catecismo de la Iglesia Católica 242: el Concilio de Constantinopla (381) confesó «al Hijo Único de Dios, nacido del Padre antes de todos los siglos, Luz de Luz, Dios verdadero de Dios verdadero, engendrado no creado, consubstancial al Padre» (DS 150); 239: «Dios transciende la distinción humana de los sexos. No es hombre ni mujer, es Dios». Lc 1,35 (CEE): «El Espíritu Santo vendrá sobre ti, y la fuerza del Altísimo te cubrirá con su sombra; por eso el Santo que va a nacer será llamado Hijo de Dios». Mejor réplica musulmana: 6:100–101 responde a los idólatras que atribuían a Dios hijos e hijas; e Ibn Kathīr lo explica como argumento metafísico: «el hijo solo se genera a partir de dos cosas afines, y nada de su creación es afín a Dios ni se le parece». Respuesta: Bujari 7439 dirige esa misma réplica a la confesión cristiana; y la premisa «toda generación procede de dos» es lo que el credo niega: el Hijo procede del Padre solo, de su misma sustancia. Suponerla da por resuelto lo que se discute. En la misma escena, los judíos responden «adorábamos a ʿUzayr, hijo de Dios» (cf. Corán 9:30); el judaísmo no confiesa tal cosa.",
+  "shapes": [
+   {
+    "cls": "shp box gap",
+    "x": 80,
+    "y": 895.078125,
+    "w": 850,
+    "h": 298.15625,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1211.234375,
+    "w": 850,
+    "h": 265.90625,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 490.4375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 575.75,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 661.0625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 747.375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 844.9375,
+    "y": 214,
+    "w": 85.0625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "14 / 14",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "EXTRA 2 · LO QUE CONFIESAN LOS CRISTIANOS",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 127.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "Refuta una doctrina que nadie enseñaba",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 505.4375,
+    "w": 190,
+    "h": 62.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "CREDO, AÑO 381",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 499.4375,
+    "w": 644,
+    "h": 68.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.16,
+    "runs": [
+     {
+      "t": "«nacido del Padre antes de todos los siglos… engendrado no creado, consubstancial al Padre»",
+      "font": "EB Garamond",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 590.75,
+    "w": 190,
+    "h": 62.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "LC 1,35",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 584.75,
+    "w": 644,
+    "h": 68.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.16,
+    "runs": [
+     {
+      "t": "«El Espíritu Santo vendrá sobre ti… por eso el Santo que va a nacer será llamado Hijo de Dios»",
+      "font": "EB Garamond",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 676.0625,
+    "w": 190,
+    "h": 62.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "CATECISMO 239",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 670.0625,
+    "w": 644,
+    "h": 68.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.16,
+    "runs": [
+     {
+      "t": "«Dios transciende la distinción humana de los sexos. No es hombre ni mujer, es Dios»",
+      "font": "EB Garamond",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 765.375,
+    "w": 850,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "La filiación es eterna, anterior a María; la concepción es obra del Espíritu, no de una esposa. Ningún credo cristiano da a Dios una compañera.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 915.078125,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "LA MEJOR RÉPLICA",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 106,
+    "y": 949.828125,
+    "w": 798,
+    "h": 223.40625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "«6:101 responde a los paganos. E Ibn Kathīr lo lee así: un hijo procede de dos seres afines, y Dios no tiene afín». Pero Bujari 7439 dirige esa réplica a la confesión cristiana. Y «toda generación procede de dos» es justo lo que el credo niega: el Hijo procede del Padre solo. ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Suponerlo es dar por resuelto lo que se discute.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1229.234375,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1263.984375,
+    "w": 798,
+    "h": 195.15625,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "Para negar que Dios tenga Hijo, el texto responde que Dios no tiene esposa: refuta una tesis que los cristianos no sostienen. Quien conoce lo que confiesan no confundiría la generación eterna con la de una pareja. El fallo no está en lo que predice, sino en el retrato del adversario.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
       "ls": 0
      }
     ]
