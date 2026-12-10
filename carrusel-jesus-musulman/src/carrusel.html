@@ -27,10 +27,8 @@ body{font-family:'Source Serif 4',serif;color:var(--ink);font-kerning:normal;fon
 .rh .rh-r{letter-spacing:.08em;font-weight:400}
 .frame{position:absolute;left:80px;top:292px;width:850px;height:1190px;display:flex;flex-direction:column}
 .kicker{font-size:25px;letter-spacing:.14em;text-transform:uppercase;color:var(--bur);font-weight:600;line-height:1.25}
-.title{font-family:'EB Garamond',serif;font-weight:600;font-size:66px;line-height:1.06;margin:14px 0 30px;color:var(--ink);letter-spacing:-.005em}
-.lead{font-size:36px;line-height:1.36;color:var(--ink);margin-bottom:26px}
+.title{font-family:'EB Garamond',serif;font-weight:600;font-size:66px;line-height:1.06;margin:12px 0 24px;color:var(--ink);letter-spacing:-.005em}
 .body{font-size:37px;line-height:1.38}
-.body+.body{margin-top:22px}
 .q{font-family:'EB Garamond',serif;font-size:42px;line-height:1.26;color:var(--ink)}
 .src{font-size:28px;line-height:1.3;color:var(--ink2);margin-top:10px}
 .ar{font-family:'Noto Naskh Arabic',serif;font-size:39px;line-height:1.5;direction:rtl;text-align:right;color:var(--ink);margin-top:8px}
@@ -39,305 +37,561 @@ body{font-family:'Source Serif 4',serif;color:var(--ink);font-kerning:normal;fon
 .nw{white-space:nowrap}
 .gk{font-family:'EB Garamond',serif}
 .box{background:var(--tint);border-radius:6px;padding:26px 30px}
-.boxb{border:2px solid var(--bur);border-radius:6px;padding:24px 28px}
-.app{margin-top:auto;padding-top:18px;border-top:1.5px solid var(--rule);font-size:28px;line-height:1.34;color:var(--ink2)}
-.frame>*:nth-last-child(2){margin-bottom:22px}
+.boxb{border:2px solid var(--bur);border-radius:6px;padding:18px 24px}
+.app{margin-top:auto;padding-top:14px;border-top:1.5px solid var(--rule);font-size:25px;line-height:1.32;color:var(--ink2)}
+.frame>*:nth-last-child(2){margin-bottom:18px}
+.bx{font-size:30px;line-height:1.36}
 .lbl{font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);font-weight:600;line-height:1.25;margin-bottom:8px}
 .lbl.b{color:var(--bur)}
 /* portada */
 .s1 .frame{align-items:center;text-align:center}
-.cover-k{margin-top:40px}
-.cover-title{font-family:'EB Garamond',serif;font-weight:400;font-size:130px;line-height:1.0;margin:46px 0 34px;letter-spacing:-.01em}
-.cover-sub{font-family:'EB Garamond',serif;font-style:italic;font-size:52px;line-height:1.2;color:var(--ink)}
-.thesis{margin-top:84px;width:100%;text-align:left}
-.thesis .tb.t{font-size:38px;line-height:1.38;margin-top:8px}
-.cover-q{font-family:'EB Garamond',serif;font-size:44px;line-height:1.25;margin-top:56px}
-.cover-list{margin-top:auto;font-size:27px;letter-spacing:.06em;color:var(--ink2);line-height:1.4;padding-bottom:6px}
-/* cotejo (láminas 3 y 4) */
-.cot{display:flex;flex-direction:column}
-.row{border-top:1.5px solid var(--rule);padding:20px 0 18px}
-.row.r1{height:226px}.row.r2{height:404px}.row.r3{height:168px;border-bottom:1.5px solid var(--rule)}
-.note{margin-top:28px;font-size:33px;line-height:1.36}
-.src2{font-family:'Source Serif 4',serif;font-size:28px;color:var(--ink2)}
-/* lámina 5 */
+.cover-k{margin-top:34px}
+.cover-title{font-family:'EB Garamond',serif;font-weight:400;font-size:128px;line-height:1.0;margin:36px 0 0;letter-spacing:-.01em}
+.cover-no{font-family:'EB Garamond',serif;font-weight:600;font-size:210px;line-height:1.0;color:var(--bur);letter-spacing:-.02em;margin:4px 0 6px}
+.cover-sub{font-family:'EB Garamond',serif;font-style:italic;font-size:50px;line-height:1.2;color:var(--ink)}
+.thesis{margin-top:44px;width:100%;text-align:left}
+.thesis .tb.t{font-size:35px;line-height:1.38;margin-top:8px}
+.cover-list{margin-top:auto;font-size:26px;letter-spacing:.06em;color:var(--ink2);line-height:1.4;padding-bottom:6px}
+/* citas largas */
+.lq{font-family:'EB Garamond',serif;font-size:34px;line-height:1.27;color:var(--ink)}
+.lq.s{font-size:31px}
+.lq.xs{font-size:29px}
+.blk{margin-top:20px}
+.blk .lbl{margin-bottom:6px}
+.arbox{background:var(--tint);border-radius:6px;padding:10px 24px 8px}
+.ar.s{font-size:32px;line-height:1.62;margin-top:0}
+/* filas con filete */
+.row{border-top:1.5px solid var(--rule);padding:12px 0 12px}
+.row.last{border-bottom:1.5px solid var(--rule)}
+.cot .q{font-size:31px;line-height:1.27}
+.note{margin-top:22px;font-size:31px;line-height:1.36}
 .tq{font-family:'EB Garamond',serif;font-size:42px;line-height:1.26}
-.pts{margin-top:24px}
-.pt{font-size:33px;line-height:1.36;padding-left:44px;position:relative}
+/* puntos numerados */
+.pts{margin-top:22px}
+.pt{font-size:31px;line-height:1.36;padding-left:44px;position:relative}
 .pt+.pt{margin-top:12px}
 .num{position:absolute;left:0;top:0;font-family:'EB Garamond',serif;font-size:36px;color:var(--bur);line-height:1.25}
-.hinge{margin-top:26px}
-.hinge .tb{font-family:'EB Garamond',serif;font-style:italic;font-size:42px;line-height:1.26;color:var(--ink)}
-/* lámina 6: versículos con número marginal */
-.vv{display:flex;flex-direction:column;gap:20px;margin-top:4px}
-.v{position:relative;padding-left:66px}
-.vn{position:absolute;left:0;top:4px;font-family:'EB Garamond',serif;font-size:34px;color:var(--bur);line-height:1.2;width:50px;text-align:right}
-.v .q{font-size:40px}
-.idl{font-size:29px;line-height:1.36;color:var(--ink2);margin:-6px 0 30px}
-/* lámina 7: línea de tiempo */
-.tl{position:relative;padding-left:52px}
-.tl .axis{position:absolute;left:11px;top:14px;bottom:30px;width:2px;background:var(--rule)}
-.st{position:relative;padding-bottom:22px}
-.dot{position:absolute;left:-52px;top:6px;width:24px;height:24px;border-radius:50%;background:var(--bur)}
-.st .q{font-size:38px}
-.mt{margin-top:8px}
-.ana .tb{font-size:31px;line-height:1.36}
-.ana .tb+.tb{margin-top:8px}
-.after{font-size:31px;line-height:1.36;margin-top:22px}
-/* lámina 8 */
-.strip{display:flex;align-items:center;justify-content:space-between;margin:0 0 24px}
-.chip{border:2px solid var(--ink2);border-radius:40px;padding:8px 22px}
-.chip .tb{font-size:29px;line-height:1.2;color:var(--ink)}
-.arr{font-size:34px;color:var(--bur);line-height:1}
-.card{background:var(--tint);border-radius:6px;padding:16px 26px}
-.card+.card{margin-top:18px}
-.card .q{font-size:36px;line-height:1.26}
-.card .x{font-size:30px;line-height:1.34}
-.card .y{font-size:29px;line-height:1.34;color:var(--bur);margin-top:10px}
-.syn{font-size:30px;line-height:1.36;margin-top:22px}
-/* lámina 9 */
-.syl .r{display:flex;gap:24px;padding:14px 0;border-top:1.5px solid var(--rule)}
+.hinge{margin-top:24px}
+.hinge .tb{font-family:'EB Garamond',serif;font-style:italic;font-size:40px;line-height:1.26;color:var(--ink)}
+/* versículos con número marginal */
+.vv{display:flex;flex-direction:column;gap:6px}
+.v{position:relative;padding-left:52px}
+.vn{position:absolute;left:0;top:4px;font-family:'EB Garamond',serif;font-size:26px;color:var(--bur);line-height:1.2;width:38px;text-align:right}
+.v .q{font-size:30px;line-height:1.27}
+.idl{font-size:28px;line-height:1.36;color:var(--ink2);margin:-8px 0 20px}
+.after{font-size:30px;line-height:1.36;margin-top:20px}
+/* silogismo */
+.syl .r{display:flex;gap:22px;padding:16px 0;border-top:1.5px solid var(--rule)}
 .syl .r:last-child{border-bottom:1.5px solid var(--rule)}
-.syl .k{flex:0 0 150px}
+.syl .k{flex:0 0 128px}
 .syl .k .tb{font-size:24px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--bur);line-height:1.3;padding-top:6px}
-.syl .t .tb{font-size:32px;line-height:1.33}
+.syl .t .tb{font-size:31px;line-height:1.33}
 .syl .r.men{background:var(--tint);padding-left:14px;padding-right:14px;border-radius:4px}
-.sco{margin-top:18px}
-.sco .tb{font-size:30px;line-height:1.36}
-.sco .tb+.tb{margin-top:10px}
-/* lámina 10 */
-.two{display:flex;gap:18px;margin:22px 0 14px}
+.sco{margin-top:24px}
+.sco .tb{font-size:31px;line-height:1.36}
+.sco .tb+.tb{margin-top:14px}
+/* dos casillas */
+.two{display:flex;gap:18px;margin:24px 0 0}
 .cell{flex:1;border-radius:6px;padding:18px 22px}
 .cell.a{background:var(--tint)}
 .cell.b{border:2px solid var(--bur)}
 .cell .tb.h{font-size:24px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.25}
 .cell.b .tb.h{color:var(--bur)}
-.cell .tb.c{font-size:31px;line-height:1.3;margin-top:8px}
-.cap{font-size:29px;line-height:1.34;color:var(--ink2)}
-.fq{margin-top:30px}
-.fq .tb.big{font-family:'EB Garamond',serif;font-size:50px;line-height:1.18;color:var(--bur)}
-.fq .tb.cta{font-size:30px;line-height:1.3;margin-top:16px}
+.cell .tb.c{font-family:'EB Garamond',serif;font-size:31px;line-height:1.27;margin-top:8px}
+/* cuadro de contradicciones */
+.ct .row{padding:12px 0 12px}
+.ct .lbl{margin-bottom:2px}
+.ln{display:flex;gap:16px;margin-top:6px}
+.tg{flex:0 0 104px;font-size:21px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.25;padding-top:8px}
+.tg.b{color:var(--bur)}
+.tx{flex:1;font-family:'EB Garamond',serif;font-size:32px;line-height:1.25}
+/* reto */
+.chal{font-family:'EB Garamond',serif;font-size:62px;line-height:1.14;color:var(--bur);margin-top:6px}
 </style>
 </head>
 <body>
 
 <!-- 1 · Portada -->
-<section class="slide s1" id="s1">
-  <div class="rh"><div class="tb rh-l">Apologética católica</div><div class="tb rh-r">1 / 10</div></div>
+<section class="slide s1" id="s1" data-section="Planteamiento" data-notes="Portada. Tesis en tres pasos: un mismo Dios no envía profetas que se contradicen; en Bujari 6614 y Muslim 2652, Adán gana la disputa alegando que su obra estaba escrita, y el Profeta le da la victoria; la Biblia prohíbe esa excusa (Gn 3,17; Sir 15,11; Sant 1,13). Conclusión sobre la profecía de Mahoma y sobre Jesús, no sobre la sinceridad de ningún creyente.">
+  <div class="rh"><div class="tb rh-l">Refutación</div><div class="tb rh-r">1 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker cover-k">Lectura de fuentes</div>
+    <div class="tb kicker cover-k">Silogismos con las fuentes completas</div>
     <h1 class="tb cover-title">¿Jesús era<br>musulmán?</h1>
-    <div class="tb cover-sub">El debate entre Adán y Moisés<br>y el problema de la libertad</div>
+    <div class="tb cover-no">No.</div>
+    <div class="tb cover-sub">El hadiz de Adán y Moisés<br>lo desmiente</div>
     <div class="shp box thesis">
-      <div class="tb lbl b">Tesis a examen</div>
-      <div class="tb t">Jesús y los profetas anteriores enseñaron la misma doctrina sobre Dios y la responsabilidad humana que transmitió Mahoma.</div>
+      <div class="tb lbl b">La tesis</div>
+      <div class="tb t">Un mismo Dios no envía profetas que se contradicen. En Bujari, Adán gana la disputa alegando que su pecado estaba escrito; en la Biblia, esa excusa está prohibida. Mahoma no es profeta del Dios de Moisés y de Jesús. Jesús no era musulmán.</div>
     </div>
-    <div class="tb cover-q">Una palabra en común no basta.<br>Hay que leer los textos.</div>
-    <div class="tb cover-list">Bujari · Muslim · Corán · Sirácida · Tomás de Aquino</div>
+    <div class="tb cover-list">Corán · Bujari · Muslim · Torá · Profetas · Evangelio · Trento</div>
   </div>
 </section>
 
-<!-- 2 · Términos -->
-<section class="slide" id="s2">
-  <div class="rh"><div class="tb rh-l">Términos</div><div class="tb rh-r">2 / 10</div></div>
+<!-- 2 · La pretensión -->
+<section class="slide" id="s2" data-notes="Corán 42:13, 3:52 y 3:3: traducción propia y literal del árabe (texto uthmani de quran.com), cotejada con Isa García (recurso 83), Montada (140) y Saheeh International (20). Isa García traduce el final de 3:52 como «solo a Él adoramos» y no deja ver la palabra muslimūn, que está en el árabe.">
+  <div class="rh"><div class="tb rh-l">La pretensión</div><div class="tb rh-r">2 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker">La frase y su sentido</div>
-    <h2 class="tb title">Jesús se sometía a Dios: concedido</h2>
-    <p class="tb body"><span class="it">Muslim</span> significa ‘el que se somete’. Un cristiano puede decirlo de Jesús, que bajó del cielo «no para hacer mi voluntad, sino la del que me envió» (Jn&nbsp;6,38).</p>
-    <div class="shp box" style="margin-top:28px">
-      <div class="tb lbl b">El Corán reclama continuidad</div>
-      <div class="tb q">«Os ha prescrito en la religión lo que encomendó a Noé, lo que te hemos revelado y lo que encomendamos a Abraham, a Moisés y a Jesús.»</div>
-      <div class="tb src">Corán 42:13. En 3:52, quienes dicen «sé testigo de que somos musulmanes» son los discípulos.</div>
-    </div>
-    <div class="shp boxb" style="margin-top:28px">
-      <div class="tb lbl b">Lo que falta probar</div>
-      <div class="tb body">De la obediencia de Jesús al Padre no se deduce que suscribiera una doctrina posterior sobre el decreto divino.</div>
-    </div>
-    <div class="tb app">Jn 6,38: <span class="it">El Libro del Pueblo de Dios</span>. Corán 42:13 y 3:52: trad. propia del árabe.</div>
+    <div class="tb kicker">Lo que afirma el Corán</div>
+    <h2 class="tb title">Una sola religión, de Noé a Mahoma</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Corán 42:13</div><div class="tb lq s">«Os ha prescrito en la religión lo que encomendó a Noé, lo que te hemos revelado a ti y lo que encomendamos a Abraham, a Moisés y a Jesús: que establezcáis la religión y <span class="hl">no os dividáis en ella</span>. A los asociadores les pesa aquello a lo que los llamas. Dios escoge para Sí a quien quiere y guía hacia Sí a quien se vuelve a Él.»</div></div>
+    <div class="blk"><div class="tb lbl b">Corán 3:52</div><div class="tb lq s">«Cuando Jesús percibió en ellos la incredulidad, dijo: “¿Quiénes son mis auxiliares hacia Dios?”. Los discípulos dijeron: “Nosotros somos los auxiliares de Dios. Creemos en Dios. ¡Sé testigo de que <span class="hl">somos musulmanes</span>!”.»</div></div>
+    <div class="blk"><div class="tb lbl b">Corán 3:3</div><div class="tb lq s">«Ha hecho descender sobre ti el Libro con la verdad, <span class="hl">confirmando lo que había antes de él</span>; e hizo descender la Torá y el Evangelio.»</div></div>
+    <div class="shp boxb" style="margin-top:26px"><div class="tb body" style="font-size:33px">Misma religión, misma doctrina. Basta una contradicción en la doctrina para que la pretensión caiga.</div></div>
+    <div class="tb app">Corán: trad. propia del árabe, cotejada con Isa García, Montada y Saheeh International. En 3:52, «musulmanes» (<span class="it">muslimūn</span>) es la palabra del original.</div>
   </div>
 </section>
 
-<!-- 3 · Escena (Bujari) -->
-<section class="slide" id="s3">
-  <div class="rh"><div class="tb rh-l">Escena · 1.ª versión</div><div class="tb rh-r">3 / 10</div></div>
+<!-- 3 · Silogismo I -->
+<section class="slide" id="s3" data-notes="Silogismo I, en modus tollens. La premisa mayor la da el propio Corán (42:13: la misma religión para Noé, Abraham, Moisés, Jesús y Mahoma, «sin dividiros en ella»). La menor se prueba en las láminas 4 a 25 con los textos completos.">
+  <div class="rh"><div class="tb rh-l">Silogismo I</div><div class="tb rh-r">3 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">La prueba de la continuidad</div>
+    <h2 class="tb title">Si fueran musulmanes, enseñarían lo mismo</h2>
+    <div class="syl">
+      <div class="r"><div class="k"><div class="tb">Mayor</div></div><div class="t"><div class="tb">Si Moisés, los profetas y Jesús fueron musulmanes, enseñaron la religión de Mahoma sin dividirse en ella (Corán 42:13): también sobre el pecado, el decreto y la culpa.</div></div></div>
+      <div class="r men shp"><div class="k"><div class="tb">Menor</div></div><div class="t"><div class="tb">No la enseñaron. Moisés manda elegir: «Elige la vida» (Dt 30,19). Jesús culpa al que no quiso (Mt 23,37). La Biblia prohíbe culpar a Dios del propio pecado (Sir 15,11). En el islam, Adán gana la disputa alegando que su pecado estaba escrito, y el Profeta le da la victoria.</div></div></div>
+      <div class="r"><div class="k"><div class="tb">Luego</div></div><div class="t"><div class="tb">No fueron musulmanes. <span class="hl">La continuidad profética que reclama el islam es falsa.</span></div></div></div>
+    </div>
+    <div class="shp box" style="margin-top:34px">
+      <div class="tb lbl b">Forma del argumento</div>
+      <div class="tb body" style="font-size:33px"><span class="it">Modus tollens</span>: si P, entonces Q; no Q; luego no P. La forma es válida: solo cabe atacar la menor. Las láminas 4 a 25 la prueban con los textos completos.</div>
+    </div>
+    <div class="tb app">Silogismo del autor. Premisa mayor: Corán 42:13 («no os dividáis en ella»).</div>
+  </div>
+</section>
+
+<!-- 4 · Bujari 6614 -->
+<section class="slide" id="s4" data-section="El hadiz de Adán y Moisés" data-notes="Bujari 6614 (Kitāb al-Qadar; libro 82, hadiz 20). Árabe de sunnah.com en la réplica hadith-api (fawazahmed0), cotejado con quranx.com. Traducción propia. Cadena: ʿAlī b. ʿAbd Allāh, de Sufyān, de ʿAmr, de Ṭāwūs, de Abū Hurayra; Sufyān añade otra cadena (Abū l-Zinād, de al-Aʿraj, de Abū Hurayra). «Tres veces» (thalāthan) es nota del narrador.">
+  <div class="rh"><div class="tb rh-l">El hadiz · 1</div><div class="tb rh-r">4 / 29</div></div>
   <div class="frame">
     <div class="tb kicker">Ṣaḥīḥ al-Bujārī 6614</div>
     <h2 class="tb title">Adán y Moisés discuten</h2>
-    <div class="cot">
-      <div class="row r1">
-        <div class="tb lbl">¿Qué reprocha Moisés?</div>
-        <div class="tb q">«Tú eres nuestro padre: nos defraudaste y nos sacaste del Paraíso.»</div>
-        <div class="tb ar" lang="ar">خَيَّبْتَنَا وَأَخْرَجْتَنَا مِنَ الْجَنَّةِ</div>
-      </div>
-      <div class="row r2">
-        <div class="tb lbl">¿Qué estaba fijado 40 años antes?</div>
-        <div class="tb q">«¿Me reprochas un asunto que Dios decretó sobre mí cuarenta años antes de crearme?»</div>
-        <div class="tb ar" lang="ar">أَمْرٍ قَدَّرَ اللَّهُ عَلَيَّ</div>
-      </div>
-      <div class="row r3">
-        <div class="tb lbl">¿Quién gana?</div>
-        <div class="tb q">«Y Adán venció a Moisés en la disputa.» <span class="src2">(tres veces)</span></div>
-        <div class="tb ar" lang="ar">فَحَجَّ آدَمُ مُوسَى</div>
-      </div>
-    </div>
-    <p class="tb note"><span class="it">Amr qaddara</span>: ‘un asunto decretado’. No dice si es el acto o su resultado. La versión inglesa de Khan («action… written») precisa más que el árabe.</p>
-    <div class="tb app">Trad. propia del árabe. Bujari, Kitāb al-Qadar, n.º 6614.</div>
+    <div class="tb lq">Abū Hurayra relató que el Profeta dijo: «Adán y Moisés disputaron. Moisés le dijo: “¡Adán! Tú eres nuestro padre: <span class="hl">nos defraudaste y nos sacaste del Paraíso</span>”. Adán le dijo: “¡Moisés! Dios te escogió con Su palabra y escribió para ti con Su mano. <span class="hl">¿Me reprochas un asunto que Dios decretó sobre mí cuarenta años antes de crearme?</span>”. Y Adán venció a Moisés en la disputa; y Adán venció a Moisés en la disputa». Tres veces.</div>
+    <div class="shp arbox" style="margin-top:24px"><div class="tb ar s" lang="ar">«احْتَجَّ آدَمُ وَمُوسَى، فَقَالَ لَهُ مُوسَى يَا آدَمُ أَنْتَ أَبُونَا خَيَّبْتَنَا وَأَخْرَجْتَنَا مِنَ الْجَنَّةِ. قَالَ لَهُ آدَمُ يَا مُوسَى اصْطَفَاكَ اللَّهُ بِكَلاَمِهِ، وَخَطَّ لَكَ بِيَدِهِ، أَتَلُومُنِي عَلَى أَمْرٍ قَدَّرَ اللَّهُ عَلَىَّ قَبْلَ أَنْ يَخْلُقَنِي بِأَرْبَعِينَ سَنَةً. فَحَجَّ آدَمُ مُوسَى، فَحَجَّ آدَمُ مُوسَى» ثَلاَثًا.</div></div>
+    <div class="shp boxb" style="margin-top:26px"><div class="tb body" style="font-size:34px">Moisés acusa. Adán no pide perdón: alega el decreto. Y Mahoma sentencia, tres veces, que ganó Adán.</div></div>
+    <div class="tb app">Trad. propia del árabe. Bujari, Libro del decreto (82), hadiz 6614. Cadena: Sufyān, ʿAmr, Ṭāwūs, Abū Hurayra.</div>
   </div>
 </section>
 
-<!-- 4 · Detalle (Muslim) -->
-<section class="slide" id="s4">
-  <div class="rh"><div class="tb rh-l">Escena · 2.ª versión</div><div class="tb rh-r">4 / 10</div></div>
+<!-- 5 · Muslim 2652c -->
+<section class="slide" id="s5" data-notes="Muslim 2652c (Kitāb al-Qadar; libro 46, hadiz 22; USC-MSA 33:6411). Cadena: al-Ḥārith b. Abī Dhubāb, de Yazīd b. Hurmuz y de al-Aʿraj, de Abū Hurayra. Traducción propia del árabe. La frase que Adán cita de la Torá («wa-ʿaṣā Ādamu rabbahu fa-ghawā») es Corán 20:121. Adán no menciona el arrepentimiento.">
+  <div class="rh"><div class="tb rh-l">El hadiz · 2</div><div class="tb rh-r">5 / 29</div></div>
   <div class="frame">
     <div class="tb kicker">Ṣaḥīḥ Muslim 2652c</div>
-    <h2 class="tb title">Lo que añade Muslim</h2>
-    <div class="cot">
-      <div class="row r1">
-        <div class="tb lbl">¿Qué reprocha Moisés?</div>
-        <div class="tb q">«…luego hiciste bajar a la gente a la tierra <span class="hl">por tu pecado</span>.»</div>
-        <div class="tb ar" lang="ar">أَهْبَطْتَ النَّاسَ بِخَطِيئَتِكَ</div>
-      </div>
-      <div class="row r2">
-        <div class="tb lbl">¿Qué estaba fijado 40 años antes?</div>
-        <div class="tb q">«¿Hallaste en ella [la Torá]: <span class="hl">“Adán desobedeció a su Señor y se extravió”</span>? (…) ¿Me reprochas haber hecho <span class="hl">una obra</span> que Dios escribió sobre mí <span class="hl">que yo haría</span> cuarenta años antes de crearme?»</div>
-        <div class="tb ar" lang="ar">عَمِلْتُ عَمَلًا كَتَبَهُ اللَّهُ عَلَيَّ أَنْ أَعْمَلَهُ</div>
-      </div>
-      <div class="row r3">
-        <div class="tb lbl">¿Quién gana?</div>
-        <div class="tb q">«Y Adán venció a Moisés.» <span class="src2">(al principio y al final)</span></div>
-        <div class="tb ar" lang="ar">فَحَجَّ آدَمُ مُوسَى</div>
-      </div>
-    </div>
-    <p class="tb note">Muslim une efecto y causa: el reproche nombra el pecado y la defensa apunta al acto. Lo fijado ya no es ‘un asunto’: es la obra misma.</p>
-    <div class="tb app">Trad. propia del árabe. Muslim 2652c (libro 46, hadiz 22).</div>
+    <h2 class="tb title">Una obra que Dios escribió</h2>
+    <div class="tb lq s">El Mensajero de Dios dijo: «Adán y Moisés —la paz sea con ambos— disputaron ante su Señor, y Adán venció a Moisés. Moisés dijo: “Tú eres Adán, a quien Dios creó con Su mano, en quien sopló de Su espíritu, ante quien hizo postrarse a Sus ángeles y a quien hizo habitar en Su Paraíso; y luego hiciste bajar a la gente a la tierra <span class="hl">por tu pecado</span>”. Adán dijo: “Tú eres Moisés, a quien Dios escogió con Su mensaje y Su palabra, a quien dio las Tablas en las que está la explicación de todas las cosas y a quien acercó para hablarle en confidencia. ¿Cuánto tiempo antes de que yo fuera creado hallaste que Dios había escrito la Torá?”. Moisés dijo: “Cuarenta años”. Adán dijo: “¿Y hallaste en ella: <span class="hl">‘Y Adán desobedeció a su Señor y se extravió’</span>?”. Dijo: “Sí”. Dijo: “¿Me reprochas entonces <span class="hl">haber hecho una obra que Dios escribió sobre mí que yo haría</span>, cuarenta años antes de crearme?”». El Mensajero de Dios dijo: «Y Adán venció a Moisés».</div>
+    <div class="shp arbox" style="margin-top:22px"><div class="tb ar s" lang="ar">أَفَتَلُومُنِي عَلَى أَنْ عَمِلْتُ عَمَلاً كَتَبَهُ اللَّهُ عَلَىَّ أَنْ أَعْمَلَهُ قَبْلَ أَنْ يَخْلُقَنِي بِأَرْبَعِينَ سَنَةً</div></div>
+    <div class="tb app">Trad. propia del árabe. Muslim, Libro del decreto (46), hadiz 22, de Abū Hurayra. La frase de la Torá es Corán 20:121.</div>
   </div>
 </section>
 
-<!-- 5 · Objeción suní -->
-<section class="slide" id="s5">
-  <div class="rh"><div class="tb rh-l">Objeción</div><div class="tb rh-r">5 / 10</div></div>
+<!-- 6 · Las otras versiones -->
+<section class="slide" id="s6" data-notes="Bujari 3409 (libro 60, hadiz 82) = Muslim 2652d; Bujari 4738 (libro 65, hadiz 260), 4736 (65:258) y 7515 (97:140); Muslim 2652b (transmisión de Mālik). Traducción propia del árabe. Textos íntegros en anexo-fuentes.md. Bujari 4736 hace que Adán pregunte si Moisés halló en la Torá que estaba escrito sobre él antes de crearlo; Moisés responde que sí.">
+  <div class="rh"><div class="tb rh-l">El hadiz · 3</div><div class="tb rh-r">6 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker">La mejor lectura suní</div>
-    <h2 class="tb title">Moisés reprocha la desgracia,<br>no la culpa</h2>
-    <div class="tb tq">«Moisés no reprochó a Adán sino por la desgracia que le sobrevino a él y a su descendencia por lo que hizo; no porque quien deja el mandato sea pecador y desobediente.»</div>
-    <div class="tb src">Ibn Taymiyya, <span class="it">Majmūʿ al-Fatāwā</span>, vol. 8</div>
-    <div class="pts">
-      <div class="pt"><div class="tb num">1</div><div class="tb">En las dos versiones, Moisés reprocha efectos: «nos sacaste», «hiciste bajar».</div></div>
-      <div class="pt"><div class="tb num">2</div><div class="tb">Adán no niega su culpa: la cita. El perdón no está en el hadiz; lo aporta el Corán: «Luego su Señor lo escogió, se volvió a él y lo guio» (20:122).</div></div>
-      <div class="pt"><div class="tb num">3</div><div class="tb">El Corán reprueba a quienes dicen «si Dios hubiera querido, no habríamos asociado» (6:148).</div></div>
+    <div class="tb kicker">Las otras versiones del hadiz</div>
+    <h2 class="tb title">En todas, el pecado. En todas, gana Adán</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Bujari 3409 (= Muslim 2652d), completo</div><div class="tb lq s">El Mensajero de Dios dijo: «Adán y Moisés disputaron. Moisés le dijo: “Tú eres Adán, <span class="hl">a quien tu pecado sacó del Paraíso</span>”. Adán le dijo: “Tú eres Moisés, a quien Dios escogió con Sus mensajes y Su palabra, ¿y luego me reprochas un asunto que fue decretado sobre mí antes de que yo fuera creado?”». Y el Mensajero de Dios dijo: «Y Adán venció a Moisés». Dos veces.</div></div>
+    <div class="cot" style="margin-top:26px">
+      <div class="row"><div class="tb lbl">Bujari 4738 · el reproche</div><div class="tb q">«Tú eres quien sacó a la gente del Paraíso <span class="hl">por tu falta</span> y la hizo desdichada.»</div></div>
+      <div class="row"><div class="tb lbl">Bujari 4736 · el reproche</div><div class="tb q">«Tú eres quien <span class="hl">hizo desdichada a la gente</span> y la sacó del Paraíso.»</div></div>
+      <div class="row last"><div class="tb lbl">Muslim 2652b · el reproche</div><div class="tb q">«Tú eres Adán, que <span class="hl">extraviaste a la gente</span> y la sacaste del Paraíso.»</div></div>
     </div>
-    <div class="shp boxb hinge"><div class="tb">Si el reproche se refiere únicamente a la expulsión del Paraíso, ¿por qué Adán recuerda a Moisés que también estaba decretado el acto que la provocó?</div></div>
-    <div class="tb app">Ibn Taymiyya, vol. 8, «Faṣl al-ṣawāb fī qiṣṣat Ādam wa-Mūsā». Corán: trad. propia.</div>
+    <p class="tb note">En las tres, Adán responde con lo escrito o decretado sobre él antes de ser creado, y el Profeta da la victoria a Adán. Bujari 7515, por la cadena de 3409, dice: «sacaste a tu descendencia del Paraíso».</p>
+    <div class="tb app">Trad. propia del árabe. Textos íntegros de todas las versiones en el anexo.</div>
   </div>
 </section>
 
-<!-- 6 · Sirácida -->
-<section class="slide" id="s6">
-  <div class="rh"><div class="tb rh-l">Contraste</div><div class="tb rh-r">6 / 10</div></div>
+<!-- 7 · Lectura -->
+<section class="slide" id="s7" data-notes="Silogismo del autor sobre Bujari 3409, 4738 y 6614 y Muslim 2652b-c. La premisa mayor se apoya en que el veredicto «fa-ḥajja Ādamu Mūsā» lo pronuncia el Profeta, cuya palabra es normativa en el islam suní. Ninguna versión menciona el arrepentimiento de Adán.">
+  <div class="rh"><div class="tb rh-l">Lectura</div><div class="tb rh-r">7 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Lo que el hadiz enseña</div>
+    <h2 class="tb title">El decreto vence al reproche</h2>
+    <div class="pts" style="margin-top:0">
+      <div class="pt"><div class="tb num">1</div><div class="tb">Moisés reprocha el pecado: «tu pecado te sacó» (3409), «por tu falta» (4738), «por tu pecado» (2652c), «extraviaste a la gente» (2652b).</div></div>
+      <div class="pt"><div class="tb num">2</div><div class="tb">Adán no niega el acto ni pide perdón: lo atribuye a lo escrito. «Una obra que Dios escribió sobre mí que yo haría» (2652c).</div></div>
+      <div class="pt"><div class="tb num">3</div><div class="tb">El Profeta no corrige a Adán: le da la victoria, dos y tres veces.</div></div>
+    </div>
+    <div class="syl" style="margin-top:38px">
+      <div class="r"><div class="k"><div class="tb">Mayor</div></div><div class="t"><div class="tb">El argumento al que el Profeta da la victoria vale en el islam.</div></div></div>
+      <div class="r men shp"><div class="k"><div class="tb">Menor</div></div><div class="t"><div class="tb">El Profeta da la victoria al argumento de Adán: su obra, el pecado, estaba escrita antes de crearlo.</div></div></div>
+      <div class="r"><div class="k"><div class="tb">Luego</div></div><div class="t"><div class="tb"><span class="hl">En el islam, «estaba escrito» vale contra el reproche por el pecado.</span></div></div></div>
+    </div>
+    <div class="tb app">Silogismo del autor sobre Bujari 3409, 4738 y 6614 y Muslim 2652b-c.</div>
+  </div>
+</section>
+
+<!-- 8 · Objeción de Ibn Taymiyya -->
+<section class="slide" id="s8" data-notes="Ibn Taymiyya, Majmūʿ al-fatāwà, vol. 8, capítulo «Faṣl: al-ṣawāb fī qiṣṣat Ādam wa-Mūsā» (texto en ar.wikisource; se cita por volumen y capítulo). Traducción propia. El mismo volumen limita el argumento del decreto a las desgracias y no a las faltas. La réplica usa solo el texto de los hadices, que nombran el pecado.">
+  <div class="rh"><div class="tb rh-l">Objeción</div><div class="tb rh-r">8 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">La salida de Ibn Taymiyya</div>
+    <h2 class="tb title">«Solo le reprochó la desgracia»</h2>
+    <div class="tb tq" style="font-size:34px">«Lo correcto en la historia de Adán y Moisés es que Moisés no reprochó a Adán sino por la desgracia que le sobrevino a él y a su descendencia por lo que hizo, no porque quien abandona el mandato sea pecador y desobediente. Por eso dijo: “¿Por qué nos sacaste a nosotros y a ti mismo del Paraíso?”. No dijo: “¿Por qué contraviniste el mandato? ¿Por qué desobedeciste?”.»</div>
+    <div class="tb src">Ibn Taymiyya, <span class="it">Majmūʿ al-fatāwà</span>, vol. 8</div>
+    <div class="pts">
+      <div class="pt"><div class="tb num">1</div><div class="tb">Los textos lo desmienten: «tu pecado te sacó» (Bujari 3409; Muslim 2652d), «por tu falta» (Bujari 4738), «por tu pecado» (Muslim 2652c).</div></div>
+      <div class="pt"><div class="tb num">2</div><div class="tb">Adán mismo cita la Torá: «Adán desobedeció a su Señor y se extravió» (2652c). La desobediencia está en la disputa.</div></div>
+      <div class="pt"><div class="tb num">3</div><div class="tb">Su defensa no es la desgracia: es el acto. «Una obra que Dios escribió sobre mí que yo haría.»</div></div>
+    </div>
+    <div class="shp boxb hinge"><div class="tb">Si el reproche fuera solo por la expulsión, ¿por qué Adán alega que estaba escrito el acto que la causó?</div></div>
+    <div class="tb app">Ibn Taymiyya, vol. 8, «Faṣl: al-ṣawāb fī qiṣṣat Ādam wa-Mūsā». Trad. propia del árabe.</div>
+  </div>
+</section>
+
+<!-- 9 · Génesis -->
+<section class="slide" id="s9" data-notes="Gn 3,11–13.17–19 y 4,6–7 según El Libro del Pueblo de Dios (vatican.va, páginas __P4 y __P5 del archivo ESL0506). Se acentúa la mayúscula «Él», que la edición en línea escribe «El».">
+  <div class="rh"><div class="tb rh-l">La Torá</div><div class="tb rh-r">9 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Génesis 3,11–13.17–19 · 4,6–7</div>
+    <h2 class="tb title">En la Torá, la excusa no gana</h2>
+    <div class="tb lbl b">Génesis 3</div>
+    <div class="vv">
+      <div class="v"><div class="tb vn">11</div><div class="tb q">Él replicó: «¿Y quién te dijo que estabas desnudo? ¿Acaso has comido del árbol que yo te prohibí?».</div></div>
+      <div class="v"><div class="tb vn">12</div><div class="tb q">El hombre respondió: «<span class="hl">La mujer que pusiste a mi lado</span> me dio el fruto y yo comí de él».</div></div>
+      <div class="v"><div class="tb vn">13</div><div class="tb q">El Señor Dios dijo a la mujer: «¿Cómo hiciste semejante cosa?». La mujer respondió: «La serpiente me sedujo y comí».</div></div>
+      <div class="v"><div class="tb vn">17</div><div class="tb q">Y dijo al hombre: «Porque hiciste caso a tu mujer y comiste del árbol que yo te prohibí, <span class="hl">maldito sea el suelo por tu culpa</span>. Con fatiga sacarás de él tu alimento todos los días de tu vida.</div></div>
+      <div class="v"><div class="tb vn">18</div><div class="tb q">Él te producirá cardos y espinas y comerás la hierba del campo.</div></div>
+      <div class="v"><div class="tb vn">19</div><div class="tb q">Ganarás el pan con el sudor de tu frente, hasta que vuelvas a la tierra, de donde fuiste sacado. ¡Porque eres polvo y al polvo volverás!».</div></div>
+    </div>
+    <div class="tb lbl b" style="margin-top:18px">Génesis 4</div>
+    <div class="vv">
+      <div class="v"><div class="tb vn">6</div><div class="tb q">El Señor le dijo: «¿Por qué estás resentido y tienes la cabeza baja?</div></div>
+      <div class="v"><div class="tb vn">7</div><div class="tb q">Si obras bien podrás mantenerla erguida; si obras mal, el pecado está agazapado a la puerta y te acecha, pero <span class="hl">tú debes dominarlo</span>».</div></div>
+    </div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">Adán se excusa con «la mujer que pusiste a mi lado»; Dios no lo acepta: «por tu culpa». En Bujari la excusa gana; en la Torá, cae.</div></div>
+    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span> (vatican.va). Se acentúa «Él».</div>
+  </div>
+</section>
+
+<!-- 10 · Muslim 8a -->
+<section class="slide" id="s10" data-section="El decreto en el islam" data-notes="Muslim 8a (Kitāb al-Īmān; libro 1, hadiz 1). Traducción propia; las omisiones se marcan con (…), y lo que va entre corchetes aclara quién habla. «El asunto es nuevo» (al-amr unuf): lo que ocurre no estaría fijado de antemano. El hadiz completo, con la escena de Gabriel, está en el anexo. Lc 22,22: El Libro del Pueblo de Dios.">
+  <div class="rh"><div class="tb rh-l">Criterio islámico</div><div class="tb rh-r">10 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ṣaḥīḥ Muslim 8a · Libro de la fe</div>
+    <h2 class="tb title">Sin fe en el decreto, no hay fe</h2>
+    <div class="tb lq s">Yaḥyà b. Yaʿmar dijo: «El primero que habló del decreto en Basora fue Maʿbad al-Juhanī». (…) Dije a ʿAbd Allāh b. ʿUmar: «Han aparecido entre nosotros gentes que recitan el Corán y buscan con afán el saber (…), y pretenden que <span class="hl">no hay decreto y que el asunto es nuevo</span>». Dijo: «Cuando te encuentres con ellos, infórmales de que yo me desentiendo de ellos y ellos de mí. Por Aquel por quien jura ʿAbd Allāh b. ʿUmar: si uno de ellos tuviera tanto oro como el monte Uḥud y lo gastara, <span class="hl">Dios no se lo aceptaría hasta que crea en el decreto</span>». (…) [Gabriel] dijo: «Infórmame sobre la fe». [El Profeta] dijo: «Que creas en Dios, en Sus ángeles, en Sus libros, en Sus mensajeros y en el Último Día, y que <span class="hl">creas en el decreto, en su bien y en su mal</span>».</div>
+    <div class="shp arbox" style="margin-top:22px"><div class="tb ar s" lang="ar">وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ</div></div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">Por el criterio del propio islam, quien niega que el mal esté decretado no es creyente. Jesús nunca puso esa condición. Cuando habló de lo señalado, dijo: «¡ay de aquel que lo va a entregar!» (Lc 22,22).</div></div>
+    <div class="tb app">Trad. propia del árabe. Muslim 8a (libro 1, hadiz 1). «El asunto es nuevo»: no fijado de antemano. Texto íntegro en el anexo.</div>
+  </div>
+</section>
+
+<!-- 11 · Bujari 3208 -->
+<section class="slide" id="s11" data-notes="Bujari 3208 (Libro del comienzo de la creación; libro 59, hadiz 19). Paralelos: Bujari 6594 (libro 82, hadiz 1) y Muslim 2643a (libro 46, hadiz 1). Traducción propia del árabe. «Kitābuhu»: su escrito, lo escrito sobre él.">
+  <div class="rh"><div class="tb rh-l">El decreto · 1</div><div class="tb rh-r">11 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ṣaḥīḥ al-Bujārī 3208</div>
+    <h2 class="tb title">«Se le adelanta lo escrito»</h2>
+    <div class="tb lq s">ʿAbd Allāh [Ibn Masʿūd] dijo: Nos relató el Mensajero de Dios, que es el veraz y el confirmado en la verdad: «La creación de cada uno de vosotros se reúne en el vientre de su madre durante cuarenta días; luego es un coágulo otro tanto; luego, un trozo de carne otro tanto. Después Dios envía un ángel, al que se le ordenan cuatro palabras. Se le dice: “Escribe <span class="hl">su obra</span>, su sustento, su plazo y si será desdichado o dichoso”. Luego se le insufla el espíritu. Y uno de vosotros obra hasta que entre él y el Paraíso no queda más que un codo; entonces <span class="hl">se le adelanta su escrito y hace las obras de la gente del Fuego</span>. Y obra hasta que entre él y el Fuego no queda más que un codo; entonces se le adelanta el escrito y hace las obras de la gente del Paraíso».</div>
+    <div class="shp arbox" style="margin-top:22px"><div class="tb ar s" lang="ar">فَيَسْبِقُ عَلَيْهِ كِتَابُهُ، فَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ</div></div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">Primero se escriben la obra y el destino; después el hombre obra. Cuando su vida va hacia el Paraíso, lo escrito «se le adelanta» y hace las obras del Fuego. La escritura no sigue a la obra: la precede y la decide.</div></div>
+    <div class="tb app">Trad. propia del árabe. Bujari 3208 (libro 59, hadiz 19); cf. Bujari 6594 y Muslim 2643.</div>
+  </div>
+</section>
+
+<!-- 12 · Muslim 2647a -->
+<section class="slide" id="s12" data-notes="Muslim 2647a (Kitāb al-Qadar; libro 46, hadiz 9; USC-MSA 33:6398). Traducción propia del árabe, incluido Corán 92:5–10. La versión inglesa de sunnah.com no traduce el imperativo «iʿmalū» (obrad).">
+  <div class="rh"><div class="tb rh-l">El decreto · 2</div><div class="tb rh-r">12 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ṣaḥīḥ Muslim 2647a · Corán 92:5–10</div>
+    <h2 class="tb title">Tu sitio ya está escrito</h2>
+    <div class="tb lq xs">ʿAlī dijo: Estábamos en un entierro en Baqīʿ al-Gharqad. Vino el Mensajero de Dios, se sentó y nos sentamos a su alrededor. Llevaba una vara; bajó la cabeza y se puso a rayar el suelo con ella. Luego dijo: «No hay ninguno de vosotros, no hay alma nacida, <span class="hl">sin que Dios haya escrito su lugar en el Paraíso o en el Fuego</span>, y sin que haya sido escrita desdichada o dichosa». Un hombre dijo: «Mensajero de Dios, ¿no nos atendremos entonces a lo que tenemos escrito y dejaremos las obras?». Dijo: «Quien sea de la gente de la dicha <span class="hl">llegará a las obras</span> de la gente de la dicha, y quien sea de la gente de la desdicha llegará a las obras de la gente de la desdicha». Y dijo: «Obrad, que a cada uno se le facilita: a la gente de la dicha se le facilitan las obras de la gente de la dicha, y a la gente de la desdicha se le facilitan las obras de la gente de la desdicha». Luego recitó: «En cuanto a quien da, teme a Dios y tiene por verdad lo más hermoso, le facilitaremos lo más fácil. Y en cuanto a quien es avaro, se cree autosuficiente y desmiente lo más hermoso, le facilitaremos lo más difícil» (92:5–10).</div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">Primero, el sitio escrito; después, las obras «facilitadas» hacia ese sitio. Las obras no deciden el destino: lo cumplen.</div></div>
+    <div class="tb app">Trad. propia del árabe. Muslim, Libro del decreto (46), hadiz 9.</div>
+  </div>
+</section>
+
+<!-- 13 · Muslim 2653 y 2657 -->
+<section class="slide" id="s13" data-notes="Muslim 2653 (2653b en sunnah.com; libro 46, hadiz 27; USC-MSA 33:6416) y Muslim 2657 (2657b en sunnah.com; libro 46, hadiz 32; USC-MSA 33:6421), según la numeración de ʿAbd al-Bāqī. Traducción propia. Ibn ʿAbbās relaciona el hadiz con al-lamam, las faltas leves (Corán 53:32). Corán 24:30: traducción propia; véase también 17:32, «no os acerquéis a la fornicación». Trento VI, cap. 11, en la traducción de López de Ayala.">
+  <div class="rh"><div class="tb rh-l">El decreto · 3</div><div class="tb rh-r">13 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ṣaḥīḥ Muslim 2653 y 2657</div>
+    <h2 class="tb title">Escrito «sin remedio»</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Muslim 2653</div><div class="tb lq s">ʿAbd Allāh b. ʿAmr b. al-ʿĀṣ dijo: Oí al Mensajero de Dios decir: «Dios escribió los decretos de las criaturas <span class="hl">cincuenta mil años antes de crear los cielos y la tierra</span>». Y dijo: «Y Su Trono estaba sobre el agua».</div></div>
+    <div class="blk"><div class="tb lbl b">Muslim 2657</div><div class="tb lq s">Ibn ʿAbbās dijo: No he visto nada más parecido a las faltas leves que lo que dijo Abū Hurayra: que el Profeta dijo: «Dios escribió sobre el hijo de Adán su parte de fornicación, <span class="hl">que alcanzará sin remedio</span>. La fornicación de los ojos es mirar; la fornicación de la lengua, hablar; el alma desea y apetece, y las partes íntimas lo confirman o lo desmienten».</div></div>
+    <div class="shp arbox" style="margin-top:16px"><div class="tb ar s" lang="ar">إِنَّ اللَّهَ كَتَبَ عَلَى ابْنِ آدَمَ حَظَّهُ مِنَ الزِّنَى أَدْرَكَ ذَلِكَ لاَ مَحَالَةَ</div></div>
+    <div class="blk"><div class="tb lbl b">Y el Corán manda (24:30)</div><div class="tb lq s">«Di a los creyentes que <span class="hl">bajen la mirada</span> y guarden sus partes íntimas: eso es más puro para ellos. Dios está bien informado de lo que hacen.»</div></div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">Dios manda bajar la mirada y escribe la mirada que se cometerá «sin remedio». La Iglesia enseña lo contrario: «Dios no manda imposibles» (Trento VI, cap. 11).</div></div>
+    <div class="tb app">Trad. propia del árabe. Muslim, Libro del decreto (46), hadices 27 y 32.</div>
+  </div>
+</section>
+
+<!-- 14 · Muslim 2662 y Corán 7:179 -->
+<section class="slide" id="s14" data-notes="Muslim 2662, narración de ʿĀʾiša (2662c en sunnah.com; libro 46, hadiz 47; USC-MSA 33:6436). Traducción propia. Corán 7:178–179: traducción propia; ḏaraʾnā li-jahannam, «hemos creado para la Gehena». Isa García añade «[a causa de sus obras]», que no está en el árabe.">
+  <div class="rh"><div class="tb rh-l">El decreto · 4</div><div class="tb rh-r">14 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ṣaḥīḥ Muslim 2662 · Corán 7:178–179</div>
+    <h2 class="tb title">Creados para el Fuego</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Muslim 2662</div><div class="tb lq s">ʿĀʾiša, madre de los creyentes, dijo: Llamaron al Mensajero de Dios al entierro de un niño de los Anṣār. Dije: «Mensajero de Dios, ¡dichoso este, un pajarillo de los pajarillos del Paraíso! No hizo el mal ni llegó a alcanzarlo». Dijo: «¿O será de otro modo, ʿĀʾiša? Dios creó para el Paraíso sus moradores: los creó para él cuando estaban en los lomos de sus padres. Y <span class="hl">creó para el Fuego sus moradores: los creó para él cuando estaban en los lomos de sus padres</span>».</div></div>
+    <div class="shp arbox" style="margin-top:16px"><div class="tb ar s" lang="ar">وَخَلَقَ لِلنَّارِ أَهْلاً خَلَقَهُمْ لَهَا وَهُمْ فِي أَصْلاَبِ آبَائِهِمْ</div></div>
+    <div class="blk"><div class="tb lbl b">Corán 7:178–179</div><div class="tb lq s">«A quien Dios guía, ese es el bien guiado; y a quienes extravía, esos son los perdedores. <span class="hl">Hemos creado para la Gehena a muchos de los genios y de los hombres</span>: tienen corazones con los que no comprenden, ojos con los que no ven y oídos con los que no oyen. Esos son como el ganado; no, aún más extraviados. Esos son los indiferentes.»</div></div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">No dice que Dios previera su pecado: dice para qué los creó. Antes de nacer, antes de obrar.</div></div>
+    <div class="tb app">Trad. propia del árabe. Muslim, Libro del decreto (46), hadiz 47. Isa García añade en 7:179 «[a causa de sus obras]»: no está en el árabe.</div>
+  </div>
+</section>
+
+<!-- 15 · Corán 6:125, 11:118–119, 32:13 -->
+<section class="slide" id="s15" data-notes="Corán 6:125, 11:118–119 y 32:13: traducción propia del árabe. Isa García inserta en 11:118 «[pero por Su sabiduría divina concedió al ser humano libre albedrío]», que no está en el árabe; y en 32:13 añade «[que rechazaron el Mensaje]». 1 Tim 2,4: El Libro del Pueblo de Dios.">
+  <div class="rh"><div class="tb rh-l">El decreto · 5</div><div class="tb rh-r">15 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Corán 6:125 · 11:118–119 · 32:13</div>
+    <h2 class="tb title">Pudo guiar a todos y no quiso</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Corán 6:125</div><div class="tb lq">«A quien Dios quiere guiar, le abre el pecho al islam; y <span class="hl">a quien quiere extraviar</span>, le vuelve el pecho estrecho y angustiado, como si subiera al cielo. Así pone Dios la impureza sobre los que no creen.»</div></div>
+    <div class="blk"><div class="tb lbl b">Corán 11:118–119</div><div class="tb lq">«Si tu Señor hubiera querido, habría hecho de los hombres una sola comunidad. Pero no dejan de discrepar, salvo aquellos de quienes tu Señor se apiada; y para eso los creó. Y se ha cumplido la palabra de tu Señor: <span class="hl">“Llenaré la Gehena de genios y de hombres, todos juntos”</span>.»</div></div>
+    <div class="blk"><div class="tb lbl b">Corán 32:13</div><div class="tb lq">«<span class="hl">Si hubiéramos querido, habríamos dado a cada alma su guía</span>; pero se ha hecho efectiva Mi palabra: “Llenaré la Gehena de genios y de hombres, todos juntos”.»</div></div>
+    <div class="shp boxb" style="margin-top:28px"><div class="tb body" style="font-size:33px">Dios podía guiar a todos: «si hubiéramos querido». No lo quiso: «se ha hecho efectiva Mi palabra». La Biblia dice lo contrario: Dios «quiere que todos se salven» (1 Tim 2,4).</div></div>
+    <div class="tb app">Trad. propia del árabe. Isa García inserta en 11:118 «[libre albedrío]»: no está en el árabe.</div>
+  </div>
+</section>
+
+<!-- 16 · Wāsiṭiyya -->
+<section class="slide" id="s16" data-notes="Ibn Taymiyya, al-ʿAqīda al-Wāsiṭiyya, capítulo de la fe en el decreto, segundo grado (texto en ar.wikisource). Traducción propia del párrafo completo, que termina citando Corán 81:28–29. La frase siguiente del tratado condena a quienes «quitan al siervo su poder y su elección»: se responde en la lámina 17.">
+  <div class="rh"><div class="tb rh-l">El decreto · 6</div><div class="tb rh-r">16 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ibn Taymiyya, al-Wāsiṭiyya</div>
+    <h2 class="tb title">«Dios es el creador de sus actos»</h2>
+    <div class="tb lq xs">«El segundo grado es la voluntad eficaz de Dios y Su poder que todo lo abarca. Es creer que <span class="hl">lo que Dios quiere es, y lo que no quiere no es</span>; que no hay en los cielos ni en la tierra movimiento ni quietud sino por la voluntad de Dios; que <span class="hl">no sucede en Su reino lo que Él no quiere</span>; y que Él tiene poder sobre todas las cosas, existentes e inexistentes: no hay criatura en la tierra ni en el cielo de la que Dios no sea el creador; no hay otro creador ni otro señor. Con todo, ha ordenado a los siervos obedecerle a Él y a Sus mensajeros, y les ha prohibido desobedecerle. Ama a los temerosos, a los que hacen el bien y a los justos, y se complace en los que creen y obran el bien; no ama a los incrédulos, no se complace en la gente perversa, no ordena la indecencia, no acepta para Sus siervos la incredulidad y no ama la corrupción. Los siervos son agentes reales, y <span class="hl">Dios es el creador de sus actos</span>. El siervo es el creyente y el incrédulo, el piadoso y el malvado, el que reza y el que ayuna. Los siervos tienen poder sobre sus obras y tienen voluntad, y Dios es su creador y <span class="hl">el creador de su poder y de su voluntad</span>, como dijo el Altísimo: “para quien de vosotros quiera ir recto. Y no querréis, a menos que quiera Dios, Señor de los mundos” (81:28–29).»</div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">No ama la incredulidad; aun así, nada sucede que Él no quiera, y Él crea el acto del incrédulo y su voluntad. Hay voluntad, pero no libre: ejecuta lo querido.</div></div>
+    <div class="tb app">Trad. propia del árabe. Ibn Taymiyya, <span class="it">al-ʿAqīda al-Wāsiṭiyya</span>, fe en el decreto, segundo grado.</div>
+  </div>
+</section>
+
+<!-- 17 · Silogismo II -->
+<section class="slide" id="s17" data-notes="Silogismo del autor. Mayor: Sir 15,15 (El Libro del Pueblo de Dios), Trento VI can. 4 (López de Ayala) y CCC 311 (vatican.va). Menor: Wāsiṭiyya (segundo grado), Corán 37:96 (trad. propia; Isa García: «a vosotros y a vuestras acciones»), Muslim 2657, Corán 7:179 y Muslim 2662. La objeción citada sigue al párrafo de la lámina 16 en la Wāsiṭiyya: «yaghlū fīhā qawmun min ahl al-ithbāt ḥattā salabū al-ʿabda qudratahu wa-ikhtiyārahu».">
+  <div class="rh"><div class="tb rh-l">Silogismo II</div><div class="tb rh-r">17 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">¿Hay libre albedrío en el islam?</div>
+    <h2 class="tb title">Una voluntad decretada no es libre</h2>
+    <div class="syl">
+      <div class="r"><div class="k"><div class="tb">Mayor</div></div><div class="t"><div class="tb">Hay libre albedrío si el hombre puede no pecar y el pecado es suyo, no de Dios (Sir 15,15; Trento VI, can. 4; CCC 311).</div></div></div>
+      <div class="r men shp"><div class="k"><div class="tb">Menor</div></div><div class="t"><div class="tb">En el islam, Dios crea el acto y la voluntad del incrédulo (<span class="it">Wāsiṭiyya</span>; Corán 37:96: «Dios os ha creado a vosotros y lo que hacéis»), escribe el pecado «sin remedio» (Muslim 2657) y crea moradores para el Fuego (7:179; Muslim 2662).</div></div></div>
+      <div class="r"><div class="k"><div class="tb">Luego</div></div><div class="t"><div class="tb"><span class="hl">El islam no enseña libre albedrío ante el pecado.</span> Por eso, en Bujari 6614, «estaba escrito» gana.</div></div></div>
+    </div>
+    <div class="shp box" style="margin-top:28px">
+      <div class="tb lbl b">«Ibn Taymiyya defiende la elección del siervo»</div>
+      <div class="tb body bx">Sí, pero en la misma página dice que Dios es «el creador de su poder y de su voluntad» y que «lo que Dios quiere es». Una elección creada para cumplir lo escrito no puede elegir otra cosa: es libre albedrío solo de nombre, lo que Trento condena (can. 5).</div>
+    </div>
+    <div class="tb app">Silogismo del autor. CCC 311; Trento, sesión VI, cann. 4–5; <span class="it">Wāsiṭiyya</span>, segundo grado.</div>
+  </div>
+</section>
+
+<!-- 18 · Deuteronomio 30 -->
+<section class="slide" id="s18" data-section="Moisés, los profetas y Jesús" data-notes="Dt 30,11.15–20 según El Libro del Pueblo de Dios (vatican.va, página __P58). En 30,17 la edición en línea dice «para servirlo.»; se corrige la errata a «para servirlos,», que enlaza con el v. 18. Los vv. 12–14 (la palabra no está en el cielo ni más allá del mar, sino «en tu boca y en tu corazón») figuran en el anexo.">
+  <div class="rh"><div class="tb rh-l">Moisés</div><div class="tb rh-r">18 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Deuteronomio 30,11.15–20</div>
+    <h2 class="tb title">«Elige la vida»</h2>
+    <div class="vv">
+      <div class="v"><div class="tb vn">11</div><div class="tb q">Este mandamiento que hoy te prescribo <span class="hl">no es superior a tus fuerzas</span> ni está fuera de tu alcance.</div></div>
+      <div class="v"><div class="tb vn">15</div><div class="tb q">Hoy pongo delante de ti la vida y la felicidad, la muerte y la desdicha.</div></div>
+      <div class="v"><div class="tb vn">16</div><div class="tb q">Si escuchas los mandamientos del Señor, tu Dios, que hoy te prescribo, si amas al Señor, tu Dios, y cumples sus mandamientos, sus leyes y sus preceptos, entonces vivirás, te multiplicarás, y el Señor, tu Dios, te bendecirá en la tierra donde ahora vas a entrar para tomar posesión de ella.</div></div>
+      <div class="v"><div class="tb vn">17</div><div class="tb q">Pero si tu corazón se desvía y no escuchas, si te dejas arrastrar y vas a postrarte ante otros dioses para servirlos,</div></div>
+      <div class="v"><div class="tb vn">18</div><div class="tb q">yo les anuncio hoy que ustedes se perderán irremediablemente, y no vivirán mucho tiempo en la tierra que vas a poseer después de cruzar el Jordán.</div></div>
+      <div class="v"><div class="tb vn">19</div><div class="tb q">Hoy tomo por testigos contra ustedes al cielo y a la tierra; yo he puesto delante de ti la vida y la muerte, la bendición y la maldición. <span class="hl">Elige la vida</span>, y vivirás, tú y tus descendientes,</div></div>
+      <div class="v"><div class="tb vn">20</div><div class="tb q">con tal que ames al Señor, tu Dios, escuches su voz y le seas fiel. Porque <span class="hl">de ello depende tu vida</span> y tu larga permanencia en la tierra que el Señor juró dar a tus padres, a Abraham, a Isaac y a Jacob.</div></div>
+    </div>
+    <div class="shp boxb" style="margin-top:22px"><div class="tb body bx">Dos caminos, un mandamiento al alcance y la orden de elegir: lo contrario de «se le adelanta lo escrito».</div></div>
+    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span>. En 30,17 se corrige la errata «servirlo.» de la edición en línea.</div>
+  </div>
+</section>
+
+<!-- 19 · Ezequiel 18 -->
+<section class="slide" id="s19" data-notes="Ez 18,20–23.30–32 según El Libro del Pueblo de Dios (vatican.va, página __PDG). Los vv. 24–29 (el justo que se aparta y el proceder del Señor) figuran en el anexo.">
+  <div class="rh"><div class="tb rh-l">Los profetas</div><div class="tb rh-r">19 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Ezequiel 18,20–23.30–32</div>
+    <h2 class="tb title">«¿Por qué quieres morir?»</h2>
+    <div class="vv">
+      <div class="v"><div class="tb vn">20</div><div class="tb q">La persona que peca, esa morirá; el hijo no cargará con las culpas del padre, ni el padre cargará con las culpas del hijo. Sobre el justo recaerá su justicia, y sobre el malvado, su maldad.</div></div>
+      <div class="v"><div class="tb vn">21</div><div class="tb q">Pero si el malvado se convierte de todos los pecados que ha cometido, observa todos mis preceptos y practica el derecho y la justicia, seguramente vivirá, y no morirá.</div></div>
+      <div class="v"><div class="tb vn">22</div><div class="tb q">Ninguna de las ofensas que haya cometido le será recordada: a causa de la justicia que ha practicado, vivirá.</div></div>
+      <div class="v"><div class="tb vn">23</div><div class="tb q"><span class="hl">¿Acaso deseo yo la muerte del pecador</span> –oráculo del Señor– y no que se convierta de su mala conducta y viva?</div></div>
+      <div class="v"><div class="tb vn">30</div><div class="tb q">Por eso, casa de Israel, yo los juzgaré a cada uno de ustedes según su conducta –oráculo del Señor–. Conviértanse y apártense de todas sus rebeldías, de manera que nada los haga caer en el pecado.</div></div>
+      <div class="v"><div class="tb vn">31</div><div class="tb q">Arrojen lejos de ustedes todas las rebeldías que han cometido contra mí y háganse un corazón nuevo y un espíritu nuevo. <span class="hl">¿Por qué quieres morir, casa de Israel?</span></div></div>
+      <div class="v"><div class="tb vn">32</div><div class="tb q">Yo no deseo la muerte de nadie –oráculo del Señor–. Conviértanse, entonces, y vivirán.</div></div>
+    </div>
+    <div class="shp boxb" style="margin-top:24px"><div class="tb body bx">Ezequiel pregunta al hombre por qué quiere morir. El Corán anuncia lo que Dios quiere: «Llenaré la Gehena» (32:13).</div></div>
+    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span>, Ez 18,20–23.30–32.</div>
+  </div>
+</section>
+
+<!-- 20 · Sirácida 15 -->
+<section class="slide" id="s20" data-notes="Eclo 15,11–20 según El Libro del Pueblo de Dios (vatican.va, página __PT1). Ben Sira escribió en hebreo a comienzos del siglo II a. C.; su nieto lo tradujo al griego después del 132 a. C. Es canónico para católicos y ortodoxos. Se acentúa la mayúscula «Él».">
+  <div class="rh"><div class="tb rh-l">Sabiduría</div><div class="tb rh-r">20 / 29</div></div>
   <div class="frame">
     <div class="tb kicker">Eclesiástico (Sirácida) 15,11–20</div>
-    <h2 class="tb title">No digas: «Él me hizo extraviar»</h2>
-    <p class="tb idl">Sabiduría judía del siglo II a. C., anterior a Jesús. Deuterocanónico para los católicos. No son palabras de Jesús.</p>
+    <h2 class="tb title">Sirácida responde a Bujari 6614</h2>
     <div class="vv">
-      <div class="v"><div class="tb vn">11</div><div class="tb q">«No digas: “Fue el Señor el que me hizo claudicar”, porque él no hace nunca lo que detesta.»</div></div>
-      <div class="v"><div class="tb vn">12</div><div class="tb q">«No digas: “Él me hizo extraviar”, porque él no necesita de un hombre pecador.»</div></div>
-      <div class="v"><div class="tb vn">14</div><div class="tb q">«Él hizo al hombre en el principio y lo dejó librado a su propio albedrío.»</div></div>
-      <div class="v"><div class="tb vn">20</div><div class="tb q">«A nadie le ordenó ser impío ni dio a nadie autorización para pecar.»</div></div>
+      <div class="v"><div class="tb vn">11</div><div class="tb q"><span class="hl">No digas: «Fue el Señor el que me hizo claudicar»</span>, porque él no hace nunca lo que detesta.</div></div>
+      <div class="v"><div class="tb vn">12</div><div class="tb q">No digas: «Él me hizo extraviar», porque él no necesita de un hombre pecador.</div></div>
+      <div class="v"><div class="tb vn">13</div><div class="tb q">El Señor detesta toda abominación, y nada abominable es amado por los que lo temen.</div></div>
+      <div class="v"><div class="tb vn">14</div><div class="tb q">Él hizo al hombre en el principio y <span class="hl">lo dejó librado a su propio albedrío</span>.</div></div>
+      <div class="v"><div class="tb vn">15</div><div class="tb q">Si quieres, puedes observar los mandamientos y cumplir fielmente lo que le agrada.</div></div>
+      <div class="v"><div class="tb vn">16</div><div class="tb q">Él puso ante ti el fuego y el agua: hacia lo que quieras, extenderás tu mano.</div></div>
+      <div class="v"><div class="tb vn">17</div><div class="tb q">Ante los hombres están la vida y la muerte: a cada uno se le dará lo que prefiera.</div></div>
+      <div class="v"><div class="tb vn">18</div><div class="tb q">Porque grande es la sabiduría del Señor, él es fuerte y poderoso, y ve todas las cosas.</div></div>
+      <div class="v"><div class="tb vn">19</div><div class="tb q">Sus ojos están fijos en aquellos que lo temen y él conoce todas las obras del hombre.</div></div>
+      <div class="v"><div class="tb vn">20</div><div class="tb q"><span class="hl">A nadie le ordenó ser impío ni dio a nadie autorización para pecar.</span></div></div>
     </div>
-    <div class="shp box" style="margin-top:30px"><div class="tb body" style="font-size:33px">Exhortar a elegir no decide nada: el hadiz de ʿAlī también manda obrar. Sirácida prohíbe algo preciso: atribuir a Dios el propio extravío para descargar la culpa.</div></div>
-    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span> (Libreria Editrice Vaticana), <span class="nw">Eclo 15,11–20</span>.</div>
+    <div class="shp boxb" style="margin-top:22px"><div class="tb body bx">En Bujari 6614, «¿me reprochas lo que Dios decretó sobre mí?» gana. Aquí está prohibido decirlo.</div></div>
+    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span>. Libro canónico, escrito en hebreo a comienzos del s. II a. C.</div>
   </div>
 </section>
 
-<!-- 7 · Profetas y Jesús -->
-<section class="slide" id="s7">
-  <div class="rh"><div class="tb rh-l">Profetas</div><div class="tb rh-r">7 / 10</div></div>
+<!-- 21 · Jesús -->
+<section class="slide" id="s21" data-notes="Mt 23,37; Jn 5,39–40; Lc 22,21–22; Jn 6,44; Jn 12,32: El Libro del Pueblo de Dios (vatican.va). Griego de Mt 23,37 según la SBLGNT: «ēthelēsa… kai ouk ēthelēsate», con el segundo verbo en plural; el LPD lo traduce en singular.">
+  <div class="rh"><div class="tb rh-l">Jesús</div><div class="tb rh-r">21 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker">Deuteronomio · Ezequiel · Mateo</div>
-    <h2 class="tb title">Del «elige» al «no quisiste»</h2>
-    <div class="tl">
-      <div class="shp axis"></div>
-      <div class="st"><div class="shp dot"></div><div class="tb lbl b">Moisés · Dt 30,15.19</div><div class="tb q">«Hoy pongo delante de ti la vida y la felicidad, la muerte y la desdicha. (…) Elige la vida.»</div></div>
-      <div class="st"><div class="shp dot"></div><div class="tb lbl b">Ezequiel · Ez 18,23.32</div><div class="tb q">«¿Acaso deseo yo la muerte del pecador (…) y no que se convierta de su mala conducta y viva? (…) Conviértanse, entonces, y vivirán.»</div></div>
-      <div class="st"><div class="shp dot"></div><div class="tb lbl b">Jesús · Mt 23,37</div><div class="tb q">«¡Cuántas veces quise reunir a tus hijos (…), y tú no quisiste!»</div></div>
-    </div>
-    <div class="shp box ana">
-      <div class="tb">Quién quiere reunir: Jesús («quise»). A quién: a los hijos de Jerusalén. Quién se niega: ellos; el griego dice <span class="gk">οὐκ ἠθελήσατε</span>, ‘no quisisteis’, en plural.</div>
-      <div class="tb">La negativa se atribuye a quienes la oponen, no a un decreto. No basta para una teoría completa de la libertad.</div>
-    </div>
-    <p class="tb after">La iniciativa sigue siendo de Dios: «Nadie puede venir a mí, si no lo atrae el Padre» (Jn&nbsp;6,44).</p>
-    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span>. Griego: SBLGNT.</div>
+    <div class="tb kicker">Jesús en los Evangelios</div>
+    <h2 class="tb title">«Y tú no quisiste»</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Mateo 23,37</div><div class="tb lq">«¡Jerusalén, Jerusalén, que matas a los profetas y apedreas a los que te son enviados! ¡Cuántas veces <span class="hl">quise</span> reunir a tus hijos, como la gallina reúne bajo sus alas a los pollitos, y <span class="hl">tú no quisiste</span>!»</div></div>
+    <div class="blk"><div class="tb lbl b">Juan 5,39–40</div><div class="tb lq">«Ustedes examinan las Escrituras, porque en ellas piensan encontrar Vida eterna: ellas dan testimonio de mí, y sin embargo, <span class="hl">ustedes no quieren venir a mí</span> para tener Vida.»</div></div>
+    <div class="blk"><div class="tb lbl b">Lucas 22,21–22</div><div class="tb lq">«La mano del traidor está sobre la mesa, junto a mí. Porque el Hijo del hombre va por el camino que le ha sido señalado, pero <span class="hl">¡ay de aquel que lo va a entregar!</span>»</div></div>
+    <div class="shp boxb" style="margin-top:26px"><div class="tb body bx">Jesús quiere y ellos no quieren: el «no» es del hombre. Y lo señalado no excusa al traidor: «¡ay de aquel!». En Bujari 6614, lo escrito gana la disputa.</div></div>
+    <p class="tb after">«Nadie puede venir a mí, si no lo atrae el Padre» (Jn 6,44). Y Jesús: «atraeré a todos hacia mí» (Jn 12,32). Quien no viene, «no quiere» (Jn 5,40).</p>
+    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span>. En Mt 23,37 el griego dice «no quisisteis» (<span class="gk">οὐκ ἠθελήσατε</span>).</div>
   </div>
 </section>
 
-<!-- 8 · Querer -->
-<section class="slide" id="s8">
-  <div class="rh"><div class="tb rh-l">El querer</div><div class="tb rh-r">8 / 10</div></div>
+<!-- 22 · Apóstoles -->
+<section class="slide" id="s22" data-notes="Sant 1,13–15; 1 Tim 2,3–4; 2 P 3,9: El Libro del Pueblo de Dios (vatican.va). La edición en línea escribe «El señor» en 2 P 3,9; se pone la mayúscula. Muslim 2657 y Corán 32:13: traducción propia.">
+  <div class="rh"><div class="tb rh-l">Apóstoles</div><div class="tb rh-r">22 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker">Otros hadices y aleyas</div>
-    <h2 class="tb title">Saber, escribir, decretar</h2>
-    <div class="strip">
-      <div class="shp chip"><div class="tb">Presciencia</div></div><div class="tb arr">→</div>
-      <div class="shp chip"><div class="tb">Registro</div></div><div class="tb arr">→</div>
-      <div class="shp chip"><div class="tb">Decreto</div></div>
+    <div class="tb kicker">Santiago · 1 Timoteo · 2 Pedro</div>
+    <h2 class="tb title">Dios no tienta a nadie</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Santiago 1,13–15</div><div class="tb lq">«<span class="hl">Nadie, al ser tentado, diga que Dios lo tienta</span>: Dios no puede ser tentado por el mal, ni tienta a nadie, sino que cada uno es tentado por su propia concupiscencia, que lo atrae y lo seduce. La concupiscencia es madre del pecado, y este, una vez cometido, engendra la muerte.»</div></div>
+    <div class="blk"><div class="tb lbl b">1 Timoteo 2,3–4</div><div class="tb lq">«Esto es bueno y agradable a Dios, nuestro Salvador, porque <span class="hl">él quiere que todos se salven</span> y lleguen al conocimiento de la verdad.»</div></div>
+    <div class="blk"><div class="tb lbl b">2 Pedro 3,9</div><div class="tb lq">«El Señor no tarda en cumplir lo que ha prometido, como algunos se imaginan, sino que tiene paciencia con ustedes porque <span class="hl">no quiere que nadie perezca</span>, sino que todos se conviertan.»</div></div>
+    <div class="two">
+      <div class="shp cell a"><div class="tb h">Islam</div><div class="tb c">«Dios escribió sobre el hijo de Adán su parte de fornicación» (Muslim 2657). «Llenaré la Gehena» (32:13).</div></div>
+      <div class="shp cell b"><div class="tb h">Apóstoles</div><div class="tb c">Dios «no tienta a nadie» (Sant 1,13). «Quiere que todos se salven» (1 Tim 2,4).</div></div>
     </div>
-    <div class="shp card">
-      <div class="tb lbl">Bujari 6594</div>
-      <div class="tb x">Antes de nacer: sustento, plazo y si será desdichado o dichoso. Al final, «se le adelanta lo escrito» y obra según ello.</div>
-      <div class="tb y">Registro que se cumple. Que lo escrito cause es otro paso.</div>
-    </div>
-    <div class="shp card">
-      <div class="tb lbl">Muslim 2647a</div>
-      <div class="tb q">«—¿No nos atendremos a lo que tenemos escrito y dejaremos las obras? —Obrad, pues a cada uno se le facilita.»</div>
-      <div class="tb y">El mandato de obrar es parte de la evidencia: supone agentes reales, cuyo obrar Dios facilita.</div>
-    </div>
-    <div class="shp card">
-      <div class="tb lbl">Corán 81:28–29 · cf. 76:29–30</div>
-      <div class="tb q">«…para quien de vosotros quiera ir recto. Pero no querréis, a menos que quiera Dios, Señor de los mundos.»</div>
-      <div class="tb y">Afirma el querer humano y lo hace depender del divino.</div>
-    </div>
-    <p class="tb syn">Síntesis suní: «los siervos son agentes reales, y Dios es el creador de sus actos» (Ibn Taymiyya, <span class="it">al-ʿAqīda al-Wāsiṭiyya</span>).</p>
-    <div class="tb app">Trad. propia del árabe. Bujari 3208 añade «su obra».</div>
+    <div class="tb app"><span class="it">El Libro del Pueblo de Dios</span>. En 2 P 3,9 se escribe «Señor» con mayúscula.</div>
   </div>
 </section>
 
-<!-- 9 · Silogismo -->
-<section class="slide" id="s9">
-  <div class="rh"><div class="tb rh-l">Argumento</div><div class="tb rh-r">9 / 10</div></div>
+<!-- 23 · Trento -->
+<section class="slide" id="s23" data-section="La Iglesia y las objeciones" data-notes="Concilio de Trento, sesión VI (13 de enero de 1547), cánones 4, 5 y 6 sobre la justificación. Traducción de Ignacio López de Ayala (Barcelona: Imprenta de Ramón Martín Indar, 1847; ejemplar de la Universidad de Sevilla en archive.org), con ortografía actualizada (excitado, extinguido, excomulgado, sujeto). Latín en Ph. Schaff, The Creeds of Christendom, vol. 2.">
+  <div class="rh"><div class="tb rh-l">La Iglesia</div><div class="tb rh-r">23 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker">Silogismo y alcance</div>
-    <h2 class="tb title">Qué prueba y qué no</h2>
+    <div class="tb kicker">Concilio de Trento, sesión VI</div>
+    <h2 class="tb title">El albedrío no es un nombre</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">Canon 4</div><div class="tb lq s">«Si alguno dijere, que el libre albedrío del hombre movido y excitado por Dios, nada coopera asintiendo a Dios que le excita y llama para que se disponga y prepare a lograr la gracia de la justificación; y que <span class="hl">no puede disentir aunque quiera</span>, sino que como un ser inanimado, nada absolutamente obra, y solo se ha como sujeto pasivo; sea excomulgado.»</div></div>
+    <div class="blk"><div class="tb lbl b">Canon 5</div><div class="tb lq s">«Si alguno dijere, que el libre albedrío del hombre está perdido y extinguido después del pecado de Adán: o que es <span class="hl">cosa de solo nombre</span>, o más bien nombre sin objeto, y en fin ficción introducida por el demonio en la Iglesia; sea excomulgado.»</div></div>
+    <div class="blk"><div class="tb lbl b">Canon 6</div><div class="tb lq s">«Si alguno dijere, que no está en poder del hombre dirigir mal su vida, sino que Dios hace tanto las malas obras, como las buenas, <span class="hl">no solo permitiéndolas, sino ejecutándolas con toda propiedad, y por sí mismo</span>; de suerte que no es menos propia obra suya la traición de Judas, que la vocación de san Pablo; sea excomulgado.»</div></div>
+    <div class="shp boxb" style="margin-top:26px"><div class="tb body bx">Trento: Dios permite el mal; no lo obra como suyo. La <span class="it">Wāsiṭiyya</span>: «Dios es el creador de sus actos», y «no sucede en Su reino lo que Él no quiere».</div></div>
+    <div class="tb app">Trento, sesión VI (1547). Trad. de Ignacio López de Ayala (Barcelona, 1847), con ortografía actualizada.</div>
+  </div>
+</section>
+
+<!-- 24 · Nadie predestinado al mal -->
+<section class="slide" id="s24" data-notes="II Concilio de Orange (529), conclusión redactada por Cesáreo de Arlés (DS 397): traducción propia del latín («Aliquos vero ad malum divina potestate praedestinatos esse non solum non credimus, sed etiam, si sunt qui tantum malum credere velint, cum omni detestatione illis anathema dicimus»). Trento VI, can. 17: López de Ayala. CCC 1037 y 311 (vatican.va): en 1037 se omite la cita final del Canon Romano; en 311, las referencias a san Agustín y santo Tomás y la cita del Enchiridion.">
+  <div class="rh"><div class="tb rh-l">La Iglesia</div><div class="tb rh-r">24 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Orange II · Trento · Catecismo</div>
+    <h2 class="tb title">Nadie está predestinado al mal</h2>
+    <div class="blk" style="margin-top:0"><div class="tb lbl b">II Concilio de Orange (529), conclusión</div><div class="tb lq s">«<span class="hl">Que algunos hayan sido predestinados al mal</span> por el poder divino, no solo no lo creemos, sino que, si hay quienes quieran creer tan gran mal, con toda detestación les decimos anatema.»</div></div>
+    <div class="blk"><div class="tb lbl b">Trento, sesión VI, canon 17</div><div class="tb lq s">«Si alguno dijere, que no participan de la gracia de la justificación sino los predestinados a la vida eterna; y que todos los demás que son llamados, lo son en efecto, pero no reciben gracia, pues <span class="hl">están predestinados al mal por el poder divino</span>; sea excomulgado.»</div></div>
+    <div class="blk"><div class="tb lbl b">Catecismo de la Iglesia Católica, 1037</div><div class="tb lq s">«<span class="hl">Dios no predestina a nadie a ir al infierno</span> (cf DS 397; 1567); para que eso suceda es necesaria una aversión voluntaria a Dios (un pecado mortal), y persistir en él hasta el final. En la liturgia eucarística y en las plegarias diarias de los fieles, la Iglesia implora la misericordia de Dios, que “quiere que nadie perezca, sino que todos lleguen a la conversión” (2 P 3,9).»</div></div>
+    <div class="blk"><div class="tb lbl b">Catecismo, 311</div><div class="tb lq s">«Dios no es de ninguna manera, ni directa ni indirectamente, la causa del mal moral. Sin embargo, lo permite, respetando la libertad de su criatura, y, misteriosamente, sabe sacar de él el bien.»</div></div>
+    <div class="tb app">Orange (DS 397): trad. propia del latín. Trento: López de Ayala. Catecismo: vatican.va; en 311 se omiten las referencias.</div>
+  </div>
+</section>
+
+<!-- 25 · Objeción: la Biblia también predestina -->
+<section class="slide" id="s25" data-notes="Ex 4,21; 7,13; 8,11.28; 9,7.12.34 según El Libro del Pueblo de Dios. En hebreo, 8,11 y 8,28 tienen al Faraón como sujeto («endureció su corazón»); 9,12 es la primera vez en las plagas que el sujeto es el Señor. Rom 9,22–23: griego de la SBLGNT (katērtismena: perfecto pasivo; proētoimasen: aoristo activo), traducción propia; «soportó con gran paciencia» es del LPD. Tomás de Aquino, Suma teológica I, q. 23, a. 3, ad 2 y ad 3, y I-II, q. 79, a. 3, ad 3 (versión española de hjg.com.ar; latín en isidore.co).">
+  <div class="rh"><div class="tb rh-l">Objeción</div><div class="tb rh-r">25 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Éxodo · Romanos · Tomás de Aquino</div>
+    <h2 class="tb title">«La Biblia también predestina»</h2>
+    <div class="cot">
+      <div class="row"><div class="tb lbl b">El Faraón</div><div class="tb lq xs">Dios anuncia: «yo voy a endurecer el corazón del Faraón» (Ex 4,21). Pero en el relato se endurece primero él: «el Faraón persistió en su obstinación» (7,13); «se obstinó» (8,11; 9,7); «se obstinó una vez más» (8,28). Solo después: «el Señor endureció el corazón del Faraón» (9,12). Y aún: «reincidió en su pecado y endureció su corazón» (9,34). Tomás: «<span class="hl">La malicia es causa merecedora de la obcecación, como la culpa lo es de la pena</span>» (I-II, q. 79, a. 3, ad 3).</div></div>
+      <div class="row"><div class="tb lbl b">Romanos 9,22–23</div><div class="tb lq xs">Pablo escribe «vasos de ira dispuestos para la perdición» (<span class="gk">κατηρτισμένα</span>: participio pasivo, sin agente) y «vasos de misericordia que <span class="hl">él preparó de antemano</span> para la gloria» (<span class="gk">προητοίμασεν</span>: activo, Dios). De los primeros no dice que Dios los preparara: dice que los «soportó con gran paciencia».</div></div>
+      <div class="row last"><div class="tb lbl b">Tomás, Suma I, q. 23, a. 3, ad 2–3</div><div class="tb lq xs">«La reprobación no es causa de lo que hay en la vida presente, esto es, la culpa, pero es la causa del abandono por parte de Dios. (…) Pero <span class="hl">la culpa proviene del libre albedrío</span> del que es reprobado y es abandonado por la gracia.» «La reprobación de Dios no merma la capacidad del reprobado.»</div></div>
+    </div>
+    <p class="tb note">Ningún texto de la Biblia dice que Dios cree a alguien para el infierno antes de obrar, ni que un pecador gane alegando su decreto.</p>
+    <div class="tb app">LPD; griego: SBLGNT, trad. propia. Tomás: versión española de hjg.com.ar.</div>
+  </div>
+</section>
+
+<!-- 26 · Objeción: la Biblia corrompida -->
+<section class="slide" id="s26" data-notes="Corán 5:43, 5:47 y 10:94: traducción propia del árabe (texto uthmani de quran.com, lectura de Ḥafṣ), cotejada con Isa García, Montada y Saheeh International. En 5:47, Ḥamza y al-Aʿmash leen «wa-li-yaḥkuma» («para que juzgue»); al-Ṭabarī da las dos lecturas por conocidas y de sentido cercano. 5:43 («tienen la Torá») y 10:94 («leen la Escritura») están en presente en todas las lecturas. Códices: Vaticano (Vat. gr. 1209, h. 300–350; le faltan Gn 1–46, 1–2 Tim, Tit, Flm y Ap) y Sinaítico (h. 325–360; Nuevo Testamento completo, Antiguo fragmentario). Facsímiles en digi.vatlib.it y codexsinaiticus.org.">
+  <div class="rh"><div class="tb rh-l">Objeción</div><div class="tb rh-r">26 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Corán 5:43 · 5:47 · 10:94 · códices</div>
+    <h2 class="tb title">«La Biblia está corrompida»</h2>
+    <div class="cot">
+      <div class="row"><div class="tb lbl b">Corán 5:43</div><div class="tb lq s">«¿Y cómo te toman por juez, si <span class="hl">tienen la Torá, en la que está el juicio de Dios</span>? Luego, después de eso, se apartan. Esos no son creyentes.»</div></div>
+      <div class="row"><div class="tb lbl b">Corán 5:47</div><div class="tb lq s">«<span class="hl">Que la gente del Evangelio juzgue según lo que Dios hizo descender en él.</span> Quienes no juzguen según lo que Dios hizo descender, esos son los perversos.»</div></div>
+      <div class="row"><div class="tb lbl b">Corán 10:94</div><div class="tb lq s">«Si estás en duda sobre lo que te hemos hecho descender, <span class="hl">pregunta a quienes leen la Escritura</span> desde antes de ti. Te ha llegado la verdad de tu Señor: no seas, pues, de los que dudan.»</div></div>
+      <div class="row last"><div class="tb lbl b">Los códices</div><div class="tb lq s">El Vaticano y el Sinaítico, copiados en el siglo IV, más de dos siglos antes de Mahoma, ya contienen Mt 23,37, Lc 22,22 y Jn 5,40. El Vaticano contiene también Dt 30, Ez 18 y Sir 15.</div></div>
+    </div>
+    <div class="shp boxb" style="margin-top:22px"><div class="tb body bx">Si el libro que tenían era fiable, el Corán remite a un texto que dice «elige la vida» y «tú no quisiste». Si estaba corrompido, el Corán manda juzgar por un libro corrompido. En los dos casos, el Corán se equivoca sobre el libro que dice confirmar.</div></div>
+    <div class="tb app">Corán: trad. propia del árabe. Códices: facsímiles en digi.vatlib.it (Vat. gr. 1209) y codexsinaiticus.org.</div>
+  </div>
+</section>
+
+<!-- 27 · Cotejo -->
+<section class="slide" id="s27" data-section="Conclusión" data-notes="Cuadro de síntesis. Cada cita aparece completa en las láminas anteriores: Bujari 6614 (4), Sir 15 (20), Muslim 2657 (13), Sant 1 (22), Corán 7:179 y Muslim 2662 (14), CCC 1037 (24), Corán 32:13 (15), 1 Tim 2 (22), Corán 81:29 (16), Mt 23,37 (21).">
+  <div class="rh"><div class="tb rh-l">Cotejo</div><div class="tb rh-r">27 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Islam frente a Biblia e Iglesia</div>
+    <h2 class="tb title">Cinco contradicciones</h2>
+    <div class="ct">
+      <div class="row"><div class="tb lbl">1 · La excusa del decreto</div>
+        <div class="ln"><div class="tb tg">Islam</div><div class="tb tx">«¿Me reprochas un asunto que Dios decretó sobre mí?». Y gana (Bujari 6614).</div></div>
+        <div class="ln"><div class="tb tg b">Biblia</div><div class="tb tx">«No digas: “Fue el Señor el que me hizo claudicar”» (Sir 15,11).</div></div></div>
+      <div class="row"><div class="tb lbl">2 · El pecado escrito</div>
+        <div class="ln"><div class="tb tg">Islam</div><div class="tb tx">«Dios escribió sobre el hijo de Adán su parte de fornicación» (Muslim 2657).</div></div>
+        <div class="ln"><div class="tb tg b">Biblia</div><div class="tb tx">«A nadie le ordenó ser impío» (Sir 15,20). Dios «no tienta a nadie» (Sant 1,13).</div></div></div>
+      <div class="row"><div class="tb lbl">3 · Creados para el infierno</div>
+        <div class="ln"><div class="tb tg">Islam</div><div class="tb tx">«Hemos creado para la Gehena a muchos» (7:179; cf. Muslim 2662).</div></div>
+        <div class="ln"><div class="tb tg b">Iglesia</div><div class="tb tx">«Dios no predestina a nadie a ir al infierno» (CCC 1037).</div></div></div>
+      <div class="row"><div class="tb lbl">4 · ¿Quiere salvar a todos?</div>
+        <div class="ln"><div class="tb tg">Islam</div><div class="tb tx">«Si hubiéramos querido, habríamos dado a cada alma su guía» (32:13).</div></div>
+        <div class="ln"><div class="tb tg b">Biblia</div><div class="tb tx">«Él quiere que todos se salven» (1 Tim 2,4).</div></div></div>
+      <div class="row last"><div class="tb lbl">5 · ¿De quién es el «no»?</div>
+        <div class="ln"><div class="tb tg">Islam</div><div class="tb tx">«No querréis, a menos que quiera Dios» (81:29).</div></div>
+        <div class="ln"><div class="tb tg b">Jesús</div><div class="tb tx">«¡Cuántas veces quise…, y tú no quisiste!» (Mt 23,37).</div></div></div>
+    </div>
+    <div class="tb app">Todos los textos, completos, en las láminas 4 a 25.</div>
+  </div>
+</section>
+
+<!-- 28 · Silogismo III -->
+<section class="slide" id="s28" data-notes="Silogismo del autor. La menor cita la Torá (Dt 30,19) y el Evangelio (Mt 23,37) porque es lo que Corán 3:3 dice confirmar. Corán 3:3 y 32:13 (traducción propia); Muslim 8a; Dt 30,19, Mt 23,37 y Gál 1,8 según El Libro del Pueblo de Dios (vatican.va, página __PYT), que traduce «anathema estō» por «¡que sea expulsado!». La conclusión se refiere a la profecía de Mahoma y a la identidad de Jesús; no juzga la sinceridad de ningún creyente.">
+  <div class="rh"><div class="tb rh-l">Silogismo III</div><div class="tb rh-r">28 / 29</div></div>
+  <div class="frame">
+    <div class="tb kicker">Conclusión</div>
+    <h2 class="tb title">La continuidad se rompe en Adán</h2>
     <div class="syl">
-      <div class="r"><div class="k"><div class="tb">Mayor</div></div><div class="t"><div class="tb">Un Dios veraz no revela como verdaderas dos enseñanzas contradictorias sobre el mismo acto, bajo el mismo aspecto.</div></div></div>
-      <div class="r men shp"><div class="k"><div class="tb">Menor,<br>a examen</div></div><div class="t"><div class="tb">Si el decreto previo excusa a Adán precisamente como autor culpable de su desobediencia, esa lectura choca con la enseñanza bíblica que rechaza atribuir a Dios la propia caída para eludir la culpa.</div></div></div>
-      <div class="r"><div class="k"><div class="tb">Luego</div></div><div class="t"><div class="tb">Bajo esa interpretación, ambas enseñanzas no pueden proceder, como revelaciones verdaderas, del mismo Dios veraz.</div></div></div>
+      <div class="r"><div class="k"><div class="tb">Mayor</div></div><div class="t"><div class="tb">Si el Corán confirmara la Torá y el Evangelio (3:3), no los contradiría: un Dios veraz no se desmiente.</div></div></div>
+      <div class="r men shp"><div class="k"><div class="tb">Menor</div></div><div class="t"><div class="tb">Los contradice. Torá: «Elige la vida» (Dt 30,19); Bujari 6614: «estaba escrito», y la excusa gana. Evangelio: «¡Cuántas veces quise…, y tú no quisiste!» (Mt 23,37); Corán: «Si hubiéramos querido, habríamos dado a cada alma su guía» (32:13).</div></div></div>
+      <div class="r"><div class="k"><div class="tb">Luego</div></div><div class="t"><div class="tb">No los confirma. <span class="hl">Mahoma no es profeta del Dios de Moisés y de Jesús. Jesús no era musulmán.</span></div></div></div>
     </div>
     <div class="sco">
-      <div class="tb"><span class="hl">Lo discutible:</span> el alcance exculpatorio que la menor da al decreto. Ibn Taymiyya lo niega: Adán es culpable y perdonado.</div>
-      <div class="tb"><span class="hl">Lo que queda:</span> una tensión, no una contradicción. Para más, habría que probar que invocar el decreto del acto es la excusa que prohíbe Sirácida.</div>
-      <div class="tb"><span class="hl">Otra pregunta:</span> si ambos adoran al mismo Creador. Según la Iglesia, los musulmanes «adoran con nosotros a un Dios único». Aquí se examina la revelación.</div>
+      <div class="tb"><span class="hl">Por el criterio del islam:</span> la fe exige creer en el decreto «en su bien y en su mal» (Muslim 8). Jesús no lo predicó.</div>
+      <div class="tb"><span class="hl">Por el criterio de la Biblia:</span> «si nosotros mismos o un ángel del cielo les anuncia un evangelio distinto del que les hemos anunciado, ¡que sea expulsado!» (Gál 1,8).</div>
     </div>
-    <div class="tb app">Concilio Vaticano II, <span class="it">Lumen gentium</span> 16.</div>
+    <div class="tb app">Silogismo del autor. Corán: trad. propia. Biblia: <span class="it">El Libro del Pueblo de Dios</span>.</div>
   </div>
 </section>
 
-<!-- 10 · Debate -->
-<section class="slide" id="s10">
-  <div class="rh"><div class="tb rh-l">Debate</div><div class="tb rh-r">10 / 10</div></div>
+<!-- 29 · Reto -->
+<section class="slide" id="s29" data-notes="Reto para los comentarios. Bujari 6614: traducción propia del árabe. Gn 3,17: El Libro del Pueblo de Dios. Lista de fuentes en la descripción; textos completos y enlaces en anexo-fuentes.md.">
+  <div class="rh"><div class="tb rh-l">Reto</div><div class="tb rh-r">29 / 29</div></div>
   <div class="frame">
-    <div class="tb kicker">La misma vara para el tomista</div>
-    <h2 class="tb title">Causar el acto<br>no es causar su defecto</h2>
-    <p class="tb body" style="font-size:33px">Para Tomás, Dios causa el acto del pecado en cuanto acto, pero «no es causa del pecado, porque no es causa de que el acto tenga defecto».</p>
-    <div class="two">
-      <div class="shp cell a"><div class="tb h">El acto, como acto</div><div class="tb c">viene de Dios, causa primera</div></div>
-      <div class="shp cell b"><div class="tb h">Su defecto moral</div><div class="tb c">viene de la voluntad que se aparta</div></div>
+    <div class="tb kicker">Para los comentarios</div>
+    <h2 class="tb title">Un solo profeta</h2>
+    <div class="tb chal">Muéstrame un solo profeta de la Biblia que gane una discusión diciendo que su pecado estaba escrito.</div>
+    <p class="tb body" style="margin-top:40px">En Bujari 6614 lo hace Adán, y Mahoma le da la victoria. En el Génesis, Adán se excusa y Dios responde: «por tu culpa» (Gn 3,17).</p>
+    <div class="shp box" style="margin-top:44px">
+      <div class="tb lbl b">Si te ha servido</div>
+      <div class="tb body" style="font-size:33px">Guárdalo para el próximo debate y compártelo con quien diga que Jesús era musulmán. Responde con fuentes, no con frases.</div>
     </div>
-    <p class="tb cap">Como en la cojera: el movimiento viene de la fuerza de andar; lo torcido, de la pierna.</p>
-    <p class="tb body" style="font-size:31px;margin-top:20px">No define la libertad como independencia de Dios. Y admite que Dios no da a algunos la ayuda con la que no pecarían; no se le imputa, porque obra con sabiduría y justicia (a. 1).</p>
-    <div class="fq">
-      <div class="tb big">Si la culpa de Adán ya estaba perdonada, ¿qué aporta a su victoria el decreto <span class="nw">de su propio acto?</span></div>
-      <div class="tb cta">Respóndeme con fuentes en los comentarios.</div>
-    </div>
-    <div class="tb app">Tomás de Aquino, <span class="it">Suma teológica</span> I-II, q. 79, aa. 1–2. Trad. propia del latín.</div>
+    <div class="tb app">Lista de fuentes en la descripción. Bujari 6614: trad. propia; Gn 3,17: <span class="it">El Libro del Pueblo de Dios</span>.</div>
   </div>
 </section>
 

@@ -43,8 +43,8 @@ const col = (hex) => {
 pres.defineLayout({ name: 'VERTICAL_9x16', width: 6.75, height: 12 });
 pres.layout = 'VERTICAL_9x16';
 pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
-pres.title = '¿Jesús era musulmán? El debate entre Adán y Moisés y el problema de la libertad';
-pres.subject = 'Carrusel de apologética católica: lectura de fuentes';
+pres.title = '¿Jesús era musulmán? No. El hadiz de Adán y Moisés lo desmiente';
+pres.subject = 'Carrusel de refutación con silogismos y fuentes completas';
 pres.author = 'Carrusel editorial';
 
 // Fuentes por papel tipográfico: las dos del tema y el naskh para el árabe.
@@ -71,7 +71,7 @@ const ph = (name, type, box, o, prompt) => ({
 const runHead = (o) => Object.assign({ fontFace: '+mn-lt', fontSize: pt(25), color: C.text2, lineSpacing: pt(30) }, o);
 const commonHeads = [
   ph('cabecera', 'body', { x: 80, y: rhL.y, w: 600, h: 30 }, runHead({ bold: true, charSpacing: pt(3.5), align: 'left' }), 'CABECERA'),
-  ph('folio', 'body', { x: 630, y: rhL.y, w: 300, h: 30 }, runHead({ charSpacing: pt(2), align: 'right' }), 'n / 10'),
+  ph('folio', 'body', { x: 630, y: rhL.y, w: 300, h: 30 }, runHead({ charSpacing: pt(2), align: 'right' }), `n / ${LAYOUT.length}`),
 ];
 const kickOpts = { fontFace: '+mn-lt', fontSize: pt(25), bold: true, color: C.accent1, charSpacing: pt(3.5), lineSpacing: pt(kick2.lh) };
 
@@ -98,23 +98,15 @@ pres.defineSlideMaster({
   ],
 });
 
-// ---------- Notas del orador: fuentes y estado de cada traducción ----------
-const NOTES = [
-  'Portada. La tesis a examen está formulada por el autor del carrusel. Recorrido: Bujari 6614 y 6594; Muslim 2652c y 2647a; Corán 42:13, 3:52, 81:28–29, 76:29–30, 6:148, 20:121–122; Sirácida 15,11–20; Dt 30,15–20; Ez 18; Mt 23,37; Jn 6,38.44; Tomás de Aquino, Suma teológica I-II, q. 79.',
-  'Jn 6,38: El Libro del Pueblo de Dios (vatican.va). Corán 42:13: traducción propia del árabe; el versículo sigue: «que establezcáis la religión y no os dividáis en ella». Corán 3:52: los hablantes son los ḥawāriyyūn, los discípulos de Jesús.',
-  'Bujari 6614 (Kitāb al-Qadar). Texto árabe de sunnah.com, consultado en la réplica hadith-api (fawazahmed0) y cotejado con quranx.com. Traducción propia. Moisés: «khayyabtanā wa-akhrajtanā min al-janna». Adán: «a-talūmunī ʿalā amrin qaddara Allāhu ʿalayya qabla an yakhluqanī bi-arbaʿīna sana». La versión inglesa de M. Muhsin Khan dice «action which Allah had written in my fate», más precisa que el árabe.',
-  'Muslim 2652c (Kitāb al-Qadar; libro 46, hadiz 22 en sunnah.com). Traducción propia. Moisés: «ahbaṭta al-nāsa bi-khaṭīʾatika ilā al-arḍ». Adán cita la Torá: «wa-ʿaṣā Ādamu rabbahu fa-ghawā» (la misma frase de Corán 20:121) y pregunta: «a-fa-talūmunī ʿalā an ʿamiltu ʿamalan katabahu Allāhu ʿalayya an aʿmalahu qabla an yakhluqanī bi-arbaʿīna sana». El hadiz no menciona el arrepentimiento de Adán.',
-  'Ibn Taymiyya, Majmūʿ al-Fatāwā, vol. 8, capítulo «Faṣl al-ṣawāb fī qiṣṣat Ādam wa-Mūsā» (texto en ar.wikisource; se cita por volumen y capítulo, sin página). Traducción propia. El mismo volumen limita el argumento del decreto a las desgracias (maṣāʾib) y no a las faltas: ante las desgracias, paciencia; ante las faltas, pedir perdón. Corán 20:122 y 6:148: traducción propia.',
-  'Sir 15,11–20 según El Libro del Pueblo de Dios (vatican.va). Se moderniza la mayúscula acentuada de «Él». Ben Sira escribió en hebreo a comienzos del siglo II a. C.; su nieto lo tradujo al griego después del 132 a. C. Es deuterocanónico para los católicos y no forma parte del canon judío ni del protestante.',
-  'Dt 30,15.19; Ez 18,23.32; Mt 23,37; Jn 6,44: El Libro del Pueblo de Dios (vatican.va). Griego de Mt 23,37 según la SBLGNT: «ēthelēsa… kai ouk ēthelēsate», con el segundo verbo en segunda persona del plural; el LPD lo traduce en singular («tú no quisiste»).',
-  'Bujari 6594 (Bujari 3208 añade «su obra» a lo que se escribe); Muslim 2647a (libro 46, hadiz 9): traducción propia; la versión inglesa de sunnah.com no traduce el imperativo «iʿmalū» (obrad). Corán 81:28–29 y 76:29–30: traducción propia y literal. Ibn Taymiyya, al-ʿAqīda al-Wāsiṭiyya (ar.wikisource).',
-  'Premisas formuladas por el autor. La menor es la premisa discutida: Ibn Taymiyya mantiene la culpa de Adán y limita el argumento del decreto a las desgracias. Lumen gentium 16 (vatican.va, versión española).',
-  'Tomás de Aquino, Summa theologiae I-II, q. 79, a. 1 y a. 2 (latín: isidore.co; versión española de la BAC). Traducción propia del latín. No se usa la tesis «ser responsable exige haber podido obrar de otro modo en idénticas condiciones»: es una premisa filosófica discutida.',
-];
-const SECTIONS = { 0: 'Planteamiento', 2: 'El hadiz de Adán y Moisés', 5: 'Contrastes', 8: 'Argumento y debate' };
+// ---------- Notas del orador y secciones ----------
+// Salen del HTML maestro: atributos data-notes y data-section de cada lámina (render.js los
+// copia a layout.json). Cada sección empieza en la lámina que lleva data-section.
+if (!LAYOUT[0].section) throw new Error('La primera lámina debe abrir una sección (data-section).');
+for (const s of LAYOUT) if (!s.notes) throw new Error(`Lámina ${s.id} sin notas (data-notes).`);
 
 // ---------- Utilidades ----------
-const NAMES = [['cover-list', 'Lista de fuentes'], ['cover-sub', 'Subtítulo'], ['cover-q', 'Lema'], ['lbl', 'Etiqueta'],
+const NAMES = [['cover-list', 'Lista de fuentes'], ['cover-sub', 'Subtítulo'], ['cover-q', 'Lema'], ['cover-no', 'Respuesta'],
+  ['chal', 'Reto'], ['lq', 'Cita'], ['tx', 'Cita'], ['tg', 'Etiqueta'], ['lbl', 'Etiqueta'],
   ['ar', 'Texto árabe'], ['app', 'Aparato'], ['note', 'Comentario'], ['src', 'Referencia'], ['q', 'Cita'], ['tq', 'Cita'],
   ['num', 'Número'], ['vn', 'Versículo'], ['arr', 'Flecha'], ['idl', 'Identificación'], ['body', 'Texto'], ['big', 'Pregunta final'],
   ['cta', 'Llamada'], ['cap', 'Pie'], ['syn', 'Síntesis'], ['after', 'Texto'], ['h', 'Rótulo'], ['c', 'Texto'], ['t', 'Texto']];
@@ -126,6 +118,8 @@ function runsOf(t, { styled }) {
   for (const r of t.runs) {
     if (r.br) { brk = true; continue; }
     const o = { lang: r.font === 'Noto Naskh Arabic' ? 'ar-SA' : isGreek(r.t) ? 'el-GR' : 'es-ES' };
+    // pptxgenjs solo escribe rtl="1" en el párrafo si lo lleva el primer fragmento de cada línea
+    if (t.rtl) o.rtlMode = true;
     if (styled) {
       Object.assign(o, { fontFace: FONT[r.font], fontSize: pt(r.size), color: col(r.color) });
       if (r.bold) o.bold = true;
@@ -171,9 +165,9 @@ function addShapeBlock(slide, sh, i) {
 }
 
 // ---------- Láminas ----------
+let sectionTitle = null;
 LAYOUT.forEach((s, idx) => {
-  if (SECTIONS[idx]) pres.addSection({ title: SECTIONS[idx] });
-  const sectionTitle = Object.entries(SECTIONS).filter(([k]) => +k <= idx).pop()[1];
+  if (s.section) { pres.addSection({ title: s.section }); sectionTitle = s.section; }
   const slide = pres.addSlide({ masterName: idx === 0 ? 'PORTADA' : 'LAMINA', sectionTitle });
 
   s.shapes.forEach((sh, i) => addShapeBlock(slide, sh, i));
@@ -188,7 +182,7 @@ LAYOUT.forEach((s, idx) => {
     if (role) slide.addText(runsOf(t, { styled: false }), { placeholder: role });
     else addTextBlock(slide, t, i);
   });
-  slide.addNotes(NOTES[idx]);
+  slide.addNotes(s.notes);
 });
 
 // ---------- Escritura, tema y limpieza del paquete ----------

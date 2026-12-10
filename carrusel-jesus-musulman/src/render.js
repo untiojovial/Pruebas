@@ -28,6 +28,12 @@ const OUT_JSON = path.join(__dirname, 'layout.json');
       });
       const f = s.querySelector('.frame');
       if (f && f.scrollHeight > f.clientHeight + 1) out.push(`${s.id}: el marco desborda ${f.scrollHeight - f.clientHeight}px`);
+      // El PPTX coloca antetítulo y título en marcadores fijos: el antetítulo ha de caber en una línea
+      // y el título, en dos como máximo.
+      const k = s.querySelector('.kicker'), t = s.querySelector('.title');
+      const lines = (e) => e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight);
+      if (k && lines(k) > 1.5) out.push(`${s.id}: el antetítulo ocupa ${lines(k).toFixed(1)} líneas`);
+      if (t && lines(t) > 2.5) out.push(`${s.id}: el título ocupa ${lines(t).toFixed(1)} líneas`);
     });
     return out;
   });
@@ -98,7 +104,8 @@ const OUT_JSON = path.join(__dirname, 'layout.json');
           align: cs.textAlign === 'center' ? 'center' : cs.textAlign === 'right' ? 'right' : 'left',
           rtl: cs.direction === 'rtl', lh: px(cs.lineHeight), runs: runs.filter((r) => r.br || r.t) };
       });
-      return { id: s.id, shapes, lines, texts };
+      // Notas del orador y secciones del PPTX: atributos data-notes y data-section de cada lámina
+      return { id: s.id, section: s.dataset.section || null, notes: s.dataset.notes || '', shapes, lines, texts };
     });
   });
   fs.writeFileSync(OUT_JSON, JSON.stringify(layout, null, 1));
