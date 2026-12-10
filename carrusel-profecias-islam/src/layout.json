@@ -1,0 +1,5237 @@
+[
+ {
+  "id": "s1",
+  "section": "Planteamiento",
+  "notes": "Portada y desafío. El argumento se presenta en su versión fuerte: dos aciertos (Muslim 8a, los pastores que compiten en altura; Corán 30:2–4, los romanos) demostrarían que el islam es verdadero y que el Corán procede de Dios. Se conceden de entrada los dos aciertos para examinar solo los pasos que faltan: del acierto a la autoría divina, y de una revelación particular al aval del Corán entero.",
+  "shapes": [
+   {
+    "cls": "shp box claim",
+    "x": 80,
+    "y": 865.78125,
+    "w": 850,
+    "h": 239.75,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb chal1",
+    "x": 80,
+    "y": 1123.53125,
+    "w": 850,
+    "h": 278.40625,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "1 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker cover-k",
+    "x": 291.78125,
+    "y": 314,
+    "w": 426.4375,
+    "h": 31.25,
+    "align": "center",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "EXAMEN DE UN ARGUMENTO",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-title",
+    "x": 263.296875,
+    "y": 365.25,
+    "w": 483.40625,
+    "h": 336,
+    "align": "center",
+    "rtl": false,
+    "lh": 112,
+    "runs": [
+     {
+      "t": "¿Un acierto",
+      "font": "EB Garamond",
+      "size": 112,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -1.12
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "demuestra",
+      "font": "EB Garamond",
+      "size": 112,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -1.12
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "el Corán?",
+      "font": "EB Garamond",
+      "size": 112,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -1.12
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-sub",
+    "x": 151.9375,
+    "y": 723.25,
+    "w": 706.109375,
+    "h": 108.53125,
+    "align": "center",
+    "rtl": false,
+    "lh": 54.28,
+    "runs": [
+     {
+      "t": "Por qué una profecía cumplida no prueba",
+      "font": "EB Garamond",
+      "size": 46,
+      "bold": false,
+      "italic": true,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "que el Corán venga de Dios",
+      "font": "EB Garamond",
+      "size": 46,
+      "bold": false,
+      "italic": true,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 885.78125,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "EL ARGUMENTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 106,
+    "y": 920.53125,
+    "w": 798,
+    "h": 165,
+    "align": "left",
+    "rtl": false,
+    "lh": 41.25,
+    "runs": [
+     {
+      "t": "«El islam es verdadero y el Corán procede de Dios porque se cumplieron sus profecías: Mahoma predijo que los pastores de Arabia competirían levantando edificios altos, y el Corán anunció una batalla en el punto más bajo de la Tierra».",
+      "font": "EB Garamond",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1141.53125,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "LA RESPUESTA EMPIEZA CONCEDIENDO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb t",
+    "x": 106,
+    "y": 1176.28125,
+    "w": 798,
+    "h": 207.65625,
+    "align": "left",
+    "rtl": false,
+    "lh": 41.54,
+    "runs": [
+     {
+      "t": "Te concedo, para empezar, que los dos aciertos son reales. Ahora dime: ",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "¿qué premisa demuestra que Dios los reveló?",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " Y aunque Dios hubiera revelado uno de ellos, ",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "¿qué premisa demuestra que con ese signo avaló el Corán entero?",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-list",
+    "x": 116.046875,
+    "y": 1447,
+    "w": 777.90625,
+    "h": 35,
+    "align": "center",
+    "rtl": false,
+    "lh": 35,
+    "runs": [
+     {
+      "t": "Muslim 8a · Corán 30:2–4 · Ṭabarī · Qurṭubī · Mc 13 · Dt 13 y 18",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.25
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "section": "1 · La deducción",
+  "notes": "Afirmación del consecuente. D: Dios, que conoce el futuro y es veraz, ha revelado esta predicción concreta, incondicional y correctamente entendida. C: ocurre el acontecimiento anunciado. «Si D, entonces C» es verdadero; «C, luego D» no es válido. El cumplimiento es condición necesaria de la verdad de una predicción incondicional una vez vencido su plazo, pero no suficiente para identificar a Dios como autor. Además, predecir no es condición necesaria de la revelación: un texto puede ser revelado sin contener predicciones. El contramodelo del analista solo cumple una función lógica: muestra un caso con premisas verdaderas y conclusión falsa. Cuánto se parece a Corán 30 se examina en las láminas 6 y 7.",
+  "shapes": [
+   {
+    "cls": "shp node a",
+    "x": 80,
+    "y": 593.21875,
+    "w": 92,
+    "h": 92,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp node a",
+    "x": 322,
+    "y": 593.21875,
+    "w": 92,
+    "h": 92,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp node b",
+    "x": 80,
+    "y": 706.15625,
+    "w": 92,
+    "h": 92,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp node b",
+    "x": 322,
+    "y": 706.15625,
+    "w": 92,
+    "h": 92,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp cell a",
+    "x": 80,
+    "y": 819.109375,
+    "w": 417,
+    "h": 201.875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 513,
+    "y": 819.109375,
+    "w": 417,
+    "h": 201.875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1168.6875,
+    "w": 850,
+    "h": 187.84375,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 509.21875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 575.21875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1437.8125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "2 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "1 · LA DEDUCCIÓN",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "La flecha solo va en un sentido",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb k",
+    "x": 80,
+    "y": 423.84375,
+    "w": 52,
+    "h": 75.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 44,
+    "runs": [
+     {
+      "t": "D",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb d",
+    "x": 150,
+    "y": 423.84375,
+    "w": 780,
+    "h": 75.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.7,
+    "runs": [
+     {
+      "t": "Dios, que conoce el futuro y es veraz, ha revelado esta predicción concreta, incondicional y bien entendida.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb k",
+    "x": 80,
+    "y": 520.21875,
+    "w": 52,
+    "h": 44,
+    "align": "left",
+    "rtl": false,
+    "lh": 44,
+    "runs": [
+     {
+      "t": "C",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb d",
+    "x": 150,
+    "y": 520.21875,
+    "w": 780,
+    "h": 44,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.7,
+    "runs": [
+     {
+      "t": "Ocurre el acontecimiento anunciado.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 105.421875,
+    "y": 612.21875,
+    "w": 41.15625,
+    "h": 54,
+    "align": "left",
+    "rtl": false,
+    "lh": 54,
+    "runs": [
+     {
+      "t": "D",
+      "font": "EB Garamond",
+      "size": 54,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr",
+    "x": 172,
+    "y": 610.21875,
+    "w": 150,
+    "h": 58,
+    "align": "center",
+    "rtl": false,
+    "lh": 58,
+    "runs": [
+     {
+      "t": "→",
+      "font": "Source Serif 4",
+      "size": 58,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 348.84375,
+    "y": 612.21875,
+    "w": 38.296875,
+    "h": 54,
+    "align": "left",
+    "rtl": false,
+    "lh": 54,
+    "runs": [
+     {
+      "t": "C",
+      "font": "EB Garamond",
+      "size": 54,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 436,
+    "y": 604.640625,
+    "w": 494,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VÁLIDO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.3
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 436,
+    "y": 637.390625,
+    "w": 494,
+    "h": 36.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "Si Dios lo reveló, ocurrirá.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 106.84375,
+    "y": 725.15625,
+    "w": 38.296875,
+    "h": 54,
+    "align": "left",
+    "rtl": false,
+    "lh": 54,
+    "runs": [
+     {
+      "t": "C",
+      "font": "EB Garamond",
+      "size": 54,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr b",
+    "x": 172,
+    "y": 723.15625,
+    "w": 150,
+    "h": 58,
+    "align": "center",
+    "rtl": false,
+    "lh": 58,
+    "runs": [
+     {
+      "t": "→",
+      "font": "Source Serif 4",
+      "size": 58,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 347.421875,
+    "y": 725.15625,
+    "w": 41.15625,
+    "h": 54,
+    "align": "left",
+    "rtl": false,
+    "lh": 54,
+    "runs": [
+     {
+      "t": "D",
+      "font": "EB Garamond",
+      "size": 54,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h b",
+    "x": 436,
+    "y": 703.21875,
+    "w": 494,
+    "h": 57.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "INVÁLIDO: AFIRMAR EL CONSECUENTE",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.3
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 436,
+    "y": 764.71875,
+    "w": 494,
+    "h": 36.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "Ocurrió, luego Dios lo reveló.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 100,
+    "y": 833.109375,
+    "w": 377,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "NECESARIO",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 100,
+    "y": 866.609375,
+    "w": 377,
+    "h": 140.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Una predicción divina incondicional no puede fallar. Si vence el plazo sin cumplirse, D cae.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 533,
+    "y": 833.109375,
+    "w": 377,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "NO SUFICIENTE",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 533,
+    "y": 866.609375,
+    "w": 377,
+    "h": 140.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "También aciertan los analistas, los conjeturadores y la suerte. El acierto no identifica al autor.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 1038.984375,
+    "w": 850,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Contramodelo.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " Un analista militar predice que un imperio derrotado recuperará su territorio. Acierta. Las premisas son verdaderas, y nadie concluye que Dios se lo dictó.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1186.6875,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1221.4375,
+    "w": 798,
+    "h": 117.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "La conclusión no se sigue de las premisas. Para convertir el acierto en demostración habría que probar que ese acierto solo podía proceder de Dios. El argumento original da ese paso por supuesto.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1450.8125,
+    "w": 850,
+    "h": 31.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "Y predecir no es condición necesaria de la revelación.",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "section": "2 · Del acierto a la religión",
+  "notes": "Cuatro tesis distintas: A (el texto coincide con un acontecimiento posterior), B (hubo conocimiento extraordinario), C (Dios lo comunicó), D (Dios garantiza toda la revelación). Cada flecha necesita su propia justificación. Se concede C expresamente. Aplicado a Muslim 8a: es un hadiz, no un versículo; su autenticidad depende de la crítica de la cadena de transmisión, no del Corán, y de él no se sigue nada sobre otro texto. Mejor respuesta musulmana, reconstruida: (1) un signo verdadero acredita la misión de quien lo trae; (2) quien tiene misión acreditada transmite sin error todo lo que presenta como revelación; (3) Mahoma presentó el Corán como revelación; luego el Corán es revelación. La premisa que fija el alcance es la (2). Si se apoya en el propio Corán (53:3–4: «no habla por capricho; no es sino revelación que se le revela»), el texto que se quería autenticar fija el alcance del aval que lo autentica: ahí está el círculo. Si se apoya fuera del Corán, hay que dar ese argumento independiente. Corán 53:3–4: traducción propia.",
+  "shapes": [
+   {
+    "cls": "shp node a",
+    "x": 80,
+    "y": 418.84375,
+    "w": 68,
+    "h": 68,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp node a",
+    "x": 80,
+    "y": 528.640625,
+    "w": 68,
+    "h": 68,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp node a",
+    "x": 80,
+    "y": 638.4375,
+    "w": 68,
+    "h": 68,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp node b",
+    "x": 80,
+    "y": 748.234375,
+    "w": 68,
+    "h": 68,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp box gap",
+    "x": 80,
+    "y": 926.703125,
+    "w": 850,
+    "h": 260.921875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1205.625,
+    "w": 850,
+    "h": 226.875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "3 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "2 · DEL ACIERTO A UNA RELIGIÓN ENTERA",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "Cuatro tesis, cuatro pruebas",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 99.765625,
+    "y": 432.84375,
+    "w": 28.453125,
+    "h": 40,
+    "align": "left",
+    "rtl": false,
+    "lh": 40,
+    "runs": [
+     {
+      "t": "A",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 170,
+    "y": 433.640625,
+    "w": 760,
+    "h": 38.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "El texto coincide con un hecho posterior.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr",
+    "x": 80,
+    "y": 488.84375,
+    "w": 68,
+    "h": 37.796875,
+    "align": "center",
+    "rtl": false,
+    "lh": 37.8,
+    "runs": [
+     {
+      "t": "↓",
+      "font": "Source Serif 4",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q2",
+    "x": 170,
+    "y": 491.109375,
+    "w": 760,
+    "h": 33.265625,
+    "align": "left",
+    "rtl": false,
+    "lh": 33.28,
+    "runs": [
+     {
+      "t": "¿Fechado antes del hecho? ¿Unívoco?",
+      "font": "Source Serif 4",
+      "size": 26,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 101.734375,
+    "y": 542.640625,
+    "w": 24.53125,
+    "h": 40,
+    "align": "left",
+    "rtl": false,
+    "lh": 40,
+    "runs": [
+     {
+      "t": "B",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 170,
+    "y": 543.4375,
+    "w": 760,
+    "h": 38.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "Hubo un conocimiento extraordinario.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr",
+    "x": 80,
+    "y": 598.640625,
+    "w": 68,
+    "h": 37.796875,
+    "align": "center",
+    "rtl": false,
+    "lh": 37.8,
+    "runs": [
+     {
+      "t": "↓",
+      "font": "Source Serif 4",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q2",
+    "x": 170,
+    "y": 600.90625,
+    "w": 760,
+    "h": 33.265625,
+    "align": "left",
+    "rtl": false,
+    "lh": 33.28,
+    "runs": [
+     {
+      "t": "¿Por qué no conjetura, cálculo o suerte?",
+      "font": "Source Serif 4",
+      "size": 26,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 99.8125,
+    "y": 652.4375,
+    "w": 28.375,
+    "h": 40,
+    "align": "left",
+    "rtl": false,
+    "lh": 40,
+    "runs": [
+     {
+      "t": "C",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 170,
+    "y": 638.484375,
+    "w": 760,
+    "h": 38.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "Dios lo comunicó.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 170,
+    "y": 678.875,
+    "w": 760,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "TE LO CONCEDO",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb arr b",
+    "x": 80,
+    "y": 708.4375,
+    "w": 68,
+    "h": 37.796875,
+    "align": "center",
+    "rtl": false,
+    "lh": 37.8,
+    "runs": [
+     {
+      "t": "↓",
+      "font": "Source Serif 4",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q2",
+    "x": 170,
+    "y": 710.703125,
+    "w": 760,
+    "h": 33.265625,
+    "align": "left",
+    "rtl": false,
+    "lh": 33.28,
+    "runs": [
+     {
+      "t": "¿Qué alcance tiene ese aval?",
+      "font": "Source Serif 4",
+      "size": 26,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 98.75,
+    "y": 762.234375,
+    "w": 30.484375,
+    "h": 40,
+    "align": "left",
+    "rtl": false,
+    "lh": 40,
+    "runs": [
+     {
+      "t": "D",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 170,
+    "y": 763.03125,
+    "w": 760,
+    "h": 38.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "Dios garantiza ",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "toda",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " la revelación.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 834.234375,
+    "w": 850,
+    "h": 74.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Muslim 8a es un hadiz, no un versículo: ¿qué puente lleva de un hadiz a la inspiración íntegra del Corán?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 946.703125,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "LA MEJOR RESPUESTA MUSULMANA",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 106,
+    "y": 981.453125,
+    "w": 798,
+    "h": 186.171875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "«El signo acredita la misión de Mahoma, y la misión, el Corán». Falta una premisa: ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "todo lo que un profeta acreditado presenta como revelación lo es",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": ". Si sale del propio Corán (53:3–4), el texto por autenticar fija el alcance de su aval. ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Ahí está el círculo.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1223.625,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1258.375,
+    "w": 798,
+    "h": 156.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "Aunque concedieras el acierto, el conocimiento extraordinario e incluso una comunicación divina particular, todavía quedaría por demostrar el alcance de ese aval. Una verdad concreta no puede cargar por sí sola con todas las doctrinas de una religión.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "section": "3 · «Es evidencia»",
+  "notes": "La mejor réplica: no es una deducción sino un indicio acumulativo. Se acepta el marco: un dato es indicio a favor de una hipótesis cuando era más esperable bajo ella que bajo sus rivales. No se dan porcentajes inventados. Diferencia entre anuncio previo, fechado y preciso, y búsqueda retrospectiva en un corpus grande (el Corán y miles de hadices), donde cuentan también los fallos, las predicciones todavía abiertas y la elasticidad con que se reconoce un acierto. Varias predicciones precisas, independientes y bien documentadas podrían reforzarse entre sí; antes hay que comprobar que son independientes (misma tradición, mismos transmisores, misma escuela interpretativa).",
+  "shapes": [
+   {
+    "cls": "shp cell b",
+    "x": 80,
+    "y": 511.21875,
+    "w": 419,
+    "h": 135.6875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 515,
+    "y": 511.21875,
+    "w": 415,
+    "h": 135.6875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1139.25,
+    "w": 850,
+    "h": 265.90625,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "4 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "3 · LA MEJOR RÉPLICA",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "«No es deducción, es evidencia»",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb t",
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "h": 80.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.2,
+    "runs": [
+     {
+      "t": "De acuerdo: un indicio no tiene que ser una prueba. Pero pesa según lo esperable que era ",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "con",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " tu hipótesis y ",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "sin",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " ella.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 102,
+    "y": 527.21875,
+    "w": 375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "ANUNCIO PREVIO",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 102,
+    "y": 560.71875,
+    "w": 375,
+    "h": 70.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Fechado antes, preciso, con un fallo fijado de antemano.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 535,
+    "y": 525.21875,
+    "w": 375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "BÚSQUEDA RETROSPECTIVA",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 535,
+    "y": 558.71875,
+    "w": 375,
+    "h": 70.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Corpus enorme, encaje elástico, fallos sin contar.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b gap",
+    "x": 80,
+    "y": 664.90625,
+    "w": 850,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "CUATRO PREGUNTAS PARA PONERLA A PRUEBA",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 713.65625,
+    "w": 26,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "1",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ptx",
+    "x": 120,
+    "y": 713.65625,
+    "w": 810,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "¿Se puede fechar el anuncio antes del hecho por una vía independiente del propio relato del cumplimiento?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 794.4375,
+    "w": 26,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "2",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ptx",
+    "x": 120,
+    "y": 794.4375,
+    "w": 810,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "¿Qué resultado concreto se habría reconocido como fallo antes de conocer el desenlace?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 875.21875,
+    "w": 26,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "3",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ptx",
+    "x": 120,
+    "y": 875.21875,
+    "w": 810,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "¿Cuántas lecturas, lugares, fechas o sucesos alternativos podrían haberse contado como acierto?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 956,
+    "w": 26,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.4,
+    "runs": [
+     {
+      "t": "4",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ptx",
+    "x": 120,
+    "y": 956,
+    "w": 810,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "¿Por qué el cumplimiento favorece la revelación islámica frente a las explicaciones rivales relevantes?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 1046.78125,
+    "w": 850,
+    "h": 74.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Varias predicciones precisas e independientes sí se reforzarían; antes hay que probar que lo son.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1157.25,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1192,
+    "w": 798,
+    "h": 195.15625,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "Quien rebaja su tesis de «esto demuestra el islam» a «esto podría contar a favor del islam» ha cambiado la conclusión. La segunda es defendible en principio, pero ahora debe mostrar cuánto pesa el indicio y frente a qué alternativa. Llamarlo impresionante no hace ese trabajo.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "section": "4 · Los edificios altos",
+  "notes": "Muslim 8a (Kitāb al-Īmān; libro 1, hadiz 1), de ʿUmar: el hadiz de Gabriel. Un hombre de ropas muy blancas pregunta al Profeta por el islam, la fe, la excelencia y la Hora; sobre la Hora, el Profeta responde que el preguntado no sabe más que quien pregunta, y da dos señales. Árabe de sunnah.com (réplica hadith-api); traducción propia. Variantes que no se deben combinar: Muslim 10 (Abū Hurayra) añade «sordos y mudos, reyes de la tierra» y habla de pastores de ganado menor (al-bahm); Bujari 50, de pastores de camellos; Bujari 4777 dice «cuando los descalzos y desnudos sean cabezas de la gente», sin edificios. El hadiz no nombra Arabia, el petróleo, una fecha ni rascacielos. Burj Khalifa: 828 m, inaugurado en 2010. Comentario premoderno: al-Nawawī (m. 676/1277), comentario a sus Cuarenta hadices, hadiz 2 (texto en ar.wikisource): «معناه أن أهل البادية وأشباههم من أهل الحاجة والفاقة يترقون في البنيان والدنيا تبسط لهم حتى يتباهوا في البنيان». Traducción propia. Según Tāj al-ʿArūs de al-Zabīdī, raíz b-h-m, al-Jaṭṭābī (m. 388/998) lo refería a los beduinos a quienes se abren las tierras conquistadas y se asientan en ellas; ese pasaje se ha consultado solo a través del buscador de Wikisource.",
+  "shapes": [
+   {
+    "cls": "shp arbox gap",
+    "x": 80,
+    "y": 468.078125,
+    "w": 850,
+    "h": 68.390625,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell b",
+    "x": 80,
+    "y": 657.46875,
+    "w": 419,
+    "h": 170.78125,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 515,
+    "y": 657.46875,
+    "w": 415,
+    "h": 170.78125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp box gap",
+    "x": 80,
+    "y": 1050.421875,
+    "w": 850,
+    "h": 186.453125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1254.875,
+    "w": 850,
+    "h": 148.8125,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1406.625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "5 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "4 · LOS EDIFICIOS ALTOS · MUSLIM 8A",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "Pastores que compiten en altura",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "h": 37.234375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Gabriel pregunta a Mahoma por las señales de la Hora. Respuesta:",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 104,
+    "y": 476.078125,
+    "w": 802,
+    "h": 54.390625,
+    "align": "right",
+    "rtl": true,
+    "lh": 54.4,
+    "runs": [
+     {
+      "t": "وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبُنْيَانِ",
+      "font": "Noto Naskh Arabic",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q gap",
+    "x": 80,
+    "y": 554.46875,
+    "w": 850,
+    "h": 85,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.5,
+    "runs": [
+     {
+      "t": "«…y que veas a los descalzos, desnudos e indigentes, pastores de ovejas, rivalizar en altura con sus construcciones».",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 102,
+    "y": 673.46875,
+    "w": 375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "LO QUE DICE EL TEXTO",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 102,
+    "y": 706.96875,
+    "w": 375,
+    "h": 105.28125,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Pobres y pastores; un vuelco social; competición por construir alto.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 535,
+    "y": 671.46875,
+    "w": 375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "LO QUE SE AÑADE HOY",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 535,
+    "y": 704.96875,
+    "w": 375,
+    "h": 105.28125,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "Arabia, petróleo, Golfo, Dubái, Burj Khalifa (828 m, 2010).",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 846.25,
+    "w": 850,
+    "h": 186.171875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Antes de los rascacielos,",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " al-Nawawī (m. 1277) lo leía así: «la gente del desierto y los necesitados ascienden en la construcción y el mundo se les abre, hasta que presumen de sus edificios». Si ya se veía cumplido entonces, ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "¿qué propiedad añadida hace concluyente el cumplimiento moderno?",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 1070.421875,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "EXPERIMENTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb t s",
+    "x": 106,
+    "y": 1105.171875,
+    "w": 798,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Lee el hadiz antes del auge petrolero. Escribe qué observación te haría declararlo cumplido. Ahora escribe cuál te haría declararlo fallido.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1272.875,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1307.625,
+    "w": 798,
+    "h": 78.0625,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "La imagen es llamativa. Pero ¿basta esa semejanza para demostrar el origen divino del dicho y la inspiración íntegra del Corán? ",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "No.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1419.625,
+    "w": 850,
+    "h": 62.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "Traducción propia. Las otras versiones no se suman (Bujari 4777: sin edificios).",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "section": "5 · Corán 30:2–4",
+  "notes": "Corán 30:2–4, texto árabe en grafía común; traducción propia. Lectura estándar: ghulibat (pasiva, «han sido vencidos») y sa-yaghlibūna («vencerán»). Al-Ṭabarī y al-Tirmidhī (2935) recogen también la lectura ghalabat / sa-yughlabūna (los romanos vencen y serán vencidos); al-Ṭabarī defiende la estándar. biḍʿ sinīn: «unos pocos años»; Tirmidhī 3191 (Ibn ʿAbbās, calificado de débil por varios) lo fija entre tres y nueve; en Tirmidhī 3193, «menos de diez». Fechas: derrota bizantina cerca de Antioquía en 613; caída de Jerusalén en 614; ofensiva de Heraclio desde 622; Badr, 13 de marzo de 624 (Tirmidhī 2935 sitúa ese día la victoria romana); Nínive, diciembre de 627; paz en 628; devolución de la Cruz a Jerusalén en 630. Datación del pasaje: la tradición islámica y Nöldeke lo hacen mequí, anterior a 622; Tesei (Der Islam 95, 2018) sostiene que se formuló después de 628, como profecía ex eventu de la escatología política de la época; Silverstein (Der Islam 97, 2020) lo discute. Es una reconstrucción disputada, no un consenso.",
+  "shapes": [
+   {
+    "cls": "shp arbox",
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "h": 122.78125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp box dvb",
+    "x": 80,
+    "y": 551.625,
+    "w": 850,
+    "h": 255.84375,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb dvb",
+    "x": 80,
+    "y": 870.0625,
+    "w": 850,
+    "h": 181.84375,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1210.375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1261.921875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1348.015625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1435.109375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "6 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "5 · CORÁN 30:2–4 · LOS ROMANOS",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "El lugar es de la derrota",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 104,
+    "y": 420.84375,
+    "w": 802,
+    "h": 108.78125,
+    "align": "right",
+    "rtl": true,
+    "lh": 54.4,
+    "runs": [
+     {
+      "t": "غُلِبَتِ الرُّومُ ﴿٢﴾ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ ﴿٣﴾ فِي بِضْعِ سِنِينَ",
+      "font": "Noto Naskh Arabic",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 104,
+    "y": 563.625,
+    "w": 802,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "PASADO · YA OCURRIDO · CON LUGAR",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb big ink",
+    "x": 104,
+    "y": 598.375,
+    "w": 802,
+    "h": 156,
+    "align": "left",
+    "rtl": false,
+    "lh": 78,
+    "runs": [
+     {
+      "t": "FUERON DERROTADOS",
+      "font": "EB Garamond",
+      "size": 78,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0.78
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 104,
+    "y": 760.375,
+    "w": 802,
+    "h": 35.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "«Los romanos han sido vencidos en ",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "adnā al-arḍ",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "…»",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr b",
+    "x": 80,
+    "y": 813.46875,
+    "w": 92,
+    "h": 50.59375,
+    "align": "center",
+    "rtl": false,
+    "lh": 50.6,
+    "runs": [
+     {
+      "t": "↓",
+      "font": "Source Serif 4",
+      "size": 46,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 188,
+    "y": 822.125,
+    "w": 742,
+    "h": 33.265625,
+    "align": "left",
+    "rtl": false,
+    "lh": 33.28,
+    "runs": [
+     {
+      "t": "biḍʿ sinīn",
+      "font": "Source Serif 4",
+      "size": 26,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": ": «unos pocos años»; de 3 a 9 según Tirmidhī 3191",
+      "font": "Source Serif 4",
+      "size": 26,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 884.0625,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "FUTURO · LO ANUNCIADO · SIN LUGAR",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb big bur",
+    "x": 106,
+    "y": 918.8125,
+    "w": 798,
+    "h": 78,
+    "align": "left",
+    "rtl": false,
+    "lh": 78,
+    "runs": [
+     {
+      "t": "VENCERÁN",
+      "font": "EB Garamond",
+      "size": 78,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0.78
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 106,
+    "y": 1002.8125,
+    "w": 798,
+    "h": 35.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "«…y ellos, tras su derrota, vencerán en unos pocos años».",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 1069.90625,
+    "w": 850,
+    "h": 126.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.16,
+    "runs": [
+     {
+      "t": "Decir que el Corán predijo que la batalla tendría lugar en el punto más bajo de la Tierra altera el orden temporal del pasaje. ",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Cuando el texto menciona el lugar, la derrota ya ha ocurrido.",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 1225.375,
+    "w": 190,
+    "h": 28.546875,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "DERROTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx",
+    "x": 286,
+    "y": 1219.375,
+    "w": 644,
+    "h": 34.546875,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.56,
+    "runs": [
+     {
+      "t": "Antioquía, 613 · Jerusalén, 614",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg b",
+    "x": 80,
+    "y": 1276.921875,
+    "w": 190,
+    "h": 63.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "¿QUÉ VICTORIA?",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx",
+    "x": 286,
+    "y": 1270.921875,
+    "w": 644,
+    "h": 69.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.56,
+    "runs": [
+     {
+      "t": "Campaña de 622 · Badr, 624 (Tirmidhī 2935) · Nínive, 627 · paz, 628",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 1363.015625,
+    "w": 190,
+    "h": 63.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "FECHA DEL TEXTO",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx",
+    "x": 286,
+    "y": 1357.015625,
+    "w": 644,
+    "h": 69.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.56,
+    "runs": [
+     {
+      "t": "La Meca, antes de 622 (tradición); tras 628 (Tesei 2018, discutido). ",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Sin consenso.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "section": null,
+  "notes": "Traducciones de fī adnā al-arḍ (quran.com, recursos 20, 19, 85, 140 y 83): Saheeh International, «In the nearest land», con nota: «Another meaning is ‘in the lowest land’»; Pickthall, «In the nearer land»; Abdel Haleem, «in a nearby land»; Montada, «en los territorios más próximos (a la península arábiga: en la Gran Siria)»; Isa García, «en el territorio [árabe] más bajo», con nota que lo sitúa junto al mar Muerto y, en la nota a 30:4, fecha la derrota en Antioquía en 613. Al-Qurṭubī (m. 1273), tafsīr de 30:3: «وأدنى معناه أقرب»; localizaciones transmitidas: Adhriʿāt y Buṣrā (ʿIkrima), al-Jazīra (Mujāhid), Jordania y Palestina (Muqātil); Ibn ʿAṭiyya: la más cercana respecto de La Meca, de Persia o de los romanos, según el lugar. Al-Ṭabarī: «de la tierra de Šām hacia la tierra de Persia». Altitudes: mar Muerto, superficie a −439,78 m (2025); Jerusalén, 754 m; Antakya, 67 m; Daraa (Adhriʿāt), 435 m. Ninguna fuente independiente sitúa la derrota de 613–614 a orillas del mar Muerto.",
+  "shapes": [
+   {
+    "cls": "shp cell a",
+    "x": 80,
+    "y": 696.8125,
+    "w": 271.328125,
+    "h": 170.78125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 367.328125,
+    "y": 696.8125,
+    "w": 271.34375,
+    "h": 170.78125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell b",
+    "x": 654.671875,
+    "y": 696.8125,
+    "w": 275.328125,
+    "h": 170.78125,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp alt b",
+    "x": 80,
+    "y": 881.59375,
+    "w": 206.5,
+    "h": 96.4375,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp alt a",
+    "x": 298.5,
+    "y": 881.59375,
+    "w": 202.5,
+    "h": 96.4375,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp alt a",
+    "x": 513,
+    "y": 881.59375,
+    "w": 202.5,
+    "h": 96.4375,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp alt a",
+    "x": 727.5,
+    "y": 881.59375,
+    "w": 202.5,
+    "h": 96.4375,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1088.5,
+    "w": 850,
+    "h": 343.96875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 426.84375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 480.4375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 534.03125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 587.625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 678.8125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "7 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "5 · «FĪ ADNĀ AL-ARḌ»",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "¿El punto más bajo de la Tierra?",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 441.84375,
+    "w": 190,
+    "h": 30.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "SAHEEH INT.",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 435.84375,
+    "w": 644,
+    "h": 36.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.6,
+    "runs": [
+     {
+      "t": "«In the nearest land»; en nota: «la más baja»",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 495.4375,
+    "w": 190,
+    "h": 30.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "MONTADA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 489.4375,
+    "w": 644,
+    "h": 36.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.6,
+    "runs": [
+     {
+      "t": "«en los territorios más próximos»",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 549.03125,
+    "w": 190,
+    "h": 30.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "ISA GARCÍA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 543.03125,
+    "w": 644,
+    "h": 36.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.6,
+    "runs": [
+     {
+      "t": "«en el territorio [árabe] más bajo»",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg b",
+    "x": 80,
+    "y": 602.625,
+    "w": 190,
+    "h": 67.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "QURṬUBĪ, S. XIII",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 596.625,
+    "w": 644,
+    "h": 73.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.6,
+    "runs": [
+     {
+      "t": "«",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Adnā",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " significa “más cercano”»: Adhriʿāt, la Ŷazira, Jordania y Palestina…",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 100,
+    "y": 710.8125,
+    "w": 231.328125,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "POSIBLE",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 100,
+    "y": 744.3125,
+    "w": 231.328125,
+    "h": 70.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "«Más baja» cabe en el léxico.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 387.328125,
+    "y": 710.8125,
+    "w": 231.34375,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "PROBABLE",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 387.328125,
+    "y": 744.3125,
+    "w": 231.34375,
+    "h": 70.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "«Más cercana» a Arabia.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 676.671875,
+    "y": 712.8125,
+    "w": 231.328125,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "NO DICHO",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 676.671875,
+    "y": 746.3125,
+    "w": 231.328125,
+    "h": 105.28125,
+    "align": "left",
+    "rtl": false,
+    "lh": 35.1,
+    "runs": [
+     {
+      "t": "«Mínimo del planeta». ¿Respecto de qué?",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb m nw",
+    "x": 92,
+    "y": 891.59375,
+    "w": 182.5,
+    "h": 46.1875,
+    "align": "center",
+    "rtl": false,
+    "lh": 46.2,
+    "runs": [
+     {
+      "t": "−440 m",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb p",
+    "x": 92,
+    "y": 941.78125,
+    "w": 182.5,
+    "h": 26.25,
+    "align": "center",
+    "rtl": false,
+    "lh": 26.25,
+    "runs": [
+     {
+      "t": "Mar Muerto",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb m",
+    "x": 308.5,
+    "y": 889.59375,
+    "w": 182.5,
+    "h": 46.1875,
+    "align": "center",
+    "rtl": false,
+    "lh": 46.2,
+    "runs": [
+     {
+      "t": "67 m",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb p",
+    "x": 308.5,
+    "y": 939.78125,
+    "w": 182.5,
+    "h": 26.25,
+    "align": "center",
+    "rtl": false,
+    "lh": 26.25,
+    "runs": [
+     {
+      "t": "Antioquía, 613",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb m",
+    "x": 523,
+    "y": 889.59375,
+    "w": 182.5,
+    "h": 46.1875,
+    "align": "center",
+    "rtl": false,
+    "lh": 46.2,
+    "runs": [
+     {
+      "t": "754 m",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb p",
+    "x": 523,
+    "y": 939.78125,
+    "w": 182.5,
+    "h": 26.25,
+    "align": "center",
+    "rtl": false,
+    "lh": 26.25,
+    "runs": [
+     {
+      "t": "Jerusalén, 614",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb m",
+    "x": 737.5,
+    "y": 889.59375,
+    "w": 182.5,
+    "h": 46.1875,
+    "align": "center",
+    "rtl": false,
+    "lh": 46.2,
+    "runs": [
+     {
+      "t": "435 m",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb p",
+    "x": 737.5,
+    "y": 939.78125,
+    "w": 182.5,
+    "h": 26.25,
+    "align": "center",
+    "rtl": false,
+    "lh": 26.25,
+    "runs": [
+     {
+      "t": "Derʿa (Adhriʿāt)",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 996.03125,
+    "w": 850,
+    "h": 74.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Isa García, que traduce «más bajo», fecha la derrota en Antioquía. Y una región tiene su punto más bajo y muchos más altos.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1106.5,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1141.25,
+    "w": 798,
+    "h": 273.21875,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "La victoria posterior puede discutirse como predicción militar. La expresión geográfica describe la derrota anterior. Para convertirla en un milagro de conocimiento hacen falta dos demostraciones adicionales: que el árabe afirma la cota mínima mundial y que la batalla ocurrió precisamente en el lugar al que corresponde esa cota. Mostrar una fotografía del mar Muerto no demuestra ninguna de las dos.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "section": "6 · El espejo",
+  "notes": "Mc 13,1–2 (Sagrada Biblia, versión oficial de la Conferencia Episcopal Española): «Y cuando salía del templo le dijo uno de sus discípulos: “Maestro, mira qué piedras y qué edificaciones”. Jesús le respondió: “¿Ves esos grandes edificios?; pues serán destruidos, sin que quede piedra sobre piedra”». El Templo fue destruido en el año 70. Franqueza sobre la fecha: la mayoría de los especialistas sitúa la redacción de Marcos poco antes o poco después del año 70, en relación con la guerra judía de 66–74; por eso el espejo tampoco serviría como prueba del cristianismo. La réplica musulmana habitual (Jesús fue profeta y aun así se rechaza la Trinidad) concede la distinción entre autenticidad de un anuncio y alcance del aval.",
+  "shapes": [
+   {
+    "cls": "shp cell a",
+    "x": 80,
+    "y": 418.84375,
+    "w": 417,
+    "h": 294.625,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 513,
+    "y": 418.84375,
+    "w": 417,
+    "h": 294.625,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1209.546875,
+    "w": 850,
+    "h": 226.875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "8 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "6 · EL ESPEJO CRISTIANO · MC 13,1–2",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "La misma inferencia, otra religión",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 98,
+    "y": 432.84375,
+    "w": 381,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "ISLAM",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb inf",
+    "x": 98,
+    "y": 460.34375,
+    "w": 381,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "Mahoma anunció que los pastores competirían en altura.",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb inf",
+    "x": 98,
+    "y": 542.71875,
+    "w": 381,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "Los pastores compiten en altura.",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb inf c3",
+    "x": 98,
+    "y": 625.09375,
+    "w": 381,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "Luego el islam es verdadero en su integridad.",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 531,
+    "y": 432.84375,
+    "w": 381,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "CRISTIANISMO",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb inf",
+    "x": 531,
+    "y": 460.34375,
+    "w": 381,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "Jesús anunció que el Templo sería destruido.",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb inf",
+    "x": 531,
+    "y": 542.71875,
+    "w": 381,
+    "h": 37.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "El Templo fue destruido.",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb inf c3",
+    "x": 531,
+    "y": 587.90625,
+    "w": 381,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "Luego el cristianismo es verdadero en su integridad.",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q s gap",
+    "x": 80,
+    "y": 731.46875,
+    "w": 850,
+    "h": 77.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.75,
+    "runs": [
+     {
+      "t": "«¿Ves esos grandes edificios?; pues serán destruidos, sin que quede piedra sobre piedra» (Mc 13,2).",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who",
+    "x": 80,
+    "y": 830.96875,
+    "w": 140,
+    "h": 69.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "MUSULMÁN",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 824.96875,
+    "w": 696,
+    "h": 75.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.82,
+    "runs": [
+     {
+      "t": "«Acepto que Jesús pudiera haber predicho la caída del Templo. Eso no me obliga a aceptar la Trinidad».",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb who b",
+    "x": 80,
+    "y": 916.59375,
+    "w": 140,
+    "h": 145.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "RESPUESTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb w",
+    "x": 234,
+    "y": 910.59375,
+    "w": 696,
+    "h": 151.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.82,
+    "runs": [
+     {
+      "t": "«De acuerdo. Entonces aceptar que Mahoma pudiera haber anticipado un acontecimiento tampoco me obliga, por ese solo hecho, a aceptar el Corán entero. ",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "¿Qué premisa adicional justifica ese paso en tu caso?",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": "».",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 1079.84375,
+    "w": 850,
+    "h": 111.703125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Con franqueza:",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " Marcos se fecha poco antes o poco después del año 70, cuando cayó el Templo. Este espejo tampoco probaría el cristianismo, y no se usa para eso.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1227.546875,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1262.296875,
+    "w": 798,
+    "h": 156.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "Si el acierto de Jesús no te obliga por sí solo a aceptar todo el cristianismo, el acierto atribuido a Mahoma tampoco puede obligarme por sí solo a aceptar todo el islam. Quien sostenga una diferencia relevante debe identificarla y demostrarla.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s9",
+  "section": "7 · El criterio",
+  "notes": "Reducción al absurdo de la regla «toda religión que transmite al menos una predicción acertada queda acreditada como verdadera en todas sus doctrinas». Ejemplo de doctrinas contradictorias: Mc 15,37 (CEE): «Y Jesús, dando un fuerte grito, expiró»; Corán 4:157: «wa-mā qatalūhu wa-mā ṣalabūhu» («no lo mataron ni lo crucificaron»; traducción propia). Lo absurdo no es que personas con creencias incompatibles acierten predicciones, sino convertir cada acierto en garantía universal. Un criterio puede ser objetivo (se aplica igual a todos) sin tener poder discriminante (separar lo verdadero de lo falso): el problema no es un doble rasero, sino la insuficiencia. Coherencia bíblica, según la numeración de la CEE (hebrea): Dt 18,21–22, el fallo descalifica; Dt 13,2–4, el acierto no basta si el profeta lleva a otros dioses. En ediciones con numeración de la Vulgata, ese pasaje es Dt 13,1–3.",
+  "shapes": [
+   {
+    "cls": "shp box",
+    "x": 80,
+    "y": 476.4375,
+    "w": 850,
+    "h": 152.25,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 80,
+    "y": 646.6875,
+    "w": 417,
+    "h": 135.875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell a",
+    "x": 513,
+    "y": 646.6875,
+    "w": 417,
+    "h": 135.875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb ver",
+    "x": 80,
+    "y": 1251.40625,
+    "w": 850,
+    "h": 226.875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1000.734375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1105.625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1233.40625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "9 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "7 · EL CRITERIO ANTE SÍ MISMO",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 127.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "Un sello para dos doctrinas opuestas",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 496.4375,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "LA REGLA PUESTA A PRUEBA",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb q s",
+    "x": 106,
+    "y": 531.1875,
+    "w": 798,
+    "h": 77.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.75,
+    "runs": [
+     {
+      "t": "«Toda religión que transmite al menos una predicción acertada queda acreditada como verdadera en todas sus doctrinas».",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 100,
+    "y": 660.6875,
+    "w": 377,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "RELIGIÓN A ENSEÑA",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c q",
+    "x": 100,
+    "y": 694.1875,
+    "w": 377,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "«Jesús, dando un fuerte grito, expiró» (Mc 15,37).",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 533,
+    "y": 660.6875,
+    "w": 377,
+    "h": 27.5,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.5,
+    "runs": [
+     {
+      "t": "RELIGIÓN B ENSEÑA",
+      "font": "Source Serif 4",
+      "size": 22,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.2
+     }
+    ]
+   },
+   {
+    "cls": "tb c q",
+    "x": 533,
+    "y": 694.1875,
+    "w": 377,
+    "h": 74.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.2,
+    "runs": [
+     {
+      "t": "«No lo mataron ni lo crucificaron» (Corán 4:157).",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb t s gap",
+    "x": 80,
+    "y": 800.5625,
+    "w": 850,
+    "h": 186.171875,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.24,
+    "runs": [
+     {
+      "t": "Si cada una acierta una predicción, la regla sella las dos: Jesús murió en la cruz y no murió en ella. ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "Contradicción.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " Lo absurdo no es que ambas acierten, sino hacer de cada acierto una garantía universal. No es doble rasero: el criterio es objetivo, pero no discrimina.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 1015.734375,
+    "w": 190,
+    "h": 81.890625,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "DT 18,22",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "EL FALLO DESCALIFICA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 1009.734375,
+    "w": 644,
+    "h": 87.890625,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.6,
+    "runs": [
+     {
+      "t": "«…y no suceda ni se cumpla su palabra, es una palabra que no ha dicho el Señor».",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg",
+    "x": 80,
+    "y": 1120.625,
+    "w": 190,
+    "h": 103.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "DT 13,2–4 (CEE)",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "EL ACIERTO NO BASTA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx q",
+    "x": 286,
+    "y": 1114.625,
+    "w": 644,
+    "h": 109.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.6,
+    "runs": [
+     {
+      "t": "«…aunque te anuncie una señal o un prodigio y se cumpla…, no has de escuchar las palabras de ese profeta».",
+      "font": "EB Garamond",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 106,
+    "y": 1269.40625,
+    "w": 798,
+    "h": 28.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 28.75,
+    "runs": [
+     {
+      "t": "VEREDICTO",
+      "font": "Source Serif 4",
+      "size": 23,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.76
+     }
+    ]
+   },
+   {
+    "cls": "tb v",
+    "x": 106,
+    "y": 1304.15625,
+    "w": 798,
+    "h": 156.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.04,
+    "runs": [
+     {
+      "t": "Un criterio que puede dar su sello de verdad a dos doctrinas contradictorias fracasa como criterio suficiente. Si quieres salvarlo añadiendo condiciones, acabas de conceder la tesis central: el acierto, por sí solo, no bastaba.",
+      "font": "EB Garamond",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "section": "Cierre",
+  "notes": "Cierre con tres niveles separados. Lógica: la deducción «se cumplió, luego Dios lo reveló» es inválida. Criterio: «un acierto acredita una religión entera» es insuficiente, porque sella doctrinas contradictorias. Historia: cada caso vale lo que valgan sus fuentes; el hadiz no nombra Arabia, petróleo ni rascacielos y ya se leía cumplido antes; en Corán 30:2–4 el lugar pertenece a la derrota, el plazo admite varios hitos y la fecha de composición está discutida. Pregunta para el comentario fijado.",
+  "shapes": [],
+  "lines": [
+   {
+    "x": 80,
+    "y": 981.703125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1067.796875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1153.890625,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1240.984375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 402.53125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LAS PROFECÍAS DEL ISLAM",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 844.9375,
+    "y": 214,
+    "w": 85.0625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "10 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "VEREDICTO FINAL",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 331.25,
+    "w": 850,
+    "h": 63.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 63.6,
+    "runs": [
+     {
+      "t": "Dos casos, ninguna demostración",
+      "font": "EB Garamond",
+      "size": 60,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.3
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 412.84375,
+    "w": 850,
+    "h": 54.984375,
+    "align": "left",
+    "rtl": false,
+    "lh": 54.99,
+    "runs": [
+     {
+      "t": "Te concedo los dos aciertos.",
+      "font": "EB Garamond",
+      "size": 47,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 483.828125,
+    "w": 850,
+    "h": 54.984375,
+    "align": "left",
+    "rtl": false,
+    "lh": 54.99,
+    "runs": [
+     {
+      "t": "De ellos no se deduce que Dios los revelara.",
+      "font": "EB Garamond",
+      "size": 47,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 554.8125,
+    "w": 850,
+    "h": 164.953125,
+    "align": "left",
+    "rtl": false,
+    "lh": 54.99,
+    "runs": [
+     {
+      "t": "Incluso concediendo una revelación particular, todavía debes demostrar que Dios quiso autenticar con ella el Corán entero.",
+      "font": "EB Garamond",
+      "size": 47,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb x",
+    "x": 80,
+    "y": 735.765625,
+    "w": 850,
+    "h": 219.9375,
+    "align": "left",
+    "rtl": false,
+    "lh": 54.99,
+    "runs": [
+     {
+      "t": "Hasta que justifiques ambos pasos, has presentado dos casos para discutir. La conclusión que prometiste demostrar sigue sin demostrarse.",
+      "font": "EB Garamond",
+      "size": 47,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg b",
+    "x": 80,
+    "y": 996.703125,
+    "w": 190,
+    "h": 63.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "LÓGICA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx",
+    "x": 286,
+    "y": 990.703125,
+    "w": 644,
+    "h": 69.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.56,
+    "runs": [
+     {
+      "t": "«Se cumplió, luego Dios lo reveló» es una deducción inválida.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg b",
+    "x": 80,
+    "y": 1082.796875,
+    "w": 190,
+    "h": 63.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "CRITERIO",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx",
+    "x": 286,
+    "y": 1076.796875,
+    "w": 644,
+    "h": 69.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.56,
+    "runs": [
+     {
+      "t": "«Un acierto acredita una religión entera» es insuficiente: sella doctrinas contradictorias.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb tg b",
+    "x": 80,
+    "y": 1168.890625,
+    "w": 190,
+    "h": 63.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 27.3,
+    "runs": [
+     {
+      "t": "HISTORIA",
+      "font": "Source Serif 4",
+      "size": 21,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 1.68
+     }
+    ]
+   },
+   {
+    "cls": "tb tx",
+    "x": 286,
+    "y": 1162.890625,
+    "w": 644,
+    "h": 69.09375,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.56,
+    "runs": [
+     {
+      "t": "El hadiz no nombra Arabia ni rascacielos. En Corán 30 el lugar es de la derrota y la fecha está discutida.",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 1260.984375,
+    "w": 850,
+    "h": 82.9375,
+    "align": "left",
+    "rtl": false,
+    "lh": 41.48,
+    "runs": [
+     {
+      "t": "¿Qué premisa demuestra que Dios avala con ese acierto el Corán entero? ¿Aceptarías esa misma premisa aplicada al cristianismo?",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": true,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ }
+]

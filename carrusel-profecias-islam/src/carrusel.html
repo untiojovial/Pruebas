@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Las profecías del islam</title>
+<style>
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-Regular.ttf');font-weight:400;font-style:normal}
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-Bold.ttf');font-weight:600;font-style:normal}
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-Italic.ttf');font-weight:400;font-style:italic}
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-BoldItalic.ttf');font-weight:600;font-style:italic}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-Regular.ttf');font-weight:400;font-style:normal}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-Bold.ttf');font-weight:600;font-style:normal}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-Italic.ttf');font-weight:400;font-style:italic}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-BoldItalic.ttf');font-weight:600;font-style:italic}
+@font-face{font-family:'Noto Naskh Arabic';src:url('../fuentes-tipograficas/NotoNaskhArabic-Regular.ttf');font-weight:400}
+@font-face{font-family:'Noto Naskh Arabic';src:url('../fuentes-tipograficas/NotoNaskhArabic-Bold.ttf');font-weight:600}
+@page{size:1080px 1920px;margin:0}
+:root{--ivory:#F3ECDF;--ink:#1E1915;--ink2:#5A4F44;--rule:#C9BCA8;--bur:#7A1C2A;--tint:#EAE1D1}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d3c9}
+body{font-family:'Source Serif 4',serif;color:var(--ink);font-kerning:normal;font-variant-ligatures:common-ligatures;-webkit-font-smoothing:antialiased}
+.slide{position:relative;width:1080px;height:1920px;background:var(--ivory);overflow:hidden;break-after:page;page-break-after:always}
+.slide:last-child{break-after:auto;page-break-after:auto}
+.rh{position:absolute;left:80px;top:214px;width:850px;display:flex;justify-content:space-between;align-items:baseline}
+.rh .tb{font-size:25px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600;line-height:1.2}
+.rh .rh-r{letter-spacing:.08em;font-weight:400}
+.frame{position:absolute;left:80px;top:292px;width:850px;height:1190px;display:flex;flex-direction:column}
+.kicker{font-size:25px;letter-spacing:.14em;text-transform:uppercase;color:var(--bur);font-weight:600;line-height:1.25}
+.title{font-family:'EB Garamond',serif;font-weight:600;font-size:60px;line-height:1.06;margin:8px 0 18px;color:var(--ink);letter-spacing:-.005em}
+.hl{color:var(--bur)}
+.it{font-style:italic}
+.nw{white-space:nowrap}
+.b6{font-weight:600}
+.box{background:var(--tint);border-radius:6px;padding:20px 26px}
+.boxb{border:2px solid var(--bur);border-radius:6px;padding:16px 24px}
+.lbl{font-size:23px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);font-weight:600;line-height:1.25;margin-bottom:6px}
+.lbl.b{color:var(--bur)}
+.t{font-size:30px;line-height:1.34}
+.t.s{font-size:28px;line-height:1.33}
+.t+.t{margin-top:12px}
+.q{font-family:'EB Garamond',serif;font-size:34px;line-height:1.25}
+.q.s{font-size:31px}
+.ar{font-family:'Noto Naskh Arabic',serif;font-size:34px;line-height:1.6;direction:rtl;text-align:right}
+.arbox{background:var(--tint);border-radius:6px;padding:8px 24px 6px}
+.app{margin-top:auto;padding-top:12px;border-top:1.5px solid var(--rule);font-size:24px;line-height:1.3;color:var(--ink2)}
+.gap{margin-top:18px}
+.gap2{margin-top:26px}
+/* veredicto */
+.ver{margin-top:18px}
+.ver .tb.v{font-family:'EB Garamond',serif;font-size:32px;line-height:1.22;color:var(--ink)}
+/* portada */
+.s1 .frame{align-items:center;text-align:center}
+.cover-k{margin-top:22px}
+.cover-title{font-family:'EB Garamond',serif;font-weight:400;font-size:112px;line-height:1.0;margin:20px 0 0;letter-spacing:-.01em}
+.cover-sub{font-family:'EB Garamond',serif;font-style:italic;font-size:46px;line-height:1.18;color:var(--bur);margin-top:22px}
+.s1 .box,.s1 .boxb{width:100%;text-align:left}
+.claim{margin-top:34px}
+.claim .q{font-size:33px}
+.chal1{margin-top:18px}
+.chal1 .t{font-size:31px;line-height:1.34}
+.cover-list{margin-top:auto;font-size:25px;letter-spacing:.05em;color:var(--ink2);line-height:1.4}
+/* nodos y flechas */
+.defs .row{border-top:1.5px solid var(--rule);padding:10px 0;display:flex;gap:18px}
+.defs .row.last{border-bottom:1.5px solid var(--rule)}
+.defs .k{flex:0 0 52px;font-family:'EB Garamond',serif;font-weight:600;font-size:44px;line-height:1.0;color:var(--bur)}
+.defs .d{flex:1;font-size:29px;line-height:1.3}
+.flow{display:flex;align-items:center;gap:0;margin-top:18px}
+.node{flex:0 0 92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.node.a{background:var(--tint)}
+.node.b{border:2.5px solid var(--bur)}
+.node .tb{font-family:'EB Garamond',serif;font-weight:600;font-size:54px;line-height:1;color:var(--ink)}
+.node.b .tb{color:var(--bur)}
+.arr{flex:0 0 150px;text-align:center;font-family:'Source Serif 4',serif;font-size:58px;line-height:1;color:var(--ink)}
+.arr.b{color:var(--bur)}
+.fl{flex:1;padding-left:22px}
+.fl .h{font-size:23px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;line-height:1.25;color:var(--ink2)}
+.fl .h.b{color:var(--bur)}
+.fl .c{font-size:28px;line-height:1.3;margin-top:4px}
+/* cadena A-D */
+.chain{margin-top:6px}
+.step{display:flex;align-items:center;gap:22px}
+.step .node{flex:0 0 68px;height:68px}
+.step .node .tb{font-size:40px}
+.step .sx{flex:1}
+.step .sx .c{font-size:30px;line-height:1.28}
+.step .sx .h{font-size:22px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;line-height:1.25;color:var(--bur);margin-top:2px}
+.link{display:flex;align-items:center;gap:22px;margin:2px 0}
+.link .arr{flex:0 0 68px;font-size:36px;line-height:1.05}
+.link .q2{flex:1;font-size:26px;line-height:1.28;color:var(--ink2);font-style:italic}
+/* columnas */
+.two{display:flex;gap:16px;margin-top:18px}
+.cell{flex:1;border-radius:6px;padding:14px 20px}
+.cell.a{background:var(--tint)}
+.cell.b{border:2px solid var(--bur)}
+.cell .h{font-size:22px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.25}
+.cell.b .h{color:var(--bur)}
+.cell .c{font-size:27px;line-height:1.3;margin-top:6px}
+.cell .c.q{font-family:'EB Garamond',serif;font-size:30px;line-height:1.24}
+/* preguntas numeradas */
+.pts{margin-top:14px}
+.pt{display:flex;gap:14px}
+.ptx{flex:1;font-size:28px;line-height:1.3}
+.pt+.pt{margin-top:8px}
+.num{flex:0 0 26px;font-family:'EB Garamond',serif;font-weight:600;font-size:32px;color:var(--bur);line-height:1.2}
+/* filas con etiqueta */
+.rows{margin-top:14px}
+.row{border-top:1.5px solid var(--rule);padding:8px 0}
+.row.last{border-bottom:1.5px solid var(--rule)}
+.ln{display:flex;gap:16px}
+.tg{flex:0 0 190px;font-size:21px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.3;padding-top:6px}
+.tg.b{color:var(--bur)}
+.tx{flex:1;font-size:27px;line-height:1.28}
+.tx.q{font-family:'EB Garamond',serif;font-size:30px;line-height:1.22}
+/* derrota / victoria */
+.dv{margin-top:16px}
+.dvb{padding:12px 24px 12px}
+.big{font-family:'EB Garamond',serif;font-weight:600;font-size:78px;line-height:1.0;letter-spacing:.01em}
+.big.ink{color:var(--ink)}
+.big.bur{color:var(--bur)}
+.dvb .c{font-size:27px;line-height:1.3;margin-top:6px}
+.mid{display:flex;align-items:center;gap:16px;padding:6px 0}
+.mid .arr{flex:0 0 92px;font-size:46px;line-height:1.1}
+.mid .c{flex:1;font-size:26px;line-height:1.28;color:var(--ink2)}
+.key{margin-top:18px}
+.key .tb{font-family:'EB Garamond',serif;font-size:34px;line-height:1.24}
+/* altitudes */
+.alts{display:flex;gap:12px;margin-top:14px}
+.alt{flex:1;border-radius:6px;padding:8px 10px;text-align:center}
+.alt.a{background:var(--tint)}
+.alt.b{border:2px solid var(--bur)}
+.alt .m{font-family:'EB Garamond',serif;font-weight:600;font-size:44px;line-height:1.05}
+.alt.b .m{color:var(--bur)}
+.alt .p{font-size:21px;line-height:1.25;color:var(--ink2);margin-top:4px}
+/* espejo */
+.mir{display:flex;gap:16px;margin-top:6px}
+.mir .cell{padding:14px 18px}
+.mir .inf{font-family:'EB Garamond',serif;font-size:31px;line-height:1.2}
+.mir .inf+.inf{margin-top:8px}
+.mir .inf.c3{color:var(--bur)}
+.dlg{margin-top:16px}
+.say{display:flex;gap:14px}
+.say+.say{margin-top:10px}
+.say .who{flex:0 0 140px;font-size:21px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.3;padding-top:6px}
+.say .who.b{color:var(--bur)}
+.say .w{flex:1;font-family:'EB Garamond',serif;font-size:31px;line-height:1.22}
+/* final */
+.s10 .fin .tb{font-family:'EB Garamond',serif;font-size:47px;line-height:1.17}
+.s10 .fin .tb+.tb{margin-top:16px}
+.s10 .fin .tb.x{color:var(--bur);font-weight:600}
+.lv{margin-top:26px}
+.lv .row .tx{font-size:27px}
+.chal{margin-top:20px}
+.chal .tb{font-family:'EB Garamond',serif;font-style:italic;font-size:34px;line-height:1.22;color:var(--bur)}
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada y desafío -->
+<section class="slide s1" id="s1" data-section="Planteamiento" data-notes="Portada y desafío. El argumento se presenta en su versión fuerte: dos aciertos (Muslim 8a, los pastores que compiten en altura; Corán 30:2–4, los romanos) demostrarían que el islam es verdadero y que el Corán procede de Dios. Se conceden de entrada los dos aciertos para examinar solo los pasos que faltan: del acierto a la autoría divina, y de una revelación particular al aval del Corán entero.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">1 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker cover-k">Examen de un argumento</div>
+    <h1 class="tb cover-title">¿Un acierto<br>demuestra<br>el Corán?</h1>
+    <div class="tb cover-sub">Por qué una profecía cumplida no prueba<br>que el Corán venga de Dios</div>
+    <div class="shp box claim">
+      <div class="tb lbl">El argumento</div>
+      <div class="tb q">«El islam es verdadero y el Corán procede de Dios porque se cumplieron sus profecías: Mahoma predijo que los pastores de Arabia competirían levantando edificios altos, y el Corán anunció una batalla en el punto más bajo de la Tierra».</div>
+    </div>
+    <div class="shp boxb chal1">
+      <div class="tb lbl b">La respuesta empieza concediendo</div>
+      <div class="tb t">Te concedo, para empezar, que los dos aciertos son reales. Ahora dime: <span class="hl b6">¿qué premisa demuestra que Dios los reveló?</span> Y aunque Dios hubiera revelado uno de ellos, <span class="hl b6">¿qué premisa demuestra que con ese signo avaló el Corán entero?</span></div>
+    </div>
+    <div class="tb cover-list">Muslim 8a · Corán 30:2–4 · Ṭabarī · Qurṭubī · Mc 13 · Dt 13 y 18</div>
+  </div>
+</section>
+
+<!-- 2 · Necesaria / suficiente -->
+<section class="slide" id="s2" data-section="1 · La deducción" data-notes="Afirmación del consecuente. D: Dios, que conoce el futuro y es veraz, ha revelado esta predicción concreta, incondicional y correctamente entendida. C: ocurre el acontecimiento anunciado. «Si D, entonces C» es verdadero; «C, luego D» no es válido. El cumplimiento es condición necesaria de la verdad de una predicción incondicional una vez vencido su plazo, pero no suficiente para identificar a Dios como autor. Además, predecir no es condición necesaria de la revelación: un texto puede ser revelado sin contener predicciones. El contramodelo del analista solo cumple una función lógica: muestra un caso con premisas verdaderas y conclusión falsa. Cuánto se parece a Corán 30 se examina en las láminas 6 y 7.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">2 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">1 · La deducción</div>
+    <h2 class="tb title">La flecha solo va en un sentido</h2>
+    <div class="defs">
+      <div class="row"><div class="tb k">D</div><div class="tb d">Dios, que conoce el futuro y es veraz, ha revelado esta predicción concreta, incondicional y bien entendida.</div></div>
+      <div class="row last"><div class="tb k">C</div><div class="tb d">Ocurre el acontecimiento anunciado.</div></div>
+    </div>
+    <div class="flow">
+      <div class="shp node a"><div class="tb">D</div></div>
+      <div class="tb arr">→</div>
+      <div class="shp node a"><div class="tb">C</div></div>
+      <div class="fl"><div class="tb h">Válido</div><div class="tb c">Si Dios lo reveló, ocurrirá.</div></div>
+    </div>
+    <div class="flow">
+      <div class="shp node b"><div class="tb">C</div></div>
+      <div class="tb arr b">→</div>
+      <div class="shp node b"><div class="tb">D</div></div>
+      <div class="fl"><div class="tb h b">Inválido: afirmar el consecuente</div><div class="tb c">Ocurrió, luego Dios lo reveló.</div></div>
+    </div>
+    <div class="two">
+      <div class="shp cell a"><div class="tb h">Necesario</div><div class="tb c">Una predicción divina incondicional no puede fallar. Si vence el plazo sin cumplirse, D cae.</div></div>
+      <div class="shp cell a"><div class="tb h">No suficiente</div><div class="tb c">También aciertan los analistas, los conjeturadores y la suerte. El acierto no identifica al autor.</div></div>
+    </div>
+    <div class="tb t s gap"><span class="b6">Contramodelo.</span> Un analista militar predice que un imperio derrotado recuperará su territorio. Acierta. Las premisas son verdaderas, y nadie concluye que Dios se lo dictó.</div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">La conclusión no se sigue de las premisas. Para convertir el acierto en demostración habría que probar que ese acierto solo podía proceder de Dios. El argumento original da ese paso por supuesto.</div>
+    </div>
+    <div class="tb app">Y predecir no es condición necesaria de la revelación.</div>
+  </div>
+</section>
+
+<!-- 3 · De A a D -->
+<section class="slide" id="s3" data-section="2 · Del acierto a la religión" data-notes="Cuatro tesis distintas: A (el texto coincide con un acontecimiento posterior), B (hubo conocimiento extraordinario), C (Dios lo comunicó), D (Dios garantiza toda la revelación). Cada flecha necesita su propia justificación. Se concede C expresamente. Aplicado a Muslim 8a: es un hadiz, no un versículo; su autenticidad depende de la crítica de la cadena de transmisión, no del Corán, y de él no se sigue nada sobre otro texto. Mejor respuesta musulmana, reconstruida: (1) un signo verdadero acredita la misión de quien lo trae; (2) quien tiene misión acreditada transmite sin error todo lo que presenta como revelación; (3) Mahoma presentó el Corán como revelación; luego el Corán es revelación. La premisa que fija el alcance es la (2). Si se apoya en el propio Corán (53:3–4: «no habla por capricho; no es sino revelación que se le revela»), el texto que se quería autenticar fija el alcance del aval que lo autentica: ahí está el círculo. Si se apoya fuera del Corán, hay que dar ese argumento independiente. Corán 53:3–4: traducción propia.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">3 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">2 · Del acierto a una religión entera</div>
+    <h2 class="tb title">Cuatro tesis, cuatro pruebas</h2>
+    <div class="chain">
+      <div class="step"><div class="shp node a"><div class="tb">A</div></div><div class="sx"><div class="tb c">El texto coincide con un hecho posterior.</div></div></div>
+      <div class="link"><div class="tb arr">↓</div><div class="tb q2">¿Fechado antes del hecho? ¿Unívoco?</div></div>
+      <div class="step"><div class="shp node a"><div class="tb">B</div></div><div class="sx"><div class="tb c">Hubo un conocimiento extraordinario.</div></div></div>
+      <div class="link"><div class="tb arr">↓</div><div class="tb q2">¿Por qué no conjetura, cálculo o suerte?</div></div>
+      <div class="step"><div class="shp node a"><div class="tb">C</div></div><div class="sx"><div class="tb c">Dios lo comunicó.</div><div class="tb h">Te lo concedo</div></div></div>
+      <div class="link"><div class="tb arr b">↓</div><div class="tb q2">¿Qué alcance tiene ese aval?</div></div>
+      <div class="step"><div class="shp node b"><div class="tb">D</div></div><div class="sx"><div class="tb c">Dios garantiza <span class="hl b6">toda</span> la revelación.</div></div></div>
+    </div>
+    <div class="tb t s gap">Muslim 8a es un hadiz, no un versículo: ¿qué puente lleva de un hadiz a la inspiración íntegra del Corán?</div>
+    <div class="shp box gap">
+      <div class="tb lbl">La mejor respuesta musulmana</div>
+      <div class="tb t s">«El signo acredita la misión de Mahoma, y la misión, el Corán». Falta una premisa: <span class="it">todo lo que un profeta acreditado presenta como revelación lo es</span>. Si sale del propio Corán (53:3–4), el texto por autenticar fija el alcance de su aval. <span class="hl b6">Ahí está el círculo.</span></div>
+    </div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">Aunque concedieras el acierto, el conocimiento extraordinario e incluso una comunicación divina particular, todavía quedaría por demostrar el alcance de ese aval. Una verdad concreta no puede cargar por sí sola con todas las doctrinas de una religión.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · Defensa probabilística -->
+<section class="slide" id="s4" data-section="3 · «Es evidencia»" data-notes="La mejor réplica: no es una deducción sino un indicio acumulativo. Se acepta el marco: un dato es indicio a favor de una hipótesis cuando era más esperable bajo ella que bajo sus rivales. No se dan porcentajes inventados. Diferencia entre anuncio previo, fechado y preciso, y búsqueda retrospectiva en un corpus grande (el Corán y miles de hadices), donde cuentan también los fallos, las predicciones todavía abiertas y la elasticidad con que se reconoce un acierto. Varias predicciones precisas, independientes y bien documentadas podrían reforzarse entre sí; antes hay que comprobar que son independientes (misma tradición, mismos transmisores, misma escuela interpretativa).">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">4 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">3 · La mejor réplica</div>
+    <h2 class="tb title">«No es deducción, es evidencia»</h2>
+    <div class="tb t">De acuerdo: un indicio no tiene que ser una prueba. Pero pesa según lo esperable que era <span class="b6">con</span> tu hipótesis y <span class="b6">sin</span> ella.</div>
+    <div class="two">
+      <div class="shp cell b"><div class="tb h">Anuncio previo</div><div class="tb c">Fechado antes, preciso, con un fallo fijado de antemano.</div></div>
+      <div class="shp cell a"><div class="tb h">Búsqueda retrospectiva</div><div class="tb c">Corpus enorme, encaje elástico, fallos sin contar.</div></div>
+    </div>
+    <div class="tb lbl b gap">Cuatro preguntas para ponerla a prueba</div>
+    <div class="pts">
+      <div class="pt"><div class="tb num">1</div><div class="tb ptx">¿Se puede fechar el anuncio antes del hecho por una vía independiente del propio relato del cumplimiento?</div></div>
+      <div class="pt"><div class="tb num">2</div><div class="tb ptx">¿Qué resultado concreto se habría reconocido como fallo antes de conocer el desenlace?</div></div>
+      <div class="pt"><div class="tb num">3</div><div class="tb ptx">¿Cuántas lecturas, lugares, fechas o sucesos alternativos podrían haberse contado como acierto?</div></div>
+      <div class="pt"><div class="tb num">4</div><div class="tb ptx">¿Por qué el cumplimiento favorece la revelación islámica frente a las explicaciones rivales relevantes?</div></div>
+    </div>
+    <div class="tb t s gap">Varias predicciones precisas e independientes sí se reforzarían; antes hay que probar que lo son.</div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">Quien rebaja su tesis de «esto demuestra el islam» a «esto podría contar a favor del islam» ha cambiado la conclusión. La segunda es defendible en principio, pero ahora debe mostrar cuánto pesa el indicio y frente a qué alternativa. Llamarlo impresionante no hace ese trabajo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Edificios -->
+<section class="slide" id="s5" data-section="4 · Los edificios altos" data-notes="Muslim 8a (Kitāb al-Īmān; libro 1, hadiz 1), de ʿUmar: el hadiz de Gabriel. Un hombre de ropas muy blancas pregunta al Profeta por el islam, la fe, la excelencia y la Hora; sobre la Hora, el Profeta responde que el preguntado no sabe más que quien pregunta, y da dos señales. Árabe de sunnah.com (réplica hadith-api); traducción propia. Variantes que no se deben combinar: Muslim 10 (Abū Hurayra) añade «sordos y mudos, reyes de la tierra» y habla de pastores de ganado menor (al-bahm); Bujari 50, de pastores de camellos; Bujari 4777 dice «cuando los descalzos y desnudos sean cabezas de la gente», sin edificios. El hadiz no nombra Arabia, el petróleo, una fecha ni rascacielos. Burj Khalifa: 828 m, inaugurado en 2010. Comentario premoderno: al-Nawawī (m. 676/1277), comentario a sus Cuarenta hadices, hadiz 2 (texto en ar.wikisource): «معناه أن أهل البادية وأشباههم من أهل الحاجة والفاقة يترقون في البنيان والدنيا تبسط لهم حتى يتباهوا في البنيان». Traducción propia. Según Tāj al-ʿArūs de al-Zabīdī, raíz b-h-m, al-Jaṭṭābī (m. 388/998) lo refería a los beduinos a quienes se abren las tierras conquistadas y se asientan en ellas; ese pasaje se ha consultado solo a través del buscador de Wikisource.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">5 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">4 · Los edificios altos · Muslim 8a</div>
+    <h2 class="tb title">Pastores que compiten en altura</h2>
+    <div class="tb t s">Gabriel pregunta a Mahoma por las señales de la Hora. Respuesta:</div>
+    <div class="shp arbox gap"><div class="tb ar">وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبُنْيَانِ</div></div>
+    <div class="tb q gap">«…y que veas a los descalzos, desnudos e indigentes, pastores de ovejas, rivalizar en altura con sus construcciones».</div>
+    <div class="two">
+      <div class="shp cell b"><div class="tb h">Lo que dice el texto</div><div class="tb c">Pobres y pastores; un vuelco social; competición por construir alto.</div></div>
+      <div class="shp cell a"><div class="tb h">Lo que se añade hoy</div><div class="tb c">Arabia, petróleo, Golfo, Dubái, Burj Khalifa (828 m, 2010).</div></div>
+    </div>
+    <div class="tb t s gap"><span class="b6">Antes de los rascacielos,</span> al-Nawawī (m. 1277) lo leía así: «la gente del desierto y los necesitados ascienden en la construcción y el mundo se les abre, hasta que presumen de sus edificios». Si ya se veía cumplido entonces, <span class="hl b6">¿qué propiedad añadida hace concluyente el cumplimiento moderno?</span></div>
+    <div class="shp box gap">
+      <div class="tb lbl">Experimento</div>
+      <div class="tb t s">Lee el hadiz antes del auge petrolero. Escribe qué observación te haría declararlo cumplido. Ahora escribe cuál te haría declararlo fallido.</div>
+    </div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">La imagen es llamativa. Pero ¿basta esa semejanza para demostrar el origen divino del dicho y la inspiración íntegra del Corán? <span class="hl b6">No.</span></div>
+    </div>
+    <div class="tb app">Traducción propia. Las otras versiones no se suman (Bujari 4777: sin edificios).</div>
+  </div>
+</section>
+
+<!-- 6 · Romanos -->
+<section class="slide" id="s6" data-section="5 · Corán 30:2–4" data-notes="Corán 30:2–4, texto árabe en grafía común; traducción propia. Lectura estándar: ghulibat (pasiva, «han sido vencidos») y sa-yaghlibūna («vencerán»). Al-Ṭabarī y al-Tirmidhī (2935) recogen también la lectura ghalabat / sa-yughlabūna (los romanos vencen y serán vencidos); al-Ṭabarī defiende la estándar. biḍʿ sinīn: «unos pocos años»; Tirmidhī 3191 (Ibn ʿAbbās, calificado de débil por varios) lo fija entre tres y nueve; en Tirmidhī 3193, «menos de diez». Fechas: derrota bizantina cerca de Antioquía en 613; caída de Jerusalén en 614; ofensiva de Heraclio desde 622; Badr, 13 de marzo de 624 (Tirmidhī 2935 sitúa ese día la victoria romana); Nínive, diciembre de 627; paz en 628; devolución de la Cruz a Jerusalén en 630. Datación del pasaje: la tradición islámica y Nöldeke lo hacen mequí, anterior a 622; Tesei (Der Islam 95, 2018) sostiene que se formuló después de 628, como profecía ex eventu de la escatología política de la época; Silverstein (Der Islam 97, 2020) lo discute. Es una reconstrucción disputada, no un consenso.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">6 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">5 · Corán 30:2–4 · Los romanos</div>
+    <h2 class="tb title">El lugar es de la derrota</h2>
+    <div class="shp arbox"><div class="tb ar">غُلِبَتِ الرُّومُ ﴿٢﴾ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ ﴿٣﴾ فِي بِضْعِ سِنِينَ</div></div>
+    <div class="dv">
+      <div class="shp box dvb">
+        <div class="tb lbl">Pasado · ya ocurrido · con lugar</div>
+        <div class="tb big ink">FUERON DERROTADOS</div>
+        <div class="tb c">«Los romanos han sido vencidos en <span class="it">adnā al-arḍ</span>…»</div>
+      </div>
+      <div class="mid"><div class="tb arr b">↓</div><div class="tb c"><span class="it">biḍʿ sinīn</span>: «unos pocos años»; de 3 a 9 según Tirmidhī 3191</div></div>
+      <div class="shp boxb dvb">
+        <div class="tb lbl b">Futuro · lo anunciado · sin lugar</div>
+        <div class="tb big bur">VENCERÁN</div>
+        <div class="tb c">«…y ellos, tras su derrota, vencerán en unos pocos años».</div>
+      </div>
+    </div>
+    <div class="key"><div class="tb">Decir que el Corán predijo que la batalla tendría lugar en el punto más bajo de la Tierra altera el orden temporal del pasaje. <span class="hl b6">Cuando el texto menciona el lugar, la derrota ya ha ocurrido.</span></div></div>
+    <div class="rows">
+      <div class="row"><div class="ln"><div class="tb tg">Derrota</div><div class="tb tx">Antioquía, 613 · Jerusalén, 614</div></div></div>
+      <div class="row"><div class="ln"><div class="tb tg b">¿Qué victoria?</div><div class="tb tx">Campaña de 622 · Badr, 624 (Tirmidhī 2935) · Nínive, 627 · paz, 628</div></div></div>
+      <div class="row last"><div class="ln"><div class="tb tg">Fecha del texto</div><div class="tb tx">La Meca, antes de 622 (tradición); tras 628 (Tesei 2018, discutido). <span class="b6">Sin consenso.</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Punto más bajo -->
+<section class="slide" id="s7" data-notes="Traducciones de fī adnā al-arḍ (quran.com, recursos 20, 19, 85, 140 y 83): Saheeh International, «In the nearest land», con nota: «Another meaning is ‘in the lowest land’»; Pickthall, «In the nearer land»; Abdel Haleem, «in a nearby land»; Montada, «en los territorios más próximos (a la península arábiga: en la Gran Siria)»; Isa García, «en el territorio [árabe] más bajo», con nota que lo sitúa junto al mar Muerto y, en la nota a 30:4, fecha la derrota en Antioquía en 613. Al-Qurṭubī (m. 1273), tafsīr de 30:3: «وأدنى معناه أقرب»; localizaciones transmitidas: Adhriʿāt y Buṣrā (ʿIkrima), al-Jazīra (Mujāhid), Jordania y Palestina (Muqātil); Ibn ʿAṭiyya: la más cercana respecto de La Meca, de Persia o de los romanos, según el lugar. Al-Ṭabarī: «de la tierra de Šām hacia la tierra de Persia». Altitudes: mar Muerto, superficie a −439,78 m (2025); Jerusalén, 754 m; Antakya, 67 m; Daraa (Adhriʿāt), 435 m. Ninguna fuente independiente sitúa la derrota de 613–614 a orillas del mar Muerto.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">7 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">5 · «Fī adnā al-arḍ»</div>
+    <h2 class="tb title">¿El punto más bajo de la Tierra?</h2>
+    <div class="rows">
+      <div class="row"><div class="ln"><div class="tb tg">Saheeh Int.</div><div class="tb tx q">«In the nearest land»; en nota: «la más baja»</div></div></div>
+      <div class="row"><div class="ln"><div class="tb tg">Montada</div><div class="tb tx q">«en los territorios más próximos»</div></div></div>
+      <div class="row"><div class="ln"><div class="tb tg">Isa García</div><div class="tb tx q">«en el territorio [árabe] más bajo»</div></div></div>
+      <div class="row last"><div class="ln"><div class="tb tg b">Qurṭubī, s. XIII</div><div class="tb tx q">«<span class="it">Adnā</span> significa “más cercano”»: Adhriʿāt, la Ŷazira, Jordania y Palestina…</div></div></div>
+    </div>
+    <div class="two">
+      <div class="shp cell a"><div class="tb h">Posible</div><div class="tb c">«Más baja» cabe en el léxico.</div></div>
+      <div class="shp cell a"><div class="tb h">Probable</div><div class="tb c">«Más cercana» a Arabia.</div></div>
+      <div class="shp cell b"><div class="tb h">No dicho</div><div class="tb c">«Mínimo del planeta». ¿Respecto de qué?</div></div>
+    </div>
+    <div class="alts">
+      <div class="shp alt b"><div class="tb m nw">−440 m</div><div class="tb p">Mar Muerto</div></div>
+      <div class="shp alt a"><div class="tb m">67 m</div><div class="tb p">Antioquía, 613</div></div>
+      <div class="shp alt a"><div class="tb m">754 m</div><div class="tb p">Jerusalén, 614</div></div>
+      <div class="shp alt a"><div class="tb m">435 m</div><div class="tb p">Derʿa (Adhriʿāt)</div></div>
+    </div>
+    <div class="tb t s gap">Isa García, que traduce «más bajo», fecha la derrota en Antioquía. Y una región tiene su punto más bajo y muchos más altos.</div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">La victoria posterior puede discutirse como predicción militar. La expresión geográfica describe la derrota anterior. Para convertirla en un milagro de conocimiento hacen falta dos demostraciones adicionales: que el árabe afirma la cota mínima mundial y que la batalla ocurrió precisamente en el lugar al que corresponde esa cota. Mostrar una fotografía del mar Muerto no demuestra ninguna de las dos.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Espejo -->
+<section class="slide" id="s8" data-section="6 · El espejo" data-notes="Mc 13,1–2 (Sagrada Biblia, versión oficial de la Conferencia Episcopal Española): «Y cuando salía del templo le dijo uno de sus discípulos: “Maestro, mira qué piedras y qué edificaciones”. Jesús le respondió: “¿Ves esos grandes edificios?; pues serán destruidos, sin que quede piedra sobre piedra”». El Templo fue destruido en el año 70. Franqueza sobre la fecha: la mayoría de los especialistas sitúa la redacción de Marcos poco antes o poco después del año 70, en relación con la guerra judía de 66–74; por eso el espejo tampoco serviría como prueba del cristianismo. La réplica musulmana habitual (Jesús fue profeta y aun así se rechaza la Trinidad) concede la distinción entre autenticidad de un anuncio y alcance del aval.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">8 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">6 · El espejo cristiano · Mc 13,1–2</div>
+    <h2 class="tb title">La misma inferencia, otra religión</h2>
+    <div class="mir">
+      <div class="shp cell a">
+        <div class="tb h">Islam</div>
+        <div class="tb inf">Mahoma anunció que los pastores competirían en altura.</div>
+        <div class="tb inf">Los pastores compiten en altura.</div>
+        <div class="tb inf c3">Luego el islam es verdadero en su integridad.</div>
+      </div>
+      <div class="shp cell a">
+        <div class="tb h">Cristianismo</div>
+        <div class="tb inf">Jesús anunció que el Templo sería destruido.</div>
+        <div class="tb inf">El Templo fue destruido.</div>
+        <div class="tb inf c3">Luego el cristianismo es verdadero en su integridad.</div>
+      </div>
+    </div>
+    <div class="tb q s gap">«¿Ves esos grandes edificios?; pues serán destruidos, sin que quede piedra sobre piedra» (Mc 13,2).</div>
+    <div class="dlg">
+      <div class="say"><div class="tb who">Musulmán</div><div class="tb w">«Acepto que Jesús pudiera haber predicho la caída del Templo. Eso no me obliga a aceptar la Trinidad».</div></div>
+      <div class="say"><div class="tb who b">Respuesta</div><div class="tb w">«De acuerdo. Entonces aceptar que Mahoma pudiera haber anticipado un acontecimiento tampoco me obliga, por ese solo hecho, a aceptar el Corán entero. <span class="hl">¿Qué premisa adicional justifica ese paso en tu caso?</span>».</div></div>
+    </div>
+    <div class="tb t s gap"><span class="b6">Con franqueza:</span> Marcos se fecha poco antes o poco después del año 70, cuando cayó el Templo. Este espejo tampoco probaría el cristianismo, y no se usa para eso.</div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">Si el acierto de Jesús no te obliga por sí solo a aceptar todo el cristianismo, el acierto atribuido a Mahoma tampoco puede obligarme por sí solo a aceptar todo el islam. Quien sostenga una diferencia relevante debe identificarla y demostrarla.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · Dos doctrinas -->
+<section class="slide" id="s9" data-section="7 · El criterio" data-notes="Reducción al absurdo de la regla «toda religión que transmite al menos una predicción acertada queda acreditada como verdadera en todas sus doctrinas». Ejemplo de doctrinas contradictorias: Mc 15,37 (CEE): «Y Jesús, dando un fuerte grito, expiró»; Corán 4:157: «wa-mā qatalūhu wa-mā ṣalabūhu» («no lo mataron ni lo crucificaron»; traducción propia). Lo absurdo no es que personas con creencias incompatibles acierten predicciones, sino convertir cada acierto en garantía universal. Un criterio puede ser objetivo (se aplica igual a todos) sin tener poder discriminante (separar lo verdadero de lo falso): el problema no es un doble rasero, sino la insuficiencia. Coherencia bíblica, según la numeración de la CEE (hebrea): Dt 18,21–22, el fallo descalifica; Dt 13,2–4, el acierto no basta si el profeta lleva a otros dioses. En ediciones con numeración de la Vulgata, ese pasaje es Dt 13,1–3.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">9 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">7 · El criterio ante sí mismo</div>
+    <h2 class="tb title">Un sello para dos doctrinas opuestas</h2>
+    <div class="shp box">
+      <div class="tb lbl">La regla puesta a prueba</div>
+      <div class="tb q s">«Toda religión que transmite al menos una predicción acertada queda acreditada como verdadera en todas sus doctrinas».</div>
+    </div>
+    <div class="two">
+      <div class="shp cell a"><div class="tb h">Religión A enseña</div><div class="tb c q">«Jesús, dando un fuerte grito, expiró» (Mc 15,37).</div></div>
+      <div class="shp cell a"><div class="tb h">Religión B enseña</div><div class="tb c q">«No lo mataron ni lo crucificaron» (Corán 4:157).</div></div>
+    </div>
+    <div class="tb t s gap">Si cada una acierta una predicción, la regla sella las dos: Jesús murió en la cruz y no murió en ella. <span class="hl b6">Contradicción.</span> Lo absurdo no es que ambas acierten, sino hacer de cada acierto una garantía universal. No es doble rasero: el criterio es objetivo, pero no discrimina.</div>
+    <div class="rows">
+      <div class="row"><div class="ln"><div class="tb tg">Dt 18,22<br>El fallo descalifica</div><div class="tb tx q">«…y no suceda ni se cumpla su palabra, es una palabra que no ha dicho el Señor».</div></div></div>
+      <div class="row last"><div class="ln"><div class="tb tg">Dt 13,2–4 (CEE)<br>El acierto no basta</div><div class="tb tx q">«…aunque te anuncie una señal o un prodigio y se cumpla…, no has de escuchar las palabras de ese profeta».</div></div></div>
+    </div>
+    <div class="shp boxb ver">
+      <div class="tb lbl b">Veredicto</div>
+      <div class="tb v">Un criterio que puede dar su sello de verdad a dos doctrinas contradictorias fracasa como criterio suficiente. Si quieres salvarlo añadiendo condiciones, acabas de conceder la tesis central: el acierto, por sí solo, no bastaba.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · Veredicto final -->
+<section class="slide s10" id="s10" data-section="Cierre" data-notes="Cierre con tres niveles separados. Lógica: la deducción «se cumplió, luego Dios lo reveló» es inválida. Criterio: «un acierto acredita una religión entera» es insuficiente, porque sella doctrinas contradictorias. Historia: cada caso vale lo que valgan sus fuentes; el hadiz no nombra Arabia, petróleo ni rascacielos y ya se leía cumplido antes; en Corán 30:2–4 el lugar pertenece a la derrota, el plazo admite varios hitos y la fecha de composición está discutida. Pregunta para el comentario fijado.">
+  <div class="rh"><div class="tb rh-l">Las profecías del islam</div><div class="tb rh-r">10 / 10</div></div>
+  <div class="frame">
+    <div class="tb kicker">Veredicto final</div>
+    <h2 class="tb title">Dos casos, ninguna demostración</h2>
+    <div class="fin">
+      <div class="tb">Te concedo los dos aciertos.</div>
+      <div class="tb">De ellos no se deduce que Dios los revelara.</div>
+      <div class="tb">Incluso concediendo una revelación particular, todavía debes demostrar que Dios quiso autenticar con ella el Corán entero.</div>
+      <div class="tb x">Hasta que justifiques ambos pasos, has presentado dos casos para discutir. La conclusión que prometiste demostrar sigue sin demostrarse.</div>
+    </div>
+    <div class="rows lv">
+      <div class="row"><div class="ln"><div class="tb tg b">Lógica</div><div class="tb tx">«Se cumplió, luego Dios lo reveló» es una deducción inválida.</div></div></div>
+      <div class="row"><div class="ln"><div class="tb tg b">Criterio</div><div class="tb tx">«Un acierto acredita una religión entera» es insuficiente: sella doctrinas contradictorias.</div></div></div>
+      <div class="row last"><div class="ln"><div class="tb tg b">Historia</div><div class="tb tx">El hadiz no nombra Arabia ni rascacielos. En Corán 30 el lugar es de la derrota y la fecha está discutida.</div></div></div>
+    </div>
+    <div class="chal"><div class="tb">¿Qué premisa demuestra que Dios avala con ese acierto el Corán entero? ¿Aceptarías esa misma premisa aplicada al cristianismo?</div></div>
+  </div>
+</section>
+
+</body>
+</html>
