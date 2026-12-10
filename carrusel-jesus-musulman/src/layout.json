@@ -1,0 +1,3778 @@
+[
+ {
+  "id": "s1",
+  "shapes": [
+   {
+    "cls": "shp box thesis",
+    "x": 80,
+    "y": 912.03125,
+    "w": 850,
+    "h": 299.75,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 369.078125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "APOLOGÉTICA CATÓLICA",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "1 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker cover-k",
+    "x": 339.328125,
+    "y": 332,
+    "w": 331.328125,
+    "h": 31.25,
+    "align": "center",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "LECTURA DE FUENTES",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-title",
+    "x": 219.90625,
+    "y": 409.25,
+    "w": 570.1875,
+    "h": 260,
+    "align": "center",
+    "rtl": false,
+    "lh": 130,
+    "runs": [
+     {
+      "t": "¿Jesús era",
+      "font": "EB Garamond",
+      "size": 130,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -1.3
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "musulmán?",
+      "font": "EB Garamond",
+      "size": 130,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -1.3
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-sub",
+    "x": 212.5625,
+    "y": 703.25,
+    "w": 584.859375,
+    "h": 124.78125,
+    "align": "center",
+    "rtl": false,
+    "lh": 62.4,
+    "runs": [
+     {
+      "t": "El debate entre Adán y Moisés",
+      "font": "EB Garamond",
+      "size": 52,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "y el problema de la libertad",
+      "font": "EB Garamond",
+      "size": 52,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 110,
+    "y": 938.03125,
+    "w": 790,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "TESIS A EXAMEN",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb t",
+    "x": 110,
+    "y": 976.03125,
+    "w": 790,
+    "h": 209.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.44,
+    "runs": [
+     {
+      "t": "Jesús y los profetas anteriores enseñaron la misma doctrina sobre Dios y la responsabilidad humana que transmitió Mahoma.",
+      "font": "Source Serif 4",
+      "size": 38,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-q",
+    "x": 235.140625,
+    "y": 1267.78125,
+    "w": 539.703125,
+    "h": 110,
+    "align": "center",
+    "rtl": false,
+    "lh": 55,
+    "runs": [
+     {
+      "t": "Una palabra en común no basta.",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "Hay que leer los textos.",
+      "font": "EB Garamond",
+      "size": 44,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb cover-list",
+    "x": 144.578125,
+    "y": 1438.203125,
+    "w": 720.828125,
+    "h": 37.796875,
+    "align": "center",
+    "rtl": false,
+    "lh": 37.8,
+    "runs": [
+     {
+      "t": "Bujari · Muslim · Corán · Sirácida · Tomás de Aquino",
+      "font": "Source Serif 4",
+      "size": 27,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 1.62
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "shapes": [
+   {
+    "cls": "shp box",
+    "x": 80,
+    "y": 739.34375,
+    "w": 850,
+    "h": 331.5,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp boxb",
+    "x": 80,
+    "y": 1098.84375,
+    "w": 850,
+    "h": 243.140625,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1387.96875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 157.65625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "TÉRMINOS",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "2 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "LA FRASE Y SU SENTIDO",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 139.90625,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Jesús se sometía a Dios: concedido",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb body",
+    "x": 80,
+    "y": 507.15625,
+    "w": 850,
+    "h": 204.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 51.06,
+    "runs": [
+     {
+      "t": "Muslim",
+      "font": "Source Serif 4",
+      "size": 37,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": " significa ‘el que se somete’. Un cristiano puede decirlo de Jesús, que bajó del cielo «no para hacer mi voluntad, sino la del que me envió» (Jn 6,38).",
+      "font": "Source Serif 4",
+      "size": 37,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 110,
+    "y": 765.34375,
+    "w": 790,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "EL CORÁN RECLAMA CONTINUIDAD",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 110,
+    "y": 803.34375,
+    "w": 790,
+    "h": 158.71875,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«Os ha prescrito en la religión lo que encomendó a Noé, lo que te hemos revelado y lo que encomendamos a Abraham, a Moisés y a Jesús.»",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb src",
+    "x": 110,
+    "y": 972.0625,
+    "w": 790,
+    "h": 72.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "Corán 42:13. En 3:52, quienes dicen «sé testigo de que somos musulmanes» son los discípulos.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 110,
+    "y": 1124.84375,
+    "w": 790,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "LO QUE FALTA PROBAR",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb body",
+    "x": 110,
+    "y": 1162.84375,
+    "w": 790,
+    "h": 153.140625,
+    "align": "left",
+    "rtl": false,
+    "lh": 51.06,
+    "runs": [
+     {
+      "t": "De la obediencia de Jesús al Padre no se deduce que suscribiera una doctrina posterior sobre el decreto divino.",
+      "font": "Source Serif 4",
+      "size": 37,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1406.96875,
+    "w": 850,
+    "h": 75.03125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Jn 6,38: ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": "El Libro del Pueblo de Dios",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": ". Corán 42:13 y 3:52: trad. propia del árabe.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "shapes": [],
+  "lines": [
+   {
+    "x": 80,
+    "y": 437.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 663.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1067.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1235.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1425.484375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 322.1875,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "ESCENA · 1.ª VERSIÓN",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "3 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "ṢAḤĪḤ AL-BUJĀRĪ 6614",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 69.953125,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Adán y Moisés discuten",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 80,
+    "y": 458.203125,
+    "w": 850,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "¿QUÉ REPROCHA MOISÉS?",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 80,
+    "y": 496.203125,
+    "w": 850,
+    "h": 105.8125,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«Tú eres nuestro padre: nos defraudaste y nos sacaste del Paraíso.»",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 80,
+    "y": 610.015625,
+    "w": 850,
+    "h": 58.5,
+    "align": "right",
+    "rtl": true,
+    "lh": 58.5,
+    "runs": [
+     {
+      "t": "خَيَّبْتَنَا وَأَخْرَجْتَنَا مِنَ الْجَنَّةِ",
+      "font": "Noto Naskh Arabic",
+      "size": 39,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 80,
+    "y": 684.203125,
+    "w": 850,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "¿QUÉ ESTABA FIJADO 40 AÑOS ANTES?",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 80,
+    "y": 722.203125,
+    "w": 850,
+    "h": 105.8125,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«¿Me reprochas un asunto que Dios decretó sobre mí cuarenta años antes de crearme?»",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 80,
+    "y": 836.015625,
+    "w": 850,
+    "h": 58.5,
+    "align": "right",
+    "rtl": true,
+    "lh": 58.5,
+    "runs": [
+     {
+      "t": "أَمْرٍ قَدَّرَ اللَّهُ عَلَيَّ",
+      "font": "Noto Naskh Arabic",
+      "size": 39,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 80,
+    "y": 1088.203125,
+    "w": 850,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "¿QUIÉN GANA?",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 80,
+    "y": 1126.203125,
+    "w": 850,
+    "h": 52.90625,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«Y Adán venció a Moisés en la disputa.» ",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "(tres veces)",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 80,
+    "y": 1187.109375,
+    "w": 850,
+    "h": 58.5,
+    "align": "right",
+    "rtl": true,
+    "lh": 58.5,
+    "runs": [
+     {
+      "t": "فَحَجَّ آدَمُ مُوسَى",
+      "font": "Noto Naskh Arabic",
+      "size": 39,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb note",
+    "x": 80,
+    "y": 1263.203125,
+    "w": 850,
+    "h": 134.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 44.88,
+    "runs": [
+     {
+      "t": "Amr qaddara",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": ": ‘un asunto decretado’. No dice si es el acto o su resultado. La versión inglesa de Khan («action… written») precisa más que el árabe.",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1444.484375,
+    "w": 850,
+    "h": 37.515625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Trad. propia del árabe. Bujari, Kitāb al-Qadar, n.º 6614.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "shapes": [],
+  "lines": [
+   {
+    "x": 80,
+    "y": 437.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 663.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1067.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1235.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1425.484375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 322.1875,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "ESCENA · 2.ª VERSIÓN",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "4 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "ṢAḤĪḤ MUSLIM 2652C",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 69.953125,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Lo que añade Muslim",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 80,
+    "y": 458.203125,
+    "w": 850,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "¿QUÉ REPROCHA MOISÉS?",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 80,
+    "y": 496.203125,
+    "w": 850,
+    "h": 105.8125,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«…luego hiciste bajar a la gente a la tierra ",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "por tu pecado",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": ".»",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 80,
+    "y": 610.015625,
+    "w": 850,
+    "h": 58.5,
+    "align": "right",
+    "rtl": true,
+    "lh": 58.5,
+    "runs": [
+     {
+      "t": "أَهْبَطْتَ النَّاسَ بِخَطِيئَتِكَ",
+      "font": "Noto Naskh Arabic",
+      "size": 39,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 80,
+    "y": 684.203125,
+    "w": 850,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "¿QUÉ ESTABA FIJADO 40 AÑOS ANTES?",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 80,
+    "y": 722.203125,
+    "w": 850,
+    "h": 211.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«¿Hallaste en ella [la Torá]: ",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "“Adán desobedeció a su Señor y se extravió”",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": "? (…) ¿Me reprochas haber hecho ",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "una obra",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " que Dios escribió sobre mí ",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "que yo haría",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " cuarenta años antes de crearme?»",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 80,
+    "y": 941.828125,
+    "w": 850,
+    "h": 58.5,
+    "align": "right",
+    "rtl": true,
+    "lh": 58.5,
+    "runs": [
+     {
+      "t": "عَمِلْتُ عَمَلًا كَتَبَهُ اللَّهُ عَلَيَّ أَنْ أَعْمَلَهُ",
+      "font": "Noto Naskh Arabic",
+      "size": 39,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 80,
+    "y": 1088.203125,
+    "w": 850,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "¿QUIÉN GANA?",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 80,
+    "y": 1126.203125,
+    "w": 850,
+    "h": 52.90625,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«Y Adán venció a Moisés.» ",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "(al principio y al final)",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb ar",
+    "x": 80,
+    "y": 1187.109375,
+    "w": 850,
+    "h": 58.5,
+    "align": "right",
+    "rtl": true,
+    "lh": 58.5,
+    "runs": [
+     {
+      "t": "فَحَجَّ آدَمُ مُوسَى",
+      "font": "Noto Naskh Arabic",
+      "size": 39,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb note",
+    "x": 80,
+    "y": 1263.203125,
+    "w": 850,
+    "h": 134.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 44.88,
+    "runs": [
+     {
+      "t": "Muslim une efecto y causa: el reproche nombra el pecado y la defensa apunta al acto. Lo fijado ya no es ‘un asunto’: es la obra misma.",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1444.484375,
+    "w": 850,
+    "h": 37.515625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Trad. propia del árabe. Muslim 2652c (libro 46, hadiz 22).",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "shapes": [
+   {
+    "cls": "shp boxb hinge",
+    "x": 80,
+    "y": 1153.296875,
+    "w": 850,
+    "h": 210.71875,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1387.96875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 147.015625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "OBJECIÓN",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "5 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "LA MEJOR LECTURA SUNÍ",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 139.90625,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Moisés reprocha la desgracia,",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "no la culpa",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb tq",
+    "x": 80,
+    "y": 507.15625,
+    "w": 850,
+    "h": 211.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "«Moisés no reprochó a Adán sino por la desgracia que le sobrevino a él y a su descendencia por lo que hizo; no porque quien deja el mandato sea pecador y desobediente.»",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb src",
+    "x": 80,
+    "y": 728.78125,
+    "w": 850,
+    "h": 36.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 36.4,
+    "runs": [
+     {
+      "t": "Ibn Taymiyya, ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": "Majmūʿ al-Fatāwā",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": ", vol. 8",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 789.171875,
+    "w": 17.28125,
+    "h": 45,
+    "align": "left",
+    "rtl": false,
+    "lh": 45,
+    "runs": [
+     {
+      "t": "1",
+      "font": "EB Garamond",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 124,
+    "y": 789.171875,
+    "w": 806,
+    "h": 89.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 44.88,
+    "runs": [
+     {
+      "t": "En las dos versiones, Moisés reprocha efectos: «nos sacaste», «hiciste bajar».",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 890.921875,
+    "w": 17.28125,
+    "h": 45,
+    "align": "left",
+    "rtl": false,
+    "lh": 45,
+    "runs": [
+     {
+      "t": "2",
+      "font": "EB Garamond",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 124,
+    "y": 890.921875,
+    "w": 806,
+    "h": 134.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 44.88,
+    "runs": [
+     {
+      "t": "Adán no niega su culpa: la cita. El perdón no está en el hadiz; lo aporta el Corán: «Luego su Señor lo escogió, se volvió a él y lo guio» (20:122).",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb num",
+    "x": 80,
+    "y": 1037.546875,
+    "w": 17.28125,
+    "h": 45,
+    "align": "left",
+    "rtl": false,
+    "lh": 45,
+    "runs": [
+     {
+      "t": "3",
+      "font": "EB Garamond",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 124,
+    "y": 1037.546875,
+    "w": 806,
+    "h": 89.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 44.88,
+    "runs": [
+     {
+      "t": "El Corán reprueba a quienes dicen «si Dios hubiera querido, no habríamos asociado» (6:148).",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 110,
+    "y": 1179.296875,
+    "w": 790,
+    "h": 158.71875,
+    "align": "left",
+    "rtl": false,
+    "lh": 52.92,
+    "runs": [
+     {
+      "t": "Si el reproche se refiere únicamente a la expulsión del Paraíso, ¿por qué Adán recuerda a Moisés que también estaba decretado el acto que la provocó?",
+      "font": "EB Garamond",
+      "size": 42,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1406.96875,
+    "w": 850,
+    "h": 75.03125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Ibn Taymiyya, vol. 8, «Faṣl al-ṣawāb fī qiṣṣat Ādam wa-Mūsā». Corán: trad. propia.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "shapes": [
+   {
+    "cls": "shp box",
+    "x": 80,
+    "y": 1107.15625,
+    "w": 850,
+    "h": 234.125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1387.96875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 177.390625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "CONTRASTE",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "6 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "ECLESIÁSTICO (SIRÁCIDA) 15,11–20",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 139.90625,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "No digas: «Él me hizo extraviar»",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb idl",
+    "x": 80,
+    "y": 501.15625,
+    "w": 850,
+    "h": 78.875,
+    "align": "left",
+    "rtl": false,
+    "lh": 39.44,
+    "runs": [
+     {
+      "t": "Sabiduría judía del siglo II a. C., anterior a Jesús. Deuterocanónico para los católicos. No son palabras de Jesús.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb vn",
+    "x": 80,
+    "y": 618.03125,
+    "w": 50,
+    "h": 40.796875,
+    "align": "right",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "11",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 146,
+    "y": 614.03125,
+    "w": 784,
+    "h": 100.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 50.4,
+    "runs": [
+     {
+      "t": "«No digas: “Fue el Señor el que me hizo claudicar”, porque él no hace nunca lo que detesta.»",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb vn",
+    "x": 80,
+    "y": 738.8125,
+    "w": 50,
+    "h": 40.796875,
+    "align": "right",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "12",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 146,
+    "y": 734.8125,
+    "w": 784,
+    "h": 100.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 50.4,
+    "runs": [
+     {
+      "t": "«No digas: “Él me hizo extraviar”, porque él no necesita de un hombre pecador.»",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb vn",
+    "x": 80,
+    "y": 859.59375,
+    "w": 50,
+    "h": 40.796875,
+    "align": "right",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "14",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 146,
+    "y": 855.59375,
+    "w": 784,
+    "h": 100.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 50.4,
+    "runs": [
+     {
+      "t": "«Él hizo al hombre en el principio y lo dejó librado a su propio albedrío.»",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb vn",
+    "x": 80,
+    "y": 980.375,
+    "w": 50,
+    "h": 40.796875,
+    "align": "right",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "20",
+      "font": "EB Garamond",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 146,
+    "y": 976.375,
+    "w": 784,
+    "h": 100.78125,
+    "align": "left",
+    "rtl": false,
+    "lh": 50.4,
+    "runs": [
+     {
+      "t": "«A nadie le ordenó ser impío ni dio a nadie autorización para pecar.»",
+      "font": "EB Garamond",
+      "size": 40,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb body",
+    "x": 110,
+    "y": 1133.15625,
+    "w": 790,
+    "h": 182.125,
+    "align": "left",
+    "rtl": false,
+    "lh": 45.54,
+    "runs": [
+     {
+      "t": "Exhortar a elegir no decide nada: el hadiz de ʿAlī también manda obrar. Sirácida prohíbe algo preciso: atribuir a Dios el propio extravío para descargar la culpa.",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1406.96875,
+    "w": 850,
+    "h": 75.03125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "El Libro del Pueblo de Dios",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": " (Libreria Editrice Vaticana), ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": "Eclo 15,11–20",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": ".",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "shapes": [
+   {
+    "cls": "shp axis",
+    "x": 91,
+    "y": 451.203125,
+    "w": 2,
+    "h": 471.125,
+    "fill": "C9BCA8",
+    "line": null,
+    "lw": 0,
+    "radius": 0,
+    "round": false
+   },
+   {
+    "cls": "shp dot",
+    "x": 80,
+    "y": 443.203125,
+    "w": 24,
+    "h": 24,
+    "fill": "7A1C2A",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp dot",
+    "x": 80,
+    "y": 598.953125,
+    "w": 24,
+    "h": 24,
+    "fill": "7A1C2A",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp dot",
+    "x": 80,
+    "y": 802.578125,
+    "w": 24,
+    "h": 24,
+    "fill": "7A1C2A",
+    "line": null,
+    "lw": 0,
+    "radius": 50,
+    "round": true
+   },
+   {
+    "cls": "shp box ana",
+    "x": 80,
+    "y": 952.328125,
+    "w": 850,
+    "h": 312.9375,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1425.484375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 151.15625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "PROFETAS",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "7 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "DEUTERONOMIO · EZEQUIEL · MATEO",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 69.953125,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Del «elige» al «no quisiste»",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 132,
+    "y": 437.203125,
+    "w": 798,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "MOISÉS · DT 30,15.19",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 132,
+    "y": 475.203125,
+    "w": 798,
+    "h": 95.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 47.88,
+    "runs": [
+     {
+      "t": "«Hoy pongo delante de ti la vida y la felicidad, la muerte y la desdicha. (…) Elige la vida.»",
+      "font": "EB Garamond",
+      "size": 38,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 132,
+    "y": 592.953125,
+    "w": 798,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "EZEQUIEL · EZ 18,23.32",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 132,
+    "y": 630.953125,
+    "w": 798,
+    "h": 143.625,
+    "align": "left",
+    "rtl": false,
+    "lh": 47.88,
+    "runs": [
+     {
+      "t": "«¿Acaso deseo yo la muerte del pecador (…) y no que se convierta de su mala conducta y viva? (…) Conviértanse, entonces, y vivirán.»",
+      "font": "EB Garamond",
+      "size": 38,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl b",
+    "x": 132,
+    "y": 796.578125,
+    "w": 798,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "JESÚS · MT 23,37",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 132,
+    "y": 834.578125,
+    "w": 798,
+    "h": 95.75,
+    "align": "left",
+    "rtl": false,
+    "lh": 47.88,
+    "runs": [
+     {
+      "t": "«¡Cuántas veces quise reunir a tus hijos (…), y tú no quisiste!»",
+      "font": "EB Garamond",
+      "size": 38,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 110,
+    "y": 978.328125,
+    "w": 790,
+    "h": 126.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.16,
+    "runs": [
+     {
+      "t": "Quién quiere reunir: Jesús («quise»). A quién: a los hijos de Jerusalén. Quién se niega: ellos; el griego dice ",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "οὐκ ἠθελήσατε",
+      "font": "EB Garamond",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": ", ‘no quisisteis’, en plural.",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 110,
+    "y": 1112.796875,
+    "w": 790,
+    "h": 126.46875,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.16,
+    "runs": [
+     {
+      "t": "La negativa se atribuye a quienes la oponen, no a un decreto. No basta para una teoría completa de la libertad.",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb after",
+    "x": 80,
+    "y": 1287.265625,
+    "w": 850,
+    "h": 84.3125,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.16,
+    "runs": [
+     {
+      "t": "La iniciativa sigue siendo de Dios: «Nadie puede venir a mí, si no lo atrae el Padre» (Jn 6,44).",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1444.484375,
+    "w": 850,
+    "h": 37.515625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "El Libro del Pueblo de Dios",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": ". Griego: SBLGNT.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "shapes": [
+   {
+    "cls": "shp chip",
+    "x": 80,
+    "y": 437.203125,
+    "w": 200.234375,
+    "h": 54.796875,
+    "fill": null,
+    "line": "5A4F44",
+    "lw": 2,
+    "radius": 40,
+    "round": false
+   },
+   {
+    "cls": "shp chip",
+    "x": 450.5625,
+    "y": 437.203125,
+    "w": 157.453125,
+    "h": 54.796875,
+    "fill": null,
+    "line": "5A4F44",
+    "lw": 2,
+    "radius": 40,
+    "round": false
+   },
+   {
+    "cls": "shp chip",
+    "x": 778.34375,
+    "y": 437.203125,
+    "w": 151.65625,
+    "h": 54.796875,
+    "fill": null,
+    "line": "5A4F44",
+    "lw": 2,
+    "radius": 40,
+    "round": false
+   },
+   {
+    "cls": "shp card",
+    "x": 80,
+    "y": 516,
+    "w": 850,
+    "h": 239.421875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp card",
+    "x": 80,
+    "y": 773.421875,
+    "w": 850,
+    "h": 293.796875,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp card",
+    "x": 80,
+    "y": 1085.21875,
+    "w": 850,
+    "h": 209.578125,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1425.484375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 167.359375,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "EL QUERER",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "8 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "OTROS HADICES Y ALEYAS",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 69.953125,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Saber, escribir, decretar",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 104,
+    "y": 447.203125,
+    "w": 152.234375,
+    "h": 34.796875,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.8,
+    "runs": [
+     {
+      "t": "Presciencia",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr",
+    "x": 354.0625,
+    "y": 447.59375,
+    "w": 22.6875,
+    "h": 34,
+    "align": "left",
+    "rtl": false,
+    "lh": 34,
+    "runs": [
+     {
+      "t": "→",
+      "font": "Source Serif 4",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 474.5625,
+    "y": 447.203125,
+    "w": 109.453125,
+    "h": 34.796875,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.8,
+    "runs": [
+     {
+      "t": "Registro",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb arr",
+    "x": 681.84375,
+    "y": 447.59375,
+    "w": 22.6875,
+    "h": 34,
+    "align": "left",
+    "rtl": false,
+    "lh": 34,
+    "runs": [
+     {
+      "t": "→",
+      "font": "Source Serif 4",
+      "size": 34,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 802.34375,
+    "y": 447.203125,
+    "w": 103.65625,
+    "h": 34.796875,
+    "align": "left",
+    "rtl": false,
+    "lh": 34.8,
+    "runs": [
+     {
+      "t": "Decreto",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 532,
+    "w": 798,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "BUJARI 6594",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb x",
+    "x": 106,
+    "y": 570,
+    "w": 798,
+    "h": 120.5625,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.2,
+    "runs": [
+     {
+      "t": "Antes de nacer: sustento, plazo y si será desdichado o dichoso. Al final, «se le adelanta lo escrito» y obra según ello.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb y",
+    "x": 106,
+    "y": 700.5625,
+    "w": 798,
+    "h": 38.859375,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.86,
+    "runs": [
+     {
+      "t": "Registro que se cumple. Que lo escrito cause es otro paso.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 789.421875,
+    "w": 798,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "MUSLIM 2647A",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 106,
+    "y": 827.421875,
+    "w": 798,
+    "h": 136.078125,
+    "align": "left",
+    "rtl": false,
+    "lh": 45.36,
+    "runs": [
+     {
+      "t": "«—¿No nos atendremos a lo que tenemos escrito y dejaremos las obras? —Obrad, pues a cada uno se le facilita.»",
+      "font": "EB Garamond",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb y",
+    "x": 106,
+    "y": 973.5,
+    "w": 798,
+    "h": 77.71875,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.86,
+    "runs": [
+     {
+      "t": "El mandato de obrar es parte de la evidencia: supone agentes reales, cuyo obrar Dios facilita.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb lbl",
+    "x": 106,
+    "y": 1101.21875,
+    "w": 798,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "CORÁN 81:28–29 · CF. 76:29–30",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb q",
+    "x": 106,
+    "y": 1139.21875,
+    "w": 798,
+    "h": 90.71875,
+    "align": "left",
+    "rtl": false,
+    "lh": 45.36,
+    "runs": [
+     {
+      "t": "«…para quien de vosotros quiera ir recto. Pero no querréis, a menos que quiera Dios, Señor de los mundos.»",
+      "font": "EB Garamond",
+      "size": 36,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb y",
+    "x": 106,
+    "y": 1239.9375,
+    "w": 798,
+    "h": 38.859375,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.86,
+    "runs": [
+     {
+      "t": "Afirma el querer humano y lo hace depender del divino.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb syn",
+    "x": 80,
+    "y": 1316.796875,
+    "w": 850,
+    "h": 81.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "Síntesis suní: «los siervos son agentes reales, y Dios es el creador de sus actos» (Ibn Taymiyya, ",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": "al-ʿAqīda al-Wāsiṭiyya",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": true,
+      "color": "1E1915",
+      "ls": 0
+     },
+     {
+      "t": ").",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1444.484375,
+    "w": 850,
+    "h": 37.515625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Trad. propia del árabe. Bujari 3208 añade «su obra».",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s9",
+  "shapes": [
+   {
+    "cls": "r men shp",
+    "x": 80,
+    "y": 593.84375,
+    "w": 850,
+    "h": 241.734375,
+    "fill": "EAE1D1",
+    "line": "C9BCA8",
+    "lw": 1,
+    "radius": 4,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 437.203125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 835.578125,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 993.21875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   },
+   {
+    "x": 80,
+    "y": 1425.484375,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 189.65625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "ARGUMENTO",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 859.6875,
+    "y": 214,
+    "w": 70.3125,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "9 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "SILOGISMO Y ALCANCE",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 69.953125,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Qué prueba y qué no",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 458.203125,
+    "w": 150,
+    "h": 31.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "MAYOR",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 254,
+    "y": 452.203125,
+    "w": 676,
+    "h": 127.640625,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.56,
+    "runs": [
+     {
+      "t": "Un Dios veraz no revela como verdaderas dos enseñanzas contradictorias sobre el mismo acto, bajo el mismo aspecto.",
+      "font": "Source Serif 4",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 94,
+    "y": 614.84375,
+    "w": 150,
+    "h": 62.375,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "MENOR,",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "A EXAMEN",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 268,
+    "y": 608.84375,
+    "w": 648,
+    "h": 212.734375,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.56,
+    "runs": [
+     {
+      "t": "Si el decreto previo excusa a Adán precisamente como autor culpable de su desobediencia, esa lectura choca con la enseñanza bíblica que rechaza atribuir a Dios la propia caída para eludir la culpa.",
+      "font": "Source Serif 4",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 856.578125,
+    "w": 150,
+    "h": 31.1875,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.2,
+    "runs": [
+     {
+      "t": "LUEGO",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.88
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 254,
+    "y": 850.578125,
+    "w": 676,
+    "h": 127.640625,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.56,
+    "runs": [
+     {
+      "t": "Bajo esa interpretación, ambas enseñanzas no pueden proceder, como revelaciones verdaderas, del mismo Dios veraz.",
+      "font": "Source Serif 4",
+      "size": 32,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 1011.21875,
+    "w": 850,
+    "h": 122.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "Lo discutible:",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " el alcance exculpatorio que la menor da al decreto. Ibn Taymiyya lo niega: Adán es culpable y perdonado.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 1143.609375,
+    "w": 850,
+    "h": 122.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "Lo que queda:",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " una tensión, no una contradicción. Para más, habría que probar que invocar el decreto del acto es la excusa que prohíbe Sirácida.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb",
+    "x": 80,
+    "y": 1276,
+    "w": 850,
+    "h": 122.390625,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.8,
+    "runs": [
+     {
+      "t": "Otra pregunta:",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": " si ambos adoran al mismo Creador. Según la Iglesia, los musulmanes «adoran con nosotros a un Dios único». Aquí se examina la revelación.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1444.484375,
+    "w": 850,
+    "h": 37.515625,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Concilio Vaticano II, ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": "Lumen gentium",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": " 16.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "shapes": [
+   {
+    "cls": "shp cell a",
+    "x": 80,
+    "y": 665.75,
+    "w": 414,
+    "h": 158.59375,
+    "fill": "EAE1D1",
+    "line": null,
+    "lw": 0,
+    "radius": 6,
+    "round": false
+   },
+   {
+    "cls": "shp cell b",
+    "x": 512,
+    "y": 665.75,
+    "w": 418,
+    "h": 158.59375,
+    "fill": null,
+    "line": "7A1C2A",
+    "lw": 2,
+    "radius": 6,
+    "round": false
+   }
+  ],
+  "lines": [
+   {
+    "x": 80,
+    "y": 1387.96875,
+    "w": 850,
+    "color": "C9BCA8",
+    "wt": 1
+   }
+  ],
+  "texts": [
+   {
+    "cls": "tb rh-l",
+    "x": 80,
+    "y": 214,
+    "w": 115.359375,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "DEBATE",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb rh-r",
+    "x": 844.9375,
+    "y": 214,
+    "w": 85.0625,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "10 / 10",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2
+     }
+    ]
+   },
+   {
+    "cls": "tb kicker",
+    "x": 80,
+    "y": 292,
+    "w": 850,
+    "h": 31.25,
+    "align": "left",
+    "rtl": false,
+    "lh": 31.25,
+    "runs": [
+     {
+      "t": "LA MISMA VARA PARA EL TOMISTA",
+      "font": "Source Serif 4",
+      "size": 25,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 3.5
+     }
+    ]
+   },
+   {
+    "cls": "tb title",
+    "x": 80,
+    "y": 337.25,
+    "w": 850,
+    "h": 139.90625,
+    "align": "left",
+    "rtl": false,
+    "lh": 69.96,
+    "runs": [
+     {
+      "t": "Causar el acto",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     },
+     {
+      "br": true
+     },
+     {
+      "t": "no es causar su defecto",
+      "font": "EB Garamond",
+      "size": 66,
+      "bold": true,
+      "italic": false,
+      "color": "1E1915",
+      "ls": -0.33
+     }
+    ]
+   },
+   {
+    "cls": "tb body",
+    "x": 80,
+    "y": 507.15625,
+    "w": 850,
+    "h": 136.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 45.54,
+    "runs": [
+     {
+      "t": "Para Tomás, Dios causa el acto del pecado en cuanto acto, pero «no es causa del pecado, porque no es causa de que el acto tenga defecto».",
+      "font": "Source Serif 4",
+      "size": 33,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 102,
+    "y": 683.75,
+    "w": 370,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "EL ACTO, COMO ACTO",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 2.4
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 102,
+    "y": 721.75,
+    "w": 370,
+    "h": 80.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.3,
+    "runs": [
+     {
+      "t": "viene de Dios, causa primera",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb h",
+    "x": 536,
+    "y": 685.75,
+    "w": 370,
+    "h": 30,
+    "align": "left",
+    "rtl": false,
+    "lh": 30,
+    "runs": [
+     {
+      "t": "SU DEFECTO MORAL",
+      "font": "Source Serif 4",
+      "size": 24,
+      "bold": true,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 2.4
+     }
+    ]
+   },
+   {
+    "cls": "tb c",
+    "x": 536,
+    "y": 723.75,
+    "w": 370,
+    "h": 80.59375,
+    "align": "left",
+    "rtl": false,
+    "lh": 40.3,
+    "runs": [
+     {
+      "t": "viene de la voluntad que se aparta",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb cap",
+    "x": 80,
+    "y": 838.34375,
+    "w": 850,
+    "h": 77.71875,
+    "align": "left",
+    "rtl": false,
+    "lh": 38.86,
+    "runs": [
+     {
+      "t": "Como en la cojera: el movimiento viene de la fuerza de andar; lo torcido, de la pierna.",
+      "font": "Source Serif 4",
+      "size": 29,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb body",
+    "x": 80,
+    "y": 936.0625,
+    "w": 850,
+    "h": 128.296875,
+    "align": "left",
+    "rtl": false,
+    "lh": 42.78,
+    "runs": [
+     {
+      "t": "No define la libertad como independencia de Dios. Y admite que Dios no da a algunos la ayuda con la que no pecarían; no se le imputa, porque obra con sabiduría y justicia (a. 1).",
+      "font": "Source Serif 4",
+      "size": 31,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb big",
+    "x": 80,
+    "y": 1094.359375,
+    "w": 850,
+    "h": 177,
+    "align": "left",
+    "rtl": false,
+    "lh": 59,
+    "runs": [
+     {
+      "t": "Si la culpa de Adán ya estaba perdonada, ¿qué aporta a su victoria el decreto ",
+      "font": "EB Garamond",
+      "size": 50,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     },
+     {
+      "t": "de su propio acto?",
+      "font": "EB Garamond",
+      "size": 50,
+      "bold": false,
+      "italic": false,
+      "color": "7A1C2A",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb cta",
+    "x": 80,
+    "y": 1287.359375,
+    "w": 850,
+    "h": 39,
+    "align": "left",
+    "rtl": false,
+    "lh": 39,
+    "runs": [
+     {
+      "t": "Respóndeme con fuentes en los comentarios.",
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "1E1915",
+      "ls": 0
+     }
+    ]
+   },
+   {
+    "cls": "tb app",
+    "x": 80,
+    "y": 1406.96875,
+    "w": 850,
+    "h": 75.03125,
+    "align": "left",
+    "rtl": false,
+    "lh": 37.52,
+    "runs": [
+     {
+      "t": "Tomás de Aquino, ",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": "Suma teológica",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": true,
+      "color": "5A4F44",
+      "ls": 0
+     },
+     {
+      "t": " I-II, q. 79, aa. 1–2. Trad. propia del latín.",
+      "font": "Source Serif 4",
+      "size": 28,
+      "bold": false,
+      "italic": false,
+      "color": "5A4F44",
+      "ls": 0
+     }
+    ]
+   }
+  ]
+ }
+]
