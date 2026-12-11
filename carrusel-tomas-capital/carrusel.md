@@ -1,108 +1,367 @@
 # ¿Puede ganar dinero quien solo aporta el capital? Santo Tomás respondió en el siglo XIII
 
-Carrusel para TikTok en español de España: 9 diapositivas, pie de publicación, tres fichas de debate y fuentes con localizador.
+Carrusel para TikTok en español de España, versión académica ampliada: 21 diapositivas en siete bloques (planteamiento; metafísica del dominio; metafísica del dinero; el caso resuelto; comercio y fines; escolástica hispana; historiografía y argumentos), pie de publicación, tres fichas de debate y fuentes con localizador.
 
 **Criterios de cita**
 
 - **Comillas:** solo para palabras cotejadas en la edición enlazada.
 - **Suma Teológica:** se cita por la traducción española de hjg.com.ar. En cada referencia se distingue entre las **objeciones** iniciales, el **cuerpo** del artículo («Respondo») y las **respuestas a las objeciones** («ad 1», «ad 5»…).
 - **Azpilcueta:** se cita con la ortografía modernizada de la edición crítica del CSIC (1965), a través de un estudio académico. No he visto el facsímil de 1556.
+- **Interpretación propia:** cuando una diapositiva propone una lectura o reconstruye un silogismo a partir de varios pasajes, la referencia lo indica.
 
 ---
 
-## 1. Carrusel (9 diapositivas)
+## 1. Carrusel (21 diapositivas)
 
 ### Diapositiva 1
 
-**El vecino no ha cosido ni un zapato. ¿Por qué cobra?**
+*Un caso para tomar partido*
 
-Un artesano fabrica zapatos. Su vecino pone el dinero para el cuero y las herramientas. El vecino no ha fabricado un solo zapato. ¿Con qué derecho se lleva una parte de las ganancias? Decide antes de deslizar: ¿justo o injusto?
+**¿Puede ganar dinero quien solo aporta el capital?**
 
-> Caso inventado para explicar el problema. Tomás habla de comerciantes y artesanos, pero no cuenta esta historia.
+Santo Tomás respondió en el siglo XIII
+
+- **El artesano** — Fabrica los zapatos
+- **El vecino** — Pone el dinero para el cuero y las herramientas
+
+El vecino no ha fabricado un solo zapato. **¿Con qué derecho se lleva una parte de las ganancias?**
+
+- Justo
+- Injusto
+
+> Caso inventado para explicar el problema: Tomás habla de comerciantes y artesanos, pero no cuenta esta historia. Desliza: la respuesta depende de una sola condición.
 
 ### Diapositiva 2
 
-**Cambia una sola condición y cambia la respuesta**
+*Planteamiento*
 
-**Acuerdo 1 · préstamo.** El artesano devolverá todo aunque fracase. El dinero ya es suyo, y el riesgo también: el vecino no debe exigir más.
+**Tres tesis de distinta fuerza**
 
-**Acuerdo 2 · sociedad.** El vecino puede perder su aportación. Su dinero «sigue siendo suyo», y puede exigir «como fruto de una cosa suya, una parte de las ganancias».
+- **Débil (antecedente)** — Tomás ofreció una justificación moral explícita de la propiedad privada, del lucro comercial y de la ganancia del socio que arriesga su capital.
+- **Media (raíces)** — Ideas centrales de la economía de mercado tienen raíces intelectuales católicas.
+- **Fuerte (origen causal)** — El capitalismo nació del tomismo. Exige pruebas de recepción, de transmisión y de influencia en instituciones.
 
-> Suma Teológica II-II, q. 78, a. 2, respuesta a la objeción 5.
+**Cómo leer un artículo de la Suma.** Objeciones (tesis que Tomás va a refutar) · «Contra esto» (una autoridad en contra) · **Respondo (su doctrina)** · Ad 1, 2… (respuestas a las objeciones). Citar una objeción como si fuera de Tomás es el error más frecuente. Aquí se indica siempre qué parte se cita.
+
+> Suma Teológica, I-II y II-II, traducción española de hjg.com.ar.
 
 ### Diapositiva 3
 
-**¿Y el que compra barato para vender caro?**
+*I · Metafísica del dominio*
 
-Tomás ve en el comercio «cierta torpeza», pero el lucro no es vicioso por esencia. Es lícito un «moderado lucro» ordenado a un fin: mantener a la familia, socorrer a necesitados, que no falten las cosas necesarias. Pregunta incómoda: ¿y si ganar pasa a ser el fin último?
+**Antes de ser del vecino, el dinero es de Dios**
 
-> II-II, q. 77, a. 4, cuerpo del artículo y respuesta a la objeción 1.
+Tomás distingue dos maneras de considerar las cosas exteriores:
+
+- **En cuanto a su naturaleza** — «no está sometida a la potestad humana, sino solamente a la divina»
+- **En cuanto a su uso** — «en este sentido tiene el hombre el dominio natural de las cosas exteriores»
+
+¿Por qué? Porque ese dominio **«compete al hombre por su razón, en la que reside la imagen de Dios»**.
+
+**Consecuencia.** El dominio humano es **derivado y funcional**: «Dios tiene el dominio principal de todas las cosas». El vecino no es un soberano absoluto de su dinero, sino un administrador racional de su uso.
+
+> II-II, q. 66, a. 1: cuerpo del artículo («Respondo») y respuesta a la objeción 1.
 
 ### Diapositiva 4
 
-**Tuyo para gestionarlo, no solo para ti**
+*I · Metafísica del dominio*
 
-¿Por qué ha de ser privado el dinero del vecino? Tomás da tres razones: cuidamos más lo propio, hay más orden y hay más paz. Pero en el uso los bienes deben tenerse «como comunes», para compartirlos ante las necesidades ajenas. Gestión privada, deber de compartir.
+**Por qué la propiedad privada es razonable**
 
-> II-II, q. 66, a. 2, cuerpo del artículo.
+Sobre la **«potestad de gestión y disposición»**, Tomás dice que es lícito poseer como propio, y «necesario a la vida humana por tres motivos»:
+
+- **1** — **Diligencia.** «cada uno es más solícito en gestionar aquello que con exclusividad le pertenece»
+- **2** — **Orden.** «se administran más ordenadamente las cosas humanas si a cada uno le incumbe el cuidado de sus propios intereses»
+- **3** — **Paz.** «el estado de paz entre los hombres se mantiene si cada uno está contento con lo suyo»
+
+**Estatuto metafísico.** No es de derecho natural, pero tampoco va contra él: es **«un desarrollo de éste hecho por la razón humana»**. La propiedad privada es una determinación racional, no un dato de la naturaleza.
+
+> II-II, q. 66, a. 2: cuerpo del artículo y respuesta a la objeción 1.
 
 ### Diapositiva 5
 
-**Azpilcueta, 1556: cuando sobra dinero, el dinero vale menos**
+*I · Metafísica del dominio*
 
-En Francia, con menos dinero, pan y jornales cuestan menos que en España; y España encareció con el oro y la plata de las Indias. La causa: el dinero «vale más donde y cuando hay falta de él». Más monedas, mismos zapatos: cada moneda compra menos.
+**Tuyo para gestionarlo, no solo para ti**
 
-Intuición pionera, no teoría monetaria completa. Y ya en plena Reforma.
+**En cuanto al uso · q. 66, a. 2.** «no debe tener el hombre las cosas exteriores como propias, sino como comunes, de modo que fácilmente dé participación de éstas en las necesidades de los demás»
 
-> Azpilcueta, *Comentario resolutorio de cambios*, n.º 51 (ed. CSIC 1965, pp. 74 y ss.; ortografía modernizada).
+**Necesidad extrema · q. 66, a. 7.** «Las cosas que son de derecho humano no pueden derogar el derecho natural». Por eso «los bienes superfluos, que algunas personas poseen, son debidos por derecho natural al sostenimiento de los pobres», y quien toma lo ajeno en necesidad urgente no comete, propiamente, hurto.
+
+**La lectura correcta.** Gestión privada y destino común no compiten: están en planos distintos. Esto separa a Tomás de cualquier idea de propiedad **absoluta**.
+
+> II-II, q. 66, a. 2, cuerpo; q. 66, a. 7, cuerpo. La fórmula «en caso de necesidad todas las cosas son comunes» está en el «Contra esto» de a. 7, no en el cuerpo.
 
 ### Diapositiva 6
 
-**Quién sostiene qué (y qué no)**
+*II · Metafísica del dinero*
 
-- **Schumpeter:** los escolásticos tardíos son quienes más se acercan a ser los fundadores de la economía científica. Habla del análisis, no del capitalismo.
-- **Grice-Hutchinson:** recopiló la teoría monetaria española de 1544–1605.
-- **Chafuen:** ideas de mercado antes del siglo XVIII.
-- **Novak:** la Iglesia medieval como cuna institucional del capitalismo.
+**Uso y sustancia: por qué la usura es injusta**
 
-> Schumpeter 1954, p. 97 · Grice-Hutchinson 1952 · Chafuen 2003 · Novak, *Religion & Liberty* 10/3.
+- **Vino, trigo** — Su uso es su consumo: «no deban computarse separadamente el uso de la cosa y la cosa misma». (Cobrar el uso: no.)
+- **Una casa** — Habitarla no la destruye: uso y dominio se separan. (Alquiler: sí.)
+
+Quien vende el vino y además su uso **«vendería dos veces la misma cosa o vendería lo que no existe»**.
+
+**¿Y el dinero?** «se ha inventado principalmente para realizar los cambios; y así, el uso propio y principal del dinero es su consumo o inversión». Por eso es ilícito **«percibir un precio por el uso del dinero prestado, que es lo que se denomina la usura»**.
+
+> II-II, q. 78, a. 1: cuerpo del artículo. Tomás sigue a Aristóteles, *Ética* V y *Política* I.
 
 ### Diapositiva 7
 
-**¿Hizo falta Lutero para justificar al socio inversor?**
+*II · Metafísica del dinero*
 
-Si la Reforma hubiera sido condición necesaria, esa defensa no aparecería antes de 1517. Aparece en el siglo XIII. Pero ojo: Weber ya negó que el capitalismo fuera «a creation of the Reformation». Su tesis es otra: un ethos que convierte la ganancia en vocación.
+**El dinero es un medio que se cree fin**
 
-> Weber, *The Protestant Ethic…*, trad. Parsons (1930), p. 91; véanse también las pp. 73–74.
+- **Riquezas naturales** — Alimento, vestido, casa: «sirven para subsanar las debilidades de la naturaleza».
+- **Riquezas artificiales** — Las artificiales, como el dinero, «por sí mismas, no satisfacen a la naturaleza»: son «la medida de las cosas vendibles».
+
+**La asimetría del deseo · ad 3.** «El deseo de riquezas naturales no es infinito, porque las necesidades de la naturaleza tienen un límite. Pero sí es infinito el deseo de riquezas artificiales»
+
+Las artificiales «sólo se buscan en función de las naturales»: tienen **«mucha menos razón de último fin»**. Esto prepara la pregunta incómoda de la diapositiva 12.
+
+> I-II, q. 2, a. 1: cuerpo del artículo y respuesta a la objeción 3.
 
 ### Diapositiva 8
 
-**Justificar no es causar**
+*III · El caso, resuelto*
 
-Que Tomás justificara al socio no prueba que engendrara el capitalismo. Hacen falta pruebas de transmisión. En 1571, Tomás de Mercado dedica su *Suma* al Consulado de Mercaderes de Sevilla y exige «que el principal se exponga a pérdida y ganancia». Pero fue un mercader quien le pidió escribirla.
+**Cambia una sola condición y cambia la respuesta**
 
-> Mercado, *Suma de tratos y contratos* (Sevilla, 1571), epístola dedicatoria y lib. II, cap. IX.
+**La objeción 5 (no es la tesis de Tomás).** Si es lícito ganar con el dinero confiado a un comerciante o artesano, también lo será con el dinero prestado.
+
+- **Acuerdo 1 · préstamo** — El que presta «transfiere el dominio»; el prestatario lo posee «con sus propios riesgos» y debe restituirlo íntegro: «el que prestó no deba exigir más».
+- **Acuerdo 2 · sociedad** — «no le transfiere la propiedad de su dinero, sino que éste sigue siendo suyo», y se trabaja «con los riesgos del mismo propietario».
+
+**Respuesta de Tomás · ad 5.** «puede éste exigir lícitamente, como fruto de una cosa suya, una parte de las ganancias que se obtengan»
+
+**Criterio: no «¿trabajaste?», sino «¿sigue siendo tuyo y puedes perderlo?».**
+
+> II-II, q. 78, a. 2: objeción 5 y respuesta a la objeción 5.
 
 ### Diapositiva 9
 
+*III · El caso, resuelto*
+
+**¿Da fruto el dinero? Una tensión técnica**
+
+- **q. 78, a. 3 · usura** — Lo ganado con dinero usurario «no es fruto de estas mismas, sino de la industria humana».
+- **q. 78, a. 2, ad 5 · sociedad** — La parte del socio es «fruto de una cosa suya».
+
+**Lectura propuesta.** El título sobre el fruto sigue al **dominio**. En el préstamo, el dinero pasó a ser del prestatario y lo que gane es fruto de su industria. En la sociedad, el dinero nunca dejó de ser del socio ni de correr a su riesgo.
+
+**Compensaciones · ad 1.** Lícito pactar la compensación de un daño sufrido, «pues esto no es vender el uso del dinero, sino evitar un perjuicio». Ilícito estipular el lucro que se dejará de obtener: «no se debe vender lo que aún no se posee».
+
+> II-II, q. 78, a. 3, cuerpo; a. 2, ad 1 y ad 5. La «lectura propuesta» es interpretación, no texto de Tomás.
+
+### Diapositiva 10
+
+*IV · Comercio y fines*
+
+**¿Y el que compra barato para vender caro?**
+
+Siguiendo a Aristóteles, Tomás distingue dos especies de cambio:
+
+- **Natural y necesario** — Para «satisfacer las necesidades de la vida». Propio del cabeza de familia o de la ciudad.
+- **Lucrativo** — Para obtener lucro: «fomenta el afán de lucro, que no conoce límites, sino que tiende al infinito».
+
+Por eso el comercio, en sí, **«encierre cierta torpeza»**. Pero:
+
+**El giro decisivo.** el lucro «tampoco implica por esencia nada vicioso o contrario a la virtud». Es un fin **indeterminado**: recibe su calificación moral del fin al que se ordena.
+
+> II-II, q. 77, a. 4: cuerpo del artículo. Tomás cita a Aristóteles, *Política* I.
+
+### Diapositiva 11
+
+*IV · Comercio y fines*
+
+**El lucro se vuelve lícito por su fin**
+
+Ocurre cuando alguien destina «el moderado lucro» que obtiene:
+
+- **1** — «al sustento de la familia»
+- **2** — «a socorrer a los necesitados»
+- **3** — o comercia «para servir al interés público, para que no falten a la vida de la patria las cosas necesarias»
+
+**Entonces.** «no busca el lucro como un fin, sino remuneración de su trabajo»
+
+Piensa en quien lleva grano adonde escasea. El lugar, el tiempo y el «peligro» del transporte justifican vender más caro, pero Tomás lo dice en ad 2 de quien vende **sin ser comerciante**.
+
+> II-II, q. 77, a. 4: cuerpo del artículo y respuesta a la objeción 2. El ejemplo del grano es nuestro.
+
+### Diapositiva 12
+
+*IV · Comercio y fines*
+
+**La pregunta incómoda: ¿y si ganar es el fin último?**
+
+**Lo que Tomás reprocha · ad 1.** Se condena al comerciante **«en cuanto que hace del lucro su último fin»**. Pero «puede proponerse lícitamente el lucro mismo, no como fin último, sino en orden a otro fin necesario u honesto».
+
+La acción externa puede ser idéntica: comprar, transportar, vender. Lo que cambia es el **orden de los fines**.
+
+- **Si** — El deseo de riquezas artificiales es infinito (I-II, q. 2, a. 1, ad 3).
+- **Y** — El fin último no puede estar en las riquezas (mismo artículo).
+- **Luego** — Quien hace del beneficio su fin último pone lo ilimitado en el lugar de lo último.
+
+> II-II, q. 77, a. 4, respuesta a la objeción 1; I-II, q. 2, a. 1. El silogismo enlaza ambos pasajes; es reconstrucción, no cita.
+
+### Diapositiva 13
+
+*IV · Comercio y fines*
+
+**El precio justo no es una cifra exacta**
+
+La compraventa existe «en interés común de ambas partes» y exige «igualdad de la cosa». Medir esa igualdad es la función del dinero:
+
+«el valor de las cosas que están destinadas al uso del hombre se mide por el precio a ellas asignado, para lo cual se ha inventado la moneda»
+
+**Ad 1: un margen, no un punto.** «el justo precio de las cosas a veces no está exactamente determinado, sino que más bien se fija por medio de cierta estimación aproximada»
+
+El fraude es «absolutamente un pecado». En cambio, la utilidad extra del comprador no se cobra: «nadie debe cobrar a otro lo que no le pertenece». Los salmantinos dedicarán capítulos enteros al precio «donde no hay tasa».
+
+> II-II, q. 77, a. 1: cuerpo y respuesta a la objeción 1. Mercado, *Suma de tratos y contratos*, lib. II, cap. VIII (título).
+
+### Diapositiva 14
+
+*V · Escolástica hispana*
+
+**1556: Azpilcueta corrige a Aristóteles con Tomás**
+
+**Contra Aristóteles.** El cambio de dineros le pareció mal por no tener «otro fin, sino el de ganancia, que es un fin sin fin».
+
+**Con Tomás.** «Pero porque el mesmo Santo Tomás dice que la arte de mercadear es lícita si el fin es ganancia moderada…»
+
+**Y aparecen los zapatos.** «Como el uso de los zapatos para tratando en ellos ganar, diferente es del primero para que se hallaron, que es el de calzar, pero no por eso es contra su naturaleza»
+
+Un uso secundario no es antinatural. Es **recepción documentada** de Tomás en el siglo XVI.
+
+> Azpilcueta, *Comentario resolutorio de cambios* (Salamanca, 1556), ed. CSIC 1965, pp. 22 y ss., citado por Muñoz (2018); ortografía modernizada.
+
+### Diapositiva 15
+
+*V · Escolástica hispana*
+
+**Cuando sobra dinero, el dinero vale menos**
+
+El problema moral: «no se puede saber, si la conmutación de haber un dinero por otro es justa, sin saber el valor de entrambos».
+
+- **Francia** — Menos dinero: «valen mucho menos el pan, vinos, paños, manos y trabajos»
+- **España tras las Indias** — Oro y plata: todo se daba por menos «que después que las Indias descubiertas la cubrieron de oro y plata»
+
+**El mecanismo.** «el dinero vale más donde y cuando hay falta de él, que donde, y cuando hay abundancia»
+
+Más monedas, mismos zapatos: cada moneda compra menos. **Intuición pionera, no teoría monetaria completa**: no hay velocidad de circulación ni ecuación de cambio. Y escribe ya en plena Reforma.
+
+> Azpilcueta, *Comentario resolutorio de cambios*, ed. CSIC 1965, p. 66 y n.º 51, pp. 74 y ss., citado por Muñoz (2018); ortografía modernizada.
+
+### Diapositiva 16
+
+*V · Escolástica hispana*
+
+**Sevilla, 1571: la doctrina llega a los mercaderes**
+
+Tomás de Mercado dedica su *Suma* «Al insigne y celebre Consulado de Mercaderes de Sevilla». Sobre el fin del negocio: «Otro segundo intento les señala Santo Tomás».
+
+**Las compañías con Indias · cap. IX.** «que el principal se exponga a pérdida y ganancia». Lo contrario es «usura paliada». Y el trabajo también cuenta como aportación: «oro pone quien su solicitud, sudor e industria mete».
+
+- **Lo que demuestra** — Transmisión: la doctrina llega en castellano a un consulado de comerciantes.
+- **Lo que no** — Causalidad: un mercader, Angelo Brunengo, le «compelió» a escribirla.
+
+> Mercado, *Suma de tratos y contratos* (Sevilla, 1571): epístola dedicatoria; lib. II, caps. IV y IX. En el cap. IX apela a «el derecho», no a Tomás por su nombre.
+
+### Diapositiva 17
+
+*VI · Quién sostiene qué*
+
+**Cuatro autores, cuatro tesis distintas**
+
+- **Schumpeter 1954, p. 97** — Los escolásticos tardíos *«come nearer than does any other group to having been the 'founders' of scientific economics»*. **Origen del análisis, no del sistema.**
+- **Grice-Hutchinson 1952** — Recopiló la teoría monetaria española de 1544–1605. Historia de las ideas monetarias.
+- **Chafuen 2003** — Ideas de libre mercado antes del siglo XVIII: propiedad, precio, salarios, beneficio e interés en los escolásticos tardíos.
+- **Novak** — Tesis institucional: la Iglesia medieval fue *«the main locus for the first flowerings of capitalism»*. Se apoya en el historiador Randall Collins, no en la Suma.
+
+> Schumpeter, *History of Economic Analysis* · Grice-Hutchinson, *The School of Salamanca* · Chafuen, *Faith and Liberty* (según su editor) · Novak, *Religion & Liberty* 10/3.
+
+### Diapositiva 18
+
+*VII · Argumento A*
+
+**Nadie puede invocar a Tomás para condenar toda renta del capital**
+
+- **Mayor** — Si toda ganancia de quien aporta capital sin trabajar en el oficio fuese intrínsecamente injusta, también lo sería, por ese solo motivo, la del socio.
+- **Menor** — Tomás declara lícita la del socio que conserva dominio y riesgo (q. 78, a. 2, ad 5).
+- **Conclusión** — La condena universal no puede apoyarse en Tomás.
+
+**Alcance.** Muestra lo que se sigue de su doctrina. A quien rechaza su teoría de la propiedad hay que defenderle además la premisa de fondo: conservar el dominio y soportar la pérdida es una aportación real.
+
+**Objeción más seria:** Tomás condena el interés del préstamo, la forma más común de rendimiento del capital. **Respuesta:** por eso la conclusión se limita al capital expuesto a riesgo.
+
+> II-II, q. 78, a. 1 (cuerpo) y a. 2 (ad 5).
+
+### Diapositiva 19
+
+*VII · Argumento B*
+
+**¿Hizo falta Lutero para justificar al socio inversor?**
+
+- **Mayor** — Si la Reforma hubiera sido condición necesaria de esa justificación, no podría documentarse antes de 1517.
+- **Menor** — Tomás la formula en el siglo XIII.
+- **Conclusión** — La Reforma no fue necesaria para esa justificación concreta.
+
+**Pero Weber no defendía eso.** Llama «foolish and doctrinaire» la tesis de que el capitalismo sea *«a creation of the Reformation»*. Lee la *turpitudo* de Tomás como «a high degree of concession» y pregunta por otra cosa: el lucro como fin en sí *«as a calling»*.
+
+Tomás tolera el lucro ordenado a fines; no lo convierte en vocación. La pregunta de Weber queda abierta.
+
+> Weber, *The Protestant Ethic…*, trad. Parsons (1930), pp. 73–74 y 91. «Cierta torpeza» es la traducción española de q. 77, a. 4.
+
+### Diapositiva 20
+
+*VII · Argumento C*
+
+**Justificar no es causar**
+
+Que una doctrina anterior justificara una práctica no prueba que causara el sistema que la incorporó. Para la tesis fuerte hacen falta tres escalones:
+
+- ✓ **Recepción.** Azpilcueta cita a «Santo Tomás» para legitimar el comercio (1556).
+- ✓ **Transmisión a comerciantes.** Mercado escribe para el Consulado de Sevilla (1571).
+- ? **Influencia institucional.** Contratos, ordenanzas o sentencias que cambien *por* esa doctrina. No documentado aquí.
+
+**La objeción más seria.** Los mercaderes buscaron a los teólogos, no al revés: la práctica pudo ir primero. Aun así, la escolástica aportó **criterios que excluían contratos** («usura paliada») y **análisis** (el valor del dinero).
+
+> Azpilcueta, ed. CSIC 1965, p. 22 s.; Mercado 1571, epístola y lib. II, cap. IX.
+
+### Diapositiva 21
+
+*Volvamos al zapatero*
+
 **Entonces, ¿con qué derecho cobra el vecino?**
 
-Con el derecho de quien sigue siendo dueño y puede perderlo todo. Si solo prestó, Tomás no le deja cobrar más. «El capitalismo tiene raíces intelectuales católicas»: defendible. «Nació del tomismo»: falta demostrar la recepción y la influencia. ¿Qué acuerdo firmarías tú?
+Con el de quien sigue siendo dueño **y puede perderlo todo**: cobra «como fruto de una cosa suya». Si solo prestó, Tomás no le deja exigir más.
 
-> II-II, q. 78, a. 2, respuesta a la objeción 5 · fuentes completas en el pie y en el primer comentario.
+- **Demostrado** — Un antecedente: justificación moral del socio, del lucro ordenado y de la gestión privada.
+- **Defendible** — Raíces intelectuales católicas, con recepción documentada en Salamanca y Sevilla.
+
+**Pendiente.** «El capitalismo nació del tomismo» exige pruebas de influencia institucional. Y Juan Pablo II distinguió dos sentidos: sí a la «economía libre»; ante una libertad sin «sólido contexto jurídico», «la respuesta es absolutamente negativa».
+
+¿Qué acuerdo firmarías tú?
+
+> II-II, q. 78, a. 2, ad 5 · Juan Pablo II, *Centesimus annus* (1991), n.º 42 · Fuentes completas en el pie y en el primer comentario.
 
 ---
 
-## 2. Pie de publicación (≈ 190 palabras)
+## 2. Pie de publicación (≈ 215 palabras)
 
 Un artesano hace zapatos. Su vecino pone el dinero. El vecino no cose nada, ¿y aun así cobra parte de las ganancias?
 
 Santo Tomás de Aquino respondió en el siglo XIII, y su respuesta depende de una sola condición. Si el vecino presta y exige que se lo devuelvan todo pase lo que pase, el dinero ya es del artesano, y pedir más es usura. Si entra como socio y arriesga perderlo, el dinero sigue siendo suyo, y puede reclamar parte de las ganancias «como fruto de una cosa suya» (Suma Teológica II-II, q. 78, a. 2, ad 5).
 
 En el carrusel:
-- por qué Tomás permite el lucro del comerciante, pero no como fin último;
-- por qué defiende la propiedad privada sin olvidar las necesidades ajenas;
-- cómo Azpilcueta vio en 1556 que el dinero pierde valor cuando abunda.
+- la metafísica del dominio: Dios tiene el dominio principal y el hombre, el del uso;
+- por qué la usura es injusta: el dinero se consume con su uso;
+- por qué el deseo de dinero tiende al infinito y no puede ser fin último;
+- por qué Tomás permite el lucro moderado y ordenado a fines, y qué es el precio justo;
+- cómo Azpilcueta citó a Tomás y vio en 1556 que el dinero pierde valor cuando abunda;
+- cómo llegó la doctrina a los mercaderes de Sevilla en 1571.
 
 Y lo que NO demuestra todo esto: justificar una práctica no es causar un sistema. «Raíces católicas del capitalismo» se sostiene; «el capitalismo nació del tomismo» exige más pruebas.
 
@@ -153,7 +412,7 @@ Incluso Juan Pablo II distinguió en 1991 dos sentidos de «capitalismo»: acept
 
 **Objeción más seria:** el argumento B derriba un hombre de paja, porque nadie serio, empezando por Weber, sostuvo que la Reforma fuera necesaria para justificar la inversión.
 
-**Respuesta:** contra Weber, sí lo sería, y por eso la diapositiva 7 lo dice. El silogismo apunta a la versión popular («sin Lutero no habría habido moral del inversor»), que circula mucho. La pregunta de Weber queda abierta y es legítima: si cierto ascetismo protestante difundió después un ethos que hace de la ganancia metódica una *vocación*. Tomás tolera el lucro ordenado a otros fines; no lo convierte en vocación. Esa diferencia es justo la que le interesa a Weber.
+**Respuesta:** contra Weber, sí lo sería, y por eso la diapositiva 19 lo dice. El silogismo apunta a la versión popular («sin Lutero no habría habido moral del inversor»), que circula mucho. La pregunta de Weber queda abierta y es legítima: si cierto ascetismo protestante difundió después un ethos que hace de la ganancia metódica una *vocación*. Tomás tolera el lucro ordenado a otros fines; no lo convierte en vocación. Esa diferencia es justo la que le interesa a Weber.
 
 ### Ficha C. Sobre los límites de la tesis de origen
 
@@ -161,6 +420,9 @@ Incluso Juan Pablo II distinguió en 1991 dos sentidos de «capitalismo»: acept
 - **Premisa mayor:** demostrar que una doctrina anterior justificó una práctica no basta, por sí solo, para demostrar que causó el nacimiento del sistema que incorporó esa práctica.
 - **Premisa menor:** los pasajes de Tomás (q. 66, a. 2; q. 77, a. 4; q. 78, a. 2, ad 5) justifican ciertas prácticas de la economía de mercado.
 - **Conclusión:** establecen un *antecedente intelectual*. La tesis causal exige además pruebas de recepción, de transmisión a juristas o comerciantes y de influencia en las instituciones.
+
+**Recepción documentada: Azpilcueta (1556)**
+- Al defender el oficio de cambiar dinero frente a Aristóteles, para quien su fin era la ganancia, «que es un fin sin fin», escribe: «Pero porque el mesmo Santo Tomás dice que la arte de mercadear es lícita si el fin es ganancia moderada…» (*Comentario resolutorio de cambios*, ed. CSIC 1965, pp. 22 y ss., citado por Muñoz 2018). Es una cita expresa de q. 77, a. 4 en un tratado práctico del siglo XVI.
 
 **Ejemplo documentado de transmisión: Tomás de Mercado, *Suma de tratos y contratos* (Sevilla, 1571)**
 - **Dedicatoria:** la obra va dedicada «Al insigne y celebre Consulado de Mercaderes de Sevilla». Mercado cuenta que Angelo Brunengo, «hombre cursado desde su mocedad en los negocios de esas gradas», le «compelió» a ordenar sus decisiones sobre casos de mercaderes. Añade que la obra la examinaron y aprobaron los teólogos de la Universidad de Salamanca.
@@ -219,21 +481,35 @@ Aun así, a su obra le queda una aportación intelectual real:
 
 No he podido identificar en el sitio el crédito de la traducción, y el texto latino enlazado no estaba disponible.
 
+- **I-II, q. 2, a. 1** («¿Consiste la bienaventuranza del hombre en las riquezas?») — https://hjg.com.ar/sumat/b/c2.html
+  - **Cuerpo:** riquezas naturales que «sirven para subsanar las debilidades de la naturaleza»; las artificiales, como el dinero, «por sí mismas, no satisfacen a la naturaleza» y son «la medida de las cosas vendibles»; «sólo se buscan en función de las naturales»; tienen «mucha menos razón de último fin».
+  - **Ad 3:** «El deseo de riquezas naturales no es infinito, porque las necesidades de la naturaleza tienen un límite. Pero sí es infinito el deseo de riquezas artificiales».
+- **II-II, q. 66, a. 1** — https://hjg.com.ar/sumat/c/c66.html
+  - **Cuerpo:** la naturaleza de las cosas «no está sometida a la potestad humana, sino solamente a la divina»; en cuanto al uso, «tiene el hombre el dominio natural de las cosas exteriores»; ese dominio «compete al hombre por su razón, en la que reside la imagen de Dios».
+  - **Ad 1:** «Dios tiene el dominio principal de todas las cosas».
 - **II-II, q. 66, a. 2** — https://hjg.com.ar/sumat/c/c66.html
+  - **Cuerpo, primera parte:** «potestad de gestión y disposición»; «necesario a la vida humana por tres motivos».
   - **Cuerpo («Respondo»):** las tres razones («cada uno es más solícito en gestionar aquello que con exclusividad le pertenece…»; «se administran más ordenadamente…»; «el estado de paz entre los hombres se mantiene si cada uno está contento con lo suyo») y el uso común: «no debe tener el hombre las cosas exteriores como propias, sino como comunes, de modo que fácilmente dé participación de éstas en las necesidades de los demás».
   - **Ad 1:** la propiedad es «un desarrollo» del derecho natural «hecho por la razón humana».
   - **Ad 3:** Ambrosio «habla de la propiedad en cuanto al uso».
   - **Errata de la edición:** cita «1 Tim 7,18»; debe ser 1 Tim 6,17–18.
+- **II-II, q. 66, a. 7** — https://hjg.com.ar/sumat/c/c66.html
+  - **Contra esto:** «en caso de necesidad todas las cosas son comunes» (es la autoridad inicial, no el cuerpo).
+  - **Cuerpo:** «Las cosas que son de derecho humano no pueden derogar el derecho natural o el derecho divino»; «los bienes superfluos, que algunas personas poseen, son debidos por derecho natural al sostenimiento de los pobres»; en necesidad urgente, tomar lo ajeno «no tiene propiamente razón de hurto ni de rapiña».
+- **II-II, q. 77, a. 1** — https://hjg.com.ar/sumat/c/c77.html
+  - **Cuerpo:** el fraude es «absolutamente un pecado»; la compraventa se instituyó «en interés común de ambas partes» y exige «igualdad de la cosa»; «el valor de las cosas que están destinadas al uso del hombre se mide por el precio a ellas asignado, para lo cual se ha inventado la moneda»; «nadie debe cobrar a otro lo que no le pertenece».
+  - **Ad 1:** «el justo precio de las cosas a veces no está exactamente determinado, sino que más bien se fija por medio de cierta estimación aproximada».
 - **II-II, q. 77, a. 4** — https://hjg.com.ar/sumat/c/c77.html
-  - **Cuerpo:** «cierta torpeza»; el lucro «tampoco implica por esencia nada vicioso»; «moderado lucro»; «para que no falten a la vida de la patria las cosas necesarias»; «remuneración de su trabajo».
-  - **Ad 1:** se reprocha al comerciante «en cuanto que hace del lucro su último fin».
+  - **Cuerpo:** dos especies de cambio según Aristóteles; el lucrativo «fomenta el afán de lucro, que no conoce límites, sino que tiende al infinito»; «cierta torpeza»; el lucro «tampoco implica por esencia nada vicioso o contrario a la virtud»; «moderado lucro»; «para que no falten a la vida de la patria las cosas necesarias»; «remuneración de su trabajo».
+  - **Ad 1:** se reprocha al comerciante «en cuanto que hace del lucro su último fin»; «puede proponerse lícitamente el lucro mismo, no como fin último, sino en orden a otro fin necesario u honesto».
   - **Ad 2:** mejora de la cosa, variación del precio «según la diferencia de lugar o de tiempo» y «peligro» del transporte.
-    - **Matiz:** ad 2 habla de quien compra *sin* intención de revender. Por eso la diapositiva 3 se apoya en el cuerpo del artículo y no en ad 2.
-- **II-II, q. 78, a. 1 y a. 2** — https://hjg.com.ar/sumat/c/c78.html
-  - **a. 1, cuerpo:** el interés del préstamo es «injusto en sí mismo, porque implica la venta de lo que no existe».
+    - **Matiz:** ad 2 habla de quien compra *sin* intención de revender. Por eso la diapositiva 11 presenta el ejemplo del grano con esa advertencia.
+- **II-II, q. 78, a. 1, a. 2 y a. 3** — https://hjg.com.ar/sumat/c/c78.html
+  - **a. 1, cuerpo:** el interés del préstamo es «injusto en sí mismo, porque implica la venta de lo que no existe»; en el vino y el trigo «no deban computarse separadamente el uso de la cosa y la cosa misma»; quien vende ambos «vendería dos veces la misma cosa o vendería lo que no existe»; el dinero «se ha inventado principalmente para realizar los cambios; y así, el uso propio y principal del dinero es su consumo o inversión»; usura es «percibir un precio por el uso del dinero prestado».
   - **a. 2, objeción 5:** el argumento del objetor que compara el préstamo con el dinero confiado a un comerciante.
-  - **a. 2, ad 1:** compensación del daño sufrido.
-  - **a. 2, ad 5 (respuesta de Tomás):** todo lo citado en las diapositivas 2 y 9 y en la ficha A.
+  - **a. 2, ad 1:** compensación del daño sufrido, «pues esto no es vender el uso del dinero, sino evitar un perjuicio»; el lucro cesante no se estipula, porque «no se debe vender lo que aún no se posee».
+  - **a. 3, cuerpo:** lo ganado con dinero usurario «no es fruto de estas mismas, sino de la industria humana».
+  - **a. 2, ad 5 (respuesta de Tomás):** todo lo citado en las diapositivas 8, 9, 18 y 21 y en la ficha A.
 
 ### Martín de Azpilcueta
 
@@ -241,6 +517,7 @@ No he podido identificar en el sitio el crédito de la traducción, y el texto l
 
 - **Cómo se ha consultado:** el texto, con ortografía modernizada, está citado en Rodrigo Muñoz de Juana, «La teología moral escolástica y los orígenes de la ciencia económica: el pensamiento de Martín de Azpilcueta», *Disputatio* 7, n.º 8 (2018), a030, nota 66: https://zenodo.org/records/3566825/files/2018Munoz.pdf
 - **Frase citada:** «el dinero vale más donde y cuando hay falta de él». La comparación de Francia con España y lo que ocurrió en España «después que las Indias descubiertas la cubrieron de oro y plata» están en el mismo pasaje.
+- **Otros pasajes citados por Muñoz:** p. 22 y s. (notas 63–64): Aristóteles y la ganancia, «que es un fin sin fin»; «Pero porque el mesmo Santo Tomás dice que la arte de mercadear es lícita si el fin es ganancia moderada…»; el ejemplo de los zapatos («Como el uso de los zapatos para tratando en ellos ganar…»). P. 66 (nota 65): «no se puede saber, si la conmutación de haber un dinero por otro es justa, sin saber el valor de entrambos».
 - **Sin verificar:** no he visto el facsímil de 1556.
 - **Otra versión del pasaje:** Wikipedia en español trae una versión con pequeñas variantes («do hay menos dinero»), tomada de Artola, *Textos fundamentales para la Historia*: https://es.wikipedia.org/wiki/Mart%C3%ADn_de_Azpilcueta
 
@@ -250,13 +527,15 @@ No he podido identificar en el sitio el crédito de la traducción, y el texto l
 
 - **Epístola nuncupatoria** al Consulado de Mercaderes de Sevilla: el encargo de Angelo Brunengo y el examen por los teólogos de Salamanca.
 - **Lib. II, cap. IV:** «Otro segundo intento les señala Santo Tomás».
-- **Lib. II, cap. IX:** «que el principal se exponga a pérdida y ganancia»; «usura paliada».
+- **Lib. II, cap. VIII (título):** «Cuál es el justo precio donde no hay tasa, y de los monipodios y ventas ilícitas».
+- **Lib. II, cap. IX:** «que el principal se exponga a pérdida y ganancia»; «usura paliada»; «oro pone quien su solicitud, sudor e industria mete».
 
 ### Max Weber
 
 *The Protestant Ethic and the Spirit of Capitalism*, trad. Talcott Parsons (Londres: Allen & Unwin; Nueva York: Scribner, 1930): https://archive.org/details/protestantethics00webe
 
 - **Pp. 73–74 (cap. II):** *turpitudo* en Tomás y la «concession» de la doctrina católica; ninguna «positive ethical sanction».
+- **Pp. 73–74:** «the conception of money-making as an end in itself to which people were bound, as a calling».
 - **P. 91 (cap. III):** «foolish and doctrinaire thesis»; «a creation of the Reformation».
 
 ### Joseph A. Schumpeter
