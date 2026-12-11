@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Santo Tomás y el capital</title>
+<style>
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-Regular.ttf');font-weight:400;font-style:normal}
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-Bold.ttf');font-weight:600;font-style:normal}
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-Italic.ttf');font-weight:400;font-style:italic}
+@font-face{font-family:'EB Garamond';src:url('../fuentes-tipograficas/EBGaramond-BoldItalic.ttf');font-weight:600;font-style:italic}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-Regular.ttf');font-weight:400;font-style:normal}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-Bold.ttf');font-weight:600;font-style:normal}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-Italic.ttf');font-weight:400;font-style:italic}
+@font-face{font-family:'Source Serif 4';src:url('../fuentes-tipograficas/SourceSerif4-BoldItalic.ttf');font-weight:600;font-style:italic}
+@page{size:1080px 1920px;margin:0}
+:root{--paper:#F4EFE6;--ink:#1D1B18;--ink2:#5C554B;--rule:#CFC4B2;--acc:#1E4A3D;--gold:#94661C;--tint:#E7E2D5;--tint2:#E3EBE5}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d6d0c6}
+body{font-family:'Source Serif 4',serif;color:var(--ink);font-kerning:normal;font-variant-ligatures:common-ligatures;-webkit-font-smoothing:antialiased}
+.slide{position:relative;width:1080px;height:1920px;background:var(--paper);overflow:hidden;break-after:page;page-break-after:always}
+.slide:last-child{break-after:auto;page-break-after:auto}
+.rh{position:absolute;left:80px;top:214px;width:850px;display:flex;justify-content:space-between;align-items:baseline}
+.rh div{font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600;line-height:1.2}
+.rh .r{letter-spacing:.08em;font-weight:400}
+.frame{position:absolute;left:80px;top:292px;width:850px;height:1190px;display:flex;flex-direction:column}
+.kicker{font-size:25px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;line-height:1.25}
+.title{font-family:'EB Garamond',serif;font-weight:600;font-size:76px;line-height:1.04;margin:12px 0 36px;letter-spacing:-.005em}
+.acc{color:var(--acc)}
+.b6{font-weight:600}
+.it{font-style:italic}
+.nw{white-space:nowrap}
+.t{font-size:40px;line-height:1.36}
+.t+.t{margin-top:16px}
+.q{font-family:'EB Garamond',serif;font-size:47px;line-height:1.2}
+.lbl{font-size:26px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);font-weight:600;line-height:1.25;margin-bottom:8px}
+.lbl.a{color:var(--acc)}
+.box{background:var(--tint);border-radius:8px;padding:24px 30px}
+.boxa{background:var(--tint2);border-radius:8px;padding:24px 30px}
+.boxl{border:2.5px solid var(--acc);border-radius:8px;padding:22px 28px}
+.gap{margin-top:34px}
+.ref{margin-top:auto;padding-top:16px;border-top:1.5px solid var(--rule);font-size:27px;line-height:1.32;color:var(--ink2)}
+.ref .it{font-style:italic}
+/* portada */
+.s1 .frame{text-align:left}
+.cover-title{font-family:'EB Garamond',serif;font-weight:400;font-size:96px;line-height:1.0;margin:22px 0 0;letter-spacing:-.01em}
+.cover-sub{font-family:'EB Garamond',serif;font-style:italic;font-size:44px;line-height:1.2;color:var(--acc);margin-top:24px}
+.scene{display:flex;align-items:center;gap:0;margin-top:36px}
+.who{flex:1;border-radius:8px;padding:22px 24px;text-align:center}
+.who.a{background:var(--tint)}
+.who.b{border:2.5px solid var(--acc)}
+.who .ic{font-size:76px;line-height:1.1}
+.who .n{font-size:25px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ink2);margin-top:8px;line-height:1.25}
+.who.b .n{color:var(--acc)}
+.who .c{font-size:33px;line-height:1.3;margin-top:6px}
+.plus{flex:0 0 70px;text-align:center;font-family:'EB Garamond',serif;font-size:60px;color:var(--gold)}
+.ask{font-family:'EB Garamond',serif;font-size:48px;line-height:1.16;margin-top:32px}
+.vote{display:flex;gap:18px;margin-top:22px}
+.vote div{flex:1;text-align:center;font-size:34px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;border-radius:8px;padding:18px 0}
+.vote .y{border:2.5px solid var(--acc);color:var(--acc)}
+.vote .n{border:2.5px solid var(--ink);color:var(--ink)}
+/* acuerdos */
+.deal{border-radius:8px;padding:24px 28px}
+.deal.a{background:var(--tint)}
+.deal.b{border:3px solid var(--acc);background:#fff}
+.deal .h{display:flex;justify-content:space-between;align-items:baseline}
+.deal .h .lbl{margin:0}
+.deal .tag{font-size:26px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;line-height:1.25}
+.deal.a .tag{color:var(--ink2)}
+.deal.b .tag{color:var(--acc)}
+.deal .t{margin-top:10px;font-size:38px}
+.deal .q{margin-top:12px;font-size:46px}
+.deal + .deal{margin-top:30px}
+.verdict{display:flex;gap:14px;margin-top:14px}
+.verdict div{font-size:26px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;line-height:1.25;border-radius:6px;padding:8px 14px}
+.verdict .no{background:var(--ink);color:#fff}
+.verdict .si{background:var(--acc);color:#fff}
+/* filas numeradas */
+.rows .row{display:flex;gap:24px;align-items:baseline;border-top:1.5px solid var(--rule);padding:18px 0}
+.rows .row.last{border-bottom:1.5px solid var(--rule)}
+.rows .k{flex:0 0 48px;font-family:'EB Garamond',serif;font-weight:600;font-size:54px;line-height:1;color:var(--acc)}
+.rows .d{flex:1;font-size:40px;line-height:1.3}
+/* comparación */
+.cmp{display:flex;gap:18px}
+.cmp .c{flex:1;border-radius:8px;padding:20px 22px}
+.cmp .c.a{background:var(--tint)}
+.cmp .c.b{border:2.5px solid var(--acc)}
+.cmp .h{font-size:25px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.25}
+.cmp .c.b .h{color:var(--acc)}
+.cmp .big{font-family:'EB Garamond',serif;font-weight:600;font-size:58px;line-height:1.05;margin-top:8px}
+.cmp .x{font-size:35px;line-height:1.3;margin-top:6px}
+/* autores */
+.auth .row{border-top:1.5px solid var(--rule);padding:24px 0}
+.auth .row.last{border-bottom:1.5px solid var(--rule)}
+.auth .nm{font-family:'EB Garamond',serif;font-weight:600;font-size:50px;line-height:1.1;color:var(--acc)}
+.auth .nm span{font-family:'Source Serif 4',serif;font-weight:400;font-size:28px;color:var(--ink2);letter-spacing:.04em}
+.auth .d{font-size:38px;line-height:1.3;margin-top:4px}
+/* silogismo */
+.syl .r{display:flex;gap:20px;border-top:1.5px solid var(--rule);padding:18px 0}
+.syl .r.last{border-bottom:1.5px solid var(--rule)}
+.syl .k{flex:0 0 150px;font-size:26px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink2);line-height:1.3;padding-top:6px}
+.syl .k.a{color:var(--acc)}
+.syl .v{flex:1;font-size:39px;line-height:1.3}
+/* final */
+.fin .q{font-size:58px;line-height:1.18}
+.th{display:flex;gap:18px}
+.th .c{flex:1;border-radius:8px;padding:20px 22px}
+.th .c.a{background:var(--tint2)}
+.th .c.b{background:var(--tint)}
+.th .h{font-size:26px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;line-height:1.25}
+.th .c.a .h{color:var(--acc)}
+.th .c.b .h{color:var(--gold)}
+.th .x{font-family:'EB Garamond',serif;font-size:46px;line-height:1.18;margin-top:8px}
+.th .y{font-size:31px;line-height:1.3;margin-top:8px;color:var(--ink2)}
+.cta{font-family:'EB Garamond',serif;font-style:italic;font-size:60px;line-height:1.2;color:var(--acc);margin-top:48px}
+</style>
+</head>
+<body>
+
+<!-- 1 · El caso -->
+<section class="slide s1" id="s1">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">1 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">Un caso para tomar partido</div>
+    <h1 class="cover-title">El vecino no ha cosido ni un zapato. <span class="acc">¿Por qué cobra?</span></h1>
+    <div class="scene">
+      <div class="who a"><div class="ic">🥾</div><div class="n">El artesano</div><div class="c">Fabrica los zapatos</div></div>
+      <div class="plus">+</div>
+      <div class="who b"><div class="ic">💰</div><div class="n">El vecino</div><div class="c">Pone el dinero para el cuero y las herramientas</div></div>
+    </div>
+    <div class="ask">El vecino no ha fabricado un solo zapato. <span class="b6">¿Con qué derecho se lleva una parte de las ganancias?</span></div>
+    <div class="t gap">Decide antes de deslizar:</div>
+    <div class="vote"><div class="y">Justo</div><div class="n">Injusto</div></div>
+    <div class="ref">Caso inventado para explicar el problema. Tomás habla de comerciantes y artesanos, pero no cuenta esta historia.</div>
+  </div>
+</section>
+
+<!-- 2 · Préstamo o sociedad -->
+<section class="slide" id="s2">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">2 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">La clave · Suma Teológica</div>
+    <h2 class="title">Cambia una sola condición y cambia la respuesta</h2>
+    <div class="deal a">
+      <div class="h"><div class="lbl">Acuerdo 1</div><div class="tag">Préstamo</div></div>
+      <div class="t">El artesano devolverá todo aunque fracase. El dinero ya es suyo, y el riesgo también: el vecino no debe exigir más.</div>
+      <div class="verdict"><div class="no">Cobrar más: no</div></div>
+    </div>
+    <div class="deal b">
+      <div class="h"><div class="lbl a">Acuerdo 2</div><div class="tag">Sociedad</div></div>
+      <div class="t">El vecino puede perder su aportación. Su dinero «sigue siendo suyo», y puede exigir</div>
+      <div class="q">«como fruto de una cosa suya, una parte de las ganancias».</div>
+      <div class="verdict"><div class="si">Cobrar parte: sí</div></div>
+    </div>
+    <div class="t gap"><span class="b6 acc">El criterio no es «¿trabajaste?», sino «¿sigue siendo tuyo y puedes perderlo?».</span></div>
+    <div class="ref">Suma Teológica II-II, q. 78, a. 2, respuesta a la objeción 5.</div>
+  </div>
+</section>
+
+<!-- 3 · El comerciante -->
+<section class="slide" id="s3">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">3 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">El comerciante</div>
+    <h2 class="title">¿Y el que compra barato para vender caro?</h2>
+    <div class="t">Tomás ve en el comercio <span class="b6">«cierta torpeza»</span>, pero el lucro no es vicioso por esencia.</div>
+    <div class="boxa gap">
+      <div class="lbl a">Lícito: un «moderado lucro» con un fin</div>
+      <div class="rows">
+        <div class="row"><div class="k">1</div><div class="d">Mantener a la familia</div></div>
+        <div class="row"><div class="k">2</div><div class="d">Socorrer a los necesitados</div></div>
+        <div class="row last"><div class="k">3</div><div class="d">Que no falten las cosas necesarias</div></div>
+      </div>
+    </div>
+    <div class="boxl gap">
+      <div class="lbl a">Pregunta incómoda</div>
+      <div class="q">¿Y si ganar pasa a ser el fin último?</div>
+    </div>
+    <div class="ref">II-II, q. 77, a. 4, cuerpo del artículo y respuesta a la objeción 1.</div>
+  </div>
+</section>
+
+<!-- 4 · Propiedad -->
+<section class="slide" id="s4">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">4 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">La propiedad</div>
+    <h2 class="title">Tuyo para gestionarlo, no solo para ti</h2>
+    <div class="t">¿Por qué ha de ser privado el dinero del vecino? Tomás da tres razones:</div>
+    <div class="rows gap">
+      <div class="row"><div class="k">1</div><div class="d">Cuidamos más lo propio</div></div>
+      <div class="row"><div class="k">2</div><div class="d">Hay más orden</div></div>
+      <div class="row last"><div class="k">3</div><div class="d">Hay más paz</div></div>
+    </div>
+    <div class="boxa gap">
+      <div class="lbl a">Pero en el uso</div>
+      <div class="t">Los bienes deben tenerse <span class="b6">«como comunes»</span>, para compartirlos ante las necesidades ajenas.</div>
+    </div>
+    <div class="q gap acc">Gestión privada, deber de compartir.</div>
+    <div class="ref">II-II, q. 66, a. 2, cuerpo del artículo.</div>
+  </div>
+</section>
+
+<!-- 5 · Azpilcueta -->
+<section class="slide" id="s5">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">5 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">Escuela de Salamanca</div>
+    <h2 class="title">Azpilcueta, 1556: cuando sobra dinero, el dinero vale menos</h2>
+    <div class="cmp">
+      <div class="c a"><div class="h">Francia</div><div class="big">Menos dinero</div><div class="x">Pan y jornales cuestan menos que en España</div></div>
+      <div class="c b"><div class="h">España tras las Indias</div><div class="big">Oro y plata</div><div class="x">Todo encareció</div></div>
+    </div>
+    <div class="box gap">
+      <div class="lbl">La causa</div>
+      <div class="q">El dinero «vale más donde y cuando hay falta de él».</div>
+    </div>
+    <div class="t gap">Más monedas, mismos zapatos: <span class="b6">cada moneda compra menos.</span></div>
+    <div class="t">Intuición pionera, no teoría monetaria completa. Y ya en plena Reforma.</div>
+    <div class="ref">Azpilcueta, <span class="it">Comentario resolutorio de cambios</span>, n.º 51 (ed. CSIC 1965, pp. 74 y ss.; ortografía modernizada).</div>
+  </div>
+</section>
+
+<!-- 6 · Quién sostiene qué -->
+<section class="slide" id="s6">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">6 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">Los historiadores</div>
+    <h2 class="title">Quién sostiene qué <span class="nw">(y qué no)</span></h2>
+    <div class="auth">
+      <div class="row"><div class="nm">Schumpeter <span>1954</span></div><div class="d">Los escolásticos tardíos son quienes más se acercan a ser los fundadores de la economía científica. <span class="b6 acc">Habla del análisis, no del capitalismo.</span></div></div>
+      <div class="row"><div class="nm">Grice-Hutchinson <span>1952</span></div><div class="d">Recopiló la teoría monetaria española de <span class="nw">1544–1605</span>.</div></div>
+      <div class="row"><div class="nm">Chafuen <span>2003</span></div><div class="d">Ideas de mercado antes del siglo XVIII.</div></div>
+      <div class="row last"><div class="nm">Novak</div><div class="d">La Iglesia medieval como cuna institucional del capitalismo.</div></div>
+    </div>
+    <div class="ref">Schumpeter 1954, p. 97 · Grice-Hutchinson 1952 · Chafuen 2003 · Novak, <span class="it">Religion &amp; Liberty</span> 10/3.</div>
+  </div>
+</section>
+
+<!-- 7 · Weber -->
+<section class="slide" id="s7">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">7 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">La Reforma</div>
+    <h2 class="title">¿Hizo falta Lutero para justificar al socio inversor?</h2>
+    <div class="syl">
+      <div class="r"><div class="k">Si</div><div class="v">La Reforma hubiera sido condición necesaria, esa defensa no aparecería antes de 1517.</div></div>
+      <div class="r"><div class="k">Pero</div><div class="v">Aparece en el siglo XIII.</div></div>
+      <div class="r last"><div class="k a">Luego</div><div class="v b6 acc">La Reforma no fue necesaria para esa justificación.</div></div>
+    </div>
+    <div class="boxl gap">
+      <div class="lbl a">Ojo</div>
+      <div class="t">Weber ya negó que el capitalismo fuera <span class="it">«a creation of the Reformation»</span>. Su tesis es otra: <span class="b6">un ethos que convierte la ganancia en vocación.</span></div>
+    </div>
+    <div class="ref">Weber, <span class="it">The Protestant Ethic…</span>, trad. Parsons (1930), p. 91; véanse también las pp. 73–74.</div>
+  </div>
+</section>
+
+<!-- 8 · Justificar no es causar -->
+<section class="slide" id="s8">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">8 / 9</div></div>
+  <div class="frame">
+    <div class="kicker">Antecedente no es causa</div>
+    <h2 class="title">Justificar no es causar</h2>
+    <div class="t">Que Tomás justificara al socio no prueba que engendrara el capitalismo. Hacen falta pruebas de transmisión.</div>
+    <div class="box gap">
+      <div class="lbl">Sevilla, 1571</div>
+      <div class="t">Tomás de Mercado dedica su <span class="it">Suma</span> al Consulado de Mercaderes de Sevilla y exige</div>
+      <div class="q" style="margin-top:10px">«que el principal se exponga a pérdida y ganancia».</div>
+    </div>
+    <div class="cmp gap">
+      <div class="c a"><div class="h">Lo que demuestra</div><div class="x">La doctrina llegó a los mercaderes.</div></div>
+      <div class="c b"><div class="h">Lo que no</div><div class="x">Fue un mercader quien le pidió escribirla.</div></div>
+    </div>
+    <div class="ref">Mercado, <span class="it">Suma de tratos y contratos</span> (Sevilla, 1571), epístola dedicatoria y lib. II, cap. IX.</div>
+  </div>
+</section>
+
+<!-- 9 · Cierre -->
+<section class="slide" id="s9">
+  <div class="rh"><div>Santo Tomás y el capital</div><div class="r">9 / 9</div></div>
+  <div class="frame fin">
+    <div class="kicker">Volvamos al zapatero</div>
+    <h2 class="title">Entonces, ¿con qué derecho cobra el vecino?</h2>
+    <div class="q">Con el derecho de quien sigue siendo dueño <span class="acc b6">y puede perderlo todo.</span></div>
+    <div class="t gap">Si solo prestó, Tomás no le deja cobrar más.</div>
+    <div class="th gap">
+      <div class="c a"><div class="h">Defendible</div><div class="x">«El capitalismo tiene raíces intelectuales católicas»</div></div>
+      <div class="c b"><div class="h">Falta demostrarlo</div><div class="x">«Nació del tomismo»</div><div class="y">Hacen falta recepción e influencia.</div></div>
+    </div>
+    <div class="cta">¿Qué acuerdo firmarías tú?</div>
+    <div class="ref">II-II, q. 78, a. 2, respuesta a la objeción 5 · fuentes completas en el pie y en el primer comentario.</div>
+  </div>
+</section>
+
+</body>
+</html>
