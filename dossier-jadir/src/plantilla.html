@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El muchacho que mató al-Jaḍir</title>
+<style>
+@font-face{font-family:"Naskh";src:url("../fuentes-tipograficas/NotoNaskhArabic-Regular.ttf");font-weight:400}
+@font-face{font-family:"Naskh";src:url("../fuentes-tipograficas/NotoNaskhArabic-Bold.ttf");font-weight:700}
+@font-face{font-family:"Garamond";src:url("../fuentes-tipograficas/EBGaramond-Regular.ttf");font-weight:400}
+@font-face{font-family:"Garamond";src:url("../fuentes-tipograficas/EBGaramond-Bold.ttf");font-weight:700}
+@font-face{font-family:"Garamond";src:url("../fuentes-tipograficas/EBGaramond-Italic.ttf");font-style:italic}
+@font-face{font-family:"Serif4";src:url("../fuentes-tipograficas/SourceSerif4-Regular.ttf");font-weight:400}
+@font-face{font-family:"Serif4";src:url("../fuentes-tipograficas/SourceSerif4-Bold.ttf");font-weight:700}
+@font-face{font-family:"Serif4";src:url("../fuentes-tipograficas/SourceSerif4-Italic.ttf");font-style:italic}
+@font-face{font-family:"Serif4";src:url("../fuentes-tipograficas/SourceSerif4-BoldItalic.ttf");font-weight:700;font-style:italic}
+
+:root{--ink:#1d1b17;--muted:#5d574c;--green:#1E4A3D;--rule:#cfc6b4;--tint:#f4f0e6;--gold:#8a6a2b}
+@page{size:A4;margin:20mm 18mm 20mm 18mm}
+html{background:#fff}
+body{margin:0;color:var(--ink);font-family:"Serif4",serif;font-size:10pt;line-height:1.5;background:#fff}
+h1,h2,h3,h4{font-family:"Garamond",serif;color:var(--green);font-weight:700;line-height:1.15}
+h2{font-size:21pt;margin:0 0 4mm;break-before:page}
+h3{font-size:14pt;margin:7mm 0 2.5mm;break-after:avoid}
+h4{font-size:11.5pt;margin:5mm 0 1mm;break-after:avoid}
+p{margin:0 0 2.6mm;text-align:justify;hyphens:auto}
+i{font-style:italic}
+.lead{font-size:10.5pt}
+.mine{border-left:0;background:var(--tint);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:2mm}
+.mine p:last-child{margin-bottom:0}
+.mine .lbl{font-family:"Garamond",serif;font-weight:700;color:var(--gold);font-size:9.5pt;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:1mm;break-after:avoid}
+p{orphans:3;widows:3}
+.compact{font-size:9.4pt;line-height:1.42}
+.compact h3{margin-top:4.5mm}
+.compact li{margin-bottom:.6mm}
+
+/* portada */
+.cover{height:257mm;display:flex;flex-direction:column;justify-content:space-between}
+.cover .top{margin-top:30mm}
+.cover .kicker{font-family:"Garamond",serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:10pt}
+.cover h1{font-size:34pt;margin:4mm 0 5mm}
+.cover .sub{font-family:"Garamond",serif;font-size:15pt;color:var(--muted);line-height:1.3;text-align:left}
+.cover .ayah{font-family:"Naskh",serif;font-size:19pt;line-height:2;color:var(--green);text-align:center;margin:12mm 0 2mm}
+.cover .ayah-tr{text-align:center;color:var(--muted);font-style:italic}
+.cover .foot{font-size:9pt;color:var(--muted);border-top:.4pt solid var(--rule);padding-top:3mm}
+.cover .foot p{text-align:left;margin:0 0 1mm}
+
+/* tabla resumen */
+table{border-collapse:collapse;width:100%;font-size:9pt;line-height:1.38;margin:2mm 0 4mm}
+th{font-family:"Garamond",serif;font-size:10.5pt;color:#fff;background:var(--green);text-align:left;padding:2mm 2.4mm}
+td{vertical-align:top;padding:2.2mm 2.4mm;border-bottom:.4pt solid var(--rule)}
+td:first-child{font-family:"Garamond",serif;font-weight:700;color:var(--green);font-size:10.5pt;width:20mm}
+tr{break-inside:avoid}
+.refs{color:var(--muted);font-size:8.3pt}
+
+/* fichas de cita */
+.q{border:.5pt solid var(--rule);border-radius:2mm;padding:3mm 4mm 2.4mm;margin:0 0 4mm;break-inside:auto;background:#fff}
+.qhead{display:flex;gap:3mm;align-items:baseline;border-bottom:.4pt solid var(--rule);padding-bottom:1.6mm;margin-bottom:2mm;break-after:avoid}
+.qid{font-family:"Garamond",serif;font-weight:700;color:#fff;background:var(--green);border-radius:1mm;padding:.2mm 2mm;font-size:10pt;flex:none}
+.qref{font-size:9pt;color:var(--ink)}
+.ar{font-family:"Naskh",serif;font-size:13.2pt;line-height:2.05;text-align:justify;direction:rtl;margin:0 0 2mm;color:#111}
+.tr{font-size:9.8pt}
+.note{font-size:8.6pt;color:var(--muted);font-style:italic;margin-top:1mm}
+.url{font-size:7.6pt;color:var(--muted);margin:1mm 0 0;word-break:break-all;text-align:left}
+.xref{font-size:9pt;color:var(--muted);font-style:italic}
+
+/* anexo */
+.ax{margin:0 0 5mm}
+.ax h4{margin-top:4mm}
+.axref{font-size:8pt;color:var(--muted);word-break:break-all;text-align:left}
+.ar-annex{font-size:11.6pt;line-height:1.95}
+ul{margin:0 0 3mm;padding-left:5mm}
+li{margin-bottom:1.2mm}
+.gloss{display:grid;grid-template-columns:38mm 1fr;column-gap:4mm;row-gap:1.2mm;margin:0}
+.gloss dt{font-weight:700;font-family:"Garamond",serif;color:var(--green);font-size:11pt}
+.gloss dd{margin:0;font-size:9.4pt}
+.toc p{margin:0 0 1.4mm;text-align:left}
+</style>
+</head>
+<body>
+
+<!-- ============================== PORTADA -->
+<section class="cover">
+  <div class="top">
+    <div class="kicker">Dossier de fuentes · Corán 18:74–82</div>
+    <h1>El muchacho que mató al-Jaḍir</h1>
+    <p class="sub">¿Era un niño o un joven? ¿Era inocente? ¿Por qué lo mató?<br>Lo que dicen los comentaristas clásicos del Corán (<i>mufassirūn</i>) y el hadiz, con el texto árabe completo, la traducción y la referencia de cada cita.</p>
+    <p class="ayah" lang="ar" dir="rtl">وَأَمَّا الْغُلَامُ فَكَانَ أَبَوَاهُ مُؤْمِنَيْنِ فَخَشِينَا أَن يُرْهِقَهُمَا طُغْيَانًا وَكُفْرًا</p>
+    <p class="ayah-tr">«En cuanto al muchacho, sus padres eran creyentes, y temimos que les impusiera rebeldía e incredulidad» (18:80)</p>
+  </div>
+  <div class="foot">
+    <p><b>Fuentes:</b> al-Ṭabarī, Ibn Kaṯīr, al-Qurṭubī, al-Baghawī y al-Saʿdī (tafsir); al-Bujārī y Abū Dāwūd (hadiz), con la cadena de Muslim que da al-Baghawī.</p>
+    <p><b>Contenido:</b> {{NFICHAS}} fichas de cita con el árabe completo, la traducción al español y la referencia. Un anexo con el texto íntegro de las 17 entradas de tafsir y los 5 hadices consultados.</p>
+    <p>Diciembre de 2026 · Traducciones propias (véase «Cómo leer este dossier»).</p>
+  </div>
+</section>
+
+<!-- ============================== CÓMO LEER -->
+<h2>Cómo leer este dossier</h2>
+<div class="compact">
+<p>El episodio está en la sura de la Caverna (al-Kahf). Moisés acompaña a un siervo de Dios, al que la tradición llama al-Jaḍir. Este hace tres cosas que Moisés no entiende: agujerea una nave, mata a un muchacho y levanta un muro. Luego explica cada una (18:79–82). Este dossier se ocupa solo del muchacho y responde a tres preguntas:</p>
+<ul>
+  <li><b>Pregunta 1.</b> ¿Era un niño (impúber) o un joven ya adulto?</li>
+  <li><b>Pregunta 2.</b> ¿Era inocente, o había hecho algo?</li>
+  <li><b>Pregunta 3.</b> ¿Por qué lo mató al-Jaḍir?</li>
+</ul>
+<h3>Qué es cada ficha</h3>
+<p>Cada cita lleva un código: <b>C</b> para el Corán, <b>H</b> para al-Bujārī, <b>D</b> para Abū Dāwūd, <b>T</b> para al-Ṭabarī, <b>K</b> para Ibn Kaṯīr, <b>Q</b> para al-Qurṭubī, <b>B</b> para al-Baghawī y <b>S</b> para al-Saʿdī. Cada ficha trae cuatro cosas:</p>
+<ul>
+  <li><b>La referencia:</b> autor, obra y lugar (aleya comentada o número de hadiz).</li>
+  <li><b>El texto árabe completo del pasaje.</b> Está recortado automáticamente del texto descargado, sin teclearlo a mano. Conserva la ortografía, las vocales y la puntuación de la edición digital, erratas incluidas.</li>
+  <li><b>La traducción al español.</b> Lo que va entre corchetes [ ] lo añado yo para que se entienda. «[…]» marca una cadena de transmisión (<i>isnād</i>) o un tramo que resumo; esos tramos sí están en el árabe.</li>
+  <li><b>La dirección exacta del texto</b> en la API de donde se descargó.</li>
+</ul>
+<h3>Avisos</h3>
+<ul>
+  <li><b>Las traducciones son mías.</b> No las ha revisado un arabista. Para cualquier uso académico, coteja el árabe, que es el texto que manda.</li>
+  <li><b>Ediciones.</b> Los tafsir proceden de la edición digital de quran.com. Al-Qurṭubī intercala números de página de la edición impresa, como «[ ص: 395 ]», y se dejan tal cual. Los hadices proceden del conjunto de datos abierto <i>hadith-api</i>, con la numeración habitual: al-Bujārī según Fatḥ al-Bārī y Abū Dāwūd según la edición de ʿAwwāma / sunnah.com.</li>
+  <li><b>Muslim.</b> El hadiz de Ubayy ibn Kaʿb («fue creado con naturaleza de incrédulo») está también en el <i>Ṣaḥīḥ</i> de Muslim. No doy su número porque no he podido comprobarlo en el texto descargado: la numeración del conjunto de datos no coincide. Se cita a través de la cadena completa que pasa por Muslim y que reproduce al-Baghawī (ficha B3), y en Abū Dāwūd por la misma vía de al-Muʿtamir (D1).</li>
+  <li><b>Los comentarios con fondo de color</b> («Lectura») son síntesis mías y no citas.</li>
+</ul>
+<h3>Términos clave</h3>
+<dl class="gloss">
+  <dt>ghulām (غلام)</dt><dd>«Muchacho». El centro de la pregunta 1: ¿se usa solo para el impúber o también para el joven?</dd>
+  <dt>al-ḥinṯ (الحنث)</dt><dd>Literalmente, «el pecado» o «la falta». En «lam yablugh al-ḥinṯ» significa «no había llegado a la edad en que se le imputan las faltas», es decir, la pubertad.</dd>
+  <dt>zakiyya / zākiya (زكية / زاكية)</dt><dd>«Pura». Son dos lecturas canónicas de 18:74, y algunos les dan matices distintos (fichas T1, T2 y B2).</dd>
+  <dt>ṭubiʿa kāfiran (طُبِعَ كافرًا)</dt><dd>«Fue creado (o “sellado”) con naturaleza de incrédulo». Es la frase clave del hadiz de Ubayy ibn Kaʿb.</dd>
+  <dt>bāligh / mukallaf</dt><dd>«Púber» / «legalmente responsable».</dd>
+</dl>
+</div>
+
+<!-- ============================== RESUMEN -->
+<h2>Recapitulación</h2>
+<table>
+  <tr><th>Pregunta</th><th>Postura mayoritaria</th><th>Postura minoritaria</th></tr>
+  <tr>
+    <td>1. ¿Niño o joven?</td>
+    <td><b>Niño impúber.</b> En al-Bujārī «jugaba con los niños / los muchachos». Ibn ʿAbbās dice «no había alcanzado la pubertad» y al-Baghawī lo llama «la opinión de la mayoría». Al-Qurṭubī: «la mayoría dijo: no era púber» y «es lo que exige la palabra ghulām». Ibn Kaṯīr y al-Saʿdī: «pequeño».<br><span class="refs">H1–H3 · B1 · Q1 · Q2 · K1 · S1</span></td>
+    <td><b>Joven ya púber.</b> Al-Kalbī: un salteador de caminos. Al-Ḥasan: «era un hombre». Al-Ḍaḥḥāk: obraba la corrupción. Ibn ʿAbbās, según al-Qurṭubī: «un joven que asaltaba caminos». Saʿīd ibn Ŷubayr: había llegado a la edad de la responsabilidad.<br><span class="refs">B1 · Q1 · Q3</span></td>
+  </tr>
+  <tr>
+    <td>2. ¿Inocente?</td>
+    <td><b>Sin culpa personal, pero «creado incrédulo».</b> Nunca había pecado: para al-Ṭabarī «la que no ha cometido delito alguno, y eso es lo correcto»; Ibn Kaṯīr y al-Saʿdī dicen lo mismo. Pero según el hadiz de Ubayy fue «creado con naturaleza de incrédulo» y habría arrastrado a sus padres. Ubayy e Ibn ʿAbbās leían «era incrédulo».<br><span class="refs">T1 · T2 · K1 · S1 · D1 · D2 · B3 · T3 · H4 · H5 · Q4</span></td>
+    <td><b>Culpable.</b> Si era adulto, era un malhechor: asaltaba, corrompía y juraba en falso ante sus padres. Matarlo fue lícito «porque era púber y desobediente».<br><span class="refs">Q3 · B1</span></td>
+  </tr>
+  <tr>
+    <td>3. ¿Por qué?</td>
+    <td><b>Para proteger la fe de sus padres creyentes,</b> a los que habría arrastrado a la incredulidad por el amor que le tenían. Al-Jaḍir no actuó por conjetura: «temimos» significa «supimos». Actuó <b>por orden divina</b> («no lo hice por mi propia iniciativa»), y por eso muchos lo tienen por profeta. Dios les dio a cambio un hijo o una hija mejor. Lección: <b>conformarse con el decreto de Dios</b> (Qatāda).<br><span class="refs">C2–C4 · T3 · T4 · Q6 · K2 · H6 · B4 · S2 · S3 · K3 · Q7 · Q8 · T5 · T6 · K4 · B5 · Q9</span></td>
+    <td><b>Como castigo</b> por sus crímenes, si se sigue la tesis del adulto.<br><span class="refs">Q3</span><br><br><b>Límite que ponen los propios sabios:</b> el episodio no autoriza a nadie a actuar por «inspiración» al margen de la Ley revelada.<br><span class="refs">Q10</span></td>
+  </tr>
+</table>
+<div class="mine"><span class="lbl">Lectura</span>
+<p>En las cinco obras domina un mismo cuadro. El muchacho era un niño. Moral y legalmente no tenía culpa: por eso Moisés lo llama «alma pura». Pero Dios sabía que iba a ser incrédulo y que arrastraría a sus padres. Al-Jaḍir actuó por mandato y por conocimiento dados por Dios, no por juicio propio. Los padres recibieron a cambio una descendencia mejor.</p>
+<p>La tesis del joven culpable existe, y al-Qurṭubī la expone con detalle, pero es minoritaria. Hay que advertir algo: Ibn ʿAbbās aparece citado a favor de las dos posturas según la obra. Al-Baghawī le atribuye «no había alcanzado la pubertad» (B1), y al-Qurṭubī «era un joven que asaltaba caminos» (Q3).</p></div>
+
+<!-- ============================== CORÁN -->
+<h2>El texto coránico</h2>
+<p>Estas son las aleyas que se comentan: el hecho (18:74) y su explicación (18:80–82). Entre medias, 18:75–79 tratan de la discusión con Moisés, del muro y de la nave.</p>
+{{C1}}
+{{C2}}
+{{C3}}
+{{C4}}
+<div class="mine"><span class="lbl">Lectura</span>
+<p>El texto mismo deja abiertas las tres preguntas. Dice <i>ghulām</i>, sin precisar la edad. Moisés lo llama «alma pura» y protesta «sin otra alma», es decir, que no había matado a nadie. Y la razón se da en primera persona del plural: «temimos», «quisimos». Además, la conclusión de 18:82, «no lo hice por mi propia iniciativa», cubre las tres acciones.</p></div>
+
+<!-- ============================== PREGUNTA 1 -->
+<h2>Pregunta 1 · ¿Era un niño o un joven?</h2>
+<h3>1.1 · El hadiz: estaba jugando con otros niños</h3>
+<p>Las tres versiones del relato largo en al-Bujārī lo presentan jugando: «con los niños» (<i>al-ṣibyān</i>) en H1, «con los muchachos» (<i>al-ghilmān</i>) en H2 y «unos muchachos que jugaban» en H3.</p>
+{{H1}}
+{{H2}}
+{{H3}}
+<h3>1.2 · La mayoría: impúber</h3>
+{{B1}}
+{{Q1}}
+{{K1}}
+{{S1}}
+{{Q2}}
+<h3>1.3 · La minoría: un joven ya responsable</h3>
+<p>Al-Qurṭubī reúne los argumentos de quienes lo tenían por adulto. Son cuatro: el uso poético de <i>ghulām</i>; una noticia sobre sus fechorías; la expresión «sin otra alma», que supondría que podía ser ejecutado por talión; y la lectura «era incrédulo», porque la fe y la incredulidad solo se predican del responsable.</p>
+{{Q3}}
+<div class="mine"><span class="lbl">Lectura</span>
+<p>El argumento principal de la mayoría es lingüístico: <i>ghulām</i>, dicho de un varón, designa al que no ha llegado a la pubertad (Q1). A eso se suma el de Moisés: un profeta no llamaría «puro» a un adulto malhechor (B1). La minoría responde también con la lengua: los árabes siguen llamando <i>ghulām</i> al joven, como en los versos que cita (Q3). Al-Qurṭubī no zanja la cuestión en 18:74. En 18:80 dice que el hadiz de Ubayy «apoya que su sentido aparente es que no era púber», aunque admite la otra posibilidad (Q2).</p></div>
+
+<!-- ============================== PREGUNTA 2 -->
+<h2>Pregunta 2 · ¿Era inocente?</h2>
+<h3>2.1 · «Alma pura»: no había pecado</h3>
+<p>La palabra de Moisés, <i>zakiyya</i> o <i>zākiya</i>, es el punto de partida. Al-Ṭabarī recoge las dos lecturas. Una explica la pureza «por su corta edad»; la otra, como la de quien se arrepintió. Al final se queda con un sentido único: «la que no ha cometido delito alguno».</p>
+{{T1}}
+{{T2}}
+{{B2}}
+<p class="xref">Véanse también K1 (Ibn Kaṯīr: «pequeña, que no había cometido falta ni cargado aún con pecado alguno») y S1 (al-Saʿdī: «un pequeño que no tiene pecado y no ha matado a nadie»).</p>
+<h3>2.2 · Pero «creado con naturaleza de incrédulo»</h3>
+<p>El hadiz de Ubayy ibn Kaʿb, que se remonta al Profeta, da la clave que el Corán no da. A la vez, Ubayy e Ibn ʿAbbās leían en 18:80 «era incrédulo». Es una lectura no canónica (<i>šādhdha</i>) que funciona como glosa.</p>
+{{D1}}
+{{D2}}
+{{B3}}
+{{T3}}
+{{H4}}
+{{H5}}
+{{Q5}}
+<h3>2.3 · Cómo se concilian «puro» e «incrédulo»</h3>
+{{Q4}}
+<p class="xref">La tesis contraria (que era culpable porque era adulto y malhechor) está en Q3 y en B1: al-Kalbī, al-Ḍaḥḥāk y la noticia de que «corrompía en la tierra».</p>
+<div class="mine"><span class="lbl">Lectura</span>
+<p>Los textos distinguen dos planos. En lo que había <b>hecho</b>, el muchacho era inocente: no había cometido delito ni pecado, y por eso es «alma pura» y Moisés tiene razón según la Ley. En lo que <b>era y sería</b>, el hadiz dice que «fue creado con naturaleza de incrédulo» y que habría arrastrado a sus padres. Esa es una ciencia que solo Dios tiene y que dio a al-Jaḍir (Q4: «por lo que sabía de su interior»).</p>
+<p>Por eso al-Qurṭubī no apoya la licitud de la muerte en una culpa del niño, sino en el permiso divino: «matar a un niño no es imposible si Dios lo permite». La leyenda del omóplato con la palabra «incrédulo» es tardía, y el propio al-Qurṭubī la da sin cadena de transmisión.</p></div>
+
+<!-- ============================== PREGUNTA 3 -->
+<h2>Pregunta 3 · ¿Por qué lo mató?</h2>
+<h3>3.1 · Para proteger la fe de los padres</h3>
+<p>Todas las fuentes coinciden en el motivo inmediato. El amor de los padres por el hijo los habría llevado a seguirlo en la incredulidad.</p>
+{{K2}}
+{{H6}}
+{{B4}}
+{{S2}}
+{{S3}}
+<h3>3.2 · «Temimos» quiere decir «supimos»: conocimiento, no conjetura</h3>
+<p>Si al-Jaḍir solo «temía», ¿mató por una sospecha? Los comentaristas lo descartan. Al-Ṭabarī explica que <i>jašya</i> puede significar un conocimiento que no viene de los sentidos. Al-Qurṭubī expone las dos lecturas: que son palabras de al-Jaḍir con permiso divino, o palabras de Dios dichas por su boca. Añade la lectura de Ibn Masʿūd, «y tu Señor temió», y la de Ubayy, «y tu Señor supo».</p>
+{{T4}}
+{{Q6}}
+<p class="xref">Véanse también T3 (al-Ṭabarī: «y supimos que les impondría…») y B4 (al-Baghawī: «es decir, supimos»).</p>
+<h3>3.3 · Por orden de Dios: «no lo hice por mi propia iniciativa»</h3>
+{{K3}}
+{{Q7}}
+{{Q8}}
+<h3>3.4 · La sustitución: un hijo (o una hija) mejor</h3>
+{{T5}}
+{{K4}}
+{{B5}}
+{{Q9}}
+<h3>3.5 · La lección: conformarse con el decreto de Dios</h3>
+<p>La sentencia de Qatāda se repite en al-Ṭabarī, Ibn Kaṯīr, al-Baghawī (atribuida a Muṭarrif) y al-Qurṭubī. Ya aparece en K2, B5 y Q9. Aquí va la versión de al-Ṭabarī, la más antigua, con su cadena.</p>
+{{T6}}
+<h3>3.6 · El límite: no es un precedente para nadie</h3>
+<p>Al-Qurṭubī, a propósito de 18:82, se adelanta a una lectura peligrosa del episodio: que un «santo» pueda saltarse la Ley porque «sabe» por inspiración. Lo hace citando a su maestro.</p>
+{{Q10}}
+<div class="mine"><span class="lbl">Lectura</span>
+<p>Las razones se ordenan así:</p>
+<ul>
+<li><b>La causa final</b> es preservar la fe de dos creyentes y darles algo mejor (C2, C3; S2: «¿qué beneficio hay mayor?»).</li>
+<li><b>La causa del conocimiento</b> es que Dios sabía lo que el muchacho llegaría a ser y se lo dio a conocer a al-Jaḍir (T4, Q4, Q6).</li>
+<li><b>La autoridad</b> es el mandato divino (C4; K3: «se me ordenó»). De ahí que muchos concluyan que al-Jaḍir era profeta (K3, Q7), aunque Ibn Kaṯīr registra que «muchos sostuvieron que no era profeta, sino un santo».</li>
+</ul>
+<p>La aplicación práctica no es que se pueda matar «por el bien» de alguien, cosa que Q10 excluye expresamente. Es la paciencia ante la pérdida de un hijo: «el decreto de Dios para el creyente en lo que detesta es mejor para él que Su decreto en lo que ama» (T6).</p></div>
+
+<!-- ============================== ANEXOS -->
+<h2>Anexo A · Textos íntegros de tafsir</h2>
+<p>Estas son las entradas completas descargadas, sin cortes, en el orden al-Ṭabarī, Ibn Kaṯīr, al-Qurṭubī, al-Baghawī y al-Saʿdī. Sirven para comprobar que cada cita de las secciones anteriores es literal y está en su contexto. Para 18:82 solo se descargaron Ibn Kaṯīr y al-Qurṭubī, que son los que se citan.</p>
+{{ANEXO_TAFSIR}}
+
+<h2>Anexo B · Textos íntegros de los hadices</h2>
+<p>Los cinco hadices completos, con su cadena de transmisión.</p>
+{{ANEXO_HADIZ}}
+
+<h2>Anexo C · Fuentes</h2>
+<h3>Obras</h3>
+<ul>
+<li>al-Ṭabarī, Muḥammad ibn Ŷarīr (m. 310/923). <i>Ŷāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān</i>. Comentario a 18:74, 18:80 y 18:81.</li>
+<li>Ibn Kaṯīr, Ismāʿīl ibn ʿUmar (m. 774/1373). <i>Tafsīr al-Qurʾān al-ʿaẓīm</i>. Comentario a 18:74, 18:80, 18:81 y 18:82.</li>
+<li>al-Qurṭubī, Muḥammad ibn Aḥmad (m. 671/1273). <i>al-Ŷāmiʿ li-aḥkām al-Qurʾān</i>. Comentario a 18:74, 18:80, 18:81 y 18:82.</li>
+<li>al-Baghawī, al-Ḥusayn ibn Masʿūd (m. 516/1122). <i>Maʿālim al-tanzīl</i>. Comentario a 18:74, 18:80 y 18:81.</li>
+<li>al-Saʿdī, ʿAbd al-Raḥmān ibn Nāṣir (m. 1376/1956). <i>Taysīr al-Karīm al-Raḥmān</i>. Comentario a 18:74, 18:80 y 18:81.</li>
+<li>al-Bujārī, Muḥammad ibn Ismāʿīl (m. 256/870). <i>al-Ŷāmiʿ al-ṣaḥīḥ</i>, n.º 3401 (Aḥādīṯ al-anbiyāʾ), 4725 y 4726 (Tafsīr, sura al-Kahf).</li>
+<li>Abū Dāwūd al-Siŷistānī (m. 275/889). <i>al-Sunan</i>, n.º 4705 y 4706 (Kitāb al-sunna).</li>
+<li>Muslim ibn al-Ḥaŷŷāŷ (m. 261/875). <i>al-Ṣaḥīḥ</i>. Citado a través de la cadena que reproduce al-Baghawī (ficha B3); sin número (véase «Cómo leer este dossier»).</li>
+</ul>
+<h3>Textos digitales usados</h3>
+<ul>
+<li>Corán: <span class="url">https://api.quran.com/api/v4/verses/by_key/18:{74,80,81,82}?fields=text_imlaei</span></li>
+<li>Tafsir: <span class="url">https://api.quran.com/api/v4/tafsirs/{id}/by_ayah/18:{aleya}</span>, con id 15 = al-Ṭabarī, 14 = Ibn Kaṯīr, 90 = al-Qurṭubī, 94 = al-Baghawī y 91 = al-Saʿdī.</li>
+<li>Hadiz: <span class="url">https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/{ara-bukhari|ara-abudawud}/{n}.json</span></li>
+</ul>
+<p>Los JSON descargados se guardan junto a este dossier, en la carpeta <i>fuentes/</i>. El volcado de control <i>src/control-citas.txt</i> lista cada recorte árabe.</p>
+<p>Tipografías: Noto Naskh Arabic, EB Garamond y Source Serif 4, con licencia SIL Open Font License 1.1.</p>
+
+</body>
+</html>
