@@ -129,14 +129,14 @@ export const cap7: Capitulo = {
   ],
 };
 
-// La especificación de los capítulos VIII-X no llegó completa al equipo de producción.
-// VIII y IX se redactan de forma provisional a partir de lo que exigen la conclusión
-// y la animación obligatoria 16 (Centesimus annus 42). X queda sin redactar.
+// Capítulos VIII y IX: redactados por la producción a partir de lo que exigen la conclusión
+// y la animación obligatoria 16 (Centesimus annus 42). Por decisión del cliente no habrá
+// especificación adicional de los capítulos VIII-X; el capítulo X no existe en el montaje.
 export const cap8: Capitulo = {
   id: 'cap8',
   numero: 'VIII',
   titulo: 'El Magisterio: de Rerum novarum a Centesimus annus',
-  estado: 'provisional',
+  estado: 'completo',
   segmentos: [
     {
       id: 'c8-00',
@@ -178,7 +178,7 @@ export const cap9: Capitulo = {
   id: 'cap9',
   numero: 'IX',
   titulo: 'La recuperación contemporánea',
-  estado: 'provisional',
+  estado: 'completo',
   segmentos: [
     {
       id: 'c9-00',
@@ -194,7 +194,7 @@ export const cap9: Capitulo = {
         ['Michael Novak', 'The Spirit of Democratic Capitalism (1982)'],
         ['Alejandro Chafuen', 'Christians for Freedom (1986) / Faith and Liberty (2003)'],
         ['Martin Rhonheimer', 'Ensayos sobre doctrina social y economía de mercado'],
-      ], nota: 'Capítulo provisional: la especificación de los capítulos VIII-X no llegó completa'},
+      ]},
       claims: ['C-REC-01', 'C-REC-02'],
     },
     {

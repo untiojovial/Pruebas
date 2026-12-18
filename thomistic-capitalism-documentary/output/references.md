@@ -4,17 +4,17 @@ Estado de cotejo a 2026-12-18. Ver `research/fact_check.md`.
 
 | Id | Autor | Obra | Año | Estado |
 |---|---|---|---|---|
-| ST-II-II-66-2 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-66-2-ad1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-66-7 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-77-1-ad1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-77-3-ad4 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-77-4 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-78-1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-78-2-ad1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-II-II-78-2-ad5 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
-| ST-I-II-96-2 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1269-1271 | pendiente de cotejo |
-| ST-II-II-58-1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/)) | c. 1271-1272 | pendiente de cotejo |
+| ST-II-II-66-2 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-66-2-ad1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-66-7 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-77-1-ad1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-77-3-ad4 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-77-4 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-78-1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-78-2-ad1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-II-II-78-2-ad5 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3061.html)) | c. 1271-1272 | verificada |
+| ST-I-II-96-2 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth2095.html)) | c. 1269-1271 | verificada |
+| ST-II-II-58-1 | Tomás de Aquino | *Summa Theologiae* ([enlace](https://www.corpusthomisticum.org/sth3057.html)) | c. 1271-1272 | verificada |
 | ST-II-II-61-1 | Tomás de Aquino | *Summa Theologiae* | c. 1271-1272 | pendiente de cotejo |
 | ST-I-II-105-1 | Tomás de Aquino | *Summa Theologiae* | c. 1269-1271 | pendiente de cotejo |
 | ST-I-83 / I-II-1 | Tomás de Aquino | *Summa Theologiae* | c. 1266-1271 | pendiente de cotejo |
@@ -60,12 +60,12 @@ Estado de cotejo a 2026-12-18. Ver `research/fact_check.md`.
 | IMF-2015 | Sarwat Jahan y Ahmed Saber Mahmud | *Back to Basics: What Is Capitalism?* | 2015 | pendiente de cotejo |
 | BRITANNICA-CAPITALISM | Encyclopaedia Britannica | *Capitalism (entrada)* | versión en línea, fecha de revisión a registrar | pendiente de cotejo |
 | NORTH-1990 | Douglass C. North | *Institutions, Institutional Change and Economic Performance* | 1990 | pendiente de cotejo |
-| CA-42 | Juan Pablo II | *Centesimus annus* ([enlace](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html)) | 1991 | pendiente de cotejo |
+| CA-42 | Juan Pablo II | *Centesimus annus* ([enlace](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html)) | 1991 | verificada |
 | CA-35 | Juan Pablo II | *Centesimus annus* ([enlace](https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html)) | 1991 | pendiente de cotejo |
 | RN | León XIII | *Rerum novarum* ([enlace](https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html)) | 1891 | pendiente de cotejo |
-| QA | Pío XI | *Quadragesimo anno* ([enlace](https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html)) | 1931 | pendiente de cotejo |
-| CIV | Benedicto XVI | *Caritas in veritate* ([enlace](https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html)) | 2009 | pendiente de cotejo |
-| EG-FT | Francisco | *Evangelii gaudium (2013) n. 53-56; Fratelli tutti (2020) n. 168* | 2013; 2020 | pendiente de cotejo |
+| QA | Pío XI | *Quadragesimo anno* ([enlace](https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html)) | 1931 | verificada |
+| CIV | Benedicto XVI | *Caritas in veritate* ([enlace](https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html)) | 2009 | verificada |
+| EG-FT | Francisco | *Evangelii gaudium (2013) n. 53-56; Fratelli tutti (2020) n. 168* ([enlace](https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html)) | 2013; 2020 | verificada |
 | CDSI | Pontificio Consejo Justicia y Paz | *Compendio de la Doctrina Social de la Iglesia* ([enlace](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_sp.html)) | 2004 | pendiente de cotejo |
 | CHESTERTON-1926 | G. K. Chesterton | *The Outline of Sanity* | 1926 | pendiente de cotejo |
 | BELLOC-1912 | Hilaire Belloc | *The Servile State* | 1912 | pendiente de cotejo |

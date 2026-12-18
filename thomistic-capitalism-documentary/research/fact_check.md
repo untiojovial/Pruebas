@@ -1,4 +1,20 @@
-# Verificación de datos · estado a 2026-12-18
+# Verificación de datos · estado a 2026-12-18 (2.ª pasada, con red ampliada)
+
+## Actualización
+
+Con el entorno «Pruebas» (red ampliada) se cotejaron automáticamente:
+
+- **11 textos latinos de la Summa** contra el Corpus Thomisticum (ed. Leonina): `scripts/cotejar_corpus_thomisticum.py`. Tres transcripciones del equipo tenían errores y se corrigieron con el texto real: q. 77 a. 4 («aliquid», no «aliquod»), q. 78 a. 1 («quaedam res sunt quarum usus est ipsarum rerum consumptio») y I-II q. 96 a. 2 («Lex autem humana…», «prohibentur lege humana»). **Confirmado: el pasaje de la societas es II-II q. 78 a. 2 ad 5.**
+- Todo el latín que aparece en pantalla coincide literalmente con el Corpus Thomisticum.
+- ***Centesimus annus* 42**: coincide letra por letra con la traducción oficial de vatican.va.
+- ***Quadragesimo anno*, *Caritas in veritate*, *Evangelii gaudium*, *Fratelli tutti***: las paráfrasis del guion se cotejaron con frases literales de vatican.va. La ficha de *Caritas in veritate* atribuía la expresión inexistente «prepotencia del fuerte»; el texto real (n. 36) dice «el ámbito donde el más fuerte avasalle al más débil». Está corregido.
+- **Azpilcueta y Covarrubias**: no se pudo descargar la edición antigua (archive.org sirve los archivos desde servidores con nombres variables, no admitidos por la red). En pantalla figuran como citas «apud Grice-Hutchinson (1952)», y el validador final solo acepta una fuente secundaria si la cita lo declara.
+
+**Resultado:** `validate_claims.py --final` pasa. Quedan 0 citas en pantalla sin cotejar o sin declarar su fuente secundaria. Las demás fuentes en estado «pendiente» se usan como paráfrasis o bibliografía, no como citas literales en pantalla.
+
+---
+
+## Estado de la primera pasada (histórico)
 
 ## Resumen
 

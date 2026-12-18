@@ -3,6 +3,7 @@ import {interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../styles/theme';
 import fuentes from '../../research/sources.json';
 import {FondoCarbon} from './base';
+import voz from '../../audio/narration/VOZ.json';
 
 type S = {id: string; autor: string; obra: string; anio_original?: string; estado_cotejo?: string};
 
@@ -24,7 +25,14 @@ export const BibliographyCredits: React.FC<{borrador: boolean}> = ({borrador}) =
             <div style={{flex: 1}}><i>{s.obra}</i>{s.anio_original ? ` (${s.anio_original})` : ''}</div>
           </div>
         ))}
-        <div style={{marginTop: 80, fontFamily: F.sans, fontSize: 22, color: 'rgba(242,234,216,0.5)', maxWidth: 1200, textAlign: 'center', lineHeight: 1.5}}>
+        <div style={{marginTop: 80, fontFamily: F.sans, fontSize: 26, color: C.marfil, textAlign: 'center', lineHeight: 1.7}}>
+          <div style={{color: C.oro, letterSpacing: '0.3em', fontSize: 22}}>PRODUCCIÓN</div>
+          Locución sintética: {voz.motor}, voz {voz.modelo.replace('.onnx', '')} ({voz.licencia})<br />
+          Música: composición original generada por código<br />
+          Textos de santo Tomás: Corpus Thomisticum (ed. Leonina) · Magisterio: vatican.va<br />
+          Animación: Remotion · Tipografías: Cormorant Garamond, EB Garamond, Inter (SIL OFL)
+        </div>
+        <div style={{marginTop: 40, fontFamily: F.sans, fontSize: 22, color: 'rgba(242,234,216,0.5)', maxWidth: 1200, textAlign: 'center', lineHeight: 1.5}}>
           Las reconstrucciones visuales están identificadas como recreaciones. Ninguna imagen generada se presenta como documento histórico.
           Registro completo de citas y afirmaciones: research/sources.json y research/claims.json.
         </div>

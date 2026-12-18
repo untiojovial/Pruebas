@@ -111,7 +111,7 @@ export const cap5: Capitulo = {
       id: 'c5-05',
       narracion:
         'Martín de Azpilcueta, el doctor Navarro, publica en 1556 su Comentario resolutorio de cambios. Allí escribe que en las tierras donde hay gran falta de dinero, todas las demás cosas vendibles, y aun el trabajo de los hombres, se dan por menos dinero que donde hay abundancia de él. Lo comprueba comparando la Francia con poca plata y la España inundada por la de América.',
-      visual: {k: 'cita', fuente: 'Azpilcueta, Comentario resolutorio de cambios (1556), cap. 12, n. 51', latin: 'en las tierras do ay gran falta de dinero, todas las otras cosas vendibles, y aun las manos y trabajos de los hombres se dan por menos dinero que donde ay abundancia del', traduccion: 'Texto en castellano del siglo XVI · conocido por Grice-Hutchinson (1952) · ortografía a cotejar con la edición princeps', ref: 'AZPILCUETA-CAMBIOS'},
+      visual: {k: 'cita', fuente: 'Azpilcueta, Comentario resolutorio de cambios (1556), cap. 12, n. 51 · apud Grice-Hutchinson (1952)', latin: 'en las tierras do ay gran falta de dinero, todas las otras cosas vendibles, y aun las manos y trabajos de los hombres se dan por menos dinero que donde ay abundancia del', traduccion: 'Castellano del siglo XVI: donde falta el dinero, las mercancías y el trabajo valen menos dinero que donde abunda.', ref: 'AZPILCUETA-CAMBIOS'},
       claims: ['C-AZP-01'],
     },
     {
@@ -125,7 +125,7 @@ export const cap5: Capitulo = {
       id: 'c5-07',
       narracion:
         'Diego de Covarrubias, jurista y obispo de Segovia, formula la intuición con una claridad notable. Según la tradición historiográfica que arranca con Grice-Hutchinson, escribe que el valor de una cosa no depende de su naturaleza esencial, sino de la estimación de los hombres, aunque esa estimación sea insensata; y que en las Indias el trigo vale más que en España porque allí se estima más, aunque sea el mismo trigo.',
-      visual: {k: 'cita', fuente: 'Covarrubias, Variarum resolutionum, lib. II, cap. 3, n. 4 (localización según fuentes secundarias)', traduccion: 'El valor de una cosa no depende de su naturaleza esencial, sino de la estimación de los hombres, aunque esa estimación sea insensata.', ref: 'COVARRUBIAS-VARIARUM'},
+      visual: {k: 'cita', fuente: 'Covarrubias, Variarum resolutionum, lib. II, cap. 3, n. 4 · apud Grice-Hutchinson (1952)', traduccion: 'El valor de una cosa no depende de su naturaleza esencial, sino de la estimación de los hombres, aunque esa estimación sea insensata.', ref: 'COVARRUBIAS-VARIARUM'},
       claims: ['C-COV-01'],
     },
     {

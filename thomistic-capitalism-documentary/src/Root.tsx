@@ -9,6 +9,7 @@ import {Documental, CREDITOS_FRAMES} from './compositions/Documental';
 import {Vertical} from './compositions/Vertical';
 import {SegmentScene} from './scenes/SegmentScene';
 import {TitleSequence} from './components/TitleSequence';
+import {BibliographyCredits} from './components/BibliographyCredits';
 
 const W = 1920, H = 1080, FPS = 30;
 const todos = new Map<string, Segmento>(CAPITULOS.flatMap((c) => c.segmentos.map((s) => [s.id, s] as const)));
@@ -48,6 +49,7 @@ export const RemotionRoot: React.FC = () => (
           defaultProps={{s, borrador: true, subtitulos: true}} />
       ))}
     </Folder>
+    <Composition id="Creditos" component={BibliographyCredits} durationInFrames={CREDITOS_FRAMES} fps={FPS} width={W} height={H} defaultProps={{borrador: false}} />
     <Composition id="Miniatura" component={TitleSequence} durationInFrames={240} fps={FPS} width={W} height={H} />
   </>
 );

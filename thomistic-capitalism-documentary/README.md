@@ -5,7 +5,7 @@
 
 Documental-ensayo (unos 41 min, 16:9) con versión vertical (unos 4 min, 9:16) y 11 fragmentos de 45-90 s, producido en código con Remotion, React y TypeScript. Toda la producción sale de **una única fuente de verdad**: el guion tipado de `src/data/guion/`. De él se generan el vídeo, el guion en Markdown, la narración, los subtítulos, el storyboard y las comprobaciones de fuentes.
 
-> **Estado: borrador de producción.** El guion está completo para los capítulos 0-IX y XII-Conclusión. No hay locución grabada. Ninguna cita está todavía *cotejada* con una edición concreta, porque la red del entorno de producción no permitía acceder a los repositorios de fuentes. Ver `research/fact_check.md`. El render final está **bloqueado** por diseño hasta que se coteje.
+> **Estado:** guion completo (capítulos 0-IX, XII-XIV y conclusión; el X no existe y el XI sigue bloqueado por falta de fuentes). Locución sintética con voz neuronal española (Piper `es_ES-davefx`, CC0). Citas de santo Tomás y del Magisterio cotejadas con el Corpus Thomisticum y vatican.va; Azpilcueta y Covarrubias se citan *apud* Grice-Hutchinson. Ver `research/fact_check.md`.
 
 ## Estructura
 
@@ -33,7 +33,9 @@ audio/music/         cama musical original generada por código
 scripts/             validate_sources.py · validate_claims.py · validate_assets.py
                      measure_narration.py · generate_music.py · export_script.ts · render_video.sh
 tests/storyboard.test.ts
-output/              apertura.mp4, documentary_vertical.mp4, fragmentos, thumbnail.png,
+output/              documentary.mp4 (máster 1080p, 234 MB: no se versiona, >100 MB)
+                     documentary_720p.mp4 (versión web versionada), documentary_vertical.mp4,
+                     fragmentos/*.mp4, apertura.mp4 (borrador antiguo), thumbnail.png,
                      subtitles.srt, transcript.md, references.md
 ```
 
@@ -46,6 +48,10 @@ npx tsx scripts/export_script.ts        # regenerar guion, SRT y storyboard
 npx tsx --test tests/storyboard.test.ts # pruebas
 python3 scripts/validate_sources.py && python3 scripts/validate_claims.py && python3 scripts/validate_assets.py
 
+scripts/render_full.sh                  # documental completo con voz (por capítulos, reanudable)
+scripts/render_social.sh                # vertical + 11 fragmentos con voz y subtítulos
+python3 scripts/tts_piper.py            # locución (Piper, voz española)
+python3 scripts/cotejar_corpus_thomisticum.py   # cotejo automático del latín
 scripts/render_video.sh apertura        # ~1 min 10 s de vídeo
 scripts/render_video.sh borrador        # documental completo con sellos de verificación y subtítulos
 scripts/render_video.sh vertical        # versión 9:16
@@ -54,7 +60,7 @@ scripts/render_video.sh final           # falla si queda alguna cita en pantalla
 scripts/render_video.sh 4k              # final a 3840×2160
 ```
 
-En un contenedor sin descarga de Chrome, se usa el Chromium preinstalado (variable `REMOTION_CHROMIUM`, que `render_video.sh` detecta sola). Rendimiento medido aquí: unos 5 fps a 1080p, de modo que el documental completo tarda unas 4 h.
+En un contenedor sin descarga de Chrome, se usa el Chromium preinstalado (variable `REMOTION_CHROMIUM`, que `render_video.sh` detecta sola). Rendimiento medido aquí: con 4 hilos, el documental completo (41 min) tarda unos 80 min.
 
 ## Sincronía voz-imagen
 
@@ -64,7 +70,9 @@ En un contenedor sin descarga de Chrome, se usa el Chromium preinstalado (variab
 
 Sin locución, la duración se estima a 2,45 palabras/s, el ritmo de una lectura académica pausada.
 
-**Voz.** El entorno no dispone de un motor de síntesis en español de España (no hay espeak ni modelos locales, y la red no permite servicios TTS). Opciones: locutor humano (recomendado) o un TTS con licencia comercial. **No se clona ninguna voz real.**
+**Voz.** `scripts/tts_piper.py` genera la locución con Piper, un motor neuronal que funciona en local, usando voces nativas de España: `davefx` (hombre, CC0, la usada), `sharvard-m` y `sharvard-f` (CC BY 3.0, con atribución). `scripts/pronunciacion.json` corrige la pronunciación de nombres extranjeros y del latín. Cadena de audio: ecualización, compresión, sala discreta y −18 LUFS. La mezcla final (`scripts/mezclar_musica.sh`) baja la música bajo la voz mediante *sidechain* y normaliza a −16 LUFS. Para cambiar de voz: `python3 scripts/tts_piper.py --voz sharvard-f --force`. **No se clona ninguna voz real.** Para una versión de emisión, un locutor humano sigue siendo preferible.
+
+Render completo por capítulos, reanudable: `scripts/render_full.sh` → `output/documentary.mp4` (con `SUBS=1`, versión con subtítulos quemados).
 
 ## Protocolo de rigor implementado en código
 
@@ -87,9 +95,8 @@ Sin locución, la duración se estima a 2,45 palabras/s, el ritmo de una lectura
 | V | La Escuela de Salamanca | completo |
 | VI | De la escolástica a la economía moderna | completo |
 | VII | ¿Nació el capitalismo del protestantismo? | completo |
-| VIII | El Magisterio: de Rerum novarum a Centesimus annus | **provisional**: la especificación no llegó completa |
-| IX | La recuperación contemporánea | **provisional**: ídem |
-| X | — | **sin especificación** |
+| VIII | El Magisterio: de Rerum novarum a Centesimus annus | completo |
+| IX | La recuperación contemporánea | completo |
 | XI | El padre Francisco José Delgado | **bloqueado**: sin fuentes primarias consultadas |
 | XII | La refutación filosófica del anticapitalismo necesario | completo |
 | XIII | Capitalismo frente a distributismo | completo |

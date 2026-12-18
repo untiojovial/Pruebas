@@ -8,9 +8,9 @@ import {BibliographyCredits} from '../components/BibliographyCredits';
 
 export const CREDITOS_FRAMES = 30 * 75;
 
-export type PropsDoc = {borrador: boolean; subtitulos: boolean};
+export type PropsDoc = {borrador: boolean; subtitulos: boolean; musica?: boolean};
 
-export const Documental: React.FC<PropsDoc & {capitulos: Capitulo[]; creditos: boolean}> = ({capitulos, borrador, subtitulos, creditos}) => (
+export const Documental: React.FC<PropsDoc & {capitulos: Capitulo[]; creditos: boolean}> = ({capitulos, borrador, subtitulos, creditos, musica = true}) => (
   <AbsoluteFill style={{background: '#000'}}>
     <Series>
       {capitulos.flatMap((c) =>
@@ -26,6 +26,6 @@ export const Documental: React.FC<PropsDoc & {capitulos: Capitulo[]; creditos: b
         </Series.Sequence>
       ) : null}
     </Series>
-    {manifest.musica ? <Audio src={staticFile('audio/music/ambiente.wav')} volume={0.12} loop /> : null}
+    {musica && manifest.musica ? <Audio src={staticFile('audio/music/ambiente.wav')} volume={0.12} loop /> : null}
   </AbsoluteFill>
 );

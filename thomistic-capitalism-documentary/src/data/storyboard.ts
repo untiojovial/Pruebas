@@ -6,12 +6,11 @@ import {cap6, cap7, cap8, cap9} from './guion/d-cap6-cap9';
 import {cap12, cap13, cap14, conclusion} from './guion/e-cap12-conclusion';
 import duracionesReales from './duraciones.json';
 
-/** Capítulos que entran en el montaje. X y XI quedan fuera (ver chapters.json). */
+/** Capítulos que entran en el montaje. XI queda fuera hasta disponer de fuentes (ver chapters.json). */
 export const CAPITULOS: Capitulo[] = [apertura, cap1, cap2, cap3, cap4, cap5, cap6, cap7, cap8, cap9, cap12, cap13, cap14, conclusion];
 
 /** Capítulos previstos pero no montados, con el motivo. */
 export const CAPITULOS_PENDIENTES = [
-  {numero: 'X', titulo: '(sin título)', motivo: 'La especificación del capítulo X no llegó al equipo de producción.'},
   {numero: 'XI', titulo: 'El padre Francisco José Delgado', motivo: 'Bloqueado: no se ha podido consultar ninguna fuente primaria (vídeos, artículos, documentos). No se le atribuye ninguna posición ni cita. Ver research/francisco_jose_delgado.md.'},
 ];
 

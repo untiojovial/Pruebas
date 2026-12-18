@@ -3,3 +3,9 @@ output/stills
 output/frames
 *.log
 audio/music/*.wav
+audio/narration/*.wav
+output/partes*
+output/muestras_voz
+output/tmp
+output/documentary.mp4
+__pycache__/

@@ -89,6 +89,11 @@ fs.writeFileSync('script/chapters.json', JSON.stringify({
   no_montados: CAPITULOS_PENDIENTES,
   vertical: {titulo: VERTICAL.titulo, duracion_s: +(VERTICAL.segmentos.reduce((a, s) => a + duracionFrames(s), 0) / FPS).toFixed(1)},
   fragmentos: FRAGMENTOS.map((f) => f.id),
+  // textos que se locutan fuera del montaje principal
+  textos_extra: [
+    ...VERTICAL.segmentos.map((s) => ({id: s.id, narracion: s.narracion})),
+    ...FRAGMENTOS.map((f) => ({id: `${f.id}-gancho`, narracion: f.gancho})),
+  ],
 }, null, 2));
 
 // subtítulos

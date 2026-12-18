@@ -6,7 +6,7 @@
       "titulo": "Apertura",
       "estado": "completo",
       "inicio": "00:00:00",
-      "duracion_s": 70,
+      "duracion_s": 64.1,
       "segmentos": [
         "ap-01",
         "ap-02",
@@ -21,8 +21,8 @@
       "id": "cap1",
       "titulo": "¿Qué es realmente el capitalismo?",
       "estado": "completo",
-      "inicio": "00:01:09",
-      "duracion_s": 177,
+      "inicio": "00:01:04",
+      "duracion_s": 178.1,
       "segmentos": [
         "c1-00",
         "c1-01",
@@ -39,8 +39,8 @@
       "id": "cap2",
       "titulo": "Aristóteles y los fundamentos pretomistas",
       "estado": "completo",
-      "inicio": "00:04:07",
-      "duracion_s": 120.6,
+      "inicio": "00:04:02",
+      "duracion_s": 115.5,
       "segmentos": [
         "c2-00",
         "c2-01",
@@ -55,8 +55,8 @@
       "id": "cap3",
       "titulo": "Santo Tomás de Aquino: los fundamentos",
       "estado": "completo",
-      "inicio": "00:06:07",
-      "duracion_s": 530.9,
+      "inicio": "00:05:57",
+      "duracion_s": 473.8,
       "segmentos": [
         "c3-00",
         "c3-01",
@@ -85,8 +85,8 @@
       "id": "cap4",
       "titulo": "Entre Aquino y Salamanca",
       "estado": "completo",
-      "inicio": "00:14:58",
-      "duracion_s": 167.4,
+      "inicio": "00:13:51",
+      "duracion_s": 158.8,
       "segmentos": [
         "c4-00",
         "c4-01",
@@ -102,8 +102,8 @@
       "id": "cap5",
       "titulo": "La Escuela de Salamanca",
       "estado": "completo",
-      "inicio": "00:17:45",
-      "duracion_s": 419,
+      "inicio": "00:16:30",
+      "duracion_s": 396.3,
       "segmentos": [
         "c5-00",
         "c5-01",
@@ -129,8 +129,8 @@
       "id": "cap6",
       "titulo": "De la escolástica a la economía moderna",
       "estado": "completo",
-      "inicio": "00:24:44",
-      "duracion_s": 105.1,
+      "inicio": "00:23:06",
+      "duracion_s": 105,
       "segmentos": [
         "c6-00",
         "c6-01",
@@ -144,8 +144,8 @@
       "id": "cap7",
       "titulo": "¿Nació el capitalismo del protestantismo?",
       "estado": "completo",
-      "inicio": "00:26:29",
-      "duracion_s": 129.1,
+      "inicio": "00:24:51",
+      "duracion_s": 130.3,
       "segmentos": [
         "c7-00",
         "c7-01",
@@ -159,9 +159,9 @@
       "numero": "VIII",
       "id": "cap8",
       "titulo": "El Magisterio: de Rerum novarum a Centesimus annus",
-      "estado": "provisional",
-      "inicio": "00:28:39",
-      "duracion_s": 114.1,
+      "estado": "completo",
+      "inicio": "00:27:02",
+      "duracion_s": 109.1,
       "segmentos": [
         "c8-00",
         "c8-01",
@@ -174,9 +174,9 @@
       "numero": "IX",
       "id": "cap9",
       "titulo": "La recuperación contemporánea",
-      "estado": "provisional",
-      "inicio": "00:30:33",
-      "duracion_s": 56,
+      "estado": "completo",
+      "inicio": "00:28:51",
+      "duracion_s": 62.2,
       "segmentos": [
         "c9-00",
         "c9-01",
@@ -188,8 +188,8 @@
       "id": "cap12",
       "titulo": "La refutación filosófica del anticapitalismo necesario",
       "estado": "completo",
-      "inicio": "00:31:29",
-      "duracion_s": 326.3,
+      "inicio": "00:29:53",
+      "duracion_s": 330.4,
       "segmentos": [
         "c12-00",
         "c12-01",
@@ -211,8 +211,8 @@
       "id": "cap13",
       "titulo": "Capitalismo frente a distributismo",
       "estado": "completo",
-      "inicio": "00:36:55",
-      "duracion_s": 115,
+      "inicio": "00:35:23",
+      "duracion_s": 121.6,
       "segmentos": [
         "c13-00",
         "c13-01",
@@ -226,8 +226,8 @@
       "id": "cap14",
       "titulo": "¿Qué capitalismo puede defender un católico?",
       "estado": "completo",
-      "inicio": "00:38:50",
-      "duracion_s": 67.4,
+      "inicio": "00:37:25",
+      "duracion_s": 73.9,
       "segmentos": [
         "c14-00",
         "c14-01",
@@ -240,8 +240,8 @@
       "id": "conclusion",
       "titulo": "Conclusión",
       "estado": "completo",
-      "inicio": "00:39:57",
-      "duracion_s": 78.8,
+      "inicio": "00:38:39",
+      "duracion_s": 80.3,
       "segmentos": [
         "cf-01",
         "cf-02",
@@ -252,11 +252,6 @@
   ],
   "no_montados": [
     {
-      "numero": "X",
-      "titulo": "(sin título)",
-      "motivo": "La especificación del capítulo X no llegó al equipo de producción."
-    },
-    {
       "numero": "XI",
       "titulo": "El padre Francisco José Delgado",
       "motivo": "Bloqueado: no se ha podido consultar ninguna fuente primaria (vídeos, artículos, documentos). No se le atribuye ninguna posición ni cita. Ver research/francisco_jose_delgado.md."
@@ -264,7 +259,7 @@
   ],
   "vertical": {
     "titulo": "¿Tiene el capitalismo raíces católicas?",
-    "duracion_s": 199.4
+    "duracion_s": 187.1
   },
   "fragmentos": [
     "f01-propiedad",
@@ -278,5 +273,103 @@
     "f09-distributismo",
     "f10-novak",
     "f11-catolico"
+  ],
+  "textos_extra": [
+    {
+      "id": "v-01",
+      "narracion": "¿Tiene el capitalismo raíces católicas? La respuesta corta es: algunas, sí. La larga merece tres minutos."
+    },
+    {
+      "id": "v-02",
+      "narracion": "Solemos situar su origen en Adam Smith o en la Reforma protestante. Pero en 1271 santo Tomás de Aquino ya defendía que es lícito poseer bienes propios, por tres razones: cada uno cuida mejor lo suyo, los asuntos se ordenan mejor y hay más paz."
+    },
+    {
+      "id": "v-03",
+      "narracion": "Con un matiz decisivo: la gestión es privada, pero el uso debe servir también a las necesidades de los demás. Propiedad privada, sí; propiedad absoluta, no."
+    },
+    {
+      "id": "v-04",
+      "narracion": "Tomás no idealiza el comercio: dice que, considerado en sí, tiene cierta torpeza. Pero la ganancia no es mala en sí misma. Es lícita cuando se busca como estipendio del trabajo, no como fin último."
+    },
+    {
+      "id": "v-05",
+      "narracion": "Y propone un caso famoso: un mercader lleva trigo a una ciudad con hambre, sabiendo que llegarán otros. Puede vender al precio corriente sin injusticia. Avisar sería más virtuoso, pero no lo exige la justicia estricta."
+    },
+    {
+      "id": "v-05b",
+      "narracion": "Sobre el préstamo fue severo: cobrar interés por un préstamo de dinero le parecía injusto. Pero distinguió algo decisivo: quien confía su dinero a un mercader como socio, conservando la propiedad y el riesgo, puede recibir una parte legítima de la ganancia."
+    },
+    {
+      "id": "v-06",
+      "narracion": "En el siglo dieciséis, sus herederos en Salamanca dieron un paso más. Azpilcueta explicó que donde abunda el dinero los precios suben. Covarrubias y Molina sostuvieron que el precio depende de la estimación común, no del coste de producción."
+    },
+    {
+      "id": "v-06b",
+      "narracion": "Ojo: que el precio dependa de la estimación no significa que la moral dependa de los gustos. Un diamante cuesta más que el agua, pero no vale más que una persona. El valor de cambio no es la dignidad de las cosas."
+    },
+    {
+      "id": "v-07",
+      "narracion": "Juan de Mariana denunció que alterar la moneda es un impuesto encubierto, y que el rey no puede imponerlo sin el consentimiento del reino."
+    },
+    {
+      "id": "v-08",
+      "narracion": "Schumpeter llegó a llamar a estos escolásticos fundadores de la economía científica. Eso no los convierte en economistas modernos, ni a Tomás en capitalista."
+    },
+    {
+      "id": "v-08b",
+      "narracion": "¿Y Max Weber? Nunca dijo que antes de la Reforma no hubiera capitalismo; él mismo reconoció empresas capitalistas en la Edad Media. Su tesis trata del espíritu del capitalismo moderno. Los antecedentes católicos no la refutan entera, pero impiden reducir toda la historia al protestantismo."
+    },
+    {
+      "id": "v-09",
+      "narracion": "En 1991, Juan Pablo II distinguió dos sentidos de capitalismo. Si significa empresa, mercado, propiedad y creatividad, la respuesta es positiva. Si significa una libertad económica sin marco jurídico ni centro ético y religioso, es absolutamente negativa."
+    },
+    {
+      "id": "v-10",
+      "narracion": "La pregunta, entonces, no es si el mercado debe sustituir a la moral, sino si puede subordinarse a ella. El mercado no tiene por qué ser el fin último del hombre. Puede ser un instrumento al servicio de un fin más alto."
+    },
+    {
+      "id": "f01-propiedad-gancho",
+      "narracion": "¿Defendió santo Tomás la propiedad privada?"
+    },
+    {
+      "id": "f02-trigo-gancho",
+      "narracion": "¿Debe avisar el mercader de que el precio va a bajar?"
+    },
+    {
+      "id": "f03-salamanca-gancho",
+      "narracion": "Salamanca, dos siglos antes de Adam Smith"
+    },
+    {
+      "id": "f04-valor-gancho",
+      "narracion": "¿Si el precio es subjetivo, la moral también?"
+    },
+    {
+      "id": "f05-mariana-gancho",
+      "narracion": "¿Puede el rey alterar la moneda?"
+    },
+    {
+      "id": "f06-weber-gancho",
+      "narracion": "¿Nació el capitalismo del protestantismo?"
+    },
+    {
+      "id": "f07-jp2-gancho",
+      "narracion": "¿Qué dijo Juan Pablo II del capitalismo?"
+    },
+    {
+      "id": "f08-sustancia-gancho",
+      "narracion": "¿Tiene el capitalismo una esencia?"
+    },
+    {
+      "id": "f09-distributismo-gancho",
+      "narracion": "¿Obliga el catolicismo al distributismo?"
+    },
+    {
+      "id": "f10-novak-gancho",
+      "narracion": "La recuperación católica del mercado"
+    },
+    {
+      "id": "f11-catolico-gancho",
+      "narracion": "¿Puede un católico defender el mercado?"
+    }
   ]
 }

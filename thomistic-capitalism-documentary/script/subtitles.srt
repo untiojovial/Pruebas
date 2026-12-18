@@ -1,2931 +1,2931 @@
 1
-00:00:00,000 --> 00:00:03,567
+00:00:00,000 --> 00:00:03,933
 Cuando pensamos en los orígenes intelectuales del capitalismo,
 
 2
-00:00:03,567 --> 00:00:07,533
+00:00:03,933 --> 00:00:08,333
 solemos imaginar a Adam Smith, la Reforma protestante o la Revolución
 
 3
-00:00:07,533 --> 00:00:08,167
+00:00:08,333 --> 00:00:09,033
 Industrial.
 
 4
-00:00:09,267 --> 00:00:13,300
+00:00:10,133 --> 00:00:14,267
 Pero varios siglos antes de que Smith publicara La riqueza de
 
 5
-00:00:13,300 --> 00:00:17,233
+00:00:14,267 --> 00:00:18,233
 las naciones, unos teólogos católicos ya discutían sobre la
 
 6
-00:00:17,233 --> 00:00:21,133
+00:00:18,233 --> 00:00:22,233
 propiedad privada, el precio de mercado, la legitimidad del
 
 7
-00:00:21,133 --> 00:00:25,167
+00:00:22,233 --> 00:00:26,333
 beneficio comercial, el valor de las mercancías y los límites
 
 8
-00:00:25,167 --> 00:00:26,433
+00:00:26,333 --> 00:00:27,633
 del poder político.
 
 9
-00:00:27,533 --> 00:00:31,400
+00:00:28,733 --> 00:00:31,833
 Discutían en las aulas de Salamanca, en los puertos
 
 10
-00:00:31,400 --> 00:00:35,633
+00:00:31,833 --> 00:00:35,267
 de Sevilla y en las ferias de Medina del Campo, mientras
 
 11
-00:00:35,633 --> 00:00:39,267
+00:00:35,267 --> 00:00:38,167
 la plata de América cambiaba los precios de toda
 
 12
-00:00:39,267 --> 00:00:39,800
+00:00:38,167 --> 00:00:38,600
 Europa.
 
 13
-00:00:40,900 --> 00:00:44,600
+00:00:39,700 --> 00:00:42,967
 Eran los herederos intelectuales de santo Tomás de Aquino.
 
 14
-00:00:45,700 --> 00:00:49,600
+00:00:44,067 --> 00:00:47,300
 Después vendrían Adam Smith, la Revolución Industrial
 
 15
-00:00:49,600 --> 00:00:53,467
+00:00:47,300 --> 00:00:50,500
 y, ya en el siglo veinte, un papa que se preguntó en
 
 16
-00:00:53,467 --> 00:00:57,167
+00:00:50,500 --> 00:00:53,567
 voz alta si un cristiano podía aceptar la economía
 
 17
-00:00:57,167 --> 00:00:57,967
+00:00:53,567 --> 00:00:54,233
 de mercado.
 
 18
-00:00:59,067 --> 00:01:03,667
+00:00:55,333 --> 00:00:58,933
 ¿Y si una parte de los fundamentos intelectuales de la economía de
 
 19
-00:01:03,667 --> 00:01:07,467
+00:00:58,933 --> 00:01:01,933
 mercado no hubiera nacido contra la tradición católica,
 
 20
-00:01:07,467 --> 00:01:08,867
+00:01:01,933 --> 00:01:03,033
 sino dentro de ella?
 
 21
-00:01:09,967 --> 00:01:15,700
+00:01:04,133 --> 00:01:08,667
 Antes de discutir si el capitalismo es legítimo, hay que saber de qué hablamos.
 
 22
-00:01:16,800 --> 00:01:20,733
+00:01:09,767 --> 00:01:13,633
 La palabra capitalismo no nació como nombre técnico neutral.
 
 23
-00:01:20,733 --> 00:01:25,433
+00:01:13,633 --> 00:01:18,233
 Se popularizó en el siglo diecinueve, a menudo en boca de sus críticos,
 
 24
-00:01:25,433 --> 00:01:30,100
+00:01:18,233 --> 00:01:22,833
 y Werner Sombart la convirtió a comienzos del siglo veinte en categoría
 
 25
-00:01:30,100 --> 00:01:30,767
+00:01:22,833 --> 00:01:23,500
 histórica.
 
 26
-00:01:30,767 --> 00:01:34,767
+00:01:23,500 --> 00:01:27,433
 Desde entonces se usa para designar realidades muy distintas.
 
 27
-00:01:35,867 --> 00:01:40,167
+00:01:28,533 --> 00:01:32,300
 El Fondo Monetario Internacional lo describe como un sistema
 
 28
-00:01:40,167 --> 00:01:44,400
+00:01:32,300 --> 00:01:36,000
 en el que actores privados poseen y controlan la propiedad,
 
 29
-00:01:44,400 --> 00:01:48,333
+00:01:36,000 --> 00:01:39,467
 y en el que la oferta y la demanda fijan libremente los
 
 30
-00:01:48,333 --> 00:01:48,933
+00:01:39,467 --> 00:01:39,967
 precios.
 
 31
-00:01:48,933 --> 00:01:53,367
+00:01:39,967 --> 00:01:43,833
 La Encyclopaedia Britannica subraya la propiedad privada de la
 
 32
-00:01:53,367 --> 00:01:57,800
+00:01:43,833 --> 00:01:47,733
 mayoría de los medios de producción y la coordinación a través
 
 33
-00:01:57,800 --> 00:01:58,667
+00:01:47,733 --> 00:01:48,500
 de mercados.
 
 34
-00:01:58,667 --> 00:02:01,767
+00:01:48,500 --> 00:01:51,200
 Ninguna de las dos definiciones incluye una
 
 35
-00:02:01,767 --> 00:02:04,700
+00:01:51,200 --> 00:01:53,767
 tesis sobre Dios, el alma o el sentido de
 
 36
-00:02:04,700 --> 00:02:05,267
+00:01:53,767 --> 00:01:54,267
 la vida.
 
 37
-00:02:06,367 --> 00:02:10,167
+00:01:55,367 --> 00:01:59,267
 Weber se interesó por la empresa racional que calcula pérdidas
 
 38
-00:02:10,167 --> 00:02:14,333
+00:01:59,267 --> 00:02:03,567
 y ganancias con contabilidad de capital y emplea trabajo formalmente
 
 39
-00:02:14,333 --> 00:02:14,700
+00:02:03,567 --> 00:02:03,933
 libre.
 
 40
-00:02:14,700 --> 00:02:17,300
+00:02:03,933 --> 00:02:06,600
 Schumpeter puso en el centro al empresario
 
 41
-00:02:17,300 --> 00:02:19,867
+00:02:06,600 --> 00:02:09,233
 que innova con crédito y destruye creando.
 
 42
-00:02:19,867 --> 00:02:22,933
+00:02:09,233 --> 00:02:12,400
 Douglass North recordó que ningún mercado funciona
 
 43
-00:02:22,933 --> 00:02:26,267
+00:02:12,400 --> 00:02:15,800
 sin instituciones: reglas que garantizan la propiedad,
 
 44
-00:02:26,267 --> 00:02:29,633
+00:02:15,800 --> 00:02:19,267
 hacen cumplir los contratos y reducen la incertidumbre.
 
 45
-00:02:30,733 --> 00:02:32,733
+00:02:20,367 --> 00:02:22,567
 Conviene, por tanto, distinguir.
 
 46
-00:02:32,733 --> 00:02:37,067
+00:02:22,567 --> 00:02:27,367
 El liberalismo económico no es lo mismo que el liberalismo filosófico.
 
 47
-00:02:37,067 --> 00:02:40,600
+00:02:27,367 --> 00:02:31,267
 El individualismo metodológico, que explica los fenómenos
 
 48
-00:02:40,600 --> 00:02:44,767
+00:02:31,267 --> 00:02:35,867
 sociales a partir de acciones individuales, no es el individualismo
 
 49
-00:02:44,767 --> 00:02:48,067
+00:02:35,867 --> 00:02:39,500
 moral, que hace del individuo la medida de todo bien.
 
 50
-00:02:48,067 --> 00:02:51,000
+00:02:39,500 --> 00:02:42,733
 Y el consumismo o el materialismo son actitudes
 
 51
-00:02:51,000 --> 00:02:53,600
+00:02:42,733 --> 00:02:45,600
 ante la vida, no instituciones económicas.
 
 52
-00:02:54,700 --> 00:02:56,867
+00:02:46,700 --> 00:02:48,933
 Tampoco hay un único capitalismo.
 
 53
-00:02:56,867 --> 00:03:00,500
+00:02:48,933 --> 00:02:52,767
 Existe el laissez-faire, que reduce el Estado al mínimo;
 
 54
-00:03:00,500 --> 00:03:04,700
+00:02:52,767 --> 00:02:57,100
 la economía social de mercado alemana, con fuerte marco jurídico
 
 55
-00:03:04,700 --> 00:03:08,933
+00:02:57,100 --> 00:03:01,533
 y protección social; el capitalismo de Estado, en el que el poder
 
 56
-00:03:08,933 --> 00:03:13,367
+00:03:01,533 --> 00:03:06,167
 político controla las grandes empresas; y el capitalismo clientelar,
 
 57
-00:03:13,367 --> 00:03:17,500
+00:03:06,167 --> 00:03:10,433
 donde el beneficio depende del favor del gobernante más que del
 
 58
-00:03:17,500 --> 00:03:18,800
+00:03:10,433 --> 00:03:11,800
 servicio al cliente.
 
 59
-00:03:19,900 --> 00:03:23,067
+00:03:12,900 --> 00:03:16,467
 En este documental usaremos una definición operativa:
 
 60
-00:03:23,067 --> 00:03:26,700
+00:03:16,467 --> 00:03:20,500
 un orden económico en el que predominan la propiedad privada
 
 61
-00:03:26,700 --> 00:03:30,367
+00:03:20,500 --> 00:03:24,633
 de los medios de producción, los mercados con precios libres,
 
 62
-00:03:30,367 --> 00:03:34,133
+00:03:24,633 --> 00:03:28,867
 la inversión de capital, la iniciativa empresarial y el trabajo
 
 63
-00:03:34,133 --> 00:03:34,800
+00:03:28,867 --> 00:03:29,600
 remunerado.
 
 64
-00:03:34,800 --> 00:03:37,433
+00:03:29,600 --> 00:03:32,567
 Nada en esta definición exige una metafísica
 
 65
-00:03:37,433 --> 00:03:39,900
+00:03:32,567 --> 00:03:35,333
 materialista, nominalista o inmanentista.
 
 66
-00:03:41,000 --> 00:03:43,800
+00:03:36,433 --> 00:03:39,200
 ¿Y la maximización ilimitada del beneficio?
 
 67
-00:03:43,800 --> 00:03:46,667
+00:03:39,200 --> 00:03:42,067
 Muchos la consideran la esencia del sistema.
 
 68
-00:03:46,667 --> 00:03:49,333
+00:03:42,067 --> 00:03:44,700
 Pero es una interpretación de la conducta
 
 69
-00:03:49,333 --> 00:03:52,133
+00:03:44,700 --> 00:03:47,467
 empresarial, no un requisito institucional.
 
 70
-00:03:52,133 --> 00:03:55,233
+00:03:47,467 --> 00:03:50,567
 Una empresa necesita beneficios para sobrevivir;
 
 71
-00:03:55,233 --> 00:03:58,500
+00:03:50,567 --> 00:03:53,800
 de ahí no se sigue que deba convertirlos en su fin
 
 72
-00:03:58,500 --> 00:03:58,933
+00:03:53,800 --> 00:03:54,267
 último.
 
 73
-00:03:58,933 --> 00:04:02,267
+00:03:54,267 --> 00:03:57,567
 Reconocer la libertad económica no obliga a aceptar
 
 74
-00:04:02,267 --> 00:04:05,567
+00:03:57,567 --> 00:04:00,833
 una libertad humana desvinculada de la verdad y del
 
 75
-00:04:05,567 --> 00:04:05,900
+00:04:00,833 --> 00:04:01,167
 bien.
 
 76
-00:04:07,000 --> 00:04:08,833
+00:04:02,267 --> 00:04:04,433
 Santo Tomás no partió de cero.
 
 77
-00:04:08,833 --> 00:04:12,733
+00:04:04,433 --> 00:04:08,967
 Su interlocutor principal en materia económica fue Aristóteles.
 
 78
-00:04:13,833 --> 00:04:17,200
+00:04:10,067 --> 00:04:13,067
 En el libro segundo de la Política, Aristóteles
 
 79
-00:04:17,200 --> 00:04:20,367
+00:04:13,067 --> 00:04:15,833
 critica la comunidad de bienes propuesta por
 
 80
-00:04:20,367 --> 00:04:20,867
+00:04:15,833 --> 00:04:16,300
 Platón.
 
 81
-00:04:20,867 --> 00:04:25,667
+00:04:16,300 --> 00:04:20,533
 Lo que es de muchos, observa, recibe menos cuidado, porque cada uno
 
 82
-00:04:25,667 --> 00:04:30,700
+00:04:20,533 --> 00:04:25,000
 se preocupa sobre todo de lo suyo; y la propiedad común multiplica las
 
 83
-00:04:30,700 --> 00:04:31,367
+00:04:25,000 --> 00:04:25,567
 disputas.
 
 84
-00:04:31,367 --> 00:04:37,100
+00:04:25,567 --> 00:04:30,633
 Su propuesta es que la propiedad sea privada y el uso, en cierto sentido, común.
 
 85
-00:04:38,200 --> 00:04:42,533
+00:04:31,733 --> 00:04:36,000
 En la Ética a Nicómaco distingue dos formas de justicia particular.
 
 86
-00:04:42,533 --> 00:04:45,633
+00:04:36,000 --> 00:04:39,033
 La distributiva reparte bienes comunes según una
 
 87
-00:04:45,633 --> 00:04:48,533
+00:04:39,033 --> 00:04:41,900
 proporción, según el mérito o la condición de
 
 88
-00:04:48,533 --> 00:04:49,100
+00:04:41,900 --> 00:04:42,467
 cada uno.
 
 89
-00:04:49,100 --> 00:04:52,600
+00:04:42,467 --> 00:04:45,900
 La correctiva, o sinalagmática, restablece la igualdad
 
 90
-00:04:52,600 --> 00:04:56,033
+00:04:45,900 --> 00:04:49,267
 entre las partes de un intercambio, sin mirar quiénes
 
 91
-00:04:56,033 --> 00:04:56,267
+00:04:49,267 --> 00:04:49,500
 son.
 
 92
-00:04:56,267 --> 00:04:59,833
+00:04:49,500 --> 00:04:53,000
 Santo Tomás llamará a esta última justicia conmutativa.
 
 93
-00:05:00,933 --> 00:05:04,967
+00:04:54,100 --> 00:04:58,100
 Allí mismo explica que lo que mantiene unido el intercambio
 
 94
-00:05:04,967 --> 00:05:09,067
+00:04:58,100 --> 00:05:02,133
 es la necesidad, y que la moneda se introdujo por convención
 
 95
-00:05:09,067 --> 00:05:13,300
+00:05:02,133 --> 00:05:06,333
 como medida común que hace conmensurables cosas muy distintas.
 
 96
-00:05:13,300 --> 00:05:17,533
+00:05:06,333 --> 00:05:10,533
 Es una intuición sorprendente: el valor de intercambio depende
 
 97
-00:05:17,533 --> 00:05:21,767
+00:05:10,533 --> 00:05:14,733
 de la necesidad humana, no sólo de la naturaleza física de las
 
 98
-00:05:21,767 --> 00:05:22,167
+00:05:14,733 --> 00:05:15,133
 cosas.
 
 99
-00:05:23,267 --> 00:05:27,200
+00:05:16,233 --> 00:05:19,833
 Pero Aristóteles no es un precursor ingenuo del mercado.
 
 100
-00:05:27,200 --> 00:05:31,100
+00:05:19,833 --> 00:05:23,433
 En el libro primero de la Política distingue la economía
 
 101
-00:05:31,100 --> 00:05:34,800
+00:05:23,433 --> 00:05:26,833
 doméstica, que adquiere lo necesario para vivir bien,
 
 102
-00:05:34,800 --> 00:05:38,867
+00:05:26,833 --> 00:05:30,567
 de la crematística, el arte de hacer dinero, que no conoce
 
 103
-00:05:38,867 --> 00:05:39,367
+00:05:30,567 --> 00:05:31,000
 límite.
 
 104
-00:05:39,367 --> 00:05:43,567
+00:05:31,000 --> 00:05:34,867
 Y condena el préstamo a interés como la forma de adquisición
 
 105
-00:05:43,567 --> 00:05:48,100
+00:05:34,867 --> 00:05:39,067
 más contraria a la naturaleza, porque hace que el dinero engendre
 
 106
-00:05:48,100 --> 00:05:48,600
+00:05:39,067 --> 00:05:39,500
 dinero.
 
 107
-00:05:49,700 --> 00:05:52,667
+00:05:40,600 --> 00:05:43,433
 Esta tensión atraviesa todo el documental.
 
 108
-00:05:52,667 --> 00:05:57,233
+00:05:43,433 --> 00:05:47,833
 Tomás recibirá de Aristóteles a la vez la defensa de la propiedad
 
 109
-00:05:57,233 --> 00:06:01,600
+00:05:47,833 --> 00:05:52,033
 privada y la sospecha ante la ganancia ilimitada y el interés.
 
 110
-00:06:01,600 --> 00:06:06,467
+00:05:52,033 --> 00:05:56,700
 Lo que hará con esa herencia es precisamente lo que debemos examinar.
 
 111
-00:06:07,567 --> 00:06:08,933
+00:05:57,800 --> 00:05:59,267
 París, hacia 1271.
 
 112
-00:06:08,933 --> 00:06:11,700
+00:05:59,267 --> 00:06:02,300
 Un fraile dominico redacta la segunda
 
 113
-00:06:11,700 --> 00:06:14,667
+00:06:02,300 --> 00:06:05,500
 parte de la segunda parte de la Suma de
 
 114
-00:06:14,667 --> 00:06:15,333
+00:06:05,500 --> 00:06:06,233
 teología.
 
 115
-00:06:16,433 --> 00:06:19,567
+00:06:07,333 --> 00:06:10,033
 Tomás no escribe un tratado de economía.
 
 116
-00:06:19,567 --> 00:06:25,933
+00:06:10,033 --> 00:06:15,467
 Escribe un tratado sobre la virtud de la justicia y los pecados que se le oponen.
 
 117
-00:06:25,933 --> 00:06:30,267
+00:06:15,467 --> 00:06:19,167
 Es allí, al hablar del hurto, del fraude y de la usura,
 
 118
-00:06:30,267 --> 00:06:34,667
+00:06:19,167 --> 00:06:22,933
 donde aparecen sus tesis sobre la propiedad, el comercio
 
 119
-00:06:34,667 --> 00:06:35,600
+00:06:22,933 --> 00:06:23,733
 y el precio.
 
 120
-00:06:35,600 --> 00:06:38,500
+00:06:23,733 --> 00:06:26,233
 Lo económico está dentro de lo moral.
 
 121
-00:06:39,600 --> 00:06:42,367
+00:06:27,333 --> 00:06:30,133
 Cuestión sesenta y seis, artículo segundo:
 
 122
-00:06:42,367 --> 00:06:44,867
+00:06:30,133 --> 00:06:32,633
 ¿es lícito que alguien posea algo como
 
 123
-00:06:44,867 --> 00:06:45,333
+00:06:32,633 --> 00:06:33,100
 propio?
 
 124
-00:06:45,333 --> 00:06:48,133
+00:06:33,100 --> 00:06:35,967
 Tomás responde con una distinción decisiva.
 
 125
-00:06:48,133 --> 00:06:52,100
+00:06:35,967 --> 00:06:39,933
 Acerca de las cosas exteriores competen al hombre dos cosas.
 
 126
-00:06:52,100 --> 00:06:54,767
+00:06:39,933 --> 00:06:42,667
 La primera es la potestad de gestionarlas
 
 127
-00:06:54,767 --> 00:06:58,267
+00:06:42,667 --> 00:06:46,200
 y administrarlas, potestas procurandi et dispensandi.
 
 128
-00:06:58,267 --> 00:07:02,867
+00:06:46,200 --> 00:06:50,833
 Y en cuanto a esto, dice, es lícito que el hombre posea cosas propias.
 
 129
-00:07:03,967 --> 00:07:10,533
+00:06:51,933 --> 00:06:57,200
 Y añade que no sólo es lícito, sino necesario para la vida humana, por tres razones.
 
 130
-00:07:10,533 --> 00:07:15,000
+00:06:57,200 --> 00:07:00,800
 Primera: cada uno es más solícito con lo que le pertenece
 
 131
-00:07:15,000 --> 00:07:19,600
+00:07:00,800 --> 00:07:04,500
 sólo a él, porque quien huye del trabajo deja a otro lo que
 
 132
-00:07:19,600 --> 00:07:20,300
+00:07:04,500 --> 00:07:05,067
 es común.
 
 133
-00:07:20,300 --> 00:07:23,900
+00:07:05,067 --> 00:07:07,933
 Segunda: los asuntos humanos se tratan con más
 
 134
-00:07:23,900 --> 00:07:27,500
+00:07:07,933 --> 00:07:10,833
 orden si a cada uno incumbe el cuidado de algo
 
 135
-00:07:27,500 --> 00:07:28,200
+00:07:10,833 --> 00:07:11,400
 concreto.
 
 136
-00:07:28,200 --> 00:07:32,200
+00:07:11,400 --> 00:07:14,600
 Tercera: así se conserva mejor la paz, porque entre
 
 137
-00:07:32,200 --> 00:07:36,333
+00:07:14,600 --> 00:07:17,933
 quienes poseen algo en común y sin dividir surgen más
 
 138
-00:07:36,333 --> 00:07:37,033
+00:07:17,933 --> 00:07:18,500
 disputas.
 
 139
-00:07:38,133 --> 00:07:41,333
+00:07:19,600 --> 00:07:22,767
 Un economista actual reconocería aquí incentivos,
 
 140
-00:07:41,333 --> 00:07:44,600
+00:07:22,767 --> 00:07:26,033
 costes de coordinación y conflictos sobre recursos
 
 141
-00:07:44,600 --> 00:07:45,133
+00:07:26,033 --> 00:07:26,533
 escasos.
 
 142
-00:07:45,133 --> 00:07:49,367
+00:07:26,533 --> 00:07:30,767
 Pero hay que decirlo con claridad: son analogías interpretativas.
 
 143
-00:07:49,367 --> 00:07:54,333
+00:07:30,767 --> 00:07:35,700
 Tomás no habla de incentivos ni de derechos de propiedad en sentido moderno.
 
 144
-00:07:54,333 --> 00:07:57,467
+00:07:35,700 --> 00:07:38,833
 Habla de solicitud, de orden y de paz, es decir,
 
 145
-00:07:57,467 --> 00:08:00,600
+00:07:38,833 --> 00:07:41,933
 de la condición moral y social del hombre caído.
 
 146
-00:08:01,700 --> 00:08:04,633
+00:07:43,033 --> 00:07:45,600
 Ahora bien, el artículo no termina ahí.
 
 147
-00:08:04,633 --> 00:08:08,600
+00:07:45,600 --> 00:07:49,100
 Lo otro que compete al hombre es el uso de las cosas.
 
 148
-00:08:08,600 --> 00:08:13,133
+00:07:49,100 --> 00:07:53,067
 Y en cuanto al uso, no debe tenerlas como propias, sino como
 
 149
-00:08:13,133 --> 00:08:17,633
+00:07:53,067 --> 00:07:57,033
 comunes, de modo que las comunique fácilmente a otros en sus
 
 150
-00:08:17,633 --> 00:08:18,533
+00:07:57,033 --> 00:07:57,833
 necesidades.
 
 151
-00:08:18,533 --> 00:08:22,133
+00:07:57,833 --> 00:08:01,000
 La administración es privada; el destino, común.
 
 152
-00:08:23,233 --> 00:08:27,400
+00:08:02,100 --> 00:08:05,700
 En la respuesta a la primera objeción precisa el estatuto
 
 153
-00:08:27,400 --> 00:08:31,567
+00:08:05,700 --> 00:08:09,333
 de la propiedad: la división de las posesiones no procede
 
 154
-00:08:31,567 --> 00:08:35,733
+00:08:09,333 --> 00:08:12,933
 del derecho natural, sino de un acuerdo humano propio del
 
 155
-00:08:35,733 --> 00:08:36,967
+00:08:12,933 --> 00:08:14,000
 derecho positivo.
 
 156
-00:08:36,967 --> 00:08:40,400
+00:08:14,000 --> 00:08:17,000
 Por eso la propiedad no es contraria al derecho
 
 157
-00:08:40,400 --> 00:08:44,067
+00:08:17,000 --> 00:08:20,167
 natural, sino que se le añade por obra de la razón
 
 158
-00:08:44,067 --> 00:08:44,567
+00:08:20,167 --> 00:08:20,600
 humana.
 
 159
-00:08:44,567 --> 00:08:47,433
+00:08:20,600 --> 00:08:23,067
 No es un absoluto: es una determinación
 
 160
-00:08:47,433 --> 00:08:51,000
+00:08:23,067 --> 00:08:26,167
 racional al servicio de fines que la trascienden.
 
 161
-00:08:52,100 --> 00:08:54,367
+00:08:27,267 --> 00:08:29,333
 El artículo séptimo lo confirma.
 
 162
-00:08:54,367 --> 00:08:57,800
+00:08:29,333 --> 00:08:32,400
 Los bienes que algunos tienen en sobreabundancia
 
 163
-00:08:57,800 --> 00:09:01,267
+00:08:32,400 --> 00:08:35,567
 se deben, por derecho natural, al sustento de los
 
 164
-00:09:01,267 --> 00:09:01,767
+00:08:35,567 --> 00:08:36,000
 pobres.
 
 165
-00:09:01,767 --> 00:09:06,967
+00:08:36,000 --> 00:08:40,700
 Y en necesidad urgente y evidente, cuando amenaza un peligro a la persona
 
 166
-00:09:06,967 --> 00:09:11,733
+00:08:40,700 --> 00:08:45,033
 y no hay otro remedio, tomar lo ajeno no tiene propiamente razón de
 
 167
-00:09:11,733 --> 00:09:12,133
+00:08:45,033 --> 00:08:45,400
 hurto.
 
 168
-00:09:12,133 --> 00:09:15,767
+00:08:45,400 --> 00:08:48,700
 El destino universal de los bienes no es un añadido
 
 169
-00:09:15,767 --> 00:09:19,467
+00:08:48,700 --> 00:08:52,033
 posterior: está en el corazón del argumento tomista.
 
 170
-00:09:20,567 --> 00:09:24,467
+00:08:53,133 --> 00:08:56,700
 Cuestión setenta y siete, artículo cuarto: el comercio.
 
 171
-00:09:24,467 --> 00:09:28,233
+00:08:56,700 --> 00:09:00,133
 Aquí Tomás es más severo de lo que a veces se cuenta.
 
 172
-00:09:28,233 --> 00:09:32,833
+00:09:00,133 --> 00:09:04,367
 El comercio, considerado en sí mismo, dice, tiene cierta torpeza,
 
 173
-00:09:32,833 --> 00:09:37,467
+00:09:04,367 --> 00:09:08,567
 porque no implica por su propia razón un fin honesto o necesario.
 
 174
-00:09:37,467 --> 00:09:40,433
+00:09:08,567 --> 00:09:11,300
 Quien quiera citar a Tomás como apologista
 
 175
-00:09:40,433 --> 00:09:43,500
+00:09:11,300 --> 00:09:14,100
 sin reservas del comercio debe leer también
 
 176
-00:09:43,500 --> 00:09:44,267
+00:09:14,100 --> 00:09:14,800
 esta frase.
 
 177
-00:09:45,367 --> 00:09:46,367
+00:09:15,900 --> 00:09:16,833
 Pero continúa.
 
 178
-00:09:46,367 --> 00:09:50,100
+00:09:16,833 --> 00:09:20,367
 La ganancia, aunque no implique por sí algo honesto,
 
 179
-00:09:50,100 --> 00:09:53,967
+00:09:20,367 --> 00:09:24,033
 tampoco implica nada vicioso ni contrario a la virtud.
 
 180
-00:09:53,967 --> 00:09:58,200
+00:09:24,033 --> 00:09:28,033
 Por eso nada impide ordenarla a un fin necesario u honesto:
 
 181
-00:09:58,200 --> 00:10:02,067
+00:09:28,033 --> 00:09:31,667
 el sustento de la familia, la ayuda a los necesitados,
 
 182
-00:10:02,067 --> 00:10:06,100
+00:09:31,667 --> 00:09:35,467
 la utilidad pública, que no falten a la patria las cosas
 
 183
-00:10:06,100 --> 00:10:06,867
+00:09:35,467 --> 00:09:36,233
 necesarias.
 
 184
-00:10:06,867 --> 00:10:12,333
+00:09:36,233 --> 00:09:41,367
 Entonces se busca la ganancia no como fin, sino como estipendio del trabajo.
 
 185
-00:10:13,433 --> 00:10:15,100
+00:09:42,467 --> 00:09:44,100
 La conclusión es precisa.
 
 186
-00:10:15,100 --> 00:10:18,867
+00:09:44,100 --> 00:09:47,800
 El beneficio no es intrínsecamente inmoral; es moralmente
 
 187
-00:10:18,867 --> 00:10:22,433
+00:09:47,800 --> 00:09:51,333
 indiferente y recibe su calificación del fin al que se
 
 188
-00:10:22,433 --> 00:10:22,900
+00:09:51,333 --> 00:09:51,767
 ordena.
 
 189
-00:10:22,900 --> 00:10:27,000
+00:09:51,767 --> 00:09:55,800
 Puede ser un medio, puede ser la remuneración proporcionada de
 
 190
-00:10:27,000 --> 00:10:31,100
+00:09:55,800 --> 00:09:59,867
 un servicio, y se vuelve desordenado cuando se absolutiza como
 
 191
-00:10:31,100 --> 00:10:31,833
+00:09:59,867 --> 00:10:00,567
 fin último.
 
 192
-00:10:32,933 --> 00:10:34,067
+00:10:01,667 --> 00:10:02,700
 El justo precio.
 
 193
-00:10:34,067 --> 00:10:38,267
+00:10:02,700 --> 00:10:06,600
 En el artículo primero de la misma cuestión, Tomás establece
 
 194
-00:10:38,267 --> 00:10:42,167
+00:10:06,600 --> 00:10:10,267
 que vender más caro de lo que vale una cosa, o comprarla
 
 195
-00:10:42,167 --> 00:10:46,733
+00:10:10,267 --> 00:10:14,500
 más barata, es injusto, porque rompe la igualdad del intercambio.
 
 196
-00:10:46,733 --> 00:10:49,900
+00:10:14,500 --> 00:10:17,433
 Ocultar un defecto de la mercancía es fraude.
 
 197
-00:10:49,900 --> 00:10:54,500
+00:10:17,433 --> 00:10:21,733
 Pero añade una precisión decisiva: el justo precio a veces no está
 
 198
-00:10:54,500 --> 00:10:59,133
+00:10:21,733 --> 00:10:26,033
 determinado con exactitud puntual, sino que consiste en una cierta
 
 199
-00:10:59,133 --> 00:10:59,900
+00:10:26,033 --> 00:10:26,733
 estimación.
 
 200
-00:11:01,000 --> 00:11:04,767
+00:10:27,833 --> 00:10:31,033
 El ejemplo más famoso está en el artículo tercero.
 
 201
-00:11:04,767 --> 00:11:09,467
+00:10:31,033 --> 00:10:34,967
 Un mercader lleva trigo a una ciudad donde hay carestía y sabe
 
 202
-00:11:09,467 --> 00:11:14,133
+00:10:34,967 --> 00:10:38,933
 que pronto llegarán otros con más trigo, de modo que el precio
 
 203
-00:11:14,133 --> 00:11:14,667
+00:10:38,933 --> 00:10:39,367
 bajará.
 
 204
-00:11:14,667 --> 00:11:15,733
+00:10:39,367 --> 00:10:40,267
 ¿Debe decirlo?
 
 205
-00:11:15,733 --> 00:11:19,733
+00:10:40,267 --> 00:10:43,633
 Tomás responde que, si vende al precio que encuentra,
 
 206
-00:11:19,733 --> 00:11:23,567
+00:10:43,633 --> 00:10:46,900
 no obra contra la justicia aunque calle lo que va a
 
 207
-00:11:23,567 --> 00:11:24,167
+00:10:46,900 --> 00:10:47,400
 suceder.
 
 208
-00:11:24,167 --> 00:11:28,400
+00:10:47,400 --> 00:10:50,967
 Si lo revelara o rebajara el precio, sería de una virtud
 
 209
-00:11:28,400 --> 00:11:32,867
+00:10:50,967 --> 00:10:54,733
 más abundante, pero no está obligado por deuda de justicia.
 
 210
-00:11:33,967 --> 00:11:35,033
+00:10:55,833 --> 00:10:56,867
 Tres lecciones.
 
 211
-00:11:35,033 --> 00:11:38,033
+00:10:56,867 --> 00:10:59,800
 Primera: el precio justo es el que corre en
 
 212
-00:11:38,033 --> 00:11:41,133
+00:10:59,800 --> 00:11:02,833
 el lugar y el momento, no un valor fijado de
 
 213
-00:11:41,133 --> 00:11:41,767
+00:11:02,833 --> 00:11:03,433
 antemano.
 
 214
-00:11:41,767 --> 00:11:45,567
+00:11:03,433 --> 00:11:07,133
 Segunda: los defectos de la cosa deben revelarse, pero
 
 215
-00:11:45,567 --> 00:11:49,167
+00:11:07,133 --> 00:11:10,633
 las expectativas sobre el futuro no forman parte de
 
 216
-00:11:49,167 --> 00:11:49,700
+00:11:10,633 --> 00:11:11,167
 la cosa.
 
 217
-00:11:49,700 --> 00:11:55,467
+00:11:11,167 --> 00:11:16,800
 Tercera: la justicia estricta marca un mínimo exigible; la virtud puede pedir más.
 
 218
-00:11:55,467 --> 00:11:58,367
+00:11:16,800 --> 00:11:19,600
 No es marginalismo, pero es una reflexión
 
 219
-00:11:58,367 --> 00:12:01,733
+00:11:19,600 --> 00:11:22,900
 seria sobre precios, información y expectativas.
 
 220
-00:12:02,833 --> 00:12:03,567
+00:11:24,000 --> 00:11:24,600
 La usura.
 
 221
-00:12:03,567 --> 00:12:07,133
+00:11:24,600 --> 00:11:27,500
 En la cuestión setenta y ocho Tomás sostiene
 
 222
-00:12:07,133 --> 00:12:10,700
+00:11:27,500 --> 00:11:30,400
 que cobrar por el dinero prestado es injusto
 
 223
-00:12:10,700 --> 00:12:11,667
+00:11:30,400 --> 00:11:31,200
 en sí mismo.
 
 224
-00:12:11,667 --> 00:12:18,400
+00:11:31,200 --> 00:11:36,700
 En el contrato de mutuo se presta un bien consumible: el trigo, el vino, el dinero.
 
 225
-00:12:18,400 --> 00:12:20,833
+00:11:36,700 --> 00:11:38,667
 Su uso consiste en consumirlo.
 
 226
-00:12:20,833 --> 00:12:24,167
+00:11:38,667 --> 00:11:41,400
 Quien cobra la cosa y además su uso cobra
 
 227
-00:12:24,167 --> 00:12:27,167
+00:11:41,400 --> 00:11:43,833
 dos veces lo mismo, y vende lo que no
 
 228
-00:12:27,167 --> 00:12:27,733
+00:11:43,833 --> 00:11:44,300
 existe.
 
 229
-00:12:28,833 --> 00:12:32,033
+00:11:45,400 --> 00:11:48,133
 Pero en el artículo segundo, en la respuesta
 
 230
-00:12:32,033 --> 00:12:34,967
+00:11:48,133 --> 00:11:50,600
 quinta, aparece una distinción de enorme
 
 231
-00:12:34,967 --> 00:12:35,533
+00:11:50,600 --> 00:11:51,100
 alcance.
 
 232
-00:12:35,533 --> 00:12:39,100
+00:11:51,100 --> 00:11:54,133
 Quien presta transfiere el dominio del dinero: el
 
 233
-00:12:39,100 --> 00:12:42,733
+00:11:54,133 --> 00:11:57,200
 prestatario lo tiene a su riesgo y debe devolverlo
 
 234
-00:12:42,733 --> 00:12:43,333
+00:11:57,200 --> 00:11:57,700
 íntegro.
 
 235
-00:12:43,333 --> 00:12:46,733
+00:11:57,700 --> 00:12:00,600
 En cambio, quien confía su dinero a un mercader
 
 236
-00:12:46,733 --> 00:12:50,233
+00:12:00,600 --> 00:12:03,600
 o a un artesano a modo de sociedad no transfiere
 
 237
-00:12:50,233 --> 00:12:51,033
+00:12:03,600 --> 00:12:04,267
 el dominio.
 
 238
-00:12:51,033 --> 00:12:57,100
+00:12:04,267 --> 00:12:09,400
 El dinero sigue siendo suyo, y el mercader negocia con él a riesgo del propietario.
 
 239
-00:12:57,100 --> 00:12:59,867
+00:12:09,400 --> 00:12:11,733
 Por eso puede reclamar lícitamente una
 
 240
-00:12:59,867 --> 00:13:02,767
+00:12:11,733 --> 00:12:14,233
 parte de la ganancia, como fruto de algo
 
 241
-00:13:02,767 --> 00:13:03,133
+00:12:14,233 --> 00:12:14,533
 suyo.
 
 242
-00:13:04,233 --> 00:13:07,667
+00:12:15,633 --> 00:12:18,967
 Un lector moderno verá aquí la diferencia entre deuda
 
 243
-00:13:07,667 --> 00:13:11,233
+00:12:18,967 --> 00:12:22,400
 y capital propio, entre un rendimiento fijo garantizado
 
 244
-00:13:11,233 --> 00:13:14,433
+00:12:22,400 --> 00:12:25,467
 y una participación en beneficios que comparte el
 
 245
-00:13:14,433 --> 00:13:14,900
+00:12:25,467 --> 00:12:25,900
 riesgo.
 
 246
-00:13:14,900 --> 00:13:18,000
+00:12:25,900 --> 00:12:28,900
 Es una analogía legítima, pero no debe forzarse:
 
 247
-00:13:18,000 --> 00:13:21,000
+00:12:28,900 --> 00:12:31,800
 Tomás no defiende el interés bancario moderno.
 
 248
-00:13:21,000 --> 00:13:25,467
+00:12:31,800 --> 00:12:36,100
 Admite que se pacte la compensación de un daño efectivamente sufrido,
 
 249
-00:13:25,467 --> 00:13:30,333
+00:12:36,100 --> 00:12:40,800
 pero rechaza pactar de antemano la compensación por la ganancia que se deja
 
 250
-00:13:30,333 --> 00:13:31,067
+00:12:40,800 --> 00:12:41,500
 de obtener.
 
 251
-00:13:31,067 --> 00:13:35,667
+00:12:41,500 --> 00:12:45,933
 Los títulos extrínsecos se ampliarán después, en la escolástica tardía.
 
 252
-00:13:36,767 --> 00:13:40,033
+00:12:47,033 --> 00:12:49,400
 Debajo de todo esto hay una antropología.
 
 253
-00:13:40,033 --> 00:13:44,333
+00:12:49,400 --> 00:12:52,500
 El hombre es un ser racional dotado de libre albedrío,
 
 254
-00:13:44,333 --> 00:13:49,333
+00:12:52,500 --> 00:12:56,133
 que obra siempre por un fin y está ordenado a un fin último que
 
 255
-00:13:49,333 --> 00:13:50,700
+00:12:56,133 --> 00:12:57,100
 no es la riqueza.
 
 256
-00:13:50,700 --> 00:13:55,933
+00:12:57,100 --> 00:13:00,900
 La ley natural es la participación de la ley eterna en la criatura
 
 257
-00:13:55,933 --> 00:14:01,200
+00:13:00,900 --> 00:13:04,700
 racional; la ley humana debe derivarse de ella y ordenarse al bien
 
 258
-00:14:01,200 --> 00:14:01,667
+00:13:04,700 --> 00:13:05,033
 común.
 
 259
-00:14:02,767 --> 00:14:06,367
+00:13:06,133 --> 00:13:09,067
 Y aquí aparece una tesis política fundamental.
 
 260
-00:14:06,367 --> 00:14:12,933
+00:13:09,067 --> 00:13:14,433
 La ley humana se da a una multitud en la que la mayoría no es perfecta en la virtud.
 
 261
-00:14:12,933 --> 00:14:17,800
+00:13:14,433 --> 00:13:18,400
 Por eso no prohíbe todos los vicios, sino sólo los más graves,
 
 262
-00:14:17,800 --> 00:14:22,333
+00:13:18,400 --> 00:13:22,133
 y sobre todo los que dañan a otros, como el homicidio o el
 
 263
-00:14:22,333 --> 00:14:22,800
+00:13:22,133 --> 00:13:22,500
 hurto.
 
 264
-00:14:22,800 --> 00:14:26,633
+00:13:22,500 --> 00:13:25,633
 No todo lo moralmente imperfecto debe ser delito.
 
 265
-00:14:26,633 --> 00:14:32,567
+00:13:25,633 --> 00:13:30,500
 Entre el pecado y el delito queda un espacio amplio de libertad responsable.
 
 266
-00:14:33,667 --> 00:14:36,467
+00:13:31,600 --> 00:13:33,833
 Esto no es autonomía moral absoluta.
 
 267
-00:14:36,467 --> 00:14:39,333
+00:13:33,833 --> 00:13:36,100
 Lo que la ley no prohíbe puede seguir
 
 268
-00:14:39,333 --> 00:14:42,133
+00:13:36,100 --> 00:13:38,333
 siendo un pecado ante Dios y ante la
 
 269
-00:14:42,133 --> 00:14:43,000
+00:13:38,333 --> 00:13:39,033
 conciencia.
 
 270
-00:14:43,000 --> 00:14:47,500
+00:13:39,033 --> 00:13:42,600
 Pero sí es el fundamento de una distinción que la economía
 
 271
-00:14:47,500 --> 00:14:51,833
+00:13:42,600 --> 00:13:46,067
 de mercado necesita: la diferencia entre lo que el poder
 
 272
-00:14:51,833 --> 00:14:56,367
+00:13:46,067 --> 00:13:49,667
 político debe imponer y lo que debe confiar a la virtud de
 
 273
-00:14:56,367 --> 00:14:57,367
+00:13:49,667 --> 00:13:50,467
 las personas.
 
 274
-00:14:58,467 --> 00:15:04,400
+00:13:51,567 --> 00:13:57,067
 Entre la Suma de teología y las aulas de Salamanca median casi tres siglos.
 
 275
-00:15:04,400 --> 00:15:06,233
+00:13:57,067 --> 00:13:58,767
 Y no son siglos vacíos.
 
 276
-00:15:07,333 --> 00:15:11,200
+00:13:59,867 --> 00:14:03,967
 No todos los protagonistas de esta transición son tomistas.
 
 277
-00:15:11,200 --> 00:15:15,467
+00:14:03,967 --> 00:14:08,467
 Alberto Magno, maestro de Tomás, comentó la Ética de Aristóteles.
 
 278
-00:15:15,467 --> 00:15:19,733
+00:14:08,467 --> 00:14:13,000
 Duns Escoto, franciscano, defendió que el mercader que transporta
 
 279
-00:15:19,733 --> 00:15:23,700
+00:14:13,000 --> 00:14:17,167
 y conserva bienes presta un servicio a la república y merece
 
 280
-00:15:23,700 --> 00:15:27,433
+00:14:17,167 --> 00:14:21,133
 una remuneración que cubra su trabajo, su diligencia y su
 
 281
-00:15:27,433 --> 00:15:27,900
+00:14:21,133 --> 00:14:21,600
 riesgo.
 
 282
-00:15:27,900 --> 00:15:29,800
+00:14:21,600 --> 00:14:23,633
 Gabriel Biel era nominalista.
 
 283
-00:15:29,800 --> 00:15:33,867
+00:14:23,633 --> 00:14:27,933
 Agruparlos a todos bajo la etiqueta de tomismo sería un error.
 
 284
-00:15:34,967 --> 00:15:38,233
+00:14:29,033 --> 00:14:32,000
 La figura más original es Pedro de Juan Olivi,
 
 285
-00:15:38,233 --> 00:15:41,867
+00:14:32,000 --> 00:14:35,300
 franciscano del sur de Francia, a finales del siglo
 
 286
-00:15:41,867 --> 00:15:42,267
+00:14:35,300 --> 00:14:35,700
 trece.
 
 287
-00:15:42,267 --> 00:15:46,833
+00:14:35,700 --> 00:14:39,833
 En su tratado sobre los contratos analiza el valor de los bienes
 
 288
-00:15:46,833 --> 00:15:51,500
+00:14:39,833 --> 00:14:44,100
 a partir de tres factores: su capacidad de satisfacer necesidades,
 
 289
-00:15:51,500 --> 00:15:56,267
+00:14:44,100 --> 00:14:48,433
 su escasez y la deseabilidad que despiertan en quienes los compran.
 
 290
-00:15:56,267 --> 00:15:59,267
+00:14:48,433 --> 00:14:51,133
 Y habla del capital del mercader como algo
 
 291
-00:15:59,267 --> 00:16:02,100
+00:14:51,133 --> 00:14:53,733
 que contiene una cierta razón seminal de
 
 292
-00:16:02,100 --> 00:16:02,733
+00:14:53,733 --> 00:14:54,300
 ganancia.
 
 293
-00:16:03,833 --> 00:16:07,667
+00:14:55,400 --> 00:14:59,167
 Un siglo y medio después, san Bernardino de Siena reprodujo
 
 294
-00:16:07,667 --> 00:16:10,933
+00:14:59,167 --> 00:15:02,400
 en sus sermones buena parte del análisis de Olivi,
 
 295
-00:16:10,933 --> 00:16:14,833
+00:15:02,400 --> 00:15:06,233
 sin citarlo, porque Olivi había sido condenado póstumamente.
 
 296
-00:16:14,833 --> 00:16:19,567
+00:15:06,233 --> 00:15:10,933
 San Antonino de Florencia, arzobispo dominico de una ciudad de banqueros,
 
 297
-00:16:19,567 --> 00:16:24,267
+00:15:10,933 --> 00:15:15,533
 aplicó la teología moral a los problemas concretos de la vida mercantil.
 
 298
-00:16:25,367 --> 00:16:29,500
+00:15:16,633 --> 00:15:20,467
 Esta tradición resolvió un enigma que todavía desconcertaría
 
 299
-00:16:29,500 --> 00:16:33,533
+00:15:20,467 --> 00:15:24,233
 a Adam Smith: ¿por qué el agua, indispensable para la vida,
 
 300
-00:16:33,533 --> 00:16:37,933
+00:15:24,233 --> 00:15:28,300
 es casi gratuita, mientras un diamante, que no sirve para vivir,
 
 301
-00:16:37,933 --> 00:16:38,767
+00:15:28,300 --> 00:15:29,067
 es carísimo?
 
 302
-00:16:38,767 --> 00:16:43,167
+00:15:29,067 --> 00:15:33,167
 Porque el precio no mide la importancia de un bien en abstracto,
 
 303
-00:16:43,167 --> 00:16:48,100
+00:15:33,167 --> 00:15:37,767
 sino la estimación de una cantidad concreta en circunstancias concretas.
 
 304
-00:16:48,100 --> 00:16:50,567
+00:15:37,767 --> 00:15:40,067
 El agua abunda; el diamante escasea.
 
 305
-00:16:50,567 --> 00:16:56,000
+00:15:40,067 --> 00:15:45,100
 Y el trigo, en tiempo de hambre, se encarece aunque siga siendo el mismo trigo.
 
 306
-00:16:57,100 --> 00:17:00,867
+00:15:46,200 --> 00:15:49,600
 Y aquí debemos introducir una distinción fundamental.
 
 307
-00:17:00,867 --> 00:17:05,300
+00:15:49,600 --> 00:15:53,533
 Ya san Agustín observaba que, según el orden de la naturaleza,
 
 308
-00:17:05,300 --> 00:17:09,500
+00:15:53,533 --> 00:15:57,333
 un ratón vivo está por encima de un pan, porque tiene vida;
 
 309
-00:17:09,500 --> 00:17:13,800
+00:15:57,333 --> 00:16:01,167
 y, sin embargo, todos preferimos tener pan en casa antes que
 
 310
-00:17:13,800 --> 00:17:14,367
+00:16:01,167 --> 00:16:01,667
 ratones.
 
 311
-00:17:14,367 --> 00:17:17,333
+00:16:01,667 --> 00:16:04,333
 El valor económico de intercambio no es la
 
 312
-00:17:17,333 --> 00:17:20,333
+00:16:04,333 --> 00:16:07,033
 dignidad ontológica de una realidad, ni su
 
 313
-00:17:20,333 --> 00:17:21,200
+00:16:07,033 --> 00:16:07,800
 valor moral.
 
 314
-00:17:22,300 --> 00:17:25,167
+00:16:08,900 --> 00:16:11,500
 Por eso la valoración económica subjetiva
 
 315
-00:17:25,167 --> 00:17:27,667
+00:16:11,500 --> 00:16:13,767
 no implica relativismo metafísico ni
 
 316
-00:17:27,667 --> 00:17:28,100
+00:16:13,767 --> 00:16:14,167
 moral.
 
 317
-00:17:28,100 --> 00:17:33,333
+00:16:14,167 --> 00:16:18,900
 Que un diamante cueste más que un vaso de agua no significa que el diamante
 
 318
-00:17:33,333 --> 00:17:38,500
+00:16:18,900 --> 00:16:23,600
 sea más que el agua, ni que el bien y el mal dependan de las preferencias.
 
 319
-00:17:38,500 --> 00:17:41,267
+00:16:23,600 --> 00:16:26,133
 Significa sólo que los precios responden
 
 320
-00:17:41,267 --> 00:17:44,067
+00:16:26,133 --> 00:16:28,667
 a estimaciones humanas en circunstancias
 
 321
-00:17:44,067 --> 00:17:44,767
+00:16:28,667 --> 00:16:29,300
 concretas.
 
 322
-00:17:45,867 --> 00:17:47,033
+00:16:30,400 --> 00:16:31,500
 Siglo dieciséis.
 
 323
-00:17:47,033 --> 00:17:50,400
+00:16:31,500 --> 00:16:34,600
 El mundo se ensancha y la teología moral tiene
 
 324
-00:17:50,400 --> 00:17:53,600
+00:16:34,600 --> 00:16:37,600
 que responder a preguntas que nadie se había
 
 325
-00:17:53,600 --> 00:17:54,033
+00:16:37,600 --> 00:16:38,000
 hecho.
 
 326
-00:17:55,133 --> 00:17:58,667
+00:16:39,100 --> 00:16:42,600
 La plata de Potosí y de Zacatecas entra por Sevilla.
 
 327
-00:17:58,667 --> 00:18:01,033
+00:16:42,600 --> 00:16:44,933
 Los precios suben en toda Castilla.
 
 328
-00:18:01,033 --> 00:18:05,567
+00:16:44,933 --> 00:16:49,433
 Las ferias de Medina del Campo concentran pagos y letras de cambio.
 
 329
-00:18:05,567 --> 00:18:08,967
+00:16:49,433 --> 00:16:52,800
 Los mercaderes firman contratos entre continentes,
 
 330
-00:18:08,967 --> 00:18:12,367
+00:16:52,800 --> 00:16:56,133
 aseguran cargamentos y cambian monedas de distinto
 
 331
-00:18:12,367 --> 00:18:12,767
+00:16:56,133 --> 00:16:56,533
 valor.
 
 332
-00:18:12,767 --> 00:18:16,367
+00:16:56,533 --> 00:17:00,100
 Los confesores necesitan saber qué es justo y qué no.
 
 333
-00:18:17,467 --> 00:18:22,133
+00:17:01,200 --> 00:17:05,767
 La llamada Escuela de Salamanca no es una escuela económica homogénea.
 
 334
-00:18:22,133 --> 00:18:26,000
+00:17:05,767 --> 00:17:09,533
 Es una tradición de teólogos y juristas, dominicos primero
 
 335
-00:18:26,000 --> 00:18:29,733
+00:17:09,533 --> 00:17:13,167
 y jesuitas después, que renovaron la teología comentando
 
 336
-00:18:29,733 --> 00:18:33,600
+00:17:13,167 --> 00:17:16,967
 la Suma de santo Tomás en lugar de las Sentencias de Pedro
 
 337
-00:18:33,600 --> 00:18:34,200
+00:17:16,967 --> 00:17:17,533
 Lombardo.
 
 338
-00:18:34,200 --> 00:18:37,267
+00:17:17,533 --> 00:17:20,533
 Discrepaban entre sí, y algunos de los autores
 
 339
-00:18:37,267 --> 00:18:40,333
+00:17:20,533 --> 00:17:23,533
 asociados a ella nunca enseñaron en Salamanca.
 
 340
-00:18:41,433 --> 00:18:44,300
+00:17:24,633 --> 00:17:27,400
 Francisco de Vitoria inaugura la tradición.
 
 341
-00:18:44,300 --> 00:18:48,200
+00:17:27,400 --> 00:17:31,233
 En su relección sobre los indios, de 1539, sostiene que los
 
 342
-00:18:48,200 --> 00:18:52,233
+00:17:31,233 --> 00:17:35,167
 pueblos de América eran verdaderos dueños de sus bienes antes
 
 343
-00:18:52,233 --> 00:18:56,167
+00:17:35,167 --> 00:17:38,967
 de la llegada de los españoles, y rechaza varios títulos de
 
 344
-00:18:56,167 --> 00:18:56,833
+00:17:38,967 --> 00:17:39,633
 conquista.
 
 345
-00:18:56,833 --> 00:19:00,333
+00:17:39,633 --> 00:17:43,067
 Propone un derecho natural de sociedad y comunicación
 
 346
-00:19:00,333 --> 00:19:03,200
+00:17:43,067 --> 00:17:45,833
 entre los pueblos, que incluye el comercio.
 
 347
-00:19:03,200 --> 00:19:06,033
+00:17:45,833 --> 00:17:48,600
 Pero ese mismo derecho podía invocarse para
 
 348
-00:19:06,033 --> 00:19:08,633
+00:17:48,600 --> 00:17:51,133
 justificar la intervención armada si se
 
 349
-00:19:08,633 --> 00:19:09,167
+00:17:51,133 --> 00:17:51,633
 impedía.
 
 350
-00:19:09,167 --> 00:19:12,867
+00:17:51,633 --> 00:17:55,267
 Vitoria limita la conquista; no la impugna por completo.
 
 351
-00:19:13,967 --> 00:19:18,233
+00:17:56,367 --> 00:18:00,167
 Domingo de Soto, en su tratado De la justicia y el derecho,
 
 352
-00:19:18,233 --> 00:19:22,933
+00:18:00,167 --> 00:18:04,333
 sistematiza la justicia conmutativa: la propiedad, los contratos,
 
 353
-00:19:22,933 --> 00:19:23,667
+00:18:04,333 --> 00:18:04,967
 el precio.
 
 354
-00:19:23,667 --> 00:19:27,367
+00:18:04,967 --> 00:18:08,267
 Cuando no hay tasa legal, el precio justo es el que
 
 355
-00:19:27,367 --> 00:19:31,033
+00:18:08,267 --> 00:18:11,533
 fija la estimación común del mercado, sin fraude ni
 
 356
-00:19:31,033 --> 00:19:31,700
+00:18:11,533 --> 00:18:12,100
 coacción.
 
 357
-00:19:31,700 --> 00:19:36,833
+00:18:12,100 --> 00:18:16,667
 Y al estudiar los cambios observa que el dinero vale más donde escasea.
 
 358
-00:19:37,933 --> 00:19:40,867
+00:18:17,767 --> 00:18:20,333
 Martín de Azpilcueta, el doctor Navarro,
 
 359
-00:19:40,867 --> 00:19:43,900
+00:18:20,333 --> 00:18:22,933
 publica en 1556 su Comentario resolutorio
 
 360
-00:19:43,900 --> 00:19:44,700
+00:18:22,933 --> 00:18:23,633
 de cambios.
 
 361
-00:19:44,700 --> 00:19:48,733
+00:18:23,633 --> 00:18:27,133
 Allí escribe que en las tierras donde hay gran falta de
 
 362
-00:19:48,733 --> 00:19:52,933
+00:18:27,133 --> 00:18:30,767
 dinero, todas las demás cosas vendibles, y aun el trabajo
 
 363
-00:19:52,933 --> 00:19:57,633
+00:18:30,767 --> 00:18:34,867
 de los hombres, se dan por menos dinero que donde hay abundancia
 
 364
-00:19:57,633 --> 00:19:58,067
+00:18:34,867 --> 00:18:35,233
 de él.
 
 365
-00:19:58,067 --> 00:20:00,867
+00:18:35,233 --> 00:18:37,667
 Lo comprueba comparando la Francia con
 
 366
-00:20:00,867 --> 00:20:03,667
+00:18:37,667 --> 00:18:40,100
 poca plata y la España inundada por la
 
 367
-00:20:03,667 --> 00:20:04,467
+00:18:40,100 --> 00:18:40,800
 de América.
 
 368
-00:20:05,567 --> 00:20:09,700
+00:18:41,900 --> 00:18:46,033
 Si la cantidad de dinero aumenta mientras los bienes disponibles y
 
 369
-00:20:09,700 --> 00:20:14,067
+00:18:46,033 --> 00:18:50,400
 las demás condiciones permanecen iguales, cada unidad de dinero compra
 
 370
-00:20:14,067 --> 00:20:14,467
+00:18:50,400 --> 00:18:50,800
 menos.
 
 371
-00:20:14,467 --> 00:20:17,900
+00:18:50,800 --> 00:18:54,233
 Es un antecedente de la teoría cuantitativa del dinero.
 
 372
-00:20:17,900 --> 00:20:21,967
+00:18:54,233 --> 00:18:58,300
 No es idéntica a sus versiones modernas, que incorporan velocidad
 
 373
-00:20:21,967 --> 00:20:26,400
+00:18:58,300 --> 00:19:02,733
 de circulación, expectativas y crédito, pero apunta al mismo mecanismo.
 
 374
-00:20:27,500 --> 00:20:30,967
+00:19:03,833 --> 00:19:06,867
 Diego de Covarrubias, jurista y obispo de Segovia,
 
 375
-00:20:30,967 --> 00:20:34,167
+00:19:06,867 --> 00:19:09,667
 formula la intuición con una claridad notable.
 
 376
-00:20:34,167 --> 00:20:38,900
+00:19:09,667 --> 00:19:13,800
 Según la tradición historiográfica que arranca con Grice-Hutchinson,
 
 377
-00:20:38,900 --> 00:20:43,733
+00:19:13,800 --> 00:19:18,033
 escribe que el valor de una cosa no depende de su naturaleza esencial,
 
 378
-00:20:43,733 --> 00:20:48,867
+00:19:18,033 --> 00:19:22,533
 sino de la estimación de los hombres, aunque esa estimación sea insensata;
 
 379
-00:20:48,867 --> 00:20:53,933
+00:19:22,533 --> 00:19:26,967
 y que en las Indias el trigo vale más que en España porque allí se estima
 
 380
-00:20:53,933 --> 00:20:56,100
+00:19:26,967 --> 00:19:28,833
 más, aunque sea el mismo trigo.
 
 381
-00:20:57,200 --> 00:20:59,600
+00:19:29,933 --> 00:19:32,267
 Atención al alcance de esta frase.
 
 382
-00:20:59,600 --> 00:21:05,367
+00:19:32,267 --> 00:19:37,933
 Habla del valor de intercambio, no del valor moral ni de la dignidad de las cosas.
 
 383
-00:21:05,367 --> 00:21:10,133
+00:19:37,933 --> 00:19:42,600
 Es un antecedente de la teoría subjetiva del valor que desarrollarán
 
 384
-00:21:10,133 --> 00:21:15,200
+00:19:42,600 --> 00:19:47,567
 Menger y la escuela austriaca, pero no una formulación del marginalismo,
 
 385
-00:21:15,200 --> 00:21:19,267
+00:19:47,567 --> 00:19:51,567
 que requiere el análisis de unidades sucesivas de un bien.
 
 386
-00:21:20,367 --> 00:21:25,467
+00:19:52,667 --> 00:19:57,200
 Tomás de Mercado, dominico que conoció de cerca el comercio de Sevilla
 
 387
-00:21:25,467 --> 00:21:30,500
+00:19:57,200 --> 00:20:01,667
 y de Nueva España, escribe en castellano para los propios mercaderes.
 
 388
-00:21:30,500 --> 00:21:35,600
+00:20:01,667 --> 00:20:06,200
 En su Suma de tratos y contratos explica que los precios suben y bajan
 
 389
-00:21:35,600 --> 00:21:39,667
+00:20:06,200 --> 00:20:09,833
 con la abundancia o falta de mercancías, de compradores,
 
 390
-00:21:39,667 --> 00:21:41,567
+00:20:09,833 --> 00:20:11,500
 de vendedores y de dinero.
 
 391
-00:21:41,567 --> 00:21:47,333
+00:20:11,500 --> 00:20:16,633
 Pero es también un crítico severo de los cambistas y de los abusos que observa.
 
 392
-00:21:48,433 --> 00:21:52,100
+00:20:17,733 --> 00:20:21,367
 Luis de Molina, jesuita, lleva el análisis más lejos.
 
 393
-00:21:52,100 --> 00:21:55,833
+00:20:21,367 --> 00:20:25,100
 El precio justo natural, sostiene, no se deduce de los
 
 394
-00:21:55,833 --> 00:21:59,667
+00:20:25,100 --> 00:20:28,867
 costes del vendedor ni del trabajo incorporado, sino de
 
 395
-00:21:59,667 --> 00:22:03,733
+00:20:28,867 --> 00:20:32,933
 la estimación común, que varía con la abundancia, el número
 
 396
-00:22:03,733 --> 00:22:07,633
+00:20:32,933 --> 00:20:36,800
 de compradores y vendedores, la cantidad de dinero y las
 
 397
-00:22:07,633 --> 00:22:08,667
+00:20:36,800 --> 00:20:37,800
 circunstancias.
 
 398
-00:22:08,667 --> 00:22:11,933
+00:20:37,800 --> 00:20:41,033
 Un precio puede ser justo aunque el comerciante
 
 399
-00:22:11,933 --> 00:22:15,100
+00:20:41,033 --> 00:20:44,200
 pierda, e injusto aunque gane, si hay fraude o
 
 400
-00:22:15,100 --> 00:22:15,800
+00:20:44,200 --> 00:20:44,900
 monopolio.
 
 401
-00:22:16,900 --> 00:22:20,267
+00:20:46,000 --> 00:20:49,333
 Molina no es un marginalista del siglo diecinueve.
 
 402
-00:22:20,267 --> 00:22:25,133
+00:20:49,333 --> 00:20:54,133
 No tiene curvas de oferta y demanda ni un concepto de utilidad marginal.
 
 403
-00:22:25,133 --> 00:22:29,100
+00:20:54,133 --> 00:20:58,033
 Pero su rechazo de una teoría del valor-coste y su atención
 
 404
-00:22:29,100 --> 00:22:33,300
+00:20:58,033 --> 00:21:02,167
 a la estimación común lo sitúan en una línea que historiadores
 
 405
-00:22:33,300 --> 00:22:37,333
+00:21:02,167 --> 00:21:06,167
 como Schumpeter y Grice-Hutchinson han considerado decisiva.
 
 406
-00:22:38,433 --> 00:22:41,767
+00:21:07,267 --> 00:21:10,233
 Juan de Mariana, jesuita de Talavera, publica
 
 407
-00:22:41,767 --> 00:22:45,000
+00:21:10,233 --> 00:21:13,100
 en 1609 su tratado sobre la alteración de la
 
 408
-00:22:45,000 --> 00:22:45,533
+00:21:13,100 --> 00:21:13,567
 moneda.
 
 409
-00:22:45,533 --> 00:22:50,033
+00:21:13,567 --> 00:21:17,567
 El rey, argumenta, no es dueño de los bienes de sus súbditos.
 
 410
-00:22:50,033 --> 00:22:53,833
+00:21:17,567 --> 00:21:20,900
 Rebajar el contenido de plata de la moneda, como se
 
 411
-00:22:53,833 --> 00:22:57,800
+00:21:20,900 --> 00:21:24,467
 hacía con el vellón, equivale a un impuesto encubierto
 
 412
-00:22:57,800 --> 00:23:01,667
+00:21:24,467 --> 00:21:27,867
 y, como todo tributo, requiere el consentimiento del
 
 413
-00:23:01,667 --> 00:23:02,100
+00:21:27,867 --> 00:21:28,267
 reino.
 
 414
-00:23:02,100 --> 00:23:05,800
+00:21:28,267 --> 00:21:31,533
 El libro le costó un proceso y meses de reclusión.
 
 415
-00:23:06,900 --> 00:23:12,167
+00:21:32,633 --> 00:21:38,033
 Es tentador leer a Mariana como un crítico de la política monetaria contemporánea.
 
 416
-00:23:12,167 --> 00:23:15,167
+00:21:38,033 --> 00:21:41,133
 Hay semejanzas: la inflación como transferencia
 
 417
-00:23:15,167 --> 00:23:18,033
+00:21:41,133 --> 00:21:44,100
 oculta de riqueza, la exigencia de límites al
 
 418
-00:23:18,033 --> 00:23:18,433
+00:21:44,100 --> 00:21:44,500
 poder.
 
 419
-00:23:18,433 --> 00:23:23,100
+00:21:44,500 --> 00:21:49,300
 Pero Mariana razona sobre monedas metálicas y sobre un rey que las acuña;
 
 420
-00:23:23,100 --> 00:23:27,767
+00:21:49,300 --> 00:21:54,133
 los bancos centrales y el dinero fiduciario plantean preguntas distintas.
 
 421
-00:23:27,767 --> 00:23:29,767
+00:21:54,133 --> 00:21:56,167
 Su argumento ilumina, no dicta.
 
 422
-00:23:30,867 --> 00:23:34,767
+00:21:57,267 --> 00:22:01,033
 Francisco Suárez, jesuita granadino, desarrolla en De legibus
 
 423
-00:23:34,767 --> 00:23:38,300
+00:22:01,033 --> 00:22:04,467
 una teoría de la ley y del poder: la autoridad política
 
 424
-00:23:38,300 --> 00:23:41,900
+00:22:04,467 --> 00:22:07,933
 reside inmediatamente en la comunidad y se transfiere al
 
 425
-00:23:41,900 --> 00:23:42,600
+00:22:07,933 --> 00:22:08,600
 gobernante.
 
 426
-00:23:42,600 --> 00:23:47,033
+00:22:08,600 --> 00:22:12,867
 Suárez construye una metafísica propia que no coincide con el tomismo
 
 427
-00:23:47,033 --> 00:23:51,267
+00:22:12,867 --> 00:22:16,967
 estricto, y su influencia sobre el pensamiento jurídico moderno es
 
 428
-00:23:51,267 --> 00:23:51,700
+00:22:16,967 --> 00:22:17,400
 amplia.
 
 429
-00:23:52,800 --> 00:23:55,567
+00:22:18,500 --> 00:22:21,300
 La tradición se extiende fuera de España.
 
 430
-00:23:55,567 --> 00:23:59,233
+00:22:21,300 --> 00:22:24,967
 Leonardo Lessius, jesuita flamenco en Lovaina, observa
 
 431
-00:23:59,233 --> 00:24:03,067
+00:22:24,967 --> 00:22:28,800
 la bolsa de Amberes y analiza seguros, cambios y títulos
 
 432
-00:24:03,067 --> 00:24:06,500
+00:22:28,800 --> 00:22:32,267
 de compensación por la ganancia perdida y el riesgo
 
 433
-00:24:06,500 --> 00:24:07,067
+00:22:32,267 --> 00:22:32,800
 asumido.
 
 434
-00:24:07,067 --> 00:24:09,967
+00:22:32,800 --> 00:22:35,733
 No pertenece a la Universidad de Salamanca,
 
 435
-00:24:09,967 --> 00:24:13,233
+00:22:35,733 --> 00:22:39,000
 pero sí a la escolástica tardía que la prolonga.
 
 436
-00:24:14,333 --> 00:24:19,733
+00:22:40,100 --> 00:22:44,767
 Y Juan de Lugo, cardenal jesuita, insiste en la complejidad de la formación
 
 437
-00:24:19,733 --> 00:24:24,833
+00:22:44,767 --> 00:22:49,200
 de los precios y en los límites del conocimiento humano sobre el precio
 
 438
-00:24:24,833 --> 00:24:25,333
+00:22:49,200 --> 00:22:49,667
 exacto.
 
 439
-00:24:25,333 --> 00:24:28,133
+00:22:49,667 --> 00:22:52,100
 A Lugo se atribuye a menudo la frase de
 
 440
-00:24:28,133 --> 00:24:31,367
+00:22:52,100 --> 00:22:54,900
 que el precio justo matemático sólo lo conoce
 
 441
-00:24:31,367 --> 00:24:31,733
+00:22:54,900 --> 00:22:55,200
 Dios.
 
 442
-00:24:31,733 --> 00:24:36,900
+00:22:55,200 --> 00:22:59,700
 No la mostraremos como cita hasta haber cotejado su texto y su contexto.
 
 443
-00:24:36,900 --> 00:24:40,000
+00:22:59,700 --> 00:23:02,400
 Pero la idea que expresa, la dispersión del
 
 444
-00:24:40,000 --> 00:24:43,000
+00:23:02,400 --> 00:23:05,000
 conocimiento económico, reaparecerá siglos
 
 445
-00:24:43,000 --> 00:24:43,733
+00:23:05,000 --> 00:23:05,633
 más tarde.
 
 446
-00:24:44,833 --> 00:24:49,733
+00:23:06,733 --> 00:23:10,700
 ¿Cómo llegaron estas ideas, si es que llegaron, a la economía moderna?
 
 447
-00:24:50,833 --> 00:24:53,567
+00:23:11,800 --> 00:23:15,000
 Antes de dibujar flechas hay que fijar una regla.
 
 448
-00:24:53,567 --> 00:24:57,900
+00:23:15,000 --> 00:23:20,000
 Que dos autores digan cosas parecidas no prueba que uno influyera en el otro.
 
 449
-00:24:57,900 --> 00:25:01,367
+00:23:20,000 --> 00:23:24,033
 Distinguiremos cuatro niveles: influencia directa documentada,
 
 450
-00:25:01,367 --> 00:25:04,433
+00:23:24,033 --> 00:23:27,633
 influencia indirecta razonablemente documentada, simple
 
 451
-00:25:04,433 --> 00:25:07,733
+00:23:27,633 --> 00:23:31,467
 semejanza conceptual e hipótesis historiográfica discutida.
 
 452
-00:25:07,733 --> 00:25:10,033
+00:23:31,467 --> 00:23:34,133
 Sólo los dos primeros merecen una flecha.
 
 453
-00:25:11,133 --> 00:25:14,467
+00:23:35,233 --> 00:23:38,533
 La vía mejor documentada es la del derecho natural.
 
 454
-00:25:14,467 --> 00:25:19,533
+00:23:38,533 --> 00:23:43,533
 Hugo Grocio cita expresamente a Vitoria, a Covarrubias, a Molina y a Lessius.
 
 455
-00:25:19,533 --> 00:25:24,767
+00:23:43,533 --> 00:23:48,700
 Samuel Pufendorf recoge y reelabora la teoría escolástica y grociana del precio.
 
 456
-00:25:24,767 --> 00:25:28,100
+00:23:48,700 --> 00:23:52,000
 En Glasgow, Gershom Carmichael comentó a Pufendorf;
 
 457
-00:25:28,100 --> 00:25:31,300
+00:23:52,000 --> 00:23:55,167
 su sucesor fue Francis Hutcheson, maestro de Adam
 
 458
-00:25:31,300 --> 00:25:31,700
+00:23:55,167 --> 00:23:55,567
 Smith.
 
 459
-00:25:31,700 --> 00:25:34,000
+00:23:55,567 --> 00:23:57,833
 Es una cadena indirecta, pero real.
 
 460
-00:25:35,100 --> 00:25:37,033
+00:23:58,933 --> 00:24:00,933
 Otros vínculos son más débiles.
 
 461
-00:25:37,033 --> 00:25:40,433
+00:24:00,933 --> 00:24:04,367
 Cantillon, Turgot y Say comparten con los escolásticos
 
 462
-00:25:40,433 --> 00:25:43,833
+00:24:04,367 --> 00:24:07,833
 la atención a la escasez, la utilidad y la estimación,
 
 463
-00:25:43,833 --> 00:25:47,033
+00:24:07,833 --> 00:24:11,100
 pero no hay pruebas suficientes de que los leyeran.
 
 464
-00:25:47,033 --> 00:25:52,033
+00:24:11,100 --> 00:24:16,233
 Böhm-Bawerk sí estudió la doctrina canónica del interés, aunque para criticarla.
 
 465
-00:25:52,033 --> 00:25:56,433
+00:24:16,233 --> 00:24:20,700
 Y Hayek reconoció en sus escritos tardíos a los escolásticos españoles
 
 466
-00:25:56,433 --> 00:26:01,633
+00:24:20,700 --> 00:24:26,033
 como precursores; no por casualidad dirigió en Londres a Marjorie Grice-Hutchinson.
 
 467
-00:26:02,733 --> 00:26:08,133
+00:24:27,133 --> 00:24:31,967
 Schumpeter, en su Historia del análisis económico, afirmó que los escolásticos
 
 468
-00:26:08,133 --> 00:26:13,733
+00:24:31,967 --> 00:24:37,033
 tardíos son, más que ningún otro grupo, los fundadores de la economía científica.
 
 469
-00:26:13,733 --> 00:26:16,767
+00:24:37,033 --> 00:24:39,767
 Es un juicio de un historiador, no un dogma.
 
 470
-00:26:16,767 --> 00:26:20,567
+00:24:39,767 --> 00:24:43,167
 Y conviene recordar lo que separa a los escolásticos de
 
 471
-00:26:20,567 --> 00:26:24,367
+00:24:43,167 --> 00:24:46,600
 muchos economistas modernos: para aquellos, la economía
 
 472
-00:26:24,367 --> 00:26:28,367
+00:24:46,600 --> 00:24:50,200
 era una parte de la justicia, y el hombre, un ser ordenado
 
 473
-00:26:28,367 --> 00:26:28,867
+00:24:50,200 --> 00:24:50,633
 a Dios.
 
 474
-00:26:29,967 --> 00:26:34,867
+00:24:51,733 --> 00:24:56,600
 En 1905 un sociólogo alemán publicó un ensayo que marcaría el siglo.
 
 475
-00:26:35,967 --> 00:26:40,633
+00:24:57,700 --> 00:25:02,100
 Max Weber no sostuvo que antes de la Reforma no hubiera capitalismo.
 
 476
-00:26:40,633 --> 00:26:44,867
+00:25:02,100 --> 00:25:06,100
 Él mismo escribió que empresas capitalistas habían existido en
 
 477
-00:26:44,867 --> 00:26:49,200
+00:25:06,100 --> 00:25:10,133
 China, en la India, en Babilonia, en la Antigüedad y en la Edad
 
 478
-00:26:49,200 --> 00:26:49,600
+00:25:10,133 --> 00:25:10,533
 Media.
 
 479
-00:26:49,600 --> 00:26:53,233
+00:25:10,533 --> 00:25:13,967
 Lo que buscaba era el origen de un ethos: el espíritu
 
 480
-00:26:53,233 --> 00:26:56,467
+00:25:13,967 --> 00:25:17,000
 del capitalismo moderno, la dedicación metódica
 
 481
-00:26:56,467 --> 00:26:59,667
+00:25:17,000 --> 00:25:20,033
 al trabajo profesional y a la ganancia racional
 
 482
-00:26:59,667 --> 00:27:00,433
+00:25:20,033 --> 00:25:20,733
 como deber.
 
 483
-00:27:00,433 --> 00:27:03,800
+00:25:20,733 --> 00:25:23,900
 Y propuso que la ascética intramundana calvinista
 
 484
-00:27:03,800 --> 00:27:06,600
+00:25:23,900 --> 00:25:26,533
 y puritana había favorecido ese espíritu.
 
 485
-00:27:07,700 --> 00:27:11,433
+00:25:27,633 --> 00:25:30,900
 En el mismo libro Weber rechaza expresamente la tesis
 
 486
-00:27:11,433 --> 00:27:15,367
+00:25:30,900 --> 00:25:34,367
 que se le suele atribuir: no pretende que el capitalismo
 
 487
-00:27:15,367 --> 00:27:19,133
+00:25:34,367 --> 00:25:37,700
 como sistema económico sea una creación de la Reforma.
 
 488
-00:27:19,133 --> 00:27:23,633
+00:25:37,700 --> 00:25:41,633
 Para discutir con Weber hay que distinguir lo que él distinguía.
 
 489
-00:27:24,733 --> 00:27:27,133
+00:25:42,733 --> 00:25:45,300
 Los críticos vinieron de todas partes.
 
 490
-00:27:27,133 --> 00:27:30,367
+00:25:45,300 --> 00:25:48,767
 Sombart encontró elementos del espíritu capitalista
 
 491
-00:27:30,367 --> 00:27:33,633
+00:25:48,767 --> 00:25:52,300
 en la moral escolástica y en las ciudades italianas.
 
 492
-00:27:33,633 --> 00:27:38,867
+00:25:52,300 --> 00:25:57,933
 Raymond de Roover reconstruyó la contabilidad y las letras de cambio de los Medici.
 
 493
-00:27:38,867 --> 00:27:43,500
+00:25:57,933 --> 00:26:02,867
 Braudel situó el gran capitalismo comercial en Génova, Venecia y Amberes.
 
 494
-00:27:43,500 --> 00:27:47,267
+00:26:02,867 --> 00:26:06,967
 Pero no todos los críticos favorecen nuestra tesis: Amintore
 
 495
-00:27:47,267 --> 00:27:51,400
+00:26:06,967 --> 00:26:11,367
 Fanfani sostuvo que el espíritu capitalista apareció en ambientes
 
 496
-00:27:51,400 --> 00:27:55,067
+00:26:11,367 --> 00:26:15,300
 católicos, sí, pero contra la ética católica, no gracias a
 
 497
-00:27:55,067 --> 00:27:55,367
+00:26:15,300 --> 00:26:15,633
 ella.
 
 498
-00:27:56,467 --> 00:28:00,367
+00:26:16,733 --> 00:26:20,533
 Florencia, Génova y Venecia conocieron compañías mercantiles,
 
 499
-00:28:00,367 --> 00:28:04,000
+00:26:20,533 --> 00:26:24,100
 contabilidad por partida doble, letras de cambio, seguros
 
 500
-00:28:04,000 --> 00:28:07,367
+00:26:24,100 --> 00:26:27,433
 marítimos y redes bancarias europeas antes de Lutero.
 
 501
-00:28:07,367 --> 00:28:09,667
+00:26:27,433 --> 00:26:29,667
 Las ferias de Champaña y después las
 
 502
-00:28:09,667 --> 00:28:12,800
+00:26:29,667 --> 00:26:32,733
 de Castilla organizaron el crédito internacional.
 
 503
-00:28:12,800 --> 00:28:16,567
+00:26:32,733 --> 00:26:36,433
 Y Jacques Le Goff nos recuerda el límite: todo ello existía
 
 504
-00:28:16,567 --> 00:28:20,967
+00:26:36,433 --> 00:26:40,733
 dentro de una sociedad que no se pensaba a sí misma como capitalista.
 
 505
-00:28:22,067 --> 00:28:24,933
+00:26:41,833 --> 00:26:45,267
 La conclusión debe ser proporcional a la evidencia.
 
 506
-00:28:24,933 --> 00:28:28,433
+00:26:45,267 --> 00:26:49,467
 La existencia de antecedentes católicos anteriores a la Reforma
 
 507
-00:28:28,433 --> 00:28:32,233
+00:26:49,467 --> 00:26:54,033
 impide reducir toda la genealogía del capitalismo al protestantismo.
 
 508
-00:28:32,233 --> 00:28:35,300
+00:26:54,033 --> 00:26:57,700
 Pero no excluye que determinadas formas del capitalismo
 
 509
-00:28:35,300 --> 00:28:38,000
+00:26:57,700 --> 00:27:00,933
 moderno hayan recibido influencias protestantes.
 
 510
-00:28:39,100 --> 00:28:41,700
+00:27:02,033 --> 00:27:04,267
 Cuando la Iglesia habló oficialmente de
 
 511
-00:28:41,700 --> 00:28:44,233
+00:27:04,267 --> 00:27:06,433
 economía moderna, lo hizo frente a dos
 
 512
-00:28:44,233 --> 00:28:44,833
+00:27:06,433 --> 00:27:06,933
 amenazas.
 
 513
-00:28:45,933 --> 00:28:50,533
+00:27:08,033 --> 00:27:12,667
 En 1891, León XIII defendió en Rerum novarum la propiedad privada
 
 514
-00:28:50,533 --> 00:28:54,200
+00:27:12,667 --> 00:27:16,367
 frente al socialismo, pero también el salario justo,
 
 515
-00:28:54,200 --> 00:28:58,567
+00:27:16,367 --> 00:27:20,800
 el derecho de los obreros a asociarse y el deber del Estado de
 
 516
-00:28:58,567 --> 00:29:00,200
+00:27:20,800 --> 00:27:22,433
 proteger a los débiles.
 
 517
-00:29:00,200 --> 00:29:04,433
+00:27:22,433 --> 00:27:26,700
 En 1931, Pío XI formuló en Quadragesimo anno el principio de
 
 518
-00:29:04,433 --> 00:29:08,133
+00:27:26,700 --> 00:27:30,400
 subsidiariedad y advirtió que la libre concurrencia,
 
 519
-00:29:08,133 --> 00:29:12,633
+00:27:30,400 --> 00:27:34,967
 útil dentro de ciertos límites, no puede ser el principio rector
 
 520
-00:29:12,633 --> 00:29:13,700
+00:27:34,967 --> 00:27:36,033
 de la economía.
 
 521
-00:29:14,800 --> 00:29:19,233
+00:27:37,133 --> 00:27:41,467
 En 1991, tras la caída del comunismo, Juan Pablo II se preguntó
 
 522
-00:29:19,233 --> 00:29:24,367
+00:27:41,467 --> 00:27:46,467
 en Centesimus annus si el capitalismo era el modelo que debía proponerse.
 
 523
-00:29:24,367 --> 00:29:27,867
+00:27:46,467 --> 00:27:49,900
 Su respuesta distingue dos sentidos de la palabra.
 
 524
-00:29:28,967 --> 00:29:33,267
+00:27:51,000 --> 00:27:55,033
 Si por capitalismo se entiende un sistema que reconoce el papel
 
 525
-00:29:33,267 --> 00:29:37,800
+00:27:55,033 --> 00:27:59,267
 fundamental y positivo de la empresa, del mercado, de la propiedad
 
 526
-00:29:37,800 --> 00:29:41,633
+00:27:59,267 --> 00:28:02,867
 privada y de la libre creatividad humana en la economía,
 
 527
-00:29:41,633 --> 00:29:45,733
+00:28:02,867 --> 00:28:06,700
 la respuesta es ciertamente positiva, aunque quizá sería más
 
 528
-00:29:45,733 --> 00:29:50,167
+00:28:06,700 --> 00:28:10,867
 apropiado hablar de economía de empresa, de mercado o simplemente
 
 529
-00:29:50,167 --> 00:29:51,400
+00:28:10,867 --> 00:28:12,033
 de economía libre.
 
 530
-00:29:51,400 --> 00:29:55,667
+00:28:12,033 --> 00:28:16,000
 Pero si se entiende un sistema en el que la libertad económica
 
 531
-00:29:55,667 --> 00:29:59,500
+00:28:16,000 --> 00:28:19,600
 no está encuadrada en un sólido contexto jurídico que la
 
 532
-00:29:59,500 --> 00:30:03,167
+00:28:19,600 --> 00:28:23,067
 ponga al servicio de la libertad humana integral, cuyo
 
 533
-00:30:03,167 --> 00:30:07,167
+00:28:23,067 --> 00:28:26,800
 centro es ético y religioso, la respuesta es absolutamente
 
 534
-00:30:07,167 --> 00:30:07,767
+00:28:26,800 --> 00:28:27,367
 negativa.
 
 535
-00:30:08,867 --> 00:30:12,100
+00:28:28,467 --> 00:28:31,467
 El Magisterio posterior mantiene las dos caras.
 
 536
-00:30:12,100 --> 00:30:15,000
+00:28:31,467 --> 00:28:34,167
 Benedicto XVI pidió en Caritas in veritate
 
 537
-00:30:15,000 --> 00:30:18,033
+00:28:34,167 --> 00:28:36,967
 que la lógica del don entrara en el mercado.
 
 538
-00:30:18,033 --> 00:30:21,167
+00:28:36,967 --> 00:28:39,867
 Francisco criticó la economía de la exclusión
 
 539
-00:30:21,167 --> 00:30:24,133
+00:28:39,867 --> 00:28:42,600
 y la confianza ciega en la autonomía de los
 
 540
-00:30:24,133 --> 00:30:24,733
+00:28:42,600 --> 00:28:43,200
 mercados.
 
 541
-00:30:24,733 --> 00:30:28,067
+00:28:43,200 --> 00:28:46,267
 Ninguno de estos documentos canoniza un sistema;
 
 542
-00:30:28,067 --> 00:30:31,367
+00:28:46,267 --> 00:28:49,333
 todos juzgan las instituciones por su servicio a
 
 543
-00:30:31,367 --> 00:30:32,133
+00:28:49,333 --> 00:28:50,033
 la persona.
 
 544
-00:30:33,233 --> 00:30:36,067
+00:28:51,133 --> 00:28:53,733
 En la segunda mitad del siglo veinte, varios
 
 545
-00:30:36,067 --> 00:30:38,967
+00:28:53,733 --> 00:28:56,400
 autores católicos volvieron a esta tradición.
 
 546
-00:30:40,067 --> 00:30:42,733
+00:28:57,500 --> 00:29:00,700
 Marjorie Grice-Hutchinson tradujo y presentó
 
 547
-00:30:42,733 --> 00:30:45,700
+00:29:00,700 --> 00:29:04,267
 en 1952 los textos monetarios de los salmantinos.
 
 548
-00:30:45,700 --> 00:30:49,000
+00:29:04,267 --> 00:29:08,300
 Michael Novak propuso en 1982 la idea de un capitalismo
 
 549
-00:30:49,000 --> 00:30:52,767
+00:29:08,300 --> 00:29:12,800
 democrático, con tres sistemas interdependientes: una economía
 
 550
-00:30:52,767 --> 00:30:56,033
+00:29:12,800 --> 00:29:16,767
 de mercado, una democracia política y un orden moral y
 
 551
-00:30:56,033 --> 00:30:56,567
+00:29:16,767 --> 00:29:17,400
 cultural.
 
 552
-00:30:56,567 --> 00:30:59,067
+00:29:17,400 --> 00:29:20,400
 Alejandro Chafuen reunió en Fe y libertad
 
 553
-00:30:59,067 --> 00:31:01,700
+00:29:20,400 --> 00:29:23,600
 el pensamiento económico de los escolásticos
 
 554
-00:31:01,700 --> 00:31:02,200
+00:29:23,600 --> 00:29:24,200
 tardíos.
 
 555
-00:31:02,200 --> 00:31:06,500
+00:29:24,200 --> 00:29:29,367
 Martin Rhonheimer, sacerdote y filósofo, ha defendido la compatibilidad
 
 556
-00:31:06,500 --> 00:31:10,300
+00:29:29,367 --> 00:29:33,967
 entre la doctrina social y una economía de mercado competitiva.
 
 557
-00:31:11,400 --> 00:31:15,100
+00:29:35,067 --> 00:29:38,833
 Sus lecturas no son idénticas ni están exentas de crítica.
 
 558
-00:31:15,100 --> 00:31:19,733
+00:29:38,833 --> 00:29:43,600
 Se les ha reprochado proyectar categorías modernas sobre los escolásticos
 
 559
-00:31:19,733 --> 00:31:24,233
+00:29:43,600 --> 00:29:48,233
 o subestimar la crítica del Magisterio a ciertas formas de capitalismo.
 
 560
-00:31:24,233 --> 00:31:28,167
+00:29:48,233 --> 00:29:52,267
 Son participantes en un debate, no autoridades que lo cierren.
 
 561
-00:31:29,267 --> 00:31:34,167
+00:29:53,367 --> 00:29:57,600
 Queda la objeción más seria, la que no es histórica sino metafísica.
 
 562
-00:31:35,267 --> 00:31:37,500
+00:29:58,700 --> 00:30:00,933
 Formulémosla en su mejor versión.
 
 563
-00:31:37,500 --> 00:31:41,200
+00:30:00,933 --> 00:30:04,633
 El capitalismo no es sólo un conjunto de instituciones:
 
 564
-00:31:41,200 --> 00:31:45,167
+00:30:04,633 --> 00:30:08,633
 es un orden que hace del lucro el principio de coordinación
 
 565
-00:31:45,167 --> 00:31:45,633
+00:30:08,633 --> 00:30:09,100
 social.
 
 566
-00:31:45,633 --> 00:31:49,267
+00:30:09,100 --> 00:30:12,733
 Ese principio presupone un sujeto que se autodetermina
 
 567
-00:31:49,267 --> 00:31:53,733
+00:30:12,733 --> 00:30:17,200
 sin referencia a un fin dado, es decir, un individuo inmanentista.
 
 568
-00:31:53,733 --> 00:31:56,967
+00:30:17,200 --> 00:30:20,433
 Por tanto, aceptar el capitalismo es aceptar, al
 
 569
-00:31:56,967 --> 00:32:00,467
+00:30:20,433 --> 00:30:23,967
 menos en la práctica, la antropología que el tomismo
 
 570
-00:32:00,467 --> 00:32:01,000
+00:30:23,967 --> 00:30:24,500
 rechaza.
 
 571
-00:32:02,100 --> 00:32:06,467
+00:30:25,600 --> 00:30:29,700
 Versiones de esta crítica se encuentran en Chesterton y en Belloc,
 
 572
-00:32:06,467 --> 00:32:11,133
+00:30:29,700 --> 00:30:34,033
 en el Maritain de Humanismo integral, en Fanfani y, con otro lenguaje,
 
 573
-00:32:11,133 --> 00:32:15,567
+00:30:34,033 --> 00:30:38,167
 en Alasdair MacIntyre, que denuncia cómo las instituciones modernas
 
 574
-00:32:15,567 --> 00:32:19,867
+00:30:38,167 --> 00:30:42,200
 subordinan los bienes internos de las prácticas a bienes externos
 
 575
-00:32:19,867 --> 00:32:20,867
+00:30:42,200 --> 00:30:43,133
 como el dinero.
 
 576
-00:32:20,867 --> 00:32:24,767
+00:30:43,133 --> 00:30:46,800
 Se ha atribuido también a Cornelio Fabro, el gran estudioso
 
 577
-00:32:24,767 --> 00:32:29,167
+00:30:46,800 --> 00:30:50,867
 del inmanentismo, una condena del capitalismo; no hemos localizado
 
 578
-00:32:29,167 --> 00:32:33,533
+00:30:50,867 --> 00:30:54,967
 la fuente primaria que la sostenga, y por eso no se la atribuimos.
 
 579
-00:32:34,633 --> 00:32:39,300
+00:30:56,067 --> 00:31:00,667
 Primera respuesta: preguntemos qué tipo de ser es un sistema económico.
 
 580
-00:32:39,300 --> 00:32:42,933
+00:31:00,667 --> 00:31:04,233
 No es una sustancia natural, como un roble o un hombre,
 
 581
-00:32:42,933 --> 00:32:47,000
+00:31:04,233 --> 00:31:08,267
 que posee una esencia y propiedades que derivan necesariamente
 
 582
-00:32:47,000 --> 00:32:47,533
+00:31:08,267 --> 00:31:08,767
 de ella.
 
 583
-00:32:47,533 --> 00:32:51,167
+00:31:08,767 --> 00:31:12,333
 Es una unidad de orden: un conjunto de relaciones entre
 
 584
-00:32:51,167 --> 00:32:54,767
+00:31:12,333 --> 00:31:15,900
 personas, regidas por instituciones, que son artefactos
 
 585
-00:32:54,767 --> 00:32:55,367
+00:31:15,900 --> 00:31:16,500
 sociales.
 
 586
-00:32:55,367 --> 00:32:58,267
+00:31:16,500 --> 00:31:19,333
 Sus rasgos definitorios existen, pero muchos
 
 587
-00:32:58,267 --> 00:33:01,167
+00:31:19,333 --> 00:31:22,200
 de los que se le atribuyen son contingentes.
 
 588
-00:33:02,267 --> 00:33:06,500
+00:31:23,300 --> 00:31:26,700
 En una sustancia, la esencia determina las propiedades.
 
 589
-00:33:06,500 --> 00:33:10,533
+00:31:26,700 --> 00:31:29,933
 En un orden institucional, las reglas pueden cambiar
 
 590
-00:33:10,533 --> 00:33:14,700
+00:31:29,933 --> 00:31:33,300
 sin que el orden deje de ser lo que es, y la intención
 
 591
-00:33:14,700 --> 00:33:18,767
+00:31:33,300 --> 00:31:36,567
 de quienes lo usan no está fijada por la institución.
 
 592
-00:33:18,767 --> 00:33:23,333
+00:31:36,567 --> 00:31:40,233
 Un mercado puede servir a un estafador o a una cooperativa.
 
 593
-00:33:23,333 --> 00:33:26,633
+00:31:40,233 --> 00:31:42,900
 El objeto moral del acto lo pone la persona
 
 594
-00:33:26,633 --> 00:33:29,567
+00:31:42,900 --> 00:31:45,267
 que actúa, no la institución en la que
 
 595
-00:33:29,567 --> 00:33:30,033
+00:31:45,267 --> 00:31:45,633
 actúa.
 
 596
-00:33:31,133 --> 00:33:34,400
+00:31:46,733 --> 00:31:51,233
 Segunda respuesta: el argumento de la compatibilidad institucional.
 
 597
-00:33:35,500 --> 00:33:37,633
+00:31:52,333 --> 00:31:55,033
 Tercera respuesta: el argumento modal.
 
 598
-00:33:37,633 --> 00:33:40,633
+00:31:55,033 --> 00:31:58,900
 La tesis fuerte del adversario dice que necesariamente
 
 599
-00:33:40,633 --> 00:33:43,833
+00:31:58,900 --> 00:32:02,967
 toda configuración capitalista presupone el inmanentismo.
 
 600
-00:33:43,833 --> 00:33:47,400
+00:32:02,967 --> 00:32:07,567
 Para refutar una tesis de necesidad basta mostrar la posibilidad
 
 601
-00:33:47,400 --> 00:33:50,833
+00:32:07,567 --> 00:32:11,933
 de un contraejemplo: una configuración con propiedad privada,
 
 602
-00:33:50,833 --> 00:33:53,733
+00:32:11,933 --> 00:32:15,633
 empresa, mercados, inversión y libertad contractual,
 
 603
-00:33:53,733 --> 00:33:57,567
+00:32:15,633 --> 00:32:20,567
 pero también con legislación laboral justa, protección de la familia,
 
 604
-00:33:57,567 --> 00:34:01,200
+00:32:20,567 --> 00:32:25,200
 responsabilidad moral, orientación al bien común y reconocimiento
 
 605
-00:34:01,200 --> 00:34:03,167
+00:32:25,200 --> 00:32:27,700
 del fin trascendente de la persona.
 
 606
-00:34:03,167 --> 00:34:05,567
+00:32:27,700 --> 00:32:30,800
 ¿Hay contradicción entre estas propiedades?
 
 607
-00:34:05,567 --> 00:34:06,133
+00:32:30,800 --> 00:32:31,500
 No la hay.
 
 608
-00:34:07,233 --> 00:34:10,567
+00:32:32,600 --> 00:32:35,900
 Atención a lo que esto prueba y a lo que no prueba.
 
 609
-00:34:10,567 --> 00:34:12,733
+00:32:35,900 --> 00:32:38,033
 Prueba la posibilidad conceptual.
 
 610
-00:34:12,733 --> 00:34:16,433
+00:32:38,033 --> 00:32:41,733
 No prueba que esa configuración haya existido con pureza,
 
 611
-00:34:16,433 --> 00:34:20,433
+00:32:41,733 --> 00:32:45,667
 ni que sea fácil de sostener, ni que funcione económicamente.
 
 612
-00:34:20,433 --> 00:34:24,100
+00:32:45,667 --> 00:32:49,300
 Viabilidad histórica y eficacia económica son cuestiones
 
 613
-00:34:24,100 --> 00:34:27,233
+00:32:49,300 --> 00:32:52,400
 empíricas, que requieren otro tipo de evidencia.
 
 614
-00:34:28,333 --> 00:34:30,633
+00:32:53,500 --> 00:32:55,967
 Cuarta respuesta: la falacia genética.
 
 615
-00:34:30,633 --> 00:34:33,933
+00:32:55,967 --> 00:32:59,500
 Aunque ciertas formas modernas de capitalismo hubieran
 
 616
-00:34:33,933 --> 00:34:37,300
+00:32:59,500 --> 00:33:03,100
 nacido en contextos individualistas, de ahí no se sigue
 
 617
-00:34:37,300 --> 00:34:40,900
+00:33:03,100 --> 00:33:06,967
 que toda economía de mercado deba asumir esos presupuestos.
 
 618
-00:34:40,900 --> 00:34:43,500
+00:33:06,967 --> 00:33:09,767
 El origen de una idea no decide su validez.
 
 619
-00:34:43,500 --> 00:34:48,333
+00:33:09,767 --> 00:33:14,933
 Y el mismo estándar vale en sentido contrario: demostrar antecedentes católicos
 
 620
-00:34:48,333 --> 00:34:52,833
+00:33:14,933 --> 00:33:19,767
 no basta para justificar moralmente ninguna forma concreta de capitalismo.
 
 621
-00:34:53,933 --> 00:34:54,967
+00:33:20,867 --> 00:33:21,967
 Quinta respuesta.
 
 622
-00:34:54,967 --> 00:34:58,167
+00:33:21,967 --> 00:33:25,300
 Concedemos plenamente la tesis aristotélico-tomista:
 
 623
-00:34:58,167 --> 00:35:01,433
+00:33:25,300 --> 00:33:28,700
 la actividad económica debe estar subordinada al bien
 
 624
-00:35:01,433 --> 00:35:01,867
+00:33:28,700 --> 00:33:29,133
 humano.
 
 625
-00:35:01,867 --> 00:35:05,800
+00:33:29,133 --> 00:33:33,267
 Pero subordinación normativa no es subordinación administrativa.
 
 626
-00:35:05,800 --> 00:35:08,933
+00:33:33,267 --> 00:33:36,533
 Que la economía deba obedecer a la moral no implica
 
 627
-00:35:08,933 --> 00:35:12,167
+00:33:36,533 --> 00:33:39,933
 que todas sus decisiones deban tomarse en un despacho
 
 628
-00:35:12,167 --> 00:35:12,733
+00:33:39,933 --> 00:33:40,500
 político.
 
 629
-00:35:12,733 --> 00:35:15,733
+00:33:40,500 --> 00:33:43,667
 No se deduce de ello la planificación central, ni
 
 630
-00:35:15,733 --> 00:35:19,133
+00:33:43,667 --> 00:33:47,200
 la abolición del mercado, ni la prohibición del salario
 
 631
-00:35:19,133 --> 00:35:22,933
+00:33:47,200 --> 00:33:51,167
 o del beneficio, ni la obligación de adoptar el distributismo.
 
 632
-00:35:24,033 --> 00:35:29,133
+00:33:52,267 --> 00:33:57,467
 Sexta respuesta: la teoría subjetiva del valor no implica subjetivismo moral.
 
 633
-00:35:29,133 --> 00:35:31,667
+00:33:57,467 --> 00:34:00,067
 El precio de un bien puede depender de
 
 634
-00:35:31,667 --> 00:35:34,200
+00:34:00,067 --> 00:34:02,633
 circunstancias, preferencias, utilidad
 
 635
-00:35:34,200 --> 00:35:34,867
+00:34:02,633 --> 00:34:03,300
 y escasez.
 
 636
-00:35:34,867 --> 00:35:38,800
+00:34:03,300 --> 00:34:07,300
 Pero que una valoración económica dependa de circunstancias
 
 637
-00:35:38,800 --> 00:35:42,567
+00:34:07,300 --> 00:34:11,167
 no implica que toda verdad moral dependa de preferencias.
 
 638
-00:35:42,567 --> 00:35:46,233
+00:34:11,167 --> 00:34:14,867
 En términos tomistas: la estimación del mercado mide la
 
 639
-00:35:46,233 --> 00:35:49,800
+00:34:14,867 --> 00:34:18,533
 relación de un bien útil con unas necesidades; el bien
 
 640
-00:35:49,800 --> 00:35:53,333
+00:34:18,533 --> 00:34:22,133
 moral se mide por su conformidad con la razón recta y
 
 641
-00:35:53,333 --> 00:35:54,267
+00:34:22,133 --> 00:34:23,067
 el fin último.
 
 642
-00:35:55,367 --> 00:36:00,200
+00:34:24,167 --> 00:34:28,600
 Séptima respuesta: el beneficio no es necesariamente el fin último.
 
 643
-00:36:00,200 --> 00:36:03,367
+00:34:28,600 --> 00:34:31,500
 Hay que distinguir el fin de la obra del fin
 
 644
-00:36:03,367 --> 00:36:06,533
+00:34:31,500 --> 00:34:34,433
 de quien obra; el fin próximo, el intermedio
 
 645
-00:36:06,533 --> 00:36:07,400
+00:34:34,433 --> 00:34:35,233
 y el último.
 
 646
-00:36:07,400 --> 00:36:11,567
+00:34:35,233 --> 00:34:39,067
 Una empresa busca beneficios como condición de continuidad
 
 647
-00:36:11,567 --> 00:36:15,033
+00:34:39,067 --> 00:34:42,233
 y como remuneración de una actividad productiva.
 
 648
-00:36:15,033 --> 00:36:20,200
+00:34:42,233 --> 00:34:47,000
 El desorden aparece cuando el beneficio deja de ser medio y se convierte
 
 649
-00:36:20,200 --> 00:36:25,167
+00:34:47,000 --> 00:34:51,567
 en el fin al que se sacrifican la verdad, la justicia o las personas.
 
 650
-00:36:26,267 --> 00:36:28,700
+00:34:52,667 --> 00:34:55,267
 Octava respuesta: persona e individuo.
 
 651
-00:36:28,700 --> 00:36:34,133
+00:34:55,267 --> 00:35:01,067
 Reconocer derechos y responsabilidades individuales no es individualismo ontológico.
 
 652
-00:36:34,133 --> 00:36:37,933
+00:35:01,067 --> 00:35:05,100
 El individualismo metodológico es un método de explicación,
 
 653
-00:36:37,933 --> 00:36:42,067
+00:35:05,100 --> 00:35:09,500
 no una metafísica, y el egoísmo es un vicio, no una institución.
 
 654
-00:36:42,067 --> 00:36:45,267
+00:35:09,500 --> 00:35:12,933
 La persona es un ser individual y social a la vez.
 
 655
-00:36:45,267 --> 00:36:49,267
+00:35:12,933 --> 00:35:17,200
 Por eso el bien común no es la suma de intereses particulares,
 
 656
-00:36:49,267 --> 00:36:53,733
+00:35:17,200 --> 00:35:21,933
 pero tampoco se identifica automáticamente con la expansión del poder
 
 657
-00:36:53,733 --> 00:36:54,433
+00:35:21,933 --> 00:35:22,700
 del Estado.
 
 658
-00:36:55,533 --> 00:37:00,433
+00:35:23,800 --> 00:35:28,500
 Hay una alternativa católica al capitalismo que merece ser tomada en serio.
 
 659
-00:37:01,533 --> 00:37:04,533
+00:35:29,600 --> 00:35:33,067
 Hilaire Belloc, en El Estado servil de 1912, y G.
 
 660
-00:37:04,533 --> 00:37:04,633
+00:35:33,067 --> 00:35:33,200
 K.
 
 661
-00:37:04,633 --> 00:37:08,100
+00:35:33,200 --> 00:35:37,200
 Chesterton, en The Outline of Sanity de 1926, propusieron
 
 662
-00:37:08,100 --> 00:37:11,633
+00:35:37,200 --> 00:35:41,300
 el distributismo: no abolir la propiedad, sino extenderla.
 
 663
-00:37:11,633 --> 00:37:14,633
+00:35:41,300 --> 00:35:44,767
 El problema del capitalismo, decía Chesterton, no
 
 664
-00:37:14,633 --> 00:37:17,733
+00:35:44,767 --> 00:35:48,367
 es que haya demasiados capitalistas, sino demasiado
 
 665
-00:37:17,733 --> 00:37:18,100
+00:35:48,367 --> 00:35:48,767
 pocos.
 
 666
-00:37:18,100 --> 00:37:21,800
+00:35:48,767 --> 00:35:53,067
 Sus preocupaciones son legítimas: la concentración económica,
 
 667
-00:37:21,800 --> 00:37:25,033
+00:35:53,067 --> 00:35:56,833
 la dependencia salarial, la fragilidad de la familia,
 
 668
-00:37:25,033 --> 00:37:26,867
+00:35:56,833 --> 00:35:58,933
 los monopolios, el desarraigo.
 
 669
-00:37:27,967 --> 00:37:31,900
+00:36:00,033 --> 00:36:03,767
 La pregunta es si sus soluciones son exigencias del tomismo.
 
 670
-00:37:31,900 --> 00:37:35,967
+00:36:03,767 --> 00:36:07,600
 La defensa tomista de la propiedad privada se apoya en razones
 
 671
-00:37:35,967 --> 00:37:39,433
+00:36:07,600 --> 00:36:10,900
 prudenciales y en el destino universal de los bienes;
 
 672
-00:37:39,433 --> 00:37:43,233
+00:36:10,900 --> 00:36:14,500
 no prescribe una distribución determinada de los medios de
 
 673
-00:37:43,233 --> 00:37:43,967
+00:36:14,500 --> 00:36:15,200
 producción.
 
 674
-00:37:43,967 --> 00:37:49,267
+00:36:15,200 --> 00:36:20,233
 La justicia distributiva reparte según proporción, no según igualdad patrimonial.
 
 675
-00:37:49,267 --> 00:37:53,600
+00:36:20,233 --> 00:36:24,333
 Y la tradición nunca consideró injusto en sí el trabajo por cuenta
 
 676
-00:37:53,600 --> 00:37:58,200
+00:36:24,333 --> 00:36:28,667
 ajena: León XIII exigió el salario justo, no la abolición del salario.
 
 677
-00:37:59,300 --> 00:38:02,033
+00:36:29,767 --> 00:36:32,667
 Otras preguntas son empíricas, no filosóficas.
 
 678
-00:38:02,033 --> 00:38:05,100
+00:36:32,667 --> 00:36:35,900
 ¿Es la gran empresa incompatible con el bien común?
 
 679
-00:38:05,100 --> 00:38:08,200
+00:36:35,900 --> 00:36:39,200
 ¿Cómo se financiarían hospitales, redes eléctricas o
 
 680
-00:38:08,200 --> 00:38:11,433
+00:36:39,200 --> 00:36:42,600
 industrias de alta tecnología con unidades productivas
 
 681
-00:38:11,433 --> 00:38:11,967
+00:36:42,600 --> 00:36:43,167
 pequeñas?
 
 682
-00:38:11,967 --> 00:38:16,367
+00:36:43,167 --> 00:36:47,867
 ¿Qué costes de coordinación tendría una economía de pequeños propietarios?
 
 683
-00:38:16,367 --> 00:38:20,033
+00:36:47,867 --> 00:36:51,733
 ¿Puede una economía de mercado difundir la propiedad mediante
 
 684
-00:38:20,033 --> 00:38:23,667
+00:36:51,733 --> 00:36:55,567
 el accionariado, las cooperativas o la vivienda en propiedad?
 
 685
-00:38:23,667 --> 00:38:27,900
+00:36:55,567 --> 00:37:00,067
 La bondad de una intención no demuestra la viabilidad de una propuesta.
 
 686
-00:38:29,000 --> 00:38:33,000
+00:37:01,167 --> 00:37:05,667
 Capitalismo y distributismo no son necesariamente excluyentes en todo.
 
 687
-00:38:33,000 --> 00:38:36,733
+00:37:05,667 --> 00:37:09,933
 Una economía de mercado puede adoptar aspiraciones distributistas:
 
 688
-00:38:36,733 --> 00:38:40,733
+00:37:09,933 --> 00:37:14,433
 defensa de la competencia contra los monopolios, fomento de la pequeña
 
 689
-00:38:40,733 --> 00:38:43,967
+00:37:14,433 --> 00:37:18,100
 empresa, participación de los trabajadores en el capital,
 
 690
-00:38:43,967 --> 00:38:45,400
+00:37:18,100 --> 00:37:19,700
 protección de la familia.
 
 691
-00:38:45,400 --> 00:38:49,433
+00:37:19,700 --> 00:37:24,267
 Comparemos los modelos sin construir definiciones a medida del ganador.
 
 692
-00:38:50,533 --> 00:38:53,433
+00:37:25,367 --> 00:37:27,233
 Llegamos a la síntesis.
 
 693
-00:38:54,533 --> 00:38:58,700
+00:37:28,333 --> 00:37:33,100
 Una economía de mercado compatible con el catolicismo reconoce la
 
 694
-00:38:58,700 --> 00:39:02,833
+00:37:33,100 --> 00:37:37,800
 dignidad humana como anterior al beneficio, la propiedad privada
 
 695
-00:39:02,833 --> 00:39:06,633
+00:37:37,800 --> 00:37:42,133
 con su función social y el destino universal de los bienes,
 
 696
-00:39:06,633 --> 00:39:10,667
+00:37:42,133 --> 00:37:46,767
 la justicia conmutativa, distributiva y legal, la solidaridad y
 
 697
-00:39:10,667 --> 00:39:14,800
+00:37:46,767 --> 00:37:51,467
 la subsidiariedad, la protección de la familia, el salario justo
 
 698
-00:39:14,800 --> 00:39:16,600
+00:37:51,467 --> 00:37:53,533
 y la libertad de asociación.
 
 699
-00:39:17,700 --> 00:39:21,000
+00:37:54,633 --> 00:37:58,700
 Exige además responsabilidad empresarial, protección de los
 
 700
-00:39:21,000 --> 00:39:24,600
+00:37:58,700 --> 00:38:03,133
 vulnerables, prohibición del fraude, lucha contra la corrupción,
 
 701
-00:39:24,600 --> 00:39:27,733
+00:38:03,133 --> 00:38:07,000
 competencia justa y límites a los abusos monopolísticos,
 
 702
-00:39:27,733 --> 00:39:30,967
+00:38:07,000 --> 00:38:11,000
 responsabilidad ambiental, intervención pública cuando sea
 
 703
-00:39:30,967 --> 00:39:34,600
+00:38:11,000 --> 00:38:15,500
 necesaria y proporcionada, y la subordinación de toda la economía
 
 704
-00:39:34,600 --> 00:39:35,400
+00:38:15,500 --> 00:38:16,467
 al bien común.
 
 705
-00:39:35,400 --> 00:39:38,533
+00:38:16,467 --> 00:38:20,333
 No es, por tanto, una defensa del capitalismo ilimitado.
 
 706
-00:39:39,633 --> 00:39:41,767
+00:38:21,433 --> 00:38:23,500
 La clave está en una distinción.
 
 707
-00:39:41,767 --> 00:39:44,633
+00:38:23,500 --> 00:38:26,300
 El mercado como instrumento de coordinación
 
 708
-00:39:44,633 --> 00:39:47,500
+00:38:26,300 --> 00:38:29,100
 económica puede integrarse en una filosofía
 
 709
-00:39:47,500 --> 00:39:48,167
+00:38:29,100 --> 00:38:29,733
 cristiana.
 
 710
-00:39:48,167 --> 00:39:51,800
+00:38:29,733 --> 00:38:33,300
 El mercado como criterio absoluto del valor humano, no.
 
 711
-00:39:51,800 --> 00:39:56,800
+00:38:33,300 --> 00:38:38,167
 La primera concepción sirve a la persona; la segunda la mide por su precio.
 
 712
-00:39:57,900 --> 00:40:01,733
+00:38:39,267 --> 00:38:43,367
 Santo Tomás de Aquino no fue un economista capitalista moderno.
 
 713
-00:40:01,733 --> 00:40:04,333
+00:38:43,367 --> 00:38:46,167
 Pero tampoco fue un enemigo de la propiedad
 
 714
-00:40:04,333 --> 00:40:07,400
+00:38:46,167 --> 00:38:49,467
 privada, del comercio o de toda forma de beneficio.
 
 715
-00:40:07,400 --> 00:40:11,900
+00:38:49,467 --> 00:38:54,267
 Sus discípulos y los representantes de la escolástica tardía desarrollaron
 
 716
-00:40:11,900 --> 00:40:16,567
+00:38:54,267 --> 00:38:59,267
 análisis sobre precios, dinero, contratos, incertidumbre y justicia económica
 
 717
-00:40:16,567 --> 00:40:21,600
+00:38:59,267 --> 00:39:04,667
 que ocupan un lugar importante en la historia del pensamiento económico occidental.
 
 718
-00:40:22,700 --> 00:40:25,133
+00:39:05,767 --> 00:39:08,567
 Siglos después, historiadores como Schumpeter
 
 719
-00:40:25,133 --> 00:40:27,533
+00:39:08,567 --> 00:39:11,367
 y Grice-Hutchinson recuperaron esa tradición.
 
 720
-00:40:27,533 --> 00:40:30,500
+00:39:11,367 --> 00:39:14,800
 Pensadores católicos contemporáneos como Michael Novak,
 
 721
-00:40:30,500 --> 00:40:33,800
+00:39:14,800 --> 00:39:18,633
 Alejandro Chafuen y otros volvieron a plantear la posibilidad
 
 722
-00:40:33,800 --> 00:40:37,067
+00:39:18,633 --> 00:39:22,433
 de integrar la libertad económica en una concepción cristiana
 
 723
-00:40:37,067 --> 00:40:37,833
+00:39:22,433 --> 00:39:23,300
 de la persona.
 
 724
-00:40:38,933 --> 00:40:42,800
+00:39:24,400 --> 00:39:28,133
 La cuestión no es si el mercado debe sustituir a la moral.
 
 725
-00:40:42,800 --> 00:40:46,833
+00:39:28,133 --> 00:39:32,000
 La cuestión es si el mercado puede estar subordinado a ella.
 
 726
-00:40:46,833 --> 00:40:50,833
+00:39:32,000 --> 00:39:35,867
 El catolicismo no exige convertir la riqueza en un absoluto.
 
 727
-00:40:50,833 --> 00:40:54,433
+00:39:35,867 --> 00:39:39,333
 Pero tampoco exige abolir las instituciones económicas
 
 728
-00:40:54,433 --> 00:40:57,600
+00:39:39,333 --> 00:39:42,367
 que, correctamente ordenadas, pueden contribuir
 
 729
-00:40:57,600 --> 00:41:01,000
+00:39:42,367 --> 00:39:45,633
 a la prosperidad, la libertad responsable y el bien
 
 730
-00:41:01,000 --> 00:41:01,400
+00:39:45,633 --> 00:39:46,033
 común.
 
 731
-00:41:02,500 --> 00:41:06,500
+00:39:47,133 --> 00:39:50,600
 El mercado no tiene por qué ser el fin último del hombre.
 
 732
-00:41:06,500 --> 00:41:11,000
+00:39:50,600 --> 00:39:54,500
 Puede ser uno de los instrumentos mediante los cuales el hombre,
 
 733
-00:41:11,000 --> 00:41:15,567
+00:39:54,500 --> 00:39:58,433
 orientado hacia un fin superior, organiza su actividad económica.

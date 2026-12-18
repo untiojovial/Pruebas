@@ -17,6 +17,10 @@ def dur(p: Path) -> float:
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(p)], capture_output=True, text=True, check=True)
     return float(out.stdout.strip())
 
+def escribir(p: Path, texto: str):
+    if not p.exists() or p.read_text() != texto:
+        p.write_text(texto)
+
 def main():
     duraciones, ids = {}, []
     for p in sorted(NARR.iterdir()) if NARR.exists() else []:
@@ -27,9 +31,10 @@ def main():
             subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(p), "-ar", "48000", "-ac", "1", str(wav)], check=True)
         duraciones[wav.stem] = round(dur(wav), 3)
         ids.append(wav.stem)
-    (RAIZ / "src/data/duraciones.json").write_text(json.dumps(duraciones, indent=2, ensure_ascii=False))
     musica = (RAIZ / "audio/music/ambiente.wav").exists()
-    (RAIZ / "src/data/audio_manifest.json").write_text(json.dumps({"musica": musica, "narracion": sorted(set(ids))}, indent=2))
+    # escribir sólo si cambia el contenido: así el render incremental no rehace partes sin motivo
+    escribir(RAIZ / "src/data/duraciones.json", json.dumps(duraciones, indent=2, ensure_ascii=False))
+    escribir(RAIZ / "src/data/audio_manifest.json", json.dumps({"musica": musica, "narracion": sorted(set(ids))}, indent=2))
     print(f"Segmentos con locución: {len(ids)} · música de fondo: {'sí' if musica else 'no'}")
 
 if __name__ == "__main__":

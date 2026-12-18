@@ -1,0 +1,7 @@
+{
+  "motor": "Piper",
+  "voz": "davefx",
+  "modelo": "es_ES-davefx-medium.onnx",
+  "ritmo": 1.07,
+  "licencia": "CC0"
+}

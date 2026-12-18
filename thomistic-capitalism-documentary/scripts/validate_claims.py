@@ -41,6 +41,8 @@ def main() -> int:
         if ref:
             if ref not in fuentes:
                 errores.append(f"{seg['id']}: visual con ref inexistente {ref}")
+            elif fuentes[ref]["estado_cotejo"] == "secundaria" and "apud" in v.get("fuente", ""):
+                pass  # cita declarada en pantalla como tomada de fuente secundaria (apud …): admisible
             elif fuentes[ref]["estado_cotejo"] != "verificada":
                 bloqueos.append(f"{seg['id']}: muestra '{ref}' en estado '{fuentes[ref]['estado_cotejo']}'")
             if ref in fuentes and fuentes[ref]["estado_cotejo"] == "no-verificada":

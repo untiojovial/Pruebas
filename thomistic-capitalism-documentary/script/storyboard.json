@@ -5,7 +5,7 @@
     {
       "id": "ap-01",
       "inicio_s": 0,
-      "duracion_s": 9.27,
+      "duracion_s": 10.13,
       "palabras": 20,
       "narracion": "Cuando pensamos en los orígenes intelectuales del capitalismo, solemos imaginar a Adam Smith, la Reforma protestante o la Revolución Industrial.",
       "visual": {
@@ -18,8 +18,8 @@
     },
     {
       "id": "ap-02",
-      "inicio_s": 9.27,
-      "duracion_s": 18.27,
+      "inicio_s": 10.13,
+      "duracion_s": 18.6,
       "palabras": 42,
       "narracion": "Pero varios siglos antes de que Smith publicara La riqueza de las naciones, unos teólogos católicos ya discutían sobre la propiedad privada, el precio de mercado, la legitimidad del beneficio comercial, el valor de las mercancías y los límites del poder político.",
       "visual": {
@@ -31,8 +31,8 @@
     },
     {
       "id": "ap-03",
-      "inicio_s": 27.53,
-      "duracion_s": 13.37,
+      "inicio_s": 28.73,
+      "duracion_s": 10.97,
       "palabras": 30,
       "narracion": "Discutían en las aulas de Salamanca, en los puertos de Sevilla y en las ferias de Medina del Campo, mientras la plata de América cambiaba los precios de toda Europa.",
       "visual": {
@@ -45,8 +45,8 @@
     },
     {
       "id": "ap-04",
-      "inicio_s": 40.9,
-      "duracion_s": 4.8,
+      "inicio_s": 39.7,
+      "duracion_s": 4.37,
       "palabras": 9,
       "narracion": "Eran los herederos intelectuales de santo Tomás de Aquino.",
       "visual": {
@@ -63,8 +63,8 @@
     },
     {
       "id": "ap-05",
-      "inicio_s": 45.7,
-      "duracion_s": 13.37,
+      "inicio_s": 44.07,
+      "duracion_s": 11.27,
       "palabras": 30,
       "narracion": "Después vendrían Adam Smith, la Revolución Industrial y, ya en el siglo veinte, un papa que se preguntó en voz alta si un cristiano podía aceptar la economía de mercado.",
       "visual": {
@@ -101,8 +101,8 @@
     },
     {
       "id": "ap-06",
-      "inicio_s": 59.07,
-      "duracion_s": 10.9,
+      "inicio_s": 55.33,
+      "duracion_s": 8.8,
       "palabras": 24,
       "narracion": "¿Y si una parte de los fundamentos intelectuales de la economía de mercado no hubiera nacido contra la tradición católica, sino dentro de ella?",
       "visual": {
@@ -112,8 +112,8 @@
     },
     {
       "id": "c1-00",
-      "inicio_s": 69.97,
-      "duracion_s": 6.83,
+      "inicio_s": 64.13,
+      "duracion_s": 5.63,
       "palabras": 14,
       "narracion": "Antes de discutir si el capitalismo es legítimo, hay que saber de qué hablamos.",
       "visual": {
@@ -126,8 +126,8 @@
     },
     {
       "id": "c1-01",
-      "inicio_s": 76.8,
-      "duracion_s": 19.07,
+      "inicio_s": 69.77,
+      "duracion_s": 18.77,
       "palabras": 44,
       "narracion": "La palabra capitalismo no nació como nombre técnico neutral. Se popularizó en el siglo diecinueve, a menudo en boca de sus críticos, y Werner Sombart la convirtió a comienzos del siglo veinte en categoría histórica. Desde entonces se usa para designar realidades muy distintas.",
       "visual": {
@@ -147,8 +147,8 @@
     },
     {
       "id": "c1-02",
-      "inicio_s": 95.87,
-      "duracion_s": 30.5,
+      "inicio_s": 88.53,
+      "duracion_s": 26.83,
       "palabras": 72,
       "narracion": "El Fondo Monetario Internacional lo describe como un sistema en el que actores privados poseen y controlan la propiedad, y en el que la oferta y la demanda fijan libremente los precios. La Encyclopaedia Britannica subraya la propiedad privada de la mayoría de los medios de producción y la coordinación a través de mercados. Ninguna de las dos definiciones incluye una tesis sobre Dios, el alma o el sentido de la vida.",
       "visual": {
@@ -189,8 +189,8 @@
     },
     {
       "id": "c1-03",
-      "inicio_s": 126.37,
-      "duracion_s": 24.37,
+      "inicio_s": 115.37,
+      "duracion_s": 25,
       "palabras": 57,
       "narracion": "Weber se interesó por la empresa racional que calcula pérdidas y ganancias con contabilidad de capital y emplea trabajo formalmente libre. Schumpeter puso en el centro al empresario que innova con crédito y destruye creando. Douglass North recordó que ningún mercado funciona sin instituciones: reglas que garantizan la propiedad, hacen cumplir los contratos y reducen la incertidumbre.",
       "visual": {
@@ -210,8 +210,8 @@
     },
     {
       "id": "c1-04",
-      "inicio_s": 150.73,
-      "duracion_s": 23.97,
+      "inicio_s": 140.37,
+      "duracion_s": 26.33,
       "palabras": 56,
       "narracion": "Conviene, por tanto, distinguir. El liberalismo económico no es lo mismo que el liberalismo filosófico. El individualismo metodológico, que explica los fenómenos sociales a partir de acciones individuales, no es el individualismo moral, que hace del individuo la medida de todo bien. Y el consumismo o el materialismo son actitudes ante la vida, no instituciones económicas.",
       "visual": {
@@ -248,8 +248,8 @@
     },
     {
       "id": "c1-05",
-      "inicio_s": 174.7,
-      "duracion_s": 25.2,
+      "inicio_s": 166.7,
+      "duracion_s": 26.2,
       "palabras": 59,
       "narracion": "Tampoco hay un único capitalismo. Existe el laissez-faire, que reduce el Estado al mínimo; la economía social de mercado alemana, con fuerte marco jurídico y protección social; el capitalismo de Estado, en el que el poder político controla las grandes empresas; y el capitalismo clientelar, donde el beneficio depende del favor del gobernante más que del servicio al cliente.",
       "visual": {
@@ -282,8 +282,8 @@
     },
     {
       "id": "c1-06",
-      "inicio_s": 199.9,
-      "duracion_s": 21.1,
+      "inicio_s": 192.9,
+      "duracion_s": 23.53,
       "palabras": 49,
       "narracion": "En este documental usaremos una definición operativa: un orden económico en el que predominan la propiedad privada de los medios de producción, los mercados con precios libres, la inversión de capital, la iniciativa empresarial y el trabajo remunerado. Nada en esta definición exige una metafísica materialista, nominalista o inmanentista.",
       "visual": {
@@ -304,8 +304,8 @@
     },
     {
       "id": "c1-07",
-      "inicio_s": 221,
-      "duracion_s": 26,
+      "inicio_s": 216.43,
+      "duracion_s": 25.83,
       "palabras": 61,
       "narracion": "¿Y la maximización ilimitada del beneficio? Muchos la consideran la esencia del sistema. Pero es una interpretación de la conducta empresarial, no un requisito institucional. Una empresa necesita beneficios para sobrevivir; de ahí no se sigue que deba convertirlos en su fin último. Reconocer la libertad económica no obliga a aceptar una libertad humana desvinculada de la verdad y del bien.",
       "visual": {
@@ -318,8 +318,8 @@
     },
     {
       "id": "c2-00",
-      "inicio_s": 247,
-      "duracion_s": 6.83,
+      "inicio_s": 242.27,
+      "duracion_s": 7.8,
       "palabras": 14,
       "narracion": "Santo Tomás no partió de cero. Su interlocutor principal en materia económica fue Aristóteles.",
       "visual": {
@@ -332,8 +332,8 @@
     },
     {
       "id": "c2-01",
-      "inicio_s": 253.83,
-      "duracion_s": 24.37,
+      "inicio_s": 250.07,
+      "duracion_s": 21.67,
       "palabras": 57,
       "narracion": "En el libro segundo de la Política, Aristóteles critica la comunidad de bienes propuesta por Platón. Lo que es de muchos, observa, recibe menos cuidado, porque cada uno se preocupa sobre todo de lo suyo; y la propiedad común multiplica las disputas. Su propuesta es que la propiedad sea privada y el uso, en cierto sentido, común.",
       "visual": {
@@ -346,8 +346,8 @@
     },
     {
       "id": "c2-02",
-      "inicio_s": 278.2,
-      "duracion_s": 22.73,
+      "inicio_s": 271.73,
+      "duracion_s": 22.37,
       "palabras": 53,
       "narracion": "En la Ética a Nicómaco distingue dos formas de justicia particular. La distributiva reparte bienes comunes según una proporción, según el mérito o la condición de cada uno. La correctiva, o sinalagmática, restablece la igualdad entre las partes de un intercambio, sin mirar quiénes son. Santo Tomás llamará a esta última justicia conmutativa.",
       "visual": {
@@ -360,8 +360,8 @@
     },
     {
       "id": "c2-03",
-      "inicio_s": 300.93,
-      "duracion_s": 22.33,
+      "inicio_s": 294.1,
+      "duracion_s": 22.13,
       "palabras": 52,
       "narracion": "Allí mismo explica que lo que mantiene unido el intercambio es la necesidad, y que la moneda se introdujo por convención como medida común que hace conmensurables cosas muy distintas. Es una intuición sorprendente: el valor de intercambio depende de la necesidad humana, no sólo de la naturaleza física de las cosas.",
       "visual": {
@@ -379,8 +379,8 @@
     },
     {
       "id": "c2-04",
-      "inicio_s": 323.27,
-      "duracion_s": 26.43,
+      "inicio_s": 316.23,
+      "duracion_s": 24.37,
       "palabras": 62,
       "narracion": "Pero Aristóteles no es un precursor ingenuo del mercado. En el libro primero de la Política distingue la economía doméstica, que adquiere lo necesario para vivir bien, de la crematística, el arte de hacer dinero, que no conoce límite. Y condena el préstamo a interés como la forma de adquisición más contraria a la naturaleza, porque hace que el dinero engendre dinero.",
       "visual": {
@@ -409,8 +409,8 @@
     },
     {
       "id": "c2-05",
-      "inicio_s": 349.7,
-      "duracion_s": 17.87,
+      "inicio_s": 340.6,
+      "duracion_s": 17.2,
       "palabras": 41,
       "narracion": "Esta tensión atraviesa todo el documental. Tomás recibirá de Aristóteles a la vez la defensa de la propiedad privada y la sospecha ante la ganancia ilimitada y el interés. Lo que hará con esa herencia es precisamente lo que debemos examinar.",
       "visual": {
@@ -427,8 +427,8 @@
     },
     {
       "id": "c3-00",
-      "inicio_s": 367.57,
-      "duracion_s": 8.87,
+      "inicio_s": 357.8,
+      "duracion_s": 9.53,
       "palabras": 19,
       "narracion": "París, hacia 1271. Un fraile dominico redacta la segunda parte de la segunda parte de la Suma de teología.",
       "visual": {
@@ -441,8 +441,8 @@
     },
     {
       "id": "c3-01",
-      "inicio_s": 376.43,
-      "duracion_s": 23.17,
+      "inicio_s": 367.33,
+      "duracion_s": 20,
       "palabras": 54,
       "narracion": "Tomás no escribe un tratado de economía. Escribe un tratado sobre la virtud de la justicia y los pecados que se le oponen. Es allí, al hablar del hurto, del fraude y de la usura, donde aparecen sus tesis sobre la propiedad, el comercio y el precio. Lo económico está dentro de lo moral.",
       "visual": {
@@ -458,8 +458,8 @@
     },
     {
       "id": "c3-02",
-      "inicio_s": 399.6,
-      "duracion_s": 24.37,
+      "inicio_s": 387.33,
+      "duracion_s": 24.6,
       "palabras": 57,
       "narracion": "Cuestión sesenta y seis, artículo segundo: ¿es lícito que alguien posea algo como propio? Tomás responde con una distinción decisiva. Acerca de las cosas exteriores competen al hombre dos cosas. La primera es la potestad de gestionarlas y administrarlas, potestas procurandi et dispensandi. Y en cuanto a esto, dice, es lícito que el hombre posea cosas propias.",
       "visual": {
@@ -475,8 +475,8 @@
     },
     {
       "id": "c3-03",
-      "inicio_s": 423.97,
-      "duracion_s": 34.17,
+      "inicio_s": 411.93,
+      "duracion_s": 27.67,
       "palabras": 81,
       "narracion": "Y añade que no sólo es lícito, sino necesario para la vida humana, por tres razones. Primera: cada uno es más solícito con lo que le pertenece sólo a él, porque quien huye del trabajo deja a otro lo que es común. Segunda: los asuntos humanos se tratan con más orden si a cada uno incumbe el cuidado de algo concreto. Tercera: así se conserva mejor la paz, porque entre quienes poseen algo en común y sin dividir surgen más disputas.",
       "visual": {
@@ -489,8 +489,8 @@
     },
     {
       "id": "c3-04",
-      "inicio_s": 458.13,
-      "duracion_s": 23.57,
+      "inicio_s": 439.6,
+      "duracion_s": 23.43,
       "palabras": 55,
       "narracion": "Un economista actual reconocería aquí incentivos, costes de coordinación y conflictos sobre recursos escasos. Pero hay que decirlo con claridad: son analogías interpretativas. Tomás no habla de incentivos ni de derechos de propiedad en sentido moderno. Habla de solicitud, de orden y de paz, es decir, de la condición moral y social del hombre caído.",
       "visual": {
@@ -521,8 +521,8 @@
     },
     {
       "id": "c3-05",
-      "inicio_s": 481.7,
-      "duracion_s": 21.53,
+      "inicio_s": 463.03,
+      "duracion_s": 19.07,
       "palabras": 50,
       "narracion": "Ahora bien, el artículo no termina ahí. Lo otro que compete al hombre es el uso de las cosas. Y en cuanto al uso, no debe tenerlas como propias, sino como comunes, de modo que las comunique fácilmente a otros en sus necesidades. La administración es privada; el destino, común.",
       "visual": {
@@ -538,8 +538,8 @@
     },
     {
       "id": "c3-06",
-      "inicio_s": 503.23,
-      "duracion_s": 28.87,
+      "inicio_s": 482.1,
+      "duracion_s": 25.17,
       "palabras": 68,
       "narracion": "En la respuesta a la primera objeción precisa el estatuto de la propiedad: la división de las posesiones no procede del derecho natural, sino de un acuerdo humano propio del derecho positivo. Por eso la propiedad no es contraria al derecho natural, sino que se le añade por obra de la razón humana. No es un absoluto: es una determinación racional al servicio de fines que la trascienden.",
       "visual": {
@@ -555,8 +555,8 @@
     },
     {
       "id": "c3-07",
-      "inicio_s": 532.1,
-      "duracion_s": 28.47,
+      "inicio_s": 507.27,
+      "duracion_s": 25.87,
       "palabras": 67,
       "narracion": "El artículo séptimo lo confirma. Los bienes que algunos tienen en sobreabundancia se deben, por derecho natural, al sustento de los pobres. Y en necesidad urgente y evidente, cuando amenaza un peligro a la persona y no hay otro remedio, tomar lo ajeno no tiene propiamente razón de hurto. El destino universal de los bienes no es un añadido posterior: está en el corazón del argumento tomista.",
       "visual": {
@@ -572,8 +572,8 @@
     },
     {
       "id": "c3-08",
-      "inicio_s": 560.57,
-      "duracion_s": 24.8,
+      "inicio_s": 533.13,
+      "duracion_s": 22.77,
       "palabras": 58,
       "narracion": "Cuestión setenta y siete, artículo cuarto: el comercio. Aquí Tomás es más severo de lo que a veces se cuenta. El comercio, considerado en sí mismo, dice, tiene cierta torpeza, porque no implica por su propia razón un fin honesto o necesario. Quien quiera citar a Tomás como apologista sin reservas del comercio debe leer también esta frase.",
       "visual": {
@@ -589,8 +589,8 @@
     },
     {
       "id": "c3-09",
-      "inicio_s": 585.37,
-      "duracion_s": 28.07,
+      "inicio_s": 555.9,
+      "duracion_s": 26.57,
       "palabras": 66,
       "narracion": "Pero continúa. La ganancia, aunque no implique por sí algo honesto, tampoco implica nada vicioso ni contrario a la virtud. Por eso nada impide ordenarla a un fin necesario u honesto: el sustento de la familia, la ayuda a los necesitados, la utilidad pública, que no falten a la patria las cosas necesarias. Entonces se busca la ganancia no como fin, sino como estipendio del trabajo.",
       "visual": {
@@ -606,8 +606,8 @@
     },
     {
       "id": "c3-10",
-      "inicio_s": 613.43,
-      "duracion_s": 19.5,
+      "inicio_s": 582.47,
+      "duracion_s": 19.2,
       "palabras": 45,
       "narracion": "La conclusión es precisa. El beneficio no es intrínsecamente inmoral; es moralmente indiferente y recibe su calificación del fin al que se ordena. Puede ser un medio, puede ser la remuneración proporcionada de un servicio, y se vuelve desordenado cuando se absolutiza como fin último.",
       "visual": {
@@ -621,8 +621,8 @@
     },
     {
       "id": "c3-11",
-      "inicio_s": 632.93,
-      "duracion_s": 28.07,
+      "inicio_s": 601.67,
+      "duracion_s": 26.17,
       "palabras": 66,
       "narracion": "El justo precio. En el artículo primero de la misma cuestión, Tomás establece que vender más caro de lo que vale una cosa, o comprarla más barata, es injusto, porque rompe la igualdad del intercambio. Ocultar un defecto de la mercancía es fraude. Pero añade una precisión decisiva: el justo precio a veces no está determinado con exactitud puntual, sino que consiste en una cierta estimación.",
       "visual": {
@@ -638,8 +638,8 @@
     },
     {
       "id": "c3-12",
-      "inicio_s": 661,
-      "duracion_s": 32.97,
+      "inicio_s": 627.83,
+      "duracion_s": 28,
       "palabras": 78,
       "narracion": "El ejemplo más famoso está en el artículo tercero. Un mercader lleva trigo a una ciudad donde hay carestía y sabe que pronto llegarán otros con más trigo, de modo que el precio bajará. ¿Debe decirlo? Tomás responde que, si vende al precio que encuentra, no obra contra la justicia aunque calle lo que va a suceder. Si lo revelara o rebajara el precio, sería de una virtud más abundante, pero no está obligado por deuda de justicia.",
       "visual": {
@@ -652,8 +652,8 @@
     },
     {
       "id": "c3-13",
-      "inicio_s": 693.97,
-      "duracion_s": 28.87,
+      "inicio_s": 655.83,
+      "duracion_s": 28.17,
       "palabras": 68,
       "narracion": "Tres lecciones. Primera: el precio justo es el que corre en el lugar y el momento, no un valor fijado de antemano. Segunda: los defectos de la cosa deben revelarse, pero las expectativas sobre el futuro no forman parte de la cosa. Tercera: la justicia estricta marca un mínimo exigible; la virtud puede pedir más. No es marginalismo, pero es una reflexión seria sobre precios, información y expectativas.",
       "visual": {
@@ -674,8 +674,8 @@
     },
     {
       "id": "c3-14",
-      "inicio_s": 722.83,
-      "duracion_s": 26,
+      "inicio_s": 684,
+      "duracion_s": 21.4,
       "palabras": 61,
       "narracion": "La usura. En la cuestión setenta y ocho Tomás sostiene que cobrar por el dinero prestado es injusto en sí mismo. En el contrato de mutuo se presta un bien consumible: el trigo, el vino, el dinero. Su uso consiste en consumirlo. Quien cobra la cosa y además su uso cobra dos veces lo mismo, y vende lo que no existe.",
       "visual": {
@@ -691,8 +691,8 @@
     },
     {
       "id": "c3-15",
-      "inicio_s": 748.83,
-      "duracion_s": 35.4,
+      "inicio_s": 705.4,
+      "duracion_s": 30.23,
       "palabras": 84,
       "narracion": "Pero en el artículo segundo, en la respuesta quinta, aparece una distinción de enorme alcance. Quien presta transfiere el dominio del dinero: el prestatario lo tiene a su riesgo y debe devolverlo íntegro. En cambio, quien confía su dinero a un mercader o a un artesano a modo de sociedad no transfiere el dominio. El dinero sigue siendo suyo, y el mercader negocia con él a riesgo del propietario. Por eso puede reclamar lícitamente una parte de la ganancia, como fruto de algo suyo.",
       "visual": {
@@ -705,8 +705,8 @@
     },
     {
       "id": "c3-16",
-      "inicio_s": 784.23,
-      "duracion_s": 32.53,
+      "inicio_s": 735.63,
+      "duracion_s": 31.4,
       "palabras": 77,
       "narracion": "Un lector moderno verá aquí la diferencia entre deuda y capital propio, entre un rendimiento fijo garantizado y una participación en beneficios que comparte el riesgo. Es una analogía legítima, pero no debe forzarse: Tomás no defiende el interés bancario moderno. Admite que se pacte la compensación de un daño efectivamente sufrido, pero rechaza pactar de antemano la compensación por la ganancia que se deja de obtener. Los títulos extrínsecos se ampliarán después, en la escolástica tardía.",
       "visual": {
@@ -742,8 +742,8 @@
     },
     {
       "id": "c3-17",
-      "inicio_s": 816.77,
-      "duracion_s": 26,
+      "inicio_s": 767.03,
+      "duracion_s": 19.1,
       "palabras": 61,
       "narracion": "Debajo de todo esto hay una antropología. El hombre es un ser racional dotado de libre albedrío, que obra siempre por un fin y está ordenado a un fin último que no es la riqueza. La ley natural es la participación de la ley eterna en la criatura racional; la ley humana debe derivarse de ella y ordenarse al bien común.",
       "visual": {
@@ -756,8 +756,8 @@
     },
     {
       "id": "c3-18",
-      "inicio_s": 842.77,
-      "duracion_s": 30.9,
+      "inicio_s": 786.13,
+      "duracion_s": 25.47,
       "palabras": 73,
       "narracion": "Y aquí aparece una tesis política fundamental. La ley humana se da a una multitud en la que la mayoría no es perfecta en la virtud. Por eso no prohíbe todos los vicios, sino sólo los más graves, y sobre todo los que dañan a otros, como el homicidio o el hurto. No todo lo moralmente imperfecto debe ser delito. Entre el pecado y el delito queda un espacio amplio de libertad responsable.",
       "visual": {
@@ -770,8 +770,8 @@
     },
     {
       "id": "c3-19",
-      "inicio_s": 873.67,
-      "duracion_s": 24.8,
+      "inicio_s": 811.6,
+      "duracion_s": 19.97,
       "palabras": 58,
       "narracion": "Esto no es autonomía moral absoluta. Lo que la ley no prohíbe puede seguir siendo un pecado ante Dios y ante la conciencia. Pero sí es el fundamento de una distinción que la economía de mercado necesita: la diferencia entre lo que el poder político debe imponer y lo que debe confiar a la virtud de las personas.",
       "visual": {
@@ -800,8 +800,8 @@
     },
     {
       "id": "c4-00",
-      "inicio_s": 898.47,
-      "duracion_s": 8.87,
+      "inicio_s": 831.57,
+      "duracion_s": 8.3,
       "palabras": 19,
       "narracion": "Entre la Suma de teología y las aulas de Salamanca median casi tres siglos. Y no son siglos vacíos.",
       "visual": {
@@ -814,8 +814,8 @@
     },
     {
       "id": "c4-01",
-      "inicio_s": 907.33,
-      "duracion_s": 27.63,
+      "inicio_s": 839.87,
+      "duracion_s": 29.17,
       "palabras": 65,
       "narracion": "No todos los protagonistas de esta transición son tomistas. Alberto Magno, maestro de Tomás, comentó la Ética de Aristóteles. Duns Escoto, franciscano, defendió que el mercader que transporta y conserva bienes presta un servicio a la república y merece una remuneración que cubra su trabajo, su diligencia y su riesgo. Gabriel Biel era nominalista. Agruparlos a todos bajo la etiqueta de tomismo sería un error.",
       "visual": {
@@ -871,8 +871,8 @@
     },
     {
       "id": "c4-02",
-      "inicio_s": 934.97,
-      "duracion_s": 28.87,
+      "inicio_s": 869.03,
+      "duracion_s": 26.37,
       "palabras": 68,
       "narracion": "La figura más original es Pedro de Juan Olivi, franciscano del sur de Francia, a finales del siglo trece. En su tratado sobre los contratos analiza el valor de los bienes a partir de tres factores: su capacidad de satisfacer necesidades, su escasez y la deseabilidad que despiertan en quienes los compran. Y habla del capital del mercader como algo que contiene una cierta razón seminal de ganancia.",
       "visual": {
@@ -885,8 +885,8 @@
     },
     {
       "id": "c4-03",
-      "inicio_s": 963.83,
-      "duracion_s": 21.53,
+      "inicio_s": 895.4,
+      "duracion_s": 21.23,
       "palabras": 50,
       "narracion": "Un siglo y medio después, san Bernardino de Siena reprodujo en sus sermones buena parte del análisis de Olivi, sin citarlo, porque Olivi había sido condenado póstumamente. San Antonino de Florencia, arzobispo dominico de una ciudad de banqueros, aplicó la teología moral a los problemas concretos de la vida mercantil.",
       "visual": {
@@ -905,8 +905,8 @@
     },
     {
       "id": "c4-04",
-      "inicio_s": 985.37,
-      "duracion_s": 31.73,
+      "inicio_s": 916.63,
+      "duracion_s": 29.57,
       "palabras": 75,
       "narracion": "Esta tradición resolvió un enigma que todavía desconcertaría a Adam Smith: ¿por qué el agua, indispensable para la vida, es casi gratuita, mientras un diamante, que no sirve para vivir, es carísimo? Porque el precio no mide la importancia de un bien en abstracto, sino la estimación de una cantidad concreta en circunstancias concretas. El agua abunda; el diamante escasea. Y el trigo, en tiempo de hambre, se encarece aunque siga siendo el mismo trigo.",
       "visual": {
@@ -920,8 +920,8 @@
     },
     {
       "id": "c4-05",
-      "inicio_s": 1017.1,
-      "duracion_s": 25.2,
+      "inicio_s": 946.2,
+      "duracion_s": 22.7,
       "palabras": 59,
       "narracion": "Y aquí debemos introducir una distinción fundamental. Ya san Agustín observaba que, según el orden de la naturaleza, un ratón vivo está por encima de un pan, porque tiene vida; y, sin embargo, todos preferimos tener pan en casa antes que ratones. El valor económico de intercambio no es la dignidad ontológica de una realidad, ni su valor moral.",
       "visual": {
@@ -934,8 +934,8 @@
     },
     {
       "id": "c4-06",
-      "inicio_s": 1042.3,
-      "duracion_s": 23.57,
+      "inicio_s": 968.9,
+      "duracion_s": 21.5,
       "palabras": 55,
       "narracion": "Por eso la valoración económica subjetiva no implica relativismo metafísico ni moral. Que un diamante cueste más que un vaso de agua no significa que el diamante sea más que el agua, ni que el bien y el mal dependan de las preferencias. Significa sólo que los precios responden a estimaciones humanas en circunstancias concretas.",
       "visual": {
@@ -964,8 +964,8 @@
     },
     {
       "id": "c5-00",
-      "inicio_s": 1065.87,
-      "duracion_s": 9.27,
+      "inicio_s": 990.4,
+      "duracion_s": 8.7,
       "palabras": 20,
       "narracion": "Siglo dieciséis. El mundo se ensancha y la teología moral tiene que responder a preguntas que nadie se había hecho.",
       "visual": {
@@ -978,8 +978,8 @@
     },
     {
       "id": "c5-01",
-      "inicio_s": 1075.13,
-      "duracion_s": 22.33,
+      "inicio_s": 999.1,
+      "duracion_s": 22.1,
       "palabras": 52,
       "narracion": "La plata de Potosí y de Zacatecas entra por Sevilla. Los precios suben en toda Castilla. Las ferias de Medina del Campo concentran pagos y letras de cambio. Los mercaderes firman contratos entre continentes, aseguran cargamentos y cambian monedas de distinto valor. Los confesores necesitan saber qué es justo y qué no.",
       "visual": {
@@ -991,8 +991,8 @@
     },
     {
       "id": "c5-02",
-      "inicio_s": 1097.47,
-      "duracion_s": 23.97,
+      "inicio_s": 1021.2,
+      "duracion_s": 23.43,
       "palabras": 56,
       "narracion": "La llamada Escuela de Salamanca no es una escuela económica homogénea. Es una tradición de teólogos y juristas, dominicos primero y jesuitas después, que renovaron la teología comentando la Suma de santo Tomás en lugar de las Sentencias de Pedro Lombardo. Discrepaban entre sí, y algunos de los autores asociados a ella nunca enseñaron en Salamanca.",
       "visual": {
@@ -1011,8 +1011,8 @@
     },
     {
       "id": "c5-03",
-      "inicio_s": 1121.43,
-      "duracion_s": 32.53,
+      "inicio_s": 1044.63,
+      "duracion_s": 31.73,
       "palabras": 77,
       "narracion": "Francisco de Vitoria inaugura la tradición. En su relección sobre los indios, de 1539, sostiene que los pueblos de América eran verdaderos dueños de sus bienes antes de la llegada de los españoles, y rechaza varios títulos de conquista. Propone un derecho natural de sociedad y comunicación entre los pueblos, que incluye el comercio. Pero ese mismo derecho podía invocarse para justificar la intervención armada si se impedía. Vitoria limita la conquista; no la impugna por completo.",
       "visual": {
@@ -1032,8 +1032,8 @@
     },
     {
       "id": "c5-04",
-      "inicio_s": 1153.97,
-      "duracion_s": 23.97,
+      "inicio_s": 1076.37,
+      "duracion_s": 21.4,
       "palabras": 56,
       "narracion": "Domingo de Soto, en su tratado De la justicia y el derecho, sistematiza la justicia conmutativa: la propiedad, los contratos, el precio. Cuando no hay tasa legal, el precio justo es el que fija la estimación común del mercado, sin fraude ni coacción. Y al estudiar los cambios observa que el dinero vale más donde escasea.",
       "visual": {
@@ -1052,15 +1052,15 @@
     },
     {
       "id": "c5-05",
-      "inicio_s": 1177.93,
-      "duracion_s": 27.63,
+      "inicio_s": 1097.77,
+      "duracion_s": 24.13,
       "palabras": 65,
       "narracion": "Martín de Azpilcueta, el doctor Navarro, publica en 1556 su Comentario resolutorio de cambios. Allí escribe que en las tierras donde hay gran falta de dinero, todas las demás cosas vendibles, y aun el trabajo de los hombres, se dan por menos dinero que donde hay abundancia de él. Lo comprueba comparando la Francia con poca plata y la España inundada por la de América.",
       "visual": {
         "k": "cita",
-        "fuente": "Azpilcueta, Comentario resolutorio de cambios (1556), cap. 12, n. 51",
+        "fuente": "Azpilcueta, Comentario resolutorio de cambios (1556), cap. 12, n. 51 · apud Grice-Hutchinson (1952)",
         "latin": "en las tierras do ay gran falta de dinero, todas las otras cosas vendibles, y aun las manos y trabajos de los hombres se dan por menos dinero que donde ay abundancia del",
-        "traduccion": "Texto en castellano del siglo XVI · conocido por Grice-Hutchinson (1952) · ortografía a cotejar con la edición princeps",
+        "traduccion": "Castellano del siglo XVI: donde falta el dinero, las mercancías y el trabajo valen menos dinero que donde abunda.",
         "ref": "AZPILCUETA-CAMBIOS"
       },
       "claims": [
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "c5-06",
-      "inicio_s": 1205.57,
+      "inicio_s": 1121.9,
       "duracion_s": 21.93,
       "palabras": 51,
       "narracion": "Si la cantidad de dinero aumenta mientras los bienes disponibles y las demás condiciones permanecen iguales, cada unidad de dinero compra menos. Es un antecedente de la teoría cuantitativa del dinero. No es idéntica a sus versiones modernas, que incorporan velocidad de circulación, expectativas y crédito, pero apunta al mismo mecanismo.",
@@ -1083,13 +1083,13 @@
     },
     {
       "id": "c5-07",
-      "inicio_s": 1227.5,
-      "duracion_s": 29.7,
+      "inicio_s": 1143.83,
+      "duracion_s": 26.1,
       "palabras": 70,
       "narracion": "Diego de Covarrubias, jurista y obispo de Segovia, formula la intuición con una claridad notable. Según la tradición historiográfica que arranca con Grice-Hutchinson, escribe que el valor de una cosa no depende de su naturaleza esencial, sino de la estimación de los hombres, aunque esa estimación sea insensata; y que en las Indias el trigo vale más que en España porque allí se estima más, aunque sea el mismo trigo.",
       "visual": {
         "k": "cita",
-        "fuente": "Covarrubias, Variarum resolutionum, lib. II, cap. 3, n. 4 (localización según fuentes secundarias)",
+        "fuente": "Covarrubias, Variarum resolutionum, lib. II, cap. 3, n. 4 · apud Grice-Hutchinson (1952)",
         "traduccion": "El valor de una cosa no depende de su naturaleza esencial, sino de la estimación de los hombres, aunque esa estimación sea insensata.",
         "ref": "COVARRUBIAS-VARIARUM"
       },
@@ -1099,8 +1099,8 @@
     },
     {
       "id": "c5-08",
-      "inicio_s": 1257.2,
-      "duracion_s": 23.17,
+      "inicio_s": 1169.93,
+      "duracion_s": 22.73,
       "palabras": 54,
       "narracion": "Atención al alcance de esta frase. Habla del valor de intercambio, no del valor moral ni de la dignidad de las cosas. Es un antecedente de la teoría subjetiva del valor que desarrollarán Menger y la escuela austriaca, pero no una formulación del marginalismo, que requiere el análisis de unidades sucesivas de un bien.",
       "visual": {
@@ -1120,8 +1120,8 @@
     },
     {
       "id": "c5-09",
-      "inicio_s": 1280.37,
-      "duracion_s": 28.07,
+      "inicio_s": 1192.67,
+      "duracion_s": 25.07,
       "palabras": 66,
       "narracion": "Tomás de Mercado, dominico que conoció de cerca el comercio de Sevilla y de Nueva España, escribe en castellano para los propios mercaderes. En su Suma de tratos y contratos explica que los precios suben y bajan con la abundancia o falta de mercancías, de compradores, de vendedores y de dinero. Pero es también un crítico severo de los cambistas y de los abusos que observa.",
       "visual": {
@@ -1134,8 +1134,8 @@
     },
     {
       "id": "c5-10",
-      "inicio_s": 1308.43,
-      "duracion_s": 28.47,
+      "inicio_s": 1217.73,
+      "duracion_s": 28.27,
       "palabras": 67,
       "narracion": "Luis de Molina, jesuita, lleva el análisis más lejos. El precio justo natural, sostiene, no se deduce de los costes del vendedor ni del trabajo incorporado, sino de la estimación común, que varía con la abundancia, el número de compradores y vendedores, la cantidad de dinero y las circunstancias. Un precio puede ser justo aunque el comerciante pierda, e injusto aunque gane, si hay fraude o monopolio.",
       "visual": {
@@ -1154,8 +1154,8 @@
     },
     {
       "id": "c5-11",
-      "inicio_s": 1336.9,
-      "duracion_s": 21.53,
+      "inicio_s": 1246,
+      "duracion_s": 21.27,
       "palabras": 50,
       "narracion": "Molina no es un marginalista del siglo diecinueve. No tiene curvas de oferta y demanda ni un concepto de utilidad marginal. Pero su rechazo de una teoría del valor-coste y su atención a la estimación común lo sitúan en una línea que historiadores como Schumpeter y Grice-Hutchinson han considerado decisiva.",
       "visual": {
@@ -1174,8 +1174,8 @@
     },
     {
       "id": "c5-12",
-      "inicio_s": 1358.43,
-      "duracion_s": 28.47,
+      "inicio_s": 1267.27,
+      "duracion_s": 25.37,
       "palabras": 67,
       "narracion": "Juan de Mariana, jesuita de Talavera, publica en 1609 su tratado sobre la alteración de la moneda. El rey, argumenta, no es dueño de los bienes de sus súbditos. Rebajar el contenido de plata de la moneda, como se hacía con el vellón, equivale a un impuesto encubierto y, como todo tributo, requiere el consentimiento del reino. El libro le costó un proceso y meses de reclusión.",
       "visual": {
@@ -1189,8 +1189,8 @@
     },
     {
       "id": "c5-13",
-      "inicio_s": 1386.9,
-      "duracion_s": 23.97,
+      "inicio_s": 1292.63,
+      "duracion_s": 24.63,
       "palabras": 56,
       "narracion": "Es tentador leer a Mariana como un crítico de la política monetaria contemporánea. Hay semejanzas: la inflación como transferencia oculta de riqueza, la exigencia de límites al poder. Pero Mariana razona sobre monedas metálicas y sobre un rey que las acuña; los bancos centrales y el dinero fiduciario plantean preguntas distintas. Su argumento ilumina, no dicta.",
       "visual": {
@@ -1219,8 +1219,8 @@
     },
     {
       "id": "c5-14",
-      "inicio_s": 1410.87,
-      "duracion_s": 21.93,
+      "inicio_s": 1317.27,
+      "duracion_s": 21.23,
       "palabras": 51,
       "narracion": "Francisco Suárez, jesuita granadino, desarrolla en De legibus una teoría de la ley y del poder: la autoridad política reside inmediatamente en la comunidad y se transfiere al gobernante. Suárez construye una metafísica propia que no coincide con el tomismo estricto, y su influencia sobre el pensamiento jurídico moderno es amplia.",
       "visual": {
@@ -1239,8 +1239,8 @@
     },
     {
       "id": "c5-15",
-      "inicio_s": 1432.8,
-      "duracion_s": 21.53,
+      "inicio_s": 1338.5,
+      "duracion_s": 21.6,
       "palabras": 50,
       "narracion": "La tradición se extiende fuera de España. Leonardo Lessius, jesuita flamenco en Lovaina, observa la bolsa de Amberes y analiza seguros, cambios y títulos de compensación por la ganancia perdida y el riesgo asumido. No pertenece a la Universidad de Salamanca, pero sí a la escolástica tardía que la prolonga.",
       "visual": {
@@ -1253,8 +1253,8 @@
     },
     {
       "id": "c5-16",
-      "inicio_s": 1454.33,
-      "duracion_s": 30.5,
+      "inicio_s": 1360.1,
+      "duracion_s": 26.63,
       "palabras": 72,
       "narracion": "Y Juan de Lugo, cardenal jesuita, insiste en la complejidad de la formación de los precios y en los límites del conocimiento humano sobre el precio exacto. A Lugo se atribuye a menudo la frase de que el precio justo matemático sólo lo conoce Dios. No la mostraremos como cita hasta haber cotejado su texto y su contexto. Pero la idea que expresa, la dispersión del conocimiento económico, reaparecerá siglos más tarde.",
       "visual": {
@@ -1272,8 +1272,8 @@
     },
     {
       "id": "c6-00",
-      "inicio_s": 1484.83,
-      "duracion_s": 6,
+      "inicio_s": 1386.73,
+      "duracion_s": 5.07,
       "palabras": 12,
       "narracion": "¿Cómo llegaron estas ideas, si es que llegaron, a la economía moderna?",
       "visual": {
@@ -1286,8 +1286,8 @@
     },
     {
       "id": "c6-01",
-      "inicio_s": 1490.83,
-      "duracion_s": 20.3,
+      "inicio_s": 1391.8,
+      "duracion_s": 23.43,
       "palabras": 47,
       "narracion": "Antes de dibujar flechas hay que fijar una regla. Que dos autores digan cosas parecidas no prueba que uno influyera en el otro. Distinguiremos cuatro niveles: influencia directa documentada, influencia indirecta razonablemente documentada, simple semejanza conceptual e hipótesis historiográfica discutida. Sólo los dos primeros merecen una flecha.",
       "visual": {
@@ -1322,8 +1322,8 @@
     },
     {
       "id": "c6-02",
-      "inicio_s": 1511.13,
-      "duracion_s": 23.97,
+      "inicio_s": 1415.23,
+      "duracion_s": 23.7,
       "palabras": 56,
       "narracion": "La vía mejor documentada es la del derecho natural. Hugo Grocio cita expresamente a Vitoria, a Covarrubias, a Molina y a Lessius. Samuel Pufendorf recoge y reelabora la teoría escolástica y grociana del precio. En Glasgow, Gershom Carmichael comentó a Pufendorf; su sucesor fue Francis Hutcheson, maestro de Adam Smith. Es una cadena indirecta, pero real.",
       "visual": {
@@ -1336,8 +1336,8 @@
     },
     {
       "id": "c6-03",
-      "inicio_s": 1535.1,
-      "duracion_s": 27.63,
+      "inicio_s": 1438.93,
+      "duracion_s": 28.2,
       "palabras": 65,
       "narracion": "Otros vínculos son más débiles. Cantillon, Turgot y Say comparten con los escolásticos la atención a la escasez, la utilidad y la estimación, pero no hay pruebas suficientes de que los leyeran. Böhm-Bawerk sí estudió la doctrina canónica del interés, aunque para criticarla. Y Hayek reconoció en sus escritos tardíos a los escolásticos españoles como precursores; no por casualidad dirigió en Londres a Marjorie Grice-Hutchinson.",
       "visual": {
@@ -1386,8 +1386,8 @@
     },
     {
       "id": "c6-04",
-      "inicio_s": 1562.73,
-      "duracion_s": 27.23,
+      "inicio_s": 1467.13,
+      "duracion_s": 24.6,
       "palabras": 64,
       "narracion": "Schumpeter, en su Historia del análisis económico, afirmó que los escolásticos tardíos son, más que ningún otro grupo, los fundadores de la economía científica. Es un juicio de un historiador, no un dogma. Y conviene recordar lo que separa a los escolásticos de muchos economistas modernos: para aquellos, la economía era una parte de la justicia, y el hombre, un ser ordenado a Dios.",
       "visual": {
@@ -1417,8 +1417,8 @@
     },
     {
       "id": "c7-00",
-      "inicio_s": 1589.97,
-      "duracion_s": 6,
+      "inicio_s": 1491.73,
+      "duracion_s": 5.97,
       "palabras": 12,
       "narracion": "En 1905 un sociólogo alemán publicó un ensayo que marcaría el siglo.",
       "visual": {
@@ -1431,8 +1431,8 @@
     },
     {
       "id": "c7-01",
-      "inicio_s": 1595.97,
-      "duracion_s": 31.73,
+      "inicio_s": 1497.7,
+      "duracion_s": 29.93,
       "palabras": 75,
       "narracion": "Max Weber no sostuvo que antes de la Reforma no hubiera capitalismo. Él mismo escribió que empresas capitalistas habían existido en China, en la India, en Babilonia, en la Antigüedad y en la Edad Media. Lo que buscaba era el origen de un ethos: el espíritu del capitalismo moderno, la dedicación metódica al trabajo profesional y a la ganancia racional como deber. Y propuso que la ascética intramundana calvinista y puritana había favorecido ese espíritu.",
       "visual": {
@@ -1452,8 +1452,8 @@
     },
     {
       "id": "c7-02",
-      "inicio_s": 1627.7,
-      "duracion_s": 17.03,
+      "inicio_s": 1527.63,
+      "duracion_s": 15.1,
       "palabras": 39,
       "narracion": "En el mismo libro Weber rechaza expresamente la tesis que se le suele atribuir: no pretende que el capitalismo como sistema económico sea una creación de la Reforma. Para discutir con Weber hay que distinguir lo que él distinguía.",
       "visual": {
@@ -1488,8 +1488,8 @@
     },
     {
       "id": "c7-03",
-      "inicio_s": 1644.73,
-      "duracion_s": 31.73,
+      "inicio_s": 1542.73,
+      "duracion_s": 34,
       "palabras": 75,
       "narracion": "Los críticos vinieron de todas partes. Sombart encontró elementos del espíritu capitalista en la moral escolástica y en las ciudades italianas. Raymond de Roover reconstruyó la contabilidad y las letras de cambio de los Medici. Braudel situó el gran capitalismo comercial en Génova, Venecia y Amberes. Pero no todos los críticos favorecen nuestra tesis: Amintore Fanfani sostuvo que el espíritu capitalista apareció en ambientes católicos, sí, pero contra la ética católica, no gracias a ella.",
       "visual": {
@@ -1542,8 +1542,8 @@
     },
     {
       "id": "c7-04",
-      "inicio_s": 1676.47,
-      "duracion_s": 25.6,
+      "inicio_s": 1576.73,
+      "duracion_s": 25.1,
       "palabras": 60,
       "narracion": "Florencia, Génova y Venecia conocieron compañías mercantiles, contabilidad por partida doble, letras de cambio, seguros marítimos y redes bancarias europeas antes de Lutero. Las ferias de Champaña y después las de Castilla organizaron el crédito internacional. Y Jacques Le Goff nos recuerda el límite: todo ello existía dentro de una sociedad que no se pensaba a sí misma como capitalista.",
       "visual": {
@@ -1582,8 +1582,8 @@
     },
     {
       "id": "c7-05",
-      "inicio_s": 1702.07,
-      "duracion_s": 17.03,
+      "inicio_s": 1601.83,
+      "duracion_s": 20.2,
       "palabras": 39,
       "narracion": "La conclusión debe ser proporcional a la evidencia. La existencia de antecedentes católicos anteriores a la Reforma impide reducir toda la genealogía del capitalismo al protestantismo. Pero no excluye que determinadas formas del capitalismo moderno hayan recibido influencias protestantes.",
       "visual": {
@@ -1602,8 +1602,8 @@
     },
     {
       "id": "c8-00",
-      "inicio_s": 1719.1,
-      "duracion_s": 6.83,
+      "inicio_s": 1622.03,
+      "duracion_s": 6,
       "palabras": 14,
       "narracion": "Cuando la Iglesia habló oficialmente de economía moderna, lo hizo frente a dos amenazas.",
       "visual": {
@@ -1616,8 +1616,8 @@
     },
     {
       "id": "c8-01",
-      "inicio_s": 1725.93,
-      "duracion_s": 28.87,
+      "inicio_s": 1628.03,
+      "duracion_s": 29.1,
       "palabras": 68,
       "narracion": "En 1891, León XIII defendió en Rerum novarum la propiedad privada frente al socialismo, pero también el salario justo, el derecho de los obreros a asociarse y el deber del Estado de proteger a los débiles. En 1931, Pío XI formuló en Quadragesimo anno el principio de subsidiariedad y advirtió que la libre concurrencia, útil dentro de ciertos límites, no puede ser el principio rector de la economía.",
       "visual": {
@@ -1635,8 +1635,8 @@
     },
     {
       "id": "c8-02",
-      "inicio_s": 1754.8,
-      "duracion_s": 14.17,
+      "inicio_s": 1657.13,
+      "duracion_s": 13.87,
       "palabras": 32,
       "narracion": "En 1991, tras la caída del comunismo, Juan Pablo II se preguntó en Centesimus annus si el capitalismo era el modelo que debía proponerse. Su respuesta distingue dos sentidos de la palabra.",
       "visual": {
@@ -1655,8 +1655,8 @@
     },
     {
       "id": "c8-03",
-      "inicio_s": 1768.97,
-      "duracion_s": 39.9,
+      "inicio_s": 1671,
+      "duracion_s": 37.47,
       "palabras": 95,
       "narracion": "Si por capitalismo se entiende un sistema que reconoce el papel fundamental y positivo de la empresa, del mercado, de la propiedad privada y de la libre creatividad humana en la economía, la respuesta es ciertamente positiva, aunque quizá sería más apropiado hablar de economía de empresa, de mercado o simplemente de economía libre. Pero si se entiende un sistema en el que la libertad económica no está encuadrada en un sólido contexto jurídico que la ponga al servicio de la libertad humana integral, cuyo centro es ético y religioso, la respuesta es absolutamente negativa.",
       "visual": {
@@ -1669,8 +1669,8 @@
     },
     {
       "id": "c8-04",
-      "inicio_s": 1808.87,
-      "duracion_s": 24.37,
+      "inicio_s": 1708.47,
+      "duracion_s": 22.67,
       "palabras": 57,
       "narracion": "El Magisterio posterior mantiene las dos caras. Benedicto XVI pidió en Caritas in veritate que la lógica del don entrara en el mercado. Francisco criticó la economía de la exclusión y la confianza ciega en la autonomía de los mercados. Ninguno de estos documentos canoniza un sistema; todos juzgan las instituciones por su servicio a la persona.",
       "visual": {
@@ -1687,8 +1687,8 @@
     },
     {
       "id": "c9-00",
-      "inicio_s": 1833.23,
-      "duracion_s": 6.83,
+      "inicio_s": 1731.13,
+      "duracion_s": 6.37,
       "palabras": 14,
       "narracion": "En la segunda mitad del siglo veinte, varios autores católicos volvieron a esta tradición.",
       "visual": {
@@ -1701,8 +1701,8 @@
     },
     {
       "id": "c9-01",
-      "inicio_s": 1840.07,
-      "duracion_s": 31.33,
+      "inicio_s": 1737.5,
+      "duracion_s": 37.57,
       "palabras": 74,
       "narracion": "Marjorie Grice-Hutchinson tradujo y presentó en 1952 los textos monetarios de los salmantinos. Michael Novak propuso en 1982 la idea de un capitalismo democrático, con tres sistemas interdependientes: una economía de mercado, una democracia política y un orden moral y cultural. Alejandro Chafuen reunió en Fe y libertad el pensamiento económico de los escolásticos tardíos. Martin Rhonheimer, sacerdote y filósofo, ha defendido la compatibilidad entre la doctrina social y una economía de mercado competitiva.",
       "visual": {
@@ -1729,8 +1729,7 @@
             "Martin Rhonheimer",
             "Ensayos sobre doctrina social y economía de mercado"
           ]
-        ],
-        "nota": "Capítulo provisional: la especificación de los capítulos VIII-X no llegó completa"
+        ]
       },
       "claims": [
         "C-REC-01",
@@ -1739,8 +1738,8 @@
     },
     {
       "id": "c9-02",
-      "inicio_s": 1871.4,
-      "duracion_s": 17.87,
+      "inicio_s": 1775.07,
+      "duracion_s": 18.3,
       "palabras": 41,
       "narracion": "Sus lecturas no son idénticas ni están exentas de crítica. Se les ha reprochado proyectar categorías modernas sobre los escolásticos o subestimar la crítica del Magisterio a ciertas formas de capitalismo. Son participantes en un debate, no autoridades que lo cierren.",
       "visual": {
@@ -1758,8 +1757,8 @@
     },
     {
       "id": "c12-00",
-      "inicio_s": 1889.27,
-      "duracion_s": 6,
+      "inicio_s": 1793.37,
+      "duracion_s": 5.33,
       "palabras": 12,
       "narracion": "Queda la objeción más seria, la que no es histórica sino metafísica.",
       "visual": {
@@ -1772,8 +1771,8 @@
     },
     {
       "id": "c12-01",
-      "inicio_s": 1895.27,
-      "duracion_s": 26.83,
+      "inicio_s": 1798.7,
+      "duracion_s": 26.9,
       "palabras": 63,
       "narracion": "Formulémosla en su mejor versión. El capitalismo no es sólo un conjunto de instituciones: es un orden que hace del lucro el principio de coordinación social. Ese principio presupone un sujeto que se autodetermina sin referencia a un fin dado, es decir, un individuo inmanentista. Por tanto, aceptar el capitalismo es aceptar, al menos en la práctica, la antropología que el tomismo rechaza.",
       "visual": {
@@ -1792,8 +1791,8 @@
     },
     {
       "id": "c12-02",
-      "inicio_s": 1922.1,
-      "duracion_s": 32.53,
+      "inicio_s": 1825.6,
+      "duracion_s": 30.47,
       "palabras": 77,
       "narracion": "Versiones de esta crítica se encuentran en Chesterton y en Belloc, en el Maritain de Humanismo integral, en Fanfani y, con otro lenguaje, en Alasdair MacIntyre, que denuncia cómo las instituciones modernas subordinan los bienes internos de las prácticas a bienes externos como el dinero. Se ha atribuido también a Cornelio Fabro, el gran estudioso del inmanentismo, una condena del capitalismo; no hemos localizado la fuente primaria que la sostenga, y por eso no se la atribuimos.",
       "visual": {
@@ -1839,8 +1838,8 @@
     },
     {
       "id": "c12-03",
-      "inicio_s": 1954.63,
-      "duracion_s": 27.63,
+      "inicio_s": 1856.07,
+      "duracion_s": 27.23,
       "palabras": 65,
       "narracion": "Primera respuesta: preguntemos qué tipo de ser es un sistema económico. No es una sustancia natural, como un roble o un hombre, que posee una esencia y propiedades que derivan necesariamente de ella. Es una unidad de orden: un conjunto de relaciones entre personas, regidas por instituciones, que son artefactos sociales. Sus rasgos definitorios existen, pero muchos de los que se le atribuyen son contingentes.",
       "visual": {
@@ -1853,8 +1852,8 @@
     },
     {
       "id": "c12-04",
-      "inicio_s": 1982.27,
-      "duracion_s": 28.87,
+      "inicio_s": 1883.3,
+      "duracion_s": 23.43,
       "palabras": 68,
       "narracion": "En una sustancia, la esencia determina las propiedades. En un orden institucional, las reglas pueden cambiar sin que el orden deje de ser lo que es, y la intención de quienes lo usan no está fijada por la institución. Un mercado puede servir a un estafador o a una cooperativa. El objeto moral del acto lo pone la persona que actúa, no la institución en la que actúa.",
       "visual": {
@@ -1895,8 +1894,8 @@
     },
     {
       "id": "c12-05",
-      "inicio_s": 2011.13,
-      "duracion_s": 4.37,
+      "inicio_s": 1906.73,
+      "duracion_s": 5.6,
       "palabras": 8,
       "narracion": "Segunda respuesta: el argumento de la compatibilidad institucional.",
       "visual": {
@@ -1916,8 +1915,8 @@
     },
     {
       "id": "c12-06",
-      "inicio_s": 2015.5,
-      "duracion_s": 31.73,
+      "inicio_s": 1912.33,
+      "duracion_s": 40.27,
       "palabras": 75,
       "narracion": "Tercera respuesta: el argumento modal. La tesis fuerte del adversario dice que necesariamente toda configuración capitalista presupone el inmanentismo. Para refutar una tesis de necesidad basta mostrar la posibilidad de un contraejemplo: una configuración con propiedad privada, empresa, mercados, inversión y libertad contractual, pero también con legislación laboral justa, protección de la familia, responsabilidad moral, orientación al bien común y reconocimiento del fin trascendente de la persona. ¿Hay contradicción entre estas propiedades? No la hay.",
       "visual": {
@@ -1929,8 +1928,8 @@
     },
     {
       "id": "c12-07",
-      "inicio_s": 2047.23,
-      "duracion_s": 21.1,
+      "inicio_s": 1952.6,
+      "duracion_s": 20.9,
       "palabras": 49,
       "narracion": "Atención a lo que esto prueba y a lo que no prueba. Prueba la posibilidad conceptual. No prueba que esa configuración haya existido con pureza, ni que sea fácil de sostener, ni que funcione económicamente. Viabilidad histórica y eficacia económica son cuestiones empíricas, que requieren otro tipo de evidencia.",
       "visual": {
@@ -1961,8 +1960,8 @@
     },
     {
       "id": "c12-08",
-      "inicio_s": 2068.33,
-      "duracion_s": 25.6,
+      "inicio_s": 1973.5,
+      "duracion_s": 27.37,
       "palabras": 60,
       "narracion": "Cuarta respuesta: la falacia genética. Aunque ciertas formas modernas de capitalismo hubieran nacido en contextos individualistas, de ahí no se sigue que toda economía de mercado deba asumir esos presupuestos. El origen de una idea no decide su validez. Y el mismo estándar vale en sentido contrario: demostrar antecedentes católicos no basta para justificar moralmente ninguna forma concreta de capitalismo.",
       "visual": {
@@ -1991,8 +1990,8 @@
     },
     {
       "id": "c12-09",
-      "inicio_s": 2093.93,
-      "duracion_s": 30.1,
+      "inicio_s": 2000.87,
+      "duracion_s": 31.4,
       "palabras": 71,
       "narracion": "Quinta respuesta. Concedemos plenamente la tesis aristotélico-tomista: la actividad económica debe estar subordinada al bien humano. Pero subordinación normativa no es subordinación administrativa. Que la economía deba obedecer a la moral no implica que todas sus decisiones deban tomarse en un despacho político. No se deduce de ello la planificación central, ni la abolición del mercado, ni la prohibición del salario o del beneficio, ni la obligación de adoptar el distributismo.",
       "visual": {
@@ -2011,8 +2010,8 @@
     },
     {
       "id": "c12-10",
-      "inicio_s": 2124.03,
-      "duracion_s": 31.33,
+      "inicio_s": 2032.27,
+      "duracion_s": 31.9,
       "palabras": 74,
       "narracion": "Sexta respuesta: la teoría subjetiva del valor no implica subjetivismo moral. El precio de un bien puede depender de circunstancias, preferencias, utilidad y escasez. Pero que una valoración económica dependa de circunstancias no implica que toda verdad moral dependa de preferencias. En términos tomistas: la estimación del mercado mide la relación de un bien útil con unas necesidades; el bien moral se mide por su conformidad con la razón recta y el fin último.",
       "visual": {
@@ -2030,8 +2029,8 @@
     },
     {
       "id": "c12-11",
-      "inicio_s": 2155.37,
-      "duracion_s": 30.9,
+      "inicio_s": 2064.17,
+      "duracion_s": 28.5,
       "palabras": 73,
       "narracion": "Séptima respuesta: el beneficio no es necesariamente el fin último. Hay que distinguir el fin de la obra del fin de quien obra; el fin próximo, el intermedio y el último. Una empresa busca beneficios como condición de continuidad y como remuneración de una actividad productiva. El desorden aparece cuando el beneficio deja de ser medio y se convierte en el fin al que se sacrifican la verdad, la justicia o las personas.",
       "visual": {
@@ -2044,8 +2043,8 @@
     },
     {
       "id": "c12-12",
-      "inicio_s": 2186.27,
-      "duracion_s": 29.27,
+      "inicio_s": 2092.67,
+      "duracion_s": 31.13,
       "palabras": 69,
       "narracion": "Octava respuesta: persona e individuo. Reconocer derechos y responsabilidades individuales no es individualismo ontológico. El individualismo metodológico es un método de explicación, no una metafísica, y el egoísmo es un vicio, no una institución. La persona es un ser individual y social a la vez. Por eso el bien común no es la suma de intereses particulares, pero tampoco se identifica automáticamente con la expansión del poder del Estado.",
       "visual": {
@@ -2082,8 +2081,8 @@
     },
     {
       "id": "c13-00",
-      "inicio_s": 2215.53,
-      "duracion_s": 6,
+      "inicio_s": 2123.8,
+      "duracion_s": 5.8,
       "palabras": 12,
       "narracion": "Hay una alternativa católica al capitalismo que merece ser tomada en serio.",
       "visual": {
@@ -2096,8 +2095,8 @@
     },
     {
       "id": "c13-01",
-      "inicio_s": 2221.53,
-      "duracion_s": 26.43,
+      "inicio_s": 2129.6,
+      "duracion_s": 30.43,
       "palabras": 62,
       "narracion": "Hilaire Belloc, en El Estado servil de 1912, y G. K. Chesterton, en The Outline of Sanity de 1926, propusieron el distributismo: no abolir la propiedad, sino extenderla. El problema del capitalismo, decía Chesterton, no es que haya demasiados capitalistas, sino demasiado pocos. Sus preocupaciones son legítimas: la concentración económica, la dependencia salarial, la fragilidad de la familia, los monopolios, el desarraigo.",
       "visual": {
@@ -2117,8 +2116,8 @@
     },
     {
       "id": "c13-02",
-      "inicio_s": 2247.97,
-      "duracion_s": 31.33,
+      "inicio_s": 2160.03,
+      "duracion_s": 29.73,
       "palabras": 74,
       "narracion": "La pregunta es si sus soluciones son exigencias del tomismo. La defensa tomista de la propiedad privada se apoya en razones prudenciales y en el destino universal de los bienes; no prescribe una distribución determinada de los medios de producción. La justicia distributiva reparte según proporción, no según igualdad patrimonial. Y la tradición nunca consideró injusto en sí el trabajo por cuenta ajena: León XIII exigió el salario justo, no la abolición del salario.",
       "visual": {
@@ -2154,8 +2153,8 @@
     },
     {
       "id": "c13-03",
-      "inicio_s": 2279.3,
-      "duracion_s": 29.7,
+      "inicio_s": 2189.77,
+      "duracion_s": 31.4,
       "palabras": 70,
       "narracion": "Otras preguntas son empíricas, no filosóficas. ¿Es la gran empresa incompatible con el bien común? ¿Cómo se financiarían hospitales, redes eléctricas o industrias de alta tecnología con unidades productivas pequeñas? ¿Qué costes de coordinación tendría una economía de pequeños propietarios? ¿Puede una economía de mercado difundir la propiedad mediante el accionariado, las cooperativas o la vivienda en propiedad? La bondad de una intención no demuestra la viabilidad de una propuesta.",
       "visual": {
@@ -2194,8 +2193,8 @@
     },
     {
       "id": "c13-04",
-      "inicio_s": 2309,
-      "duracion_s": 21.53,
+      "inicio_s": 2221.17,
+      "duracion_s": 24.2,
       "palabras": 50,
       "narracion": "Capitalismo y distributismo no son necesariamente excluyentes en todo. Una economía de mercado puede adoptar aspiraciones distributistas: defensa de la competencia contra los monopolios, fomento de la pequeña empresa, participación de los trabajadores en el capital, protección de la familia. Comparemos los modelos sin construir definiciones a medida del ganador.",
       "visual": {
@@ -2252,8 +2251,8 @@
     },
     {
       "id": "c14-00",
-      "inicio_s": 2330.53,
-      "duracion_s": 4,
+      "inicio_s": 2245.37,
+      "duracion_s": 2.97,
       "palabras": 4,
       "narracion": "Llegamos a la síntesis.",
       "visual": {
@@ -2266,8 +2265,8 @@
     },
     {
       "id": "c14-01",
-      "inicio_s": 2334.53,
-      "duracion_s": 23.17,
+      "inicio_s": 2248.33,
+      "duracion_s": 26.3,
       "palabras": 54,
       "narracion": "Una economía de mercado compatible con el catolicismo reconoce la dignidad humana como anterior al beneficio, la propiedad privada con su función social y el destino universal de los bienes, la justicia conmutativa, distributiva y legal, la solidaridad y la subsidiariedad, la protección de la familia, el salario justo y la libertad de asociación.",
       "visual": {
@@ -2288,8 +2287,8 @@
     },
     {
       "id": "c14-02",
-      "inicio_s": 2357.7,
-      "duracion_s": 21.93,
+      "inicio_s": 2274.63,
+      "duracion_s": 26.8,
       "palabras": 51,
       "narracion": "Exige además responsabilidad empresarial, protección de los vulnerables, prohibición del fraude, lucha contra la corrupción, competencia justa y límites a los abusos monopolísticos, responsabilidad ambiental, intervención pública cuando sea necesaria y proporcionada, y la subordinación de toda la economía al bien común. No es, por tanto, una defensa del capitalismo ilimitado.",
       "visual": {
@@ -2311,8 +2310,8 @@
     },
     {
       "id": "c14-03",
-      "inicio_s": 2379.63,
-      "duracion_s": 18.27,
+      "inicio_s": 2301.43,
+      "duracion_s": 17.83,
       "palabras": 42,
       "narracion": "La clave está en una distinción. El mercado como instrumento de coordinación económica puede integrarse en una filosofía cristiana. El mercado como criterio absoluto del valor humano, no. La primera concepción sirve a la persona; la segunda la mide por su precio.",
       "visual": {
@@ -2341,8 +2340,8 @@
     },
     {
       "id": "cf-01",
-      "inicio_s": 2397.9,
-      "duracion_s": 24.8,
+      "inicio_s": 2319.27,
+      "duracion_s": 26.5,
       "palabras": 58,
       "narracion": "Santo Tomás de Aquino no fue un economista capitalista moderno. Pero tampoco fue un enemigo de la propiedad privada, del comercio o de toda forma de beneficio. Sus discípulos y los representantes de la escolástica tardía desarrollaron análisis sobre precios, dinero, contratos, incertidumbre y justicia económica que ocupan un lugar importante en la historia del pensamiento económico occidental.",
       "visual": {
@@ -2357,8 +2356,8 @@
     },
     {
       "id": "cf-02",
-      "inicio_s": 2422.7,
-      "duracion_s": 16.23,
+      "inicio_s": 2345.77,
+      "duracion_s": 18.63,
       "palabras": 37,
       "narracion": "Siglos después, historiadores como Schumpeter y Grice-Hutchinson recuperaron esa tradición. Pensadores católicos contemporáneos como Michael Novak, Alejandro Chafuen y otros volvieron a plantear la posibilidad de integrar la libertad económica en una concepción cristiana de la persona.",
       "visual": {
@@ -2371,8 +2370,8 @@
     },
     {
       "id": "cf-03",
-      "inicio_s": 2438.93,
-      "duracion_s": 23.57,
+      "inicio_s": 2364.4,
+      "duracion_s": 22.73,
       "palabras": 55,
       "narracion": "La cuestión no es si el mercado debe sustituir a la moral. La cuestión es si el mercado puede estar subordinado a ella. El catolicismo no exige convertir la riqueza en un absoluto. Pero tampoco exige abolir las instituciones económicas que, correctamente ordenadas, pueden contribuir a la prosperidad, la libertad responsable y el bien común.",
       "visual": {
@@ -2390,8 +2389,8 @@
     },
     {
       "id": "cf-04",
-      "inicio_s": 2462.5,
-      "duracion_s": 14.17,
+      "inicio_s": 2387.13,
+      "duracion_s": 12.4,
       "palabras": 32,
       "narracion": "El mercado no tiene por qué ser el fin último del hombre. Puede ser uno de los instrumentos mediante los cuales el hombre, orientado hacia un fin superior, organiza su actividad económica.",
       "visual": {

@@ -3,19 +3,19 @@
 ## Capítulos
 
 00:00 Apertura
-01:09 I. ¿Qué es realmente el capitalismo?
-04:07 II. Aristóteles y los fundamentos pretomistas
-06:07 III. Santo Tomás de Aquino: los fundamentos
-14:58 IV. Entre Aquino y Salamanca
-17:45 V. La Escuela de Salamanca
-24:44 VI. De la escolástica a la economía moderna
-26:29 VII. ¿Nació el capitalismo del protestantismo?
-28:39 VIII. El Magisterio: de Rerum novarum a Centesimus annus
-30:33 IX. La recuperación contemporánea
-31:29 XII. La refutación filosófica del anticapitalismo necesario
-36:55 XIII. Capitalismo frente a distributismo
-38:50 XIV. ¿Qué capitalismo puede defender un católico?
-39:57 Conclusión
+01:04 I. ¿Qué es realmente el capitalismo?
+04:02 II. Aristóteles y los fundamentos pretomistas
+05:57 III. Santo Tomás de Aquino: los fundamentos
+13:51 IV. Entre Aquino y Salamanca
+16:30 V. La Escuela de Salamanca
+23:06 VI. De la escolástica a la economía moderna
+24:51 VII. ¿Nació el capitalismo del protestantismo?
+27:02 VIII. El Magisterio: de Rerum novarum a Centesimus annus
+28:51 IX. La recuperación contemporánea
+29:53 XII. La refutación filosófica del anticapitalismo necesario
+35:23 XIII. Capitalismo frente a distributismo
+37:25 XIV. ¿Qué capitalismo puede defender un católico?
+38:39 Conclusión
 
 ## Texto
 
