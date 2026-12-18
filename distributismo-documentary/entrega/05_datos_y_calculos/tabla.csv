@@ -1,0 +1,20 @@
+id,concepto,valor,unidad,procedencia,operacion
+P1-a,Tasa de error tienda familiar,1.0,%,FICTICIO,5 / 500 × 100
+P1-b,Tasa de error gran comercio,0.2,%,FICTICIO,100 / 50.000 × 100
+P1-c,Errores absolutos (grande/pequeña),20.0,veces,FICTICIO,100 / 5
+P1-d,Tasa (pequeña/grande),5.0,veces,FICTICIO,"1,0 / 0,2"
+P2-a,Máximo de la cadena tras el gravamen,170000,€,FICTICIO,200.000 − 30.000
+P2-b,Oferta del vecino con apoyo mutual,190000,€,FICTICIO,supuesto
+P2-c,Pérdida máxima de Teresa frente a sin medida (con apoyo),10000,€,FICTICIO,200.000 − 190.000 (cota; el precio real depende de la negociación)
+P3-a,Ahorro finca 30 acres,6000,€/año,FICTICIO,30 × 200
+P3-b,Ahorro finca 40 acres,8000,€/año,FICTICIO,40 × 200
+P3-c,Excedente conjunto antes de coordinación,2000,€/año,FICTICIO,70 × 200 − 12.000
+P3-coop-barata,Excedente neto cooperativa (barata),1500,€/año,FICTICIO,2000 − 500
+P3-fus-barata,Excedente neto fusión (escenario barata),500,€/año,FICTICIO,2000 − 1500
+P3-coop-cara,Excedente neto cooperativa (cara),-500,€/año,FICTICIO,2000 − 2500
+P3-fus-cara,Excedente neto fusión (escenario cara),500,€/año,FICTICIO,2000 − 1500
+P5-a,Pérdida con 24.000 € en el empleador,18000.0,€,HIPOTÉTICO,"24.000 × 0,75"
+P5-b,Pérdida con 3.000 € en el empleador,2250.0,€,HIPOTÉTICO,"3.000 × 0,75"
+D1,"Riqueza neta del 5 % más rico (zona euro, 2T 2023)",>43,%,"BCE, nota 8-1-2024 (experimental)",lectura directa
+D2,"Hogares con negocio por cuenta propia (España, 2024)",9.1,%,"Banco de España, DO 2610, 4.1.3",lectura directa
+D3,Variación frente a 2022,-1.8,pp,"Banco de España, DO 2610, 4.1.3",lectura directa

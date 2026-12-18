@@ -1,0 +1,400 @@
+{
+  "_meta": {
+    "tipos": [
+      "hecho_documentado",
+      "cita_textual",
+      "interpretacion_academica",
+      "analogia_conceptual",
+      "argumento_filosofico_propio",
+      "hipotesis_discutida",
+      "calculo_hipotetico"
+    ]
+  },
+  "claims": [
+    {
+      "id": "K-CH-01",
+      "afirmacion": "Chesterton recoge que algunos distributistas prefieren que el obrero invierta fuera de su empleo; todos coinciden en que debe tener capital.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "C1-II2"
+      ]
+    },
+    {
+      "id": "K-CH-02",
+      "afirmacion": "Chesterton: si capitalismo significa propiedad privada, él es capitalista; critica el «proletarismo».",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "C1-I1"
+      ]
+    },
+    {
+      "id": "K-CH-03",
+      "afirmacion": "Chesterton: «la propiedad es el arte de la democracia»; los grandes magnates son enemigos de la propiedad.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "C2"
+      ]
+    },
+    {
+      "id": "K-CH-04",
+      "afirmacion": "Chesterton: no hay tendencia económica a la desaparición de la pequeña propiedad salvo si es demasiado pequeña.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "C1-I1b"
+      ]
+    },
+    {
+      "id": "K-CH-05",
+      "afirmacion": "Chesterton afirma que hay muchos más errores en un gran comercio que en uno pequeño, sin estadísticas.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "C1-II1"
+      ]
+    },
+    {
+      "id": "K-CH-06",
+      "afirmacion": "Chesterton quiere compartir la dirección y los beneficios de la máquina que no puede repartirse.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "C1-IV1"
+      ]
+    },
+    {
+      "id": "K-BE-01",
+      "afirmacion": "Belloc: el salario suficiente no equivale a poseer; la propiedad da libertad económica al individuo o la familia.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B2"
+      ]
+    },
+    {
+      "id": "K-BE-02",
+      "afirmacion": "Belloc define el Estado servil por la coacción del derecho positivo y excluye el trabajo por miedo a la indigencia.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B1-def"
+      ]
+    },
+    {
+      "id": "K-BE-03",
+      "afirmacion": "En una conferencia, Belloc describe la sociedad como de «esclavos asalariados» que temen perder el empleo: analogía polémica.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B4"
+      ]
+    },
+    {
+      "id": "K-BE-04",
+      "afirmacion": "Belloc sitúa el primer paso de la proletarización inglesa en el reparto de los bienes monásticos del s. XVI.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B1-tudor"
+      ]
+    },
+    {
+      "id": "K-BE-05",
+      "afirmacion": "Belloc: la restauración exige una inversión deliberada de las tendencias económicas naturales y reglamentos de conservación.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B5-II"
+      ]
+    },
+    {
+      "id": "K-BE-06",
+      "afirmacion": "Belloc: el salario mínimo implica como reverso el trabajo obligatorio, por dos vías.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B1-min"
+      ]
+    },
+    {
+      "id": "K-BE-07",
+      "afirmacion": "Belloc propone un impuesto progresivo por número de tiendas que haga imposible el crecimiento de las cadenas.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "B3"
+      ]
+    },
+    {
+      "id": "K-BE-08",
+      "afirmacion": "Tres propuestas del cap. III de La restauración de la propiedad, según transcripción aportada sin cotejar.",
+      "tipo": "hipotesis_discutida",
+      "fuentes": [
+        "B5-III"
+      ]
+    },
+    {
+      "id": "K-LO-01",
+      "afirmacion": "Locke, § 50: consentimiento tácito a una posesión desigual mediante el dinero.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "L1-50"
+      ]
+    },
+    {
+      "id": "K-LE-01",
+      "afirmacion": "En el Reino Unido conviven el derecho al salario mínimo (NMWA 1998 s. 1) y la prohibición de obligar judicialmente a trabajar (TULRCA 1992 s. 236).",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "UK-LEYES"
+      ]
+    },
+    {
+      "id": "K-DA-01",
+      "afirmacion": "BCE: el 5 % más rico posee más del 43 % de la riqueza neta (zona euro, 2T 2023), con ligero descenso desde 2016.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "D-BCE"
+      ]
+    },
+    {
+      "id": "K-DA-02",
+      "afirmacion": "Banco de España: 9,1 % de hogares con negocio por cuenta propia en 2024, −1,8 pp frente a 2022.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "D-BDE"
+      ]
+    },
+    {
+      "id": "K-DA-03",
+      "afirmacion": "OCDE: el poder de monopsonio puede reducir salarios y oportunidades cuando la movilidad es difícil (tesis cualitativa; cifras no verificadas, no mostradas).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "D-OCDE"
+      ]
+    },
+    {
+      "id": "K-TO-01",
+      "afirmacion": "I-II q. 95 a. 2: derivación por conclusión y por determinación.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-I-II-95-2"
+      ]
+    },
+    {
+      "id": "K-TO-02",
+      "afirmacion": "II-II q. 120 a. 1: ninguna ley general acierta en todos los casos; epiqueya.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-120-1"
+      ]
+    },
+    {
+      "id": "K-TO-03",
+      "afirmacion": "I-II q. 21 a. 4 ad 3: el hombre no se ordena a la comunidad política según todo lo que es.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-I-II-21-4-ad3"
+      ]
+    },
+    {
+      "id": "K-TO-04",
+      "afirmacion": "II-II q. 66 a. 2: tres razones de la propiedad privada, utilizables por ambos bandos.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ST-II-II-66-2"
+      ]
+    },
+    {
+      "id": "K-TO-05",
+      "afirmacion": "II-II q. 57 a. 3: el campo en absoluto no es de uno más que de otro; sí en cuanto al cultivo y el uso pacífico.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-57-3"
+      ]
+    },
+    {
+      "id": "K-TO-06",
+      "afirmacion": "II-II q. 77 a. 4: ganancia como estipendio del trabajo.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-77-4"
+      ]
+    },
+    {
+      "id": "K-TO-07",
+      "afirmacion": "II-II q. 78 a. 2 ad 5: el aportante a una sociedad conserva el dominio y el riesgo y puede recibir parte del beneficio.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-78-2-ad5"
+      ]
+    },
+    {
+      "id": "K-MA-01",
+      "afirmacion": "GS 63, CDSI 248-249 y GS 71 afirman a la vez la centralidad de la persona y el protagonismo de la familia.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "GS-63-71",
+        "CDSI-248-249"
+      ]
+    },
+    {
+      "id": "K-MA-02",
+      "afirmacion": "DCE 20: imposible mantener la comunión material radical; permanece el deber de que nadie carezca de lo necesario.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "DCE-20"
+      ]
+    },
+    {
+      "id": "K-MA-03",
+      "afirmacion": "QA 64-65: el contrato de trabajo no es injusto en sí; conviene suavizarlo con elementos de sociedad.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "QA-64-65"
+      ]
+    },
+    {
+      "id": "K-MA-04",
+      "afirmacion": "MM 84 (citando a Pío XII): proteger la pequeña y mediana propiedad, cooperativas, y suavizar el contrato en las grandes empresas.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MM-83-84"
+      ]
+    },
+    {
+      "id": "K-MA-05",
+      "afirmacion": "MM 83, CEC 2425 y CA 43: orden injusto si daña la dignidad; rechazo del individualismo y de la primacía absoluta del mercado; la Iglesia no tiene modelos.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MM-83-84",
+        "CEC-2425",
+        "CA-43"
+      ]
+    },
+    {
+      "id": "K-ES-01",
+      "afirmacion": "Hch 4-5: Bernabé vende un campo; Ananías conservaba el dominio; el pecado es la mentira.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "HCH-4",
+        "HCH-5"
+      ]
+    },
+    {
+      "id": "K-AR-01",
+      "afirmacion": "Distinción de las proposiciones A-D sobre el programa de Belloc.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": []
+    },
+    {
+      "id": "K-AR-02",
+      "afirmacion": "Ningún bando puede ganar por definición del término.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "C1-I1"
+      ]
+    },
+    {
+      "id": "K-AR-03",
+      "afirmacion": "Cuatro afirmaciones sobre Locke que no se siguen unas de otras.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "L1-50",
+        "B1-tudor"
+      ]
+    },
+    {
+      "id": "K-AR-04",
+      "afirmacion": "Tendencia económica natural ≠ ley natural; no hay contradicción en Belloc.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "B5-II"
+      ]
+    },
+    {
+      "id": "K-AR-05",
+      "afirmacion": "Patrimonio mínimo: cinco medidas distintas; prohibición absoluta frente a mínimo sustituible.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "ST-I-II-95-2",
+        "ST-II-II-120-1"
+      ]
+    },
+    {
+      "id": "K-AR-06",
+      "afirmacion": "Centralidad de la persona no es individualismo (silogismo).",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "GS-63-71",
+        "CDSI-248-249"
+      ]
+    },
+    {
+      "id": "K-AR-07",
+      "afirmacion": "La participación lícita en beneficios sin trabajar en el oficio refuta la máxima de que todo dividendo es usura.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "ST-II-II-78-2-ad5"
+      ]
+    },
+    {
+      "id": "K-AR-08",
+      "afirmacion": "Obligar a pagar no equivale a disponer de la persona; el contraejemplo refuta una necesidad lógica, no un riesgo.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "B1-min",
+        "UK-LEYES"
+      ]
+    },
+    {
+      "id": "K-AR-09",
+      "afirmacion": "Tamaño, titularidad y poder no coinciden; criterios de control y exclusividad.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "B3"
+      ]
+    },
+    {
+      "id": "K-AR-10",
+      "afirmacion": "La cercanía del pequeño patrono no garantiza por sí sola justicia.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "B5-III"
+      ]
+    },
+    {
+      "id": "K-AR-11",
+      "afirmacion": "Defensa positiva: pluralidad de formas, cinco compromisos y carga de la prueba.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "MM-83-84",
+        "QA-64-65",
+        "CA-43"
+      ]
+    },
+    {
+      "id": "K-CA-01",
+      "afirmacion": "Errores absolutos frente a tasa de error (cifras ficticias).",
+      "tipo": "calculo_hipotetico",
+      "fuentes": [
+        "C1-II1"
+      ]
+    },
+    {
+      "id": "K-CA-02",
+      "afirmacion": "Incidencia de un gravamen sobre la vendedora (cifras ficticias, no es la tarifa de Belloc).",
+      "tipo": "calculo_hipotetico",
+      "fuentes": [
+        "B3"
+      ]
+    },
+    {
+      "id": "K-CA-03",
+      "afirmacion": "Dos fincas y una máquina: presión a compartir escala; fusión frente a cooperativa (supuestos ficticios).",
+      "tipo": "calculo_hipotetico",
+      "fuentes": [
+        "C1-I1b"
+      ]
+    },
+    {
+      "id": "K-CA-04",
+      "afirmacion": "Prueba de tensión del ahorro de Clara (hipotética).",
+      "tipo": "calculo_hipotetico",
+      "fuentes": [
+        "C1-II2",
+        "NBER-14229"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1809 @@
+{
+  "fps": 30,
+  "segmentos": [
+    {
+      "id": "ap-01",
+      "narracion": "Clara sabe reparar esta máquina. Sabe por qué se ha parado, cuánto cuesta una hora sin producir y qué pieza hay que cambiar. Lo que no tiene son los seiscientos mil euros que cuesta instalarla.",
+      "visual": {
+        "k": "caso",
+        "titulo": "Una nave en Aragón · Caso hipotético",
+        "lineas": [
+          "Clara: técnica de mantenimiento, dos hijos",
+          "Célula de visión artificial: 600.000 €",
+          "Ahorros de Clara: 30.000 €"
+        ]
+      },
+      "inicio_s": 0,
+      "duracion_s": 12.3
+    },
+    {
+      "id": "ap-02",
+      "narracion": "Una empresa le ofrece un salario digno, participación en resultados y libertad para invertir sus ahorros donde prefiera. Otra le propone entrar como socia, votar las decisiones y aportar una parte importante del dinero que guarda para su familia. Clara elige la primera. Quiero que alguien me explique qué principio de santo Tomás acaba de violar.",
+      "visual": {
+        "k": "maquina",
+        "capas": {
+          "propietarios": "Inversores externos",
+          "direccion": "Dirección contratada",
+          "trabajadores": "Clara y 40 asalariados",
+          "resultados": "Salarios + participación en resultados"
+        },
+        "titulo": "Opción elegida por Clara"
+      },
+      "inicio_s": 12.3,
+      "duracion_s": 23.2
+    },
+    {
+      "id": "ap-03",
+      "narracion": "Si has pensado que Chesterton la obligaría a comprar la máquina, te voy a complicar el argumento. Chesterton conocía una razón excelente para que Clara invirtiera fuera de su empresa. La dejó escrita: algunos distributistas, cuenta, creen que el obrero sería más independiente si su pequeño capital estuviera invertido en otra parte. Todos coinciden, añade, en que debe tener capital que invertir.",
+      "visual": {
+        "k": "papel",
+        "autor": "G. K. Chesterton",
+        "obra": "The Outline of Sanity (1926)",
+        "localizador": "II.2, «A Misunderstanding about Method»",
+        "original": "Some Distributists dislike the idea of the workman having shares only where he has work; they think he would be more independent if his little capital were invested elsewhere; but they all agree that he ought to have the capital to invest.",
+        "traduccion": "A algunos distributistas les desagrada que el obrero tenga acciones solo donde trabaja; creen que sería más independiente si su pequeño capital estuviera invertido en otra parte; pero todos coinciden en que debe tener capital que invertir.",
+        "ref": "C1-II2",
+        "nota": "Chesterton recoge una opinión; su preferencia personal es otra (véase cap. VII)."
+      },
+      "claims": [
+        "K-CH-01"
+      ],
+      "inicio_s": 35.5,
+      "duracion_s": 24.67
+    },
+    {
+      "id": "ap-04",
+      "narracion": "Por eso merece la pena discutir con él. Y queda una segunda pregunta abierta: si el gran enemigo de Belloc era la dependencia, ¿qué ocurre cuando el dueño de la tienda depende más de un solo cliente que Clara de su jefe?",
+      "visual": {
+        "k": "titulo"
+      },
+      "inicio_s": 60.17,
+      "duracion_s": 13.47
+    },
+    {
+      "id": "c1-00",
+      "narracion": "Antes de contestar a nadie, hay que dejarle hablar entero. Esta es la mejor versión del argumento contrario que sé construir.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "I",
+        "titulo": "La mejor objeción distributista",
+        "subtitulo": "Hacerle justicia antes de contestar"
+      },
+      "inicio_s": 73.63,
+      "duracion_s": 8.83
+    },
+    {
+      "id": "c1-01",
+      "narracion": "Podéis concederme la propiedad privada sobre el papel y organizar la sociedad de tal manera que mi hijo jamás pueda comprar un taller. Si unas pocas empresas deciden quién accede al crédito, quién puede distribuir mercancías y bajo qué condiciones se consigue trabajo, darme libertad contractual apenas altera mi posición. Puedo elegir a quién pedir permiso para vivir, pero sigo teniendo que pedirlo.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "Argumento distributista reconstruido · no es una cita histórica",
+        "parrafos": [
+          "«Podéis concederme la propiedad privada sobre el papel y organizar la sociedad de tal manera que mi hijo jamás pueda comprar un taller.»",
+          "«Puedo elegir a quién pedir permiso para vivir, pero sigo teniendo que pedirlo.»"
+        ]
+      },
+      "inicio_s": 82.47,
+      "duracion_s": 26.23
+    },
+    {
+      "id": "c1-02",
+      "narracion": "Una familia debe sostener a sus miembros, educar a sus hijos, cuidar a sus mayores y transmitir algo a la generación siguiente. Son obligaciones anteriores al Estado. Si el régimen económico hace materialmente imposible cumplirlas con independencia, hay razones de justicia para cambiar el régimen, aunque cada compraventa aislada parezca voluntaria.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "Argumento distributista reconstruido",
+        "parrafos": [
+          "Sostener · educar · cuidar · transmitir",
+          "Obligaciones anteriores al Estado",
+          "Si el régimen las hace imposibles, hay razones de justicia para cambiarlo"
+        ]
+      },
+      "inicio_s": 108.7,
+      "duracion_s": 23.8
+    },
+    {
+      "id": "c1-03",
+      "narracion": "Belloc ofrece una respuesta institucional: corregir las fuerzas que concentran, proteger el patrimonio recuperado, favorecer al pequeño patrono y repartir el dominio de las empresas que necesitan gran escala. La ley ya interviene cuando garantiza contratos, sociedades y herencias. ¿Por qué sería neutral proteger al acreedor y arbitrario proteger a la familia? Quien rechace el distributismo tendrá que ofrecer una forma más convincente de impedir que la libertad económica de unos pocos se convierta en el gobierno privado de todos los demás.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "Argumento distributista reconstruido",
+        "parrafos": [
+          "¿Por qué sería neutral proteger al acreedor y arbitrario proteger a la familia?",
+          "¿Cómo impedir que la libertad económica de unos pocos se convierta en el gobierno privado de todos los demás?"
+        ]
+      },
+      "inicio_s": 132.5,
+      "duracion_s": 34.4
+    },
+    {
+      "id": "c1-04",
+      "narracion": "Es un argumento serio, y tiene base textual. En un ensayo sobre la propiedad, Belloc escribe que cobrar un salario suficiente no es lo mismo que poseer, porque quien paga el salario controla a quien lo recibe. Y que todo el sentido de la propiedad es la libertad económica que concede al individuo o a la familia que la posee.",
+      "visual": {
+        "k": "papel",
+        "autor": "Hilaire Belloc",
+        "obra": "«Property» (reproducido en The Distributist Review)",
+        "localizador": "texto íntegro en línea; fecha de composición sin confirmar",
+        "original": "To be paid a sufficient wage is not the same thing as to own; for he who pays the wage controls him who receives it. The whole meaning of property is the economic freedom which it bestows upon the individual or family possessing it.",
+        "traduccion": "Cobrar un salario suficiente no es lo mismo que poseer, porque quien paga el salario controla a quien lo recibe. Todo el sentido de la propiedad es la libertad económica que concede al individuo o a la familia que la posee.",
+        "ref": "B2"
+      },
+      "claims": [
+        "K-BE-01"
+      ],
+      "inicio_s": 166.9,
+      "duracion_s": 21.1
+    },
+    {
+      "id": "c1-05",
+      "narracion": "Si mi tesis fuera que Belloc nunca formuló un programa económico, acabaría de quedar refutado. Tiene un diagnóstico, unos fines, instrumentos de transición e instituciones de conservación. Así que separemos cuatro afirmaciones distintas.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Cuatro proposiciones independientes",
+        "items": [
+          {
+            "texto": "A. Belloc propone un sistema reconocible",
+            "estado": "concedido"
+          },
+          {
+            "texto": "B. Ampliar la propiedad es un fin compatible con la doctrina social",
+            "estado": "concedido"
+          },
+          {
+            "texto": "C. Sus instrumentos son superiores aquí y ahora",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "D. Todo otro orden de empresa contradice el derecho natural",
+            "estado": "premisa"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-01"
+      ],
+      "inicio_s": 188,
+      "duracion_s": 15.77
+    },
+    {
+      "id": "c1-06",
+      "narracion": "Concedo la A. Concedo la B. La C exige una comparación que todavía no hemos visto. Y la D necesita una premisa que no aparece en ningún texto. Si un defensor de Belloc nunca ha sostenido la D, la retiro de su boca y discutimos la C, que es lo interesante. Lo que sería deshonesto es exigir una prueba de necesidad universal a quien solo ha hecho una recomendación prudencial.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Dónde está la discusión",
+        "items": [
+          {
+            "texto": "A y B: concedidas sin reservas",
+            "estado": "concedido"
+          },
+          {
+            "texto": "C: se decide comparando resultados, costes y alternativas",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "D: premisa ausente; contraria al Magisterio (QA 64; CA 43)",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-01"
+      ],
+      "inicio_s": 203.77,
+      "duracion_s": 26.73
+    },
+    {
+      "id": "c2-00",
+      "narracion": "Media discusión desaparece cuando se definen los términos. La otra media empieza ahí.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "II",
+        "titulo": "¿Qué llama capitalismo cada uno?",
+        "subtitulo": "El jardín y la fábrica"
+      },
+      "inicio_s": 230.5,
+      "duracion_s": 6.9
+    },
+    {
+      "id": "c2-01",
+      "narracion": "Chesterton lo dice con una precisión que muchos de sus lectores olvidan. Si capitalismo significa propiedad privada, él es capitalista. Si significa capital, todo el mundo lo es. Pero si significa esa situación concreta en la que el capital solo llega a la masa en forma de salario, entonces sí significa algo. Y propone otro nombre: proletarismo.",
+      "visual": {
+        "k": "papel",
+        "autor": "G. K. Chesterton",
+        "obra": "The Outline of Sanity (1926)",
+        "localizador": "I.1, «The Beginning of the Quarrel»",
+        "original": "If capitalism means private property, I am capitalist. If capitalism means capital, everybody is capitalist. But if capitalism means this particular condition of capital, only paid out to the mass in the form of wages, then it does mean something.",
+        "traduccion": "Si capitalismo significa propiedad privada, soy capitalista. Si capitalismo significa capital, todo el mundo es capitalista. Pero si capitalismo significa esta condición particular del capital, que solo llega a la masa en forma de salarios, entonces sí significa algo.",
+        "ref": "C1-I1"
+      },
+      "claims": [
+        "K-CH-02"
+      ],
+      "inicio_s": 237.4,
+      "duracion_s": 24.7
+    },
+    {
+      "id": "c2-02",
+      "narracion": "Atención al condicional. Chesterton no defiende aquí el capitalismo contemporáneo: critica que la mayoría solo tenga salario porque no tiene capital. Y eso impone una prueba de honestidad a ambos. Si llamo capitalismo a cualquier economía con propiedad privada, gano por definición. Si el distributista llama distributismo a cualquier proyecto con más propietarios, hace lo mismo.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Ganar por definición no vale",
+        "izquierda": "Trampa del capitalista",
+        "derecha": "Trampa del distributista",
+        "pares": [
+          [
+            "«Capitalismo» = toda propiedad privada",
+            "«Distributismo» = todo proyecto con más propietarios"
+          ],
+          [
+            "Cualquier mal sistemático es un «abuso»",
+            "Cualquier gran empresa es «proletarismo»"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-02"
+      ],
+      "inicio_s": 262.1,
+      "duracion_s": 25.63
+    },
+    {
+      "id": "c2-03",
+      "narracion": "El debate real empieza cuando dos personas que quieren más familias propietarias discrepan sobre quién puede invertir, quién manda, quién soporta las pérdidas, qué tamaño puede alcanzar la empresa y hasta dónde debe llegar la ley. Fijaos en la máquina de Clara. Va a quedarse quieta durante todo el vídeo. Lo que cambia son estas cuatro capas.",
+      "visual": {
+        "k": "maquina",
+        "capas": {
+          "propietarios": "Inversores externos",
+          "direccion": "Dirección contratada",
+          "trabajadores": "Clara y 40 asalariados",
+          "resultados": "Salarios + participación en resultados"
+        },
+        "titulo": "La misma máquina, cuatro preguntas"
+      },
+      "inicio_s": 287.73,
+      "duracion_s": 23.13
+    },
+    {
+      "id": "c2-04",
+      "narracion": "Chesterton tiene una razón más honda que la económica. La propiedad, escribe, es sencillamente el arte de la democracia: que cada hombre tenga algo que pueda moldear a su imagen. Por eso los grandes magnates son, para él, enemigos de la propiedad: enemigos de sus propios límites. Poseer una casa, tener una participación en bolsa y gobernar una empresa realizan bienes humanos distintos. Reducir este argumento al valor del jardín sería no haber entendido el libro.",
+      "visual": {
+        "k": "papel",
+        "autor": "G. K. Chesterton",
+        "obra": "What's Wrong with the World (1910)",
+        "localizador": "parte I, cap. VI, «The Enemies of Property»",
+        "original": "Property is merely the art of the democracy. It means that every man should have something that he can shape in his own image, as he is shaped in the image of heaven.",
+        "traduccion": "La propiedad es sencillamente el arte de la democracia. Significa que cada hombre debe tener algo que pueda moldear a su propia imagen, como él está hecho a imagen del cielo.",
+        "ref": "C2"
+      },
+      "claims": [
+        "K-CH-03"
+      ],
+      "inicio_s": 310.87,
+      "duracion_s": 29.87
+    },
+    {
+      "id": "c2-05",
+      "narracion": "Belloc, en cambio, define con la precisión de un jurista. El Estado servil es aquel en el que un número considerable de familias e individuos está obligado por el derecho positivo a trabajar en provecho de otros. Y lee la frase siguiente, que casi nadie cita: no es servil una sociedad en la que se trabaja, indirectamente, por miedo a la indigencia. La frontera, dice, está en la coacción jurídica.",
+      "visual": {
+        "k": "papel",
+        "autor": "Hilaire Belloc",
+        "obra": "The Servile State (Foulis, 1912)",
+        "localizador": "sección I, definiciones",
+        "original": "That arrangement of society in which so considerable a number of the families and individuals are constrained by positive law to labour for the advantage of other families and individuals as to stamp the whole community with the mark of such labour we call The Servile State.",
+        "traduccion": "Llamamos Estado servil a la organización de la sociedad en la que un número tan considerable de familias e individuos está obligado por el derecho positivo a trabajar en provecho de otras familias e individuos, que toda la comunidad queda marcada por ese trabajo.",
+        "ref": "B1-def",
+        "nota": "Excluye expresamente el trabajo motivado «indirectamente por miedo a la indigencia»."
+      },
+      "claims": [
+        "K-BE-02"
+      ],
+      "inicio_s": 340.73,
+      "duracion_s": 26.2
+    },
+    {
+      "id": "c2-06",
+      "narracion": "Retened esta definición. En una conferencia posterior, Belloc describe su sociedad como una de esclavos asalariados, en la que un hombre teme perder su empleo más que ninguna otra cosa. No es una contradicción: es una analogía polémica, no la categoría jurídica de mil novecientos doce. Y el argumento del Estado servil depende de la segunda.",
+      "visual": {
+        "k": "papel",
+        "autor": "Hilaire Belloc",
+        "obra": "«The Restoration of Property» (conferencia, reproducida en The Distributist Review)",
+        "localizador": "texto en línea; fecha de composición sin confirmar",
+        "original": "It is a state in which by far the greater part of men are attuned to being wage slaves, that is, a state of society in which a man is more afraid of losing his job than of anything else.",
+        "traduccion": "Es un estado en el que la inmensa mayoría de los hombres se ha habituado a ser esclavos asalariados, es decir, una sociedad en la que un hombre teme perder su empleo más que ninguna otra cosa.",
+        "ref": "B4"
+      },
+      "claims": [
+        "K-BE-03"
+      ],
+      "inicio_s": 366.93,
+      "duracion_s": 22.67
+    },
+    {
+      "id": "c3-00",
+      "narracion": "Hay una genealogía muy repetida: Locke inventa el capitalismo y el dinero bendice la concentración. Merece leerse despacio.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "III",
+        "titulo": "Locke, la propiedad inglesa y los datos",
+        "subtitulo": "Origen, justificación y persistencia"
+      },
+      "inicio_s": 389.6,
+      "duracion_s": 10
+    },
+    {
+      "id": "c3-01",
+      "narracion": "En el parágrafo cincuenta del Segundo tratado, Locke sostiene que los hombres, al dar valor al oro y a la plata por un consentimiento tácito y voluntario, han aceptado una posesión desproporcionada y desigual de la tierra. La pregunta católica es legítima: ¿hasta dónde llega el consentimiento de quien nace siglos después sin bienes productivos? Puedo rechazar que el consentimiento al dinero santifique cualquier reparto.",
+      "visual": {
+        "k": "papel",
+        "autor": "John Locke",
+        "obra": "Second Treatise of Government (1690)",
+        "localizador": "cap. V, § 50",
+        "original": "it is plain, that men have agreed to a disproportionate and unequal possession of the earth, they having, by a tacit and voluntary consent, found out, a way how a man may fairly possess more land than he himself can use the product of",
+        "traduccion": "es claro que los hombres han consentido una posesión desproporcionada y desigual de la tierra, al haber encontrado, por un consentimiento tácito y voluntario, un modo en que un hombre puede poseer legítimamente más tierra de la que puede aprovechar",
+        "ref": "L1-50"
+      },
+      "claims": [
+        "K-LO-01"
+      ],
+      "inicio_s": 399.6,
+      "duracion_s": 25.8
+    },
+    {
+      "id": "c3-02",
+      "narracion": "Pero hay cuatro afirmaciones que no se siguen unas de otras. Que Locke justifica posesiones desiguales se discute leyendo el texto. Que sus ideas influyeron en ciertas instituciones exige historia. Que esas instituciones concentraron la riqueza exige mecanismos y datos. Y que toda economía de empresa necesite aceptar la justificación de Locke exige una conexión conceptual que nadie ha mostrado.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Cuatro afirmaciones distintas",
+        "items": [
+          {
+            "texto": "Locke justifica posesiones desiguales → leer el texto",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Influyó en instituciones concretas → historia de la recepción",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Esas instituciones concentraron → mecanismos y evidencia",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Toda empresa presupone a Locke → conexión no demostrada",
+            "estado": "premisa"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-03"
+      ],
+      "inicio_s": 425.4,
+      "duracion_s": 25.83
+    },
+    {
+      "id": "c3-03",
+      "narracion": "Y es el propio Belloc quien complica la genealogía simple. En El Estado servil, el gran despojo de la propiedad inglesa empieza con la disolución de los monasterios y la concentración de tierras bajo los Tudor, más de un siglo antes del Segundo tratado. Locke pudo racionalizar después, pero no explica el origen. Así que pregunto: si dos familias juntan sus ahorros, abren una empresa y contratan a una tercera persona en condiciones justas, ¿qué premisa de Locke necesito aceptar para que ese acuerdo sea lícito?",
+      "visual": {
+        "k": "linea",
+        "titulo": "La cronología que propone Belloc",
+        "hitos": [
+          {
+            "anio": "1536-1540",
+            "texto": "Disolución de los monasterios"
+          },
+          {
+            "anio": "s. XVI-XVII",
+            "texto": "Concentración de la tierra"
+          },
+          {
+            "anio": "1690",
+            "texto": "Locke, Segundo tratado"
+          },
+          {
+            "anio": "1912",
+            "texto": "Belloc, The Servile State"
+          }
+        ]
+      },
+      "claims": [
+        "K-BE-04",
+        "K-AR-03"
+      ],
+      "inicio_s": 451.23,
+      "duracion_s": 33
+    },
+    {
+      "id": "c3-04",
+      "narracion": "La réplica es justa: un contrato lícito no justifica una estructura entera. La licitud del contrato desmonta la incompatibilidad intrínseca; el juicio sobre la estructura sigue abierto. Y ahí hay que mirar datos, distinguiendo nivel, tendencia y causa. Según el Banco Central Europeo, el cinco por ciento de hogares más ricos de la zona euro poseía más del cuarenta y tres por ciento de la riqueza neta en dos mil veintitrés, tras un ligero descenso desde dos mil dieciséis.",
+      "visual": {
+        "k": "dato",
+        "cifra": "> 43 %",
+        "titulo": "Riqueza neta en manos del 5 % de hogares más ricos",
+        "ambito": "Zona euro · 2.º trimestre de 2023 · ligero descenso desde 2016",
+        "fuente": "BCE, nota de prensa de 8-1-2024 (cuentas distributivas, experimentales)",
+        "nota": "Mide patrimonio de los hogares, no control de empresas; incluye revalorización de viviendas",
+        "ref": "D-BCE"
+      },
+      "claims": [
+        "K-DA-01"
+      ],
+      "inicio_s": 484.23,
+      "duracion_s": 32.27
+    },
+    {
+      "id": "c3-05",
+      "narracion": "Y un dato incómodo para quien confía en que el patrimonio empresarial se difunda solo. Según el Banco de España, en dos mil veinticuatro solo el nueve coma uno por ciento de los hogares tenía activos en negocios del propio trabajo por cuenta propia, uno coma ocho puntos menos que en dos mil veintidós. No significa que el resto no tenga ahorros ni acciones. Significa que la pregunta de Chesterton sigue viva.",
+      "visual": {
+        "k": "dato",
+        "cifra": "9,1 %",
+        "titulo": "Hogares con negocio por trabajo por cuenta propia",
+        "ambito": "España · Encuesta Financiera de las Familias 2024 · −1,8 pp frente a 2022",
+        "fuente": "Banco de España, Documento Ocasional 2610, apdo. 4.1.3",
+        "nota": "No mide ahorro ni acciones; no comparable con la serie del BCE",
+        "ref": "D-BDE"
+      },
+      "claims": [
+        "K-DA-02"
+      ],
+      "inicio_s": 516.5,
+      "duracion_s": 25.47
+    },
+    {
+      "id": "c4-00",
+      "narracion": "Este es el duelo filosófico principal. Y conviene empezar por una palabra que se presta a equívocos: natural.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IV",
+        "titulo": "La ley natural y la familia que tiene que vender",
+        "subtitulo": "El patrimonio mínimo"
+      },
+      "inicio_s": 541.97,
+      "duracion_s": 8.57
+    },
+    {
+      "id": "c4-01",
+      "narracion": "En La restauración de la propiedad, Belloc fija dos principios. El primero: restaurar una buena distribución de la propiedad en una sociedad proletaria solo puede lograrse mediante una inversión deliberada de las tendencias económicas naturales. El segundo: el esfuerzo fracasará si no lo acompaña una reglamentación que conserve la propiedad restaurada. Fijaos en el adjetivo deliberada, que la transcripción española que circula omite.",
+      "visual": {
+        "k": "papel",
+        "autor": "Hilaire Belloc",
+        "obra": "An Essay on the Restoration of Property (1936), cap. II",
+        "localizador": "cita tomada de M. D. Greaney (24-2-2010), que remite a la p. 37 de su edición · no cotejado con el volumen",
+        "original": "any effort to restore the institution of property […] can only be successful through a deliberate reversal of natural economic tendencies. […] our effort will fail unless it be accompanied by regulation making for the preservation of private property, so much of it as shall have been restored.",
+        "traduccion": "cualquier esfuerzo por restaurar la institución de la propiedad […] solo puede tener éxito mediante una inversión deliberada de las tendencias económicas naturales. […] nuestro esfuerzo fracasará si no va acompañado de una reglamentación que conserve la propiedad privada, en la medida en que haya sido restaurada.",
+        "ref": "B5-II",
+        "nota": "Fuente secundaria; la transcripción española aportada omite «deliberada»."
+      },
+      "claims": [
+        "K-BE-05"
+      ],
+      "inicio_s": 550.53,
+      "duracion_s": 30.23
+    },
+    {
+      "id": "c4-02",
+      "narracion": "Hay quien acusa aquí a Belloc de contradecirse: ¿cómo puede pedir que se invierta una tendencia que él mismo llama natural? Es un error barato. Tendencia económica natural significa una regularidad que surge dadas ciertas condiciones de crédito, herencia y tecnología. Ley natural significa el orden moral que conoce la razón práctica. Una regularidad espontánea puede requerir corrección moral, y Belloc lo dice abiertamente: deliberada.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Dos sentidos de «natural»",
+        "izquierda": "Tendencia económica natural",
+        "derecha": "Lex naturalis",
+        "pares": [
+          [
+            "Regularidad de hecho",
+            "Orden normativo de la razón práctica"
+          ],
+          [
+            "Depende de crédito, herencia, tecnología",
+            "Obliga en toda circunstancia"
+          ],
+          [
+            "Puede corregirse deliberadamente",
+            "Puede admitir varias técnicas para cumplirse"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-04"
+      ],
+      "inicio_s": 580.77,
+      "duracion_s": 29.83
+    },
+    {
+      "id": "c4-03",
+      "narracion": "La crítica seria es otra. Si la restauración exige corregir una tendencia y reglamentar su conservación, ambas condiciones son necesarias, pero nadie ha probado que basten ni que cada reglamento sea justo. Chesterton responde con la imagen del lago: la propiedad repartida no tiene ninguna tendencia económica a desaparecer, salvo cuando es tan pequeña que deja de actuar como propiedad. Concedo la diferencia entre transición y mantenimiento. Pero pregunto qué le pasa al lago cuando la tecnología eleva la inversión mínima o se reparten las herencias.",
+      "visual": {
+        "k": "papel",
+        "autor": "G. K. Chesterton",
+        "obra": "The Outline of Sanity (1926)",
+        "localizador": "I.1",
+        "original": "there is no economic tendency whatever towards the disappearance of small property, until that property becomes so very small as to cease to act as property at all.",
+        "traduccion": "no hay ninguna tendencia económica a la desaparición de la pequeña propiedad hasta que esa propiedad se vuelve tan pequeña que deja de actuar como propiedad.",
+        "ref": "C1-I1b"
+      },
+      "claims": [
+        "K-CH-04"
+      ],
+      "inicio_s": 610.6,
+      "duracion_s": 36.17
+    },
+    {
+      "id": "c4-04",
+      "narracion": "Ahora, el centro de la disputa: el patrimonio familiar mínimo. Empiezo por el mejor argumento contrario. Una familia puede perder su vivienda por la imprudencia de uno de sus miembros, por fraude o por abuso, y los hijos tienen intereses propios. Formulado con rigor: si un bien es insustituible para cumplir un deber natural grave y su venta dejaría sin protección a quienes tienen derecho a ella, la autoridad puede tener razones para impedirla. Es un argumento serio. Lo que pesa es la insustituibilidad, el daño y la falta de alternativas.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "La premisa del adversario, en su mejor forma",
+        "parrafos": [
+          "Si un bien es insustituible para cumplir un deber natural grave",
+          "y su enajenación dejaría sin protección efectiva a quienes tienen derecho a ella,",
+          "la autoridad puede tener razones suficientes para impedir esa venta."
+        ]
+      },
+      "claims": [
+        "K-AR-05"
+      ],
+      "inicio_s": 646.77,
+      "duracion_s": 36.03
+    },
+    {
+      "id": "c4-05",
+      "narracion": "No todas las protecciones son iguales. No es lo mismo proteger frente al embargo, exigir el consentimiento de ambos cónyuges, controlar ventas que afectan a menores, proteger un valor que puede pasar a otro bien equivalente o prohibir para siempre vender un activo concreto. Llamar inalienabilidad a las cinco es esconder la discusión. Son modelos hipotéticos; no describo ninguna ley vigente.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Cinco protecciones distintas (modelos hipotéticos)",
+        "columnas": [
+          "Medida",
+          "Alcance"
+        ],
+        "filas": [
+          [
+            "Inembargabilidad por ciertas deudas",
+            "Frente a acreedores"
+          ],
+          [
+            "Consentimiento de ambos cónyuges",
+            "Frente a la decisión de uno solo"
+          ],
+          [
+            "Control de ventas que afectan a menores",
+            "Frente al daño a los hijos"
+          ],
+          [
+            "Patrimonio protegido sustituible",
+            "El valor cambia de soporte"
+          ],
+          [
+            "Prohibición absoluta y perpetua",
+            "Inmoviliza un bien concreto"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-05"
+      ],
+      "inicio_s": 682.8,
+      "duracion_s": 26.13
+    },
+    {
+      "id": "c4-06",
+      "narracion": "Cuatro casos. Primero: un padre quiere vender la vivienda sin contar con nadie para malgastar el dinero. El argumento a favor de la protección es fuerte. Segundo: los dos cónyuges quieren vender una casa con escaleras para comprar otra accesible junto al hospital donde atienden a su hija, y reinvierten todo el precio. Si tu regla lo impide, dime cómo sirve ahora al deber natural que invocabas.",
+      "visual": {
+        "k": "caso",
+        "titulo": "Casos A y B · hipotéticos",
+        "lineas": [
+          "A · Venta unilateral para malgastar: la tutela está justificada",
+          "B · Venta de ambos cónyuges para una casa accesible: la tutela absoluta daña a la hija"
+        ]
+      },
+      "inicio_s": 708.93,
+      "duracion_s": 27.03
+    },
+    {
+      "id": "c4-07",
+      "narracion": "Tercero: una pareja sin sucesores quiere vender una finca improductiva para comprar un taller rentable. Inmovilizar la finca destruye justo el patrimonio que se quería conservar. Cuarto: ante una venta forzosa a un comprador dominante, un derecho de tanteo para una cooperativa local o una financiación transitoria sí podrían salvar la explotación. Aquí la protección tiene sentido, si contamos quién la paga y qué ocurre si el retraso agrava la deuda.",
+      "visual": {
+        "k": "caso",
+        "titulo": "Casos C y D · hipotéticos",
+        "lineas": [
+          "C · Finca improductiva → taller rentable: inmovilizarla empobrece",
+          "D · Venta forzosa a un comprador dominante: tanteo cooperativo o financiación puente pueden protegerla"
+        ]
+      },
+      "inicio_s": 735.97,
+      "duracion_s": 28.07
+    },
+    {
+      "id": "c4-08",
+      "narracion": "Santo Tomás da el marco exacto. El deber de criar y educar a los hijos es de ley natural y exige medios reales. Pero en la cuestión noventa y cinco de la Prima Secundae distingue dos maneras de derivar la ley humana de la natural: como conclusión, igual que no matar se sigue de no hacer daño; y como determinación, igual que el arquitecto concreta la forma común de casa en esta casa o en aquella. Un régimen de protección patrimonial es una determinación, no una conclusión.",
+      "visual": {
+        "k": "cita",
+        "fuente": "Summa Theologiae, I-II, q. 95, a. 2, co.",
+        "latin": "a lege naturali dupliciter potest aliquid derivari, uno modo, sicut conclusiones ex principiis; alio modo, sicut determinationes quaedam aliquorum communium",
+        "traduccion": "De la ley natural algo puede derivarse de dos modos: como las conclusiones de los principios, o como ciertas determinaciones de lo común.",
+        "ref": "ST-I-II-95-2"
+      },
+      "claims": [
+        "K-TO-01"
+      ],
+      "inicio_s": 764.03,
+      "duracion_s": 30.97
+    },
+    {
+      "id": "c4-09",
+      "narracion": "Y añade la equidad. Ninguna ley general acierta en todos los casos: los legisladores atienden a lo que sucede la mayoría de las veces, y cuando cumplir la letra iría contra la justicia y el bien común, la virtud de la epiqueya manda seguir lo que pide la justicia. Afirmar que una excepción bien justificada viola la ley natural presupone lo que había que probar.",
+      "visual": {
+        "k": "cita",
+        "fuente": "Summa Theologiae, II-II, q. 120, a. 1, co.",
+        "latin": "non fuit possibile aliquam regulam legis institui quae in nullo casu deficeret, sed legislatores attendunt ad id quod in pluribus accidit",
+        "traduccion": "No fue posible establecer una regla legal que no fallara en ningún caso; los legisladores atienden a lo que sucede en la mayoría de los casos.",
+        "ref": "ST-II-II-120-1"
+      },
+      "claims": [
+        "K-TO-02"
+      ],
+      "inicio_s": 795,
+      "duracion_s": 24.07
+    },
+    {
+      "id": "c4-10",
+      "narracion": "El defensor de Belloc puede replicar: mi mínimo protegido puede cambiar de soporte; solo exijo que no desaparezca. Entonces has corregido la versión absoluta, y tu propuesta es mucho más defendible. Queda por justificar el umbral, las excepciones y por qué esa tutela exigiría abandonar una economía de empresa que también puede incorporarla. Una familia puede tener el deber de conservar los medios con que cuida a sus hijos y cumplirlo precisamente vendiendo esta casa. Si conservar la piedra destruye el bien de la familia, dime a quién protege tu ley.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Veredicto sobre el patrimonio mínimo",
+        "items": [
+          {
+            "texto": "Deber natural de procurar medios reales a la familia",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Protección sustituible del valor: defendible y compatible con una economía de empresa",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Prohibición absoluta de vender un bien concreto",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Umbral, excepciones y representación de la familia",
+            "estado": "abierto"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-05"
+      ],
+      "inicio_s": 819.07,
+      "duracion_s": 33.83
+    },
+    {
+      "id": "c5-00",
+      "narracion": "Primero, una pregunta para quien defiende el capitalismo. Si el precio de que una empresa sea competitiva es que ninguno de sus trabajadores pueda formar una familia, ¿a qué llamas éxito? Y ahora otra para el adversario: si un joven aún no ha fundado una familia, ¿deja por ello de ser sujeto de derechos económicos?",
+      "visual": {
+        "k": "capitulo",
+        "numero": "V",
+        "titulo": "¿La persona o la familia?",
+        "subtitulo": "Un falso dilema"
+      },
+      "inicio_s": 852.9,
+      "duracion_s": 19.7
+    },
+    {
+      "id": "c5-01",
+      "narracion": "La objeción mejorada no niega que existan individuos. Denuncia horarios, salarios, vivienda y crédito pensados como si cada persona fuera un consumidor sin hijos ni mayores a su cargo y disponible a cualquier hora. Si un tipo de capitalismo necesita que el cuidado sea invisible, merece una condena moral. Lo concedo sin reservas.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Concesión",
+        "items": [
+          {
+            "texto": "Un orden que necesita invisibilizar el cuidado familiar merece condena moral",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-06"
+      ],
+      "inicio_s": 872.6,
+      "duracion_s": 22.3
+    },
+    {
+      "id": "c5-02",
+      "narracion": "Ahora, los textos. El Concilio dice que el hombre es el autor, el centro y el fin de toda la vida económico-social. El Compendio de doctrina social dice que la familia debe ser considerada protagonista esencial de la vida económica. Y Gaudium et spes, en el número setenta y uno, dice que la propiedad asegura una zona necesaria para la autonomía personal y familiar. Personal y familiar. Esa conjunción vale más que cinco minutos de retórica.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "La Iglesia afirma las dos cosas",
+        "columnas": [
+          "Texto",
+          "Literal"
+        ],
+        "filas": [
+          [
+            "Gaudium et spes 63",
+            "«el hombre es el autor, el centro y el fin de toda la vida económico-social»"
+          ],
+          [
+            "Compendio DSI 248",
+            "la familia «debe ser considerada protagonista esencial de la vida económica»"
+          ],
+          [
+            "Compendio DSI 249",
+            "el derecho al fruto del trabajo atañe a la persona «también como miembro de una familia»"
+          ],
+          [
+            "Gaudium et spes 71",
+            "la propiedad asegura una zona «para la autonomía personal y familiar»"
+          ]
+        ],
+        "nota": "Traducción oficial española, vatican.va"
+      },
+      "claims": [
+        "K-MA-01"
+      ],
+      "inicio_s": 894.9,
+      "duracion_s": 30.8
+    },
+    {
+      "id": "c5-03",
+      "narracion": "Y Belloc no lo contradice. Recordad su frase: la propiedad da libertad económica al individuo o a la familia que la posee. Individuo o familia. Eso basta para no usarle como prueba de que el individuo carece de relevancia propia, aunque tampoco le convierte en un personalista. Santo Tomás añade el límite decisivo: el hombre no se ordena a la comunidad política según todo lo que es y tiene; todo lo que es, puede y tiene debe ordenarse a Dios.",
+      "visual": {
+        "k": "cita",
+        "fuente": "Summa Theologiae, I-II, q. 21, a. 4, ad 3",
+        "latin": "homo non ordinatur ad communitatem politicam secundum se totum, et secundum omnia sua",
+        "traduccion": "El hombre no se ordena a la comunidad política según todo su ser y según todas sus cosas.",
+        "ref": "ST-I-II-21-4-ad3"
+      },
+      "claims": [
+        "K-TO-03",
+        "K-BE-01"
+      ],
+      "inicio_s": 925.7,
+      "duracion_s": 28.83
+    },
+    {
+      "id": "c5-04",
+      "narracion": "Pongámoslo en forma de silogismo.",
+      "visual": {
+        "k": "silogismo",
+        "titulo": "Centralidad personal no es individualismo",
+        "premisas": [
+          "Si reconocer a la persona como centro del orden económico fuera en sí individualista, una doctrina que lo afirmase sería individualista",
+          "El Concilio afirma esa centralidad junto con la sociabilidad humana, la dignidad de la familia y el bien de todos"
+        ],
+        "conclusion": "Quien acepta esa enseñanza no puede identificar la centralidad de la persona, por sí sola, con el individualismo que condena",
+        "advertencia": "No prueba que la economía actual respete a la persona: obliga a señalar qué reglas concretas subordinan la familia"
+      },
+      "claims": [
+        "K-AR-06"
+      ],
+      "inicio_s": 954.53,
+      "duracion_s": 3.6
+    },
+    {
+      "id": "c5-05",
+      "narracion": "Dos empresas privadas pagan el mismo sueldo. Una publica los turnos con antelación, respeta los descansos, admite representación laboral y permite atender urgencias familiares. La otra cambia los horarios la víspera y penaliza a quien cuida de sus padres. Ser privadas no las iguala: la segunda merece un reproche que la primera evita. Y en un taller familiar donde una hija adulta trabaja sin cobrar y no puede decidir su futuro, la etiqueta familiar no decide si se le ha hecho justicia.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "La etiqueta no juzga · casos hipotéticos",
+        "izquierda": "Empresa privada A",
+        "derecha": "Empresa privada B",
+        "pares": [
+          [
+            "Turnos con antelación",
+            "Horarios cambiados la víspera"
+          ],
+          [
+            "Representación laboral",
+            "Represalias de hecho"
+          ],
+          [
+            "Permite atender urgencias familiares",
+            "Penaliza a quien cuida"
+          ]
+        ]
+      },
+      "inicio_s": 958.13,
+      "duracion_s": 33.47
+    },
+    {
+      "id": "c6-00",
+      "narracion": "Se invoca a menudo a los primeros cristianos como modelo económico. Hay que leer los textos enteros.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VI",
+        "titulo": "Bernabé y Ananías",
+        "subtitulo": "Hechos 2, 4 y 5"
+      },
+      "inicio_s": 991.6,
+      "duracion_s": 7.6
+    },
+    {
+      "id": "c6-01",
+      "narracion": "Los Hechos cuentan que nadie consideraba sus bienes como propios, que ninguno padecía necesidad y que quienes tenían tierras o casas las vendían y ponían el dinero a disposición de los apóstoles. Y dan un ejemplo: José, llamado Bernabé, vendió un campo y entregó el dinero. El gesto que Lucas celebra es una venta. ¿Cómo se deduce de él, sin otra premisa, que la autoridad civil deba prohibir la venta de cierto patrimonio?",
+      "visual": {
+        "k": "documento",
+        "etiqueta": "ESCRITURA",
+        "titulo": "Hechos de los Apóstoles 4, 34-37",
+        "fecha": "Biblia, vatican.va",
+        "texto": "«Ninguno padecía necesidad, porque todos los que poseían tierras o casas las vendían y ponían el dinero a disposición de los Apóstoles […]. Y así José, llamado por los Apóstoles Bernabé […], que poseía un campo, lo vendió, y puso el dinero a disposición de los Apóstoles.»",
+        "fuente": "Traducción de la Conferencia Episcopal Argentina, vatican.va",
+        "ref": "HCH-4"
+      },
+      "claims": [
+        "K-ES-01"
+      ],
+      "inicio_s": 999.2,
+      "duracion_s": 27.5
+    },
+    {
+      "id": "c6-02",
+      "narracion": "El distributista puede responder que no sabemos si aquel campo era el patrimonio imprescindible de su familia. Es verdad. Pero el texto tampoco prueba que toda protección patrimonial sea injusta. Simplemente no especifica la regla. Y en el capítulo quinto, Pedro le dice a Ananías: ¿acaso no eras dueño de quedarte con él? Y después de venderlo, ¿no podías guardarte el dinero? El pecado fue la mentira.",
+      "visual": {
+        "k": "documento",
+        "etiqueta": "ESCRITURA",
+        "titulo": "Hechos de los Apóstoles 5, 4",
+        "fecha": "Biblia, vatican.va",
+        "texto": "«¿Acaso no eras dueño de quedarte con él? Y después de venderlo, ¿no podías guardarte el dinero? […] No mentiste a los hombres sino a Dios.»",
+        "fuente": "Traducción de la Conferencia Episcopal Argentina, vatican.va",
+        "ref": "HCH-5"
+      },
+      "claims": [
+        "K-ES-01"
+      ],
+      "inicio_s": 1026.7,
+      "duracion_s": 27.57
+    },
+    {
+      "id": "c6-03",
+      "narracion": "Benedicto dieciséis da la interpretación católica: a medida que la Iglesia se extendía, resultaba imposible mantener aquella forma radical de comunión material, pero el núcleo permaneció. En la comunidad de los creyentes no debe haber una pobreza que niegue a alguien lo necesario para una vida decorosa. Inspiración, sí; identidad institucional con el programa de Belloc, no.",
+      "visual": {
+        "k": "documento",
+        "etiqueta": "MAGISTERIO",
+        "titulo": "Deus caritas est, 20",
+        "fecha": "Benedicto XVI · 2005",
+        "texto": "«A medida que la Iglesia se extendía, resultaba imposible mantener esta forma radical de comunión material. Pero el núcleo central ha permanecido: en la comunidad de los creyentes no debe haber una forma de pobreza en la que se niegue a alguien los bienes necesarios para una vida decorosa.»",
+        "fuente": "vatican.va",
+        "ref": "DCE-20"
+      },
+      "claims": [
+        "K-MA-02"
+      ],
+      "inicio_s": 1054.27,
+      "duracion_s": 24.7
+    },
+    {
+      "id": "c6-04",
+      "narracion": "Pero la pregunta se vuelve contra mí. ¿Qué me queda de los Hechos, aparte de que Ananías podía vender? Una obligación concreta: que nadie carezca de lo necesario, que el salario alcance, que el enfermo sea atendido. Si mi defensa de la empresa no produce nada de eso, mi lectura es selectiva.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que los Hechos exigen también al capitalista",
+        "items": [
+          {
+            "texto": "Que nadie carezca de lo necesario para una vida decorosa",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Que la caridad se organice, no solo que se predique",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Un estatuto civil obligatorio de la propiedad empresarial",
+            "estado": "premisa"
+          }
+        ]
+      },
+      "inicio_s": 1078.97,
+      "duracion_s": 19.1
+    },
+    {
+      "id": "c7-00",
+      "narracion": "Vamos ahora a santo Tomás, y en forma de disputa: cada artículo responde a una pregunta.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VII",
+        "titulo": "Santo Tomás ante el comerciante y el inversor",
+        "subtitulo": "Cuatro preguntas"
+      },
+      "inicio_s": 1098.07,
+      "duracion_s": 6.6
+    },
+    {
+      "id": "c7-01",
+      "narracion": "¿Para qué es buena la propiedad privada? Tomás da tres razones: cada uno cuida mejor lo suyo, los asuntos se ordenan mejor y hay más paz. Un distributista puede usarlas con fuerza contra el propietario ausente y la gestión irresponsable, y tiene razón al hacerlo. Pero una dirección profesional identificable, sujeta a control y que puede ser destituida, también realiza parte de esos bienes. Saber cuál lo hace mejor exige estudiar incentivos, conocimiento y rendición de cuentas.",
+      "visual": {
+        "k": "anim",
+        "nombre": "tresRazones"
+      },
+      "claims": [
+        "K-TO-04"
+      ],
+      "inicio_s": 1104.67,
+      "duracion_s": 32.23
+    },
+    {
+      "id": "c7-02",
+      "narracion": "Y en la cuestión cincuenta y siete añade algo que ningún bando debe olvidar: este campo, considerado en sí mismo, no tiene por qué ser de uno más que de otro; pero considerado en cuanto a la oportunidad de cultivarlo y su uso pacífico, tiene cierta conmensuración para ser de uno y no de otro. La razón natural justifica la apropiación. No revela un tamaño de empresa.",
+      "visual": {
+        "k": "cita",
+        "fuente": "Summa Theologiae, II-II, q. 57, a. 3, co.",
+        "latin": "si enim consideretur iste ager absolute, non habet unde magis sit huius quam illius, sed si consideretur quantum ad opportunitatem colendi et ad pacificum usum agri",
+        "traduccion": "Pues si se considera este campo en absoluto, no tiene por qué ser de este más que de aquel; pero si se considera en cuanto a la oportunidad de cultivarlo y al uso pacífico del campo…",
+        "ref": "ST-II-II-57-3"
+      },
+      "claims": [
+        "K-TO-05"
+      ],
+      "inicio_s": 1136.9,
+      "duracion_s": 22.97
+    },
+    {
+      "id": "c7-03",
+      "narracion": "¿Puede ser honesto ganar dinero comerciando? Tomás desconfía del comercio que busca ganancia sin término, pero admite el beneficio moderado ordenado al sustento de la casa, al socorro del necesitado y a la utilidad pública, buscado como estipendio del trabajo. El intermediario que transporta y abastece cumple una función. Ni la ganancia es explotación por definición, ni todo precio aceptado es justo.",
+      "visual": {
+        "k": "cita",
+        "fuente": "Summa Theologiae, II-II, q. 77, a. 4, co.",
+        "latin": "lucrum expetit non quasi finem, sed quasi stipendium laboris",
+        "traduccion": "Busca la ganancia no como fin, sino como estipendio de su trabajo.",
+        "ref": "ST-II-II-77-4"
+      },
+      "claims": [
+        "K-TO-06"
+      ],
+      "inicio_s": 1159.87,
+      "duracion_s": 27.03
+    },
+    {
+      "id": "c7-04",
+      "narracion": "¿Puede participar en el beneficio quien no trabaja en la fábrica? Esta es la pieza clave. En el préstamo, la propiedad del dinero pasa al prestatario. Pero quien confía su dinero a un mercader o a un artesano a modo de sociedad conserva el dominio, el mercader negocia con él a riesgo del dueño, y por eso puede pedir lícitamente una parte del beneficio.",
+      "visual": {
+        "k": "cita",
+        "fuente": "Summa Theologiae, II-II, q. 78, a. 2, ad 5",
+        "latin": "ille qui committit pecuniam suam vel mercatori vel artifici per modum societatis cuiusdam, non transfert dominium pecuniae suae in illum, sed remanet eius, ita quod cum periculo ipsius mercator de ea negotiatur",
+        "traduccion": "Quien confía su dinero a un mercader o a un artesano a modo de cierta sociedad no le transfiere su dominio, sino que sigue siendo suyo, de modo que el mercader negocia con él a riesgo del propietario.",
+        "ref": "ST-II-II-78-2-ad5"
+      },
+      "claims": [
+        "K-TO-07"
+      ],
+      "inicio_s": 1186.9,
+      "duracion_s": 23.67
+    },
+    {
+      "id": "c7-05",
+      "narracion": "Si existe al menos una aportación lícita de capital a riesgo con participación en el beneficio, cae la máxima de que cobrar parte de un beneficio sin trabajar en el oficio sea siempre usura o parasitismo. No vendo más de lo demostrado: el accionista moderno es titular de acciones, no dueño de cada máquina, y el riesgo no santifica una operación injusta. El distributista dirá: también admitimos acciones. Exacto. Entonces explícame qué vuelve ilegítima la inversión externa a partir de cierto tamaño, o reconoce que tu reparo es prudencial y se refiere al poder. Ahí sí podemos discutir.",
+      "visual": {
+        "k": "maquina",
+        "capas": {
+          "propietarios": "Aportantes externos a riesgo",
+          "direccion": "Gerencia sujeta a control",
+          "trabajadores": "Asalariados con salario justo",
+          "resultados": "Beneficio para quien arriesga"
+        },
+        "destacar": "propietarios",
+        "titulo": "Capa 1 · ¿quién pone el capital?"
+      },
+      "claims": [
+        "K-AR-07"
+      ],
+      "inicio_s": 1210.57,
+      "duracion_s": 41.9
+    },
+    {
+      "id": "c7-06",
+      "narracion": "Queda la objeción metafísica: el capitalismo tendría una esencia moral invariable. Su versión seria dice que una institución puede empujar hacia la acumulación sin término aunque sus directivos sean buenas personas. Es verdad. Pero el tamaño, la concentración del voto y la sumisión al rendimiento financiero admiten grados. Si alguien define capitalismo como soberanía absoluta del capital, condeno esa soberanía; ahora que me pruebe que toda empresa con salarios y beneficio la necesita. Y si yo llamo abuso a todo mal sistemático, que me exija probar que mis correcciones funcionan. Nadie puede blindarse con el diccionario.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Nadie gana con el diccionario",
+        "izquierda": "Varía en grado",
+        "derecha": "Exige prueba",
+        "pares": [
+          [
+            "Tamaño de la empresa",
+            "¿Toda empresa con salarios exige soberanía del capital?"
+          ],
+          [
+            "Concentración del voto",
+            "¿Son realizables y duraderas las correcciones?"
+          ],
+          [
+            "Sumisión al rendimiento financiero",
+            "¿Qué rasgos son definitorios y cuáles contingentes?"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-02"
+      ],
+      "inicio_s": 1252.47,
+      "duracion_s": 41.43
+    },
+    {
+      "id": "c8-00",
+      "narracion": "Llegamos a la predicción más audaz de Belloc. Y merece leerse con el libro abierto.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VIII",
+        "titulo": "El salario mínimo y el Estado servil",
+        "subtitulo": "Una ley que obliga a pagar, otra que impide obligar a trabajar"
+      },
+      "inicio_s": 1293.9,
+      "duracion_s": 6.83
+    },
+    {
+      "id": "c8-01",
+      "narracion": "En la sección novena de El Estado servil, Belloc sostiene que el principio del salario mínimo implica, como su reverso, el principio del trabajo obligatorio. Y no lo da por supuesto: dice que hay que establecerlo razonando. Propone dos vías.",
+      "visual": {
+        "k": "papel",
+        "autor": "Hilaire Belloc",
+        "obra": "The Servile State (Foulis, 1912)",
+        "localizador": "sección IX, «The Servile State has begun»",
+        "original": "the principle of a minimum wage involves as its converse the principle of compulsory labour.",
+        "traduccion": "el principio del salario mínimo implica, como su reverso, el principio del trabajo obligatorio.",
+        "ref": "B1-min"
+      },
+      "claims": [
+        "K-BE-06"
+      ],
+      "inicio_s": 1300.73,
+      "duracion_s": 17.07
+    },
+    {
+      "id": "c8-02",
+      "narracion": "Primera vía: si un grupo de trabajadores pacta un salario y los tribunales obligan al empresario a pagarlo, por reciprocidad los tribunales tendrán que poder obligar al trabajador que rompe el pacto. Segunda vía: si la sociedad garantiza a la vez suficiencia y seguridad, tendrá que mantener a quienes el salario mínimo deja fuera del empleo normal, y acabará imponiéndoles trabajo; Belloc cita como síntomas el seguro obligatorio y las colonias de trabajo para los llamados inempleables. No es una confusión de definiciones: es un argumento acumulativo sobre instituciones y poder.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Las dos vías de Belloc",
+        "columnas": [
+          "Vía",
+          "Mecanismo",
+          "Premisa adicional que necesita"
+        ],
+        "filas": [
+          [
+            "1. Contractual",
+            "Los tribunales que obligan a pagar obligarán a trabajar",
+            "Que la ejecución sea personal y forzosa"
+          ],
+          [
+            "2. Asistencial",
+            "Mantener a los excluidos → imponerles trabajo",
+            "Que no haya alternativas: formación, complementos, asistencia"
+          ]
+        ]
+      },
+      "claims": [
+        "K-BE-06"
+      ],
+      "inicio_s": 1317.8,
+      "duracion_s": 37.97
+    },
+    {
+      "id": "c8-03",
+      "narracion": "Contesto por niveles. Un suelo salarial obliga al empleador respecto del trabajo hecho. Pasar de ahí al deber de celebrar o mantener el contrato exige otra norma. Exigir el pago de lo trabajado, fijar consecuencias al incumplimiento y ordenar la ejecución personal forzosa son tres remedios distintos. Y existe al menos un ordenamiento que separa los tres.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Tres remedios distintos",
+        "izquierda": "Remedio",
+        "derecha": "¿Dispone de la persona?",
+        "pares": [
+          [
+            "Pagar lo ya trabajado",
+            "No"
+          ],
+          [
+            "Consecuencias económicas del incumplimiento",
+            "No"
+          ],
+          [
+            "Ejecución personal forzosa",
+            "Sí: esto es lo servil"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-08"
+      ],
+      "inicio_s": 1355.77,
+      "duracion_s": 24.93
+    },
+    {
+      "id": "c8-04",
+      "narracion": "En el Reino Unido, la Ley del Salario Mínimo de mil novecientos noventa y ocho obliga al empleador a remunerar a quien reúne los requisitos con al menos el salario mínimo. Y la Ley sindical de mil novecientos noventa y dos, en su sección doscientos treinta y seis, titulada «Ninguna obligación de trabajar», prohíbe a los tribunales obligar a un empleado a trabajar mediante órdenes de cumplimiento específico o interdictos. Las dos están en vigor a la vez.",
+      "visual": {
+        "k": "documento",
+        "etiqueta": "LEY · REINO UNIDO",
+        "titulo": "TULRCA 1992, s. 236 «No compulsion to work» · NMWA 1998, s. 1",
+        "fecha": "legislation.gov.uk · texto vigente consultado",
+        "texto": "s. 236: «No court shall, whether by way of (a) an order for specific performance […] or (b) an injunction […], compel an employee to do any work or attend at any place for the doing of any work.» · s. 1: «A person who qualifies for the national minimum wage shall be remunerated by his employer […] at a rate which is not less than the national minimum wage.»",
+        "fuente": "legislation.gov.uk (s. 236: Inglaterra, Gales y Escocia; s. 1: «worker»; s. 236: «employee»)",
+        "ref": "UK-LEYES"
+      },
+      "claims": [
+        "K-LE-01"
+      ],
+      "inicio_s": 1380.7,
+      "duracion_s": 30.07
+    },
+    {
+      "id": "c8-05",
+      "narracion": "Si lo segundo fuera consecuencia lógica de lo primero, estas dos normas no podrían convivir. Conviven porque obligar a pagar el trabajo no es disponer de la persona que trabaja. Pero no vendo más de lo demostrado: el ejemplo refuta una necesidad lógica, no un riesgo político. No descarta sanciones sobre las prestaciones ni presiones materiales. Y una ley posterior no convierte al Belloc de mil novecientos doce en un ignorante: solo pone a prueba su predicción.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que prueba el contraejemplo",
+        "items": [
+          {
+            "texto": "Del salario mínimo no se sigue lógicamente el trabajo forzoso",
+            "estado": "concedido"
+          },
+          {
+            "texto": "La vía asistencial sigue siendo un riesgo que vigilar",
+            "estado": "abierto"
+          },
+          {
+            "texto": "Belloc ignoraba la ley: falso, es muy posterior",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-08",
+        "K-LE-01"
+      ],
+      "inicio_s": 1410.77,
+      "duracion_s": 30.13
+    },
+    {
+      "id": "c9-00",
+      "narracion": "Bajemos de los principios a las tiendas, que es donde Chesterton y Belloc concretan sus propuestas.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IX",
+        "titulo": "El tendero y el impuesto diferencial",
+        "subtitulo": "Donde el programa se juega su credibilidad"
+      },
+      "inicio_s": 1440.9,
+      "duracion_s": 6.73
+    },
+    {
+      "id": "c9-01",
+      "narracion": "Chesterton escribe que hay muchos más errores en un gran comercio de los que nunca ocurren en una tienda pequeña, donde el cliente puede maldecir personalmente al tendero. Hagamos la cuenta con datos inventados. Una tienda familiar se equivoca en cinco entregas de quinientas. Un gran comercio, en cien de cincuenta mil. El grande acumula veinte veces más errores, pero su tasa de error es cinco veces menor: cero coma dos por ciento frente a uno por ciento.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "El denominador que falta · cifras ficticias",
+        "filas": [
+          {
+            "concepto": "Tienda familiar: 5 errores / 500 entregas",
+            "valor": "1,0 %"
+          },
+          {
+            "concepto": "Gran comercio: 100 errores / 50.000 entregas",
+            "valor": "0,2 %"
+          },
+          {
+            "concepto": "Errores absolutos (100 ÷ 5)",
+            "valor": "× 20"
+          },
+          {
+            "concepto": "Tasa de error (1,0 ÷ 0,2)",
+            "valor": "÷ 5",
+            "destacado": true
+          }
+        ],
+        "nota": "Cifras inventadas con fines didácticos; no se atribuyen a Chesterton. Su frase: «There are far more blunders in a big shop than ever happen in a small shop» (The Outline of Sanity, II.1)."
+      },
+      "claims": [
+        "K-CH-05",
+        "K-CA-01"
+      ],
+      "inicio_s": 1447.63,
+      "duracion_s": 29.03
+    },
+    {
+      "id": "c9-02",
+      "narracion": "La mejor respuesta chestertoniana es que un error que nadie repara importa más que uno que el tendero arregla en dos minutos. Tiene razón. Así que ampliemos el cuadro: tiempo de reparación, coste de reclamar, precio de la cesta, tiempo del comprador. La experiencia personal descubre daños que una hoja de cálculo ignora. Pero sin denominadores no se sabe quién trata mejor al cliente.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Qué hay que medir",
+        "columnas": [
+          "Dimensión",
+          "Favorece a menudo a"
+        ],
+        "filas": [
+          [
+            "Tasa de error",
+            "Depende: hay que medirla"
+          ],
+          [
+            "Tiempo y calidad de la reparación",
+            "Tienda pequeña (argumento de Chesterton)"
+          ],
+          [
+            "Precio de la cesta",
+            "Depende de la escala"
+          ],
+          [
+            "Tiempo del comprador",
+            "Depende del barrio"
+          ]
+        ]
+      },
+      "claims": [
+        "K-CA-01"
+      ],
+      "inicio_s": 1476.67,
+      "duracion_s": 25.33
+    },
+    {
+      "id": "c9-03",
+      "narracion": "Ahora, Belloc y su impuesto diferencial. El principio, escribe, es facilitar que el pobre compre y que el rico venda. Y aplicado a las cadenas: que cada tienda pague progresivamente más a medida que crece el número de tiendas de la cadena, hasta que, a cierto límite, el impuesto haga imposible su crecimiento. Hay que reconocerle que prevé tasaciones, gradualidad y destino de lo recaudado. Nadie puede acusarle de olvidar la administración.",
+      "visual": {
+        "k": "papel",
+        "autor": "Hilaire Belloc",
+        "obra": "«The Differential Tax» (reproducido en The Distributist Review)",
+        "localizador": "texto íntegro en línea",
+        "original": "let each store in that chain be taxed progressively higher as the number of the stores in the chain increases until, at a certain limit, the tax makes the growth of chain stores impossible.",
+        "traduccion": "que cada tienda de esa cadena tribute progresivamente más a medida que aumenta el número de tiendas de la cadena hasta que, a cierto límite, el impuesto haga imposible el crecimiento de las cadenas.",
+        "ref": "B3"
+      },
+      "claims": [
+        "K-BE-07"
+      ],
+      "inicio_s": 1502,
+      "duracion_s": 27.97
+    },
+    {
+      "id": "c9-04",
+      "narracion": "Conoced a Teresa. Tiene una tienda, se jubila y no tiene sucesor. Un vecino puede ofrecerle ciento sesenta mil euros. Una cadena valora el negocio hasta en doscientos mil. Supongamos un gravamen pedagógico de treinta mil euros sobre esa compra; no es la tarifa de Belloc. Lo máximo que la cadena puede pagar a Teresa baja a ciento setenta mil. La protección del pequeño comercio la paga, en parte, la pequeña comerciante que quiere vender.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "Teresa vende · cifras ficticias",
+        "filas": [
+          {
+            "concepto": "Oferta del vecino",
+            "valor": "160.000 €"
+          },
+          {
+            "concepto": "Valor máximo para la cadena",
+            "valor": "200.000 €"
+          },
+          {
+            "concepto": "Gravamen pedagógico a la compra",
+            "valor": "− 30.000 €"
+          },
+          {
+            "concepto": "Máximo que la cadena puede pagar a Teresa",
+            "valor": "170.000 €",
+            "destacado": true
+          }
+        ],
+        "nota": "Cifras inventadas; el precio final depende de la negociación. La tarifa no es la de Belloc."
+      },
+      "claims": [
+        "K-CA-02"
+      ],
+      "inicio_s": 1529.97,
+      "duracion_s": 29.57
+    },
+    {
+      "id": "c9-05",
+      "narracion": "Segunda toma: una mutua apoya al vecino y este puede ofrecer ciento noventa mil. Teresa cobra más que en la primera simulación. Pero hay que contar el coste de ese apoyo, el riesgo público y qué pasa si se financia un proyecto inviable. Mejorar a una parte no es una ganancia social neta. Así que pregunto: ¿quién protege a Teresa de una política que cuenta su tienda como patrimonio familiar mientras está abierta y olvida que también es su pensión cuando cierra?",
+      "visual": {
+        "k": "calculo",
+        "titulo": "Segunda toma · cifras ficticias",
+        "filas": [
+          {
+            "concepto": "Vecino con apoyo de una mutua",
+            "valor": "190.000 €"
+          },
+          {
+            "concepto": "Coste del apoyo y riesgo de impago",
+            "valor": "a contabilizar"
+          },
+          {
+            "concepto": "Teresa sin ninguna medida",
+            "valor": "hasta 200.000 €",
+            "destacado": true
+          }
+        ],
+        "nota": "Comparar siempre con el escenario sin medidas."
+      },
+      "claims": [
+        "K-CA-02"
+      ],
+      "inicio_s": 1559.53,
+      "duracion_s": 29.8
+    },
+    {
+      "id": "c9-06",
+      "narracion": "Un último contraste. Una cadena propiedad de miles de familias abre su sexta tienda. Cinco comercios formalmente independientes dependen en exclusiva de un mayorista con un solo dueño. Un impuesto que cuenta locales castiga al primero y no ve el poder del segundo. Belloc propone para las corporaciones financieras otro criterio, el número de miembros genuinos, y eso le honra. Pero el criterio debe ser el control, la exclusividad y las barreras de entrada.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Tamaño no es poder · casos hipotéticos",
+        "izquierda": "Lo que cuenta el impuesto por locales",
+        "derecha": "Lo que importa",
+        "pares": [
+          [
+            "6 tiendas de miles de familias: grava",
+            "Control disperso, poco poder"
+          ],
+          [
+            "5 tiendas «independientes» atadas a un mayorista: no grava",
+            "Exclusividad y dependencia real"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-09"
+      ],
+      "inicio_s": 1589.33,
+      "duracion_s": 29.67
+    },
+    {
+      "id": "c10-00",
+      "narracion": "Volvamos al lago de Chesterton, a sus dos fincas de treinta y de cuarenta acres.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "X",
+        "titulo": "Dos fincas, un tractor",
+        "subtitulo": "La gran unidad y el poder de decisión"
+      },
+      "inicio_s": 1619,
+      "duracion_s": 6.03
+    },
+    {
+      "id": "c10-01",
+      "narracion": "Chesterton tiene razón en algo: diez acres de diferencia no obligan a nadie a vender. Ahora introduzcamos una máquina hipotética que cuesta doce mil euros al año y ahorra doscientos euros por acre. Por separado, las fincas ahorran seis mil y ocho mil: ninguna la amortiza. Juntas ahorran catorce mil, y les quedan dos mil de excedente antes de los costes de coordinarse.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "Dos fincas y una máquina · supuestos ficticios",
+        "filas": [
+          {
+            "concepto": "Coste fijo anual de la máquina",
+            "valor": "12.000 €"
+          },
+          {
+            "concepto": "Finca de 30 acres × 200 €",
+            "valor": "6.000 €"
+          },
+          {
+            "concepto": "Finca de 40 acres × 200 €",
+            "valor": "8.000 €"
+          },
+          {
+            "concepto": "Juntas: 14.000 − 12.000",
+            "valor": "+ 2.000 €",
+            "destacado": true
+          }
+        ],
+        "nota": "Supuestos: igual productividad, capacidad para 70 acres, ventanas de trabajo compatibles."
+      },
+      "claims": [
+        "K-CA-03"
+      ],
+      "inicio_s": 1625.03,
+      "duracion_s": 23.9
+    },
+    {
+      "id": "c10-02",
+      "narracion": "Comparemos ahora fusionar las fincas con crear una cooperativa de maquinaria. Si coordinar la cooperativa cuesta quinientos euros y fusionar cuesta mil quinientos, gana la cooperativa: quedan mil quinientos frente a quinientos. Si la coordinación de la cooperativa sube a dos mil quinientos, gana la fusión. El resultado exacto es este: hay una presión económica a compartir escala aunque las dos fincas sean viables. Chesterton se equivoca si niega toda presión. Acierta si niega que esa presión obligue siempre a vender.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Fusión frente a cooperativa · supuestos ficticios",
+        "columnas": [
+          "Escenario",
+          "Coste de coordinación",
+          "Excedente neto",
+          "Gana"
+        ],
+        "filas": [
+          [
+            "Cooperativa barata",
+            "500 €",
+            "1.500 €",
+            "Cooperativa"
+          ],
+          [
+            "Fusión",
+            "1.500 €",
+            "500 €",
+            "—"
+          ],
+          [
+            "Cooperativa cara",
+            "2.500 €",
+            "− 500 €",
+            "Fusión"
+          ]
+        ],
+        "nota": "Falta contar la autonomía perdida, que no se mide en euros."
+      },
+      "claims": [
+        "K-CA-03"
+      ],
+      "inicio_s": 1648.93,
+      "duracion_s": 33.67
+    },
+    {
+      "id": "c10-03",
+      "narracion": "Y aquí Chesterton se adelanta a la objeción. En la medida en que la máquina no pueda repartirse, escribe, querría que se repartiera su propiedad: es decir, su dirección y sus beneficios. Fijaos: habla de dirección y de beneficios reales, no solo de títulos. Ese es el argumento distributista más fuerte sobre la maquinaria, y lo hago mío.",
+      "visual": {
+        "k": "papel",
+        "autor": "G. K. Chesterton",
+        "obra": "The Outline of Sanity (1926)",
+        "localizador": "IV.1, «The Wheel of Fate»",
+        "original": "In so far as the machine cannot be shared, I would have the ownership of it shared; that is, the direction of it shared and the profits of it shared.",
+        "traduccion": "En la medida en que la máquina no pueda compartirse, querría que se compartiera su propiedad; es decir, que se compartieran su dirección y sus beneficios.",
+        "ref": "C1-IV1"
+      },
+      "claims": [
+        "K-CH-06"
+      ],
+      "inicio_s": 1682.6,
+      "duracion_s": 24
+    },
+    {
+      "id": "c10-04",
+      "narracion": "Porque titularidad y poder no son lo mismo. Una empresa con cien mil pequeños accionistas puede ejercer poder de monopolio. Cien comercios independientes pueden depender del mismo distribuidor. Y cincuenta familias pueden quedar encerradas en un gremio que veta la entrada al hijo de un inmigrante. No acuso a Belloc de defender un gremio cerrado; concedo que hacen falta instituciones que conserven la distribución. Pero con reglas de admisión y libertad para crear otra asociación. Repartir cien escrituras dejando en una sola mano el crédito y las condiciones puede repartir los títulos y conservar intacto al amo.",
+      "visual": {
+        "k": "maquina",
+        "capas": {
+          "propietarios": "100.000 pequeños accionistas",
+          "direccion": "Un solo grupo de control",
+          "trabajadores": "Sin representación",
+          "resultados": "Dividendo disperso"
+        },
+        "destacar": "direccion",
+        "titulo": "Capa 2 · ¿quién manda de verdad?"
+      },
+      "claims": [
+        "K-AR-09"
+      ],
+      "inicio_s": 1706.6,
+      "duracion_s": 39.4
+    },
+    {
+      "id": "c10-05",
+      "narracion": "Lo mismo vale para el pequeño patrono. En la propuesta que se atribuye a Belloc, el pequeño patrono tiene subordinados a quienes conoce personalmente. El conocimiento personal tiene valor propio: capta necesidades que una dirección lejana ignora. Pero cambiemos el caso. El pequeño patrono conoce a todos, es el único empleador del pueblo y toma represalias contra quien se organiza. La gran empresa tiene representación laboral, protocolos de seguridad y un procedimiento de reclamación independiente. La cercanía a veces protege y a veces asfixia. Por sí sola no garantiza justicia.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "La cercanía no decide · casos hipotéticos",
+        "izquierda": "Pequeño patrono",
+        "derecha": "Gran empresa",
+        "pares": [
+          [
+            "Conoce a cada trabajador",
+            "Dirección lejana"
+          ],
+          [
+            "Único empleador del pueblo; represalias",
+            "Representación y reclamación independiente"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-10"
+      ],
+      "inicio_s": 1746,
+      "duracion_s": 39.23
+    },
+    {
+      "id": "c11-00",
+      "narracion": "Volvamos a Clara. Ahora tiene treinta mil euros ahorrados.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "XI",
+        "titulo": "Clara vuelve a elegir",
+        "subtitulo": "¿Quién soporta la pérdida?"
+      },
+      "inicio_s": 1785.23,
+      "duracion_s": 5.77
+    },
+    {
+      "id": "c11-01",
+      "narracion": "Comparemos dos decisiones: poner veinticuatro mil euros en su propia empresa, o solo tres mil y el resto fuera. Si la participación cae un setenta y cinco por ciento, Clara pierde dieciocho mil euros en el primer caso y dos mil doscientos cincuenta en el segundo. Y esa caída puede coincidir con la pérdida de su empleo. Es una prueba de tensión hipotética, no una recomendación de inversión.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "Prueba de tensión hipotética",
+        "filas": [
+          {
+            "concepto": "Ahorro de Clara",
+            "valor": "30.000 €"
+          },
+          {
+            "concepto": "Opción 1: 24.000 € en su empresa × 75 % de caída",
+            "valor": "− 18.000 €",
+            "destacado": true
+          },
+          {
+            "concepto": "Opción 2: 3.000 € en su empresa × 75 % de caída",
+            "valor": "− 2.250 €"
+          },
+          {
+            "concepto": "¿Coincide con perder el empleo?",
+            "valor": "posible"
+          }
+        ],
+        "nota": "Cálculo ilustrativo; no es una recomendación de inversión ni una probabilidad."
+      },
+      "claims": [
+        "K-CA-04"
+      ],
+      "inicio_s": 1791,
+      "duracion_s": 25.13
+    },
+    {
+      "id": "c11-02",
+      "narracion": "La mejor réplica: una cooperativa puede permitir aportaciones pequeñas, reservas colectivas y financiación externa, y tener voz puede reducir el riesgo de despido. Es cierto; la literatura sobre participación de los trabajadores, como Blasi, Kruse y Markowitz en dos mil ocho, distingue entre gestionar ese riesgo y declararlo prohibitivo. Mi cálculo critica concentrar por obligación el riesgo familiar, no la buena cooperativa.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que prueba el cálculo",
+        "items": [
+          {
+            "texto": "Obligar a concentrar el ahorro familiar en el propio empleo es arriesgado",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Una cooperativa bien diseñada puede gestionar ese riesgo",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Toda participación laboral es peligrosa",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "K-CA-04"
+      ],
+      "inicio_s": 1816.13,
+      "duracion_s": 30.33
+    },
+    {
+      "id": "c11-03",
+      "narracion": "Y ahora cambio un solo dato. La empresa de Clara se convierte en el único empleador accesible de la comarca. Ya no puede marcharse. La OCDE, en sus Perspectivas del empleo de dos mil veintidós, explica cómo el poder de un solo empleador puede reducir salarios y oportunidades cuando cambiar de trabajo es difícil. En ese caso, tener voz en las decisiones vale mucho más, y mi defensa de la empresa privada me obliga: negociación colectiva, participación, entrada de competidores, transporte, una cooperativa alternativa, control de prácticas excluyentes. Aunque reducir esa dependencia cueste dinero a los propietarios.",
+      "visual": {
+        "k": "maquina",
+        "capas": {
+          "propietarios": "Inversores externos",
+          "direccion": "Dirección + representación laboral",
+          "trabajadores": "Clara: sin otra salida en la comarca",
+          "resultados": "Salario justo + voz"
+        },
+        "destacar": "trabajadores",
+        "titulo": "Capa 3 · ¿puede marcharse?"
+      },
+      "claims": [
+        "K-DA-03"
+      ],
+      "inicio_s": 1846.47,
+      "duracion_s": 41.13
+    },
+    {
+      "id": "c12-00",
+      "narracion": "Los textos del Magisterio deben aparecer enteros, también los que incomodan.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "XII",
+        "titulo": "Qué capitalismo defiendo",
+        "subtitulo": "El Magisterio entero y cinco compromisos"
+      },
+      "inicio_s": 1887.6,
+      "duracion_s": 5.33
+    },
+    {
+      "id": "c12-01",
+      "narracion": "Pío once, en Quadragesimo anno, dice que quienes sostienen que el contrato de trabajo es de por sí injusto y debe sustituirse por el de sociedad afirman una inexactitud. Y en el número siguiente estima más conforme con las condiciones actuales que, en la medida de lo posible, el contrato de trabajo se suavice con elementos del contrato de sociedad. Las dos cosas. Nadie puede quedarse solo con una.",
+      "visual": {
+        "k": "documento",
+        "etiqueta": "MAGISTERIO",
+        "titulo": "Quadragesimo anno, 64-65",
+        "fecha": "Pío XI · 1931",
+        "texto": "64: «quienes sostienen que el contrato de arriendo y alquiler de trabajo es de por sí injusto […] afirman indudablemente una inexactitud». 65: «estaría más conforme con las actuales condiciones […] que, en la medida de lo posible, el contrato de trabajo se suavizara algo mediante el contrato de sociedad».",
+        "fuente": "vatican.va",
+        "ref": "QA-64-65"
+      },
+      "claims": [
+        "K-MA-03"
+      ],
+      "inicio_s": 1892.93,
+      "duracion_s": 25.7
+    },
+    {
+      "id": "c12-02",
+      "narracion": "Juan veintitrés, en Mater et magistra, recoge una norma de Pío doce que resume casi todo este vídeo: proteger y fomentar la pequeña y mediana propiedad en la agricultura, el artesanado, el comercio y la industria; que las cooperativas den a esas formas de propiedad las ventajas de la gran empresa; y que en las grandes empresas el contrato de trabajo se suavice con elementos del contrato de sociedad. Tres formas a la vez. La pregunta ya no es acciones o familias, sino qué clase de participación favorece de verdad a estas familias.",
+      "visual": {
+        "k": "documento",
+        "etiqueta": "MAGISTERIO",
+        "titulo": "Mater et magistra, 84 (citando a Pío XII, 1944)",
+        "fecha": "Juan XXIII · 1961",
+        "texto": "«La pequeña y la mediana propiedad en la agricultura, en el artesanado, en el comercio y en la industria deben protegerse y fomentarse; las uniones cooperativas han de asegurar a estas formas de propiedad las ventajas de la gran empresa; y por lo que a las grandes empresas se refiere, ha de lograrse que el contrato de trabajo se suavice con algunos elementos del contrato de sociedad.»",
+        "fuente": "vatican.va",
+        "ref": "MM-84"
+      },
+      "claims": [
+        "K-MA-04"
+      ],
+      "inicio_s": 1918.63,
+      "duracion_s": 35.63
+    },
+    {
+      "id": "c12-03",
+      "narracion": "Pero el número anterior de la misma encíclica me incomoda, y lo leo: si las estructuras productivas ponen en peligro la dignidad del trabajador, ese orden es injusto aunque la riqueza sea alta y se reparta con equidad. El Catecismo rechaza en la práctica del capitalismo el individualismo y la primacía absoluta del mercado sobre el trabajo humano. Y Juan Pablo segundo, que aprueba una economía de empresa responsable, añade: la Iglesia no tiene modelos para proponer.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Los textos que obligan a ambos bandos",
+        "columnas": [
+          "Texto",
+          "Literal"
+        ],
+        "filas": [
+          [
+            "Mater et magistra 83",
+            "el orden que pone en peligro la dignidad del trabajador «es injusto, aun en el caso de que […] la riqueza producida en él alcance un alto nivel»"
+          ],
+          [
+            "Catecismo 2425",
+            "rechaza «el individualismo y la primacía absoluta de la ley de mercado sobre el trabajo humano»"
+          ],
+          [
+            "Centesimus annus 43",
+            "«La Iglesia no tiene modelos para proponer»"
+          ]
+        ],
+        "nota": "Traducción oficial española, vatican.va"
+      },
+      "claims": [
+        "K-MA-05"
+      ],
+      "inicio_s": 1954.27,
+      "duracion_s": 30.97
+    },
+    {
+      "id": "c12-04",
+      "narracion": "Así que me atrevo a elegir. A igualdad de fines, prefiero la pluralidad de formas de empresa, con reglas exigentes de justicia y acceso real al capital, antes que una presunción general contra el crecimiento. Pensad en una empresa de maquinaria que necesita inversión a largo plazo y diez trabajadores excelentes que no quieren arriesgar sus casas: el inversor externo pone el dinero y asume la pérdida. Y pensad en una red de artesanos que conoce a sus clientes y compra en común: ahí defiendo la cooperativa frente al inversor dominante.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Dos casos, dos respuestas · hipotéticos",
+        "izquierda": "Gana la inversión externa",
+        "derecha": "Gana la cooperativa",
+        "pares": [
+          [
+            "Inversión alta a largo plazo",
+            "Aportaciones pequeñas y asumibles"
+          ],
+          [
+            "Trabajadores sin patrimonio que no quieren arriesgar su casa",
+            "Artesanos que conocen al cliente"
+          ],
+          [
+            "El inversor asume la pérdida",
+            "El inversor dominante amenaza la calidad"
+          ]
+        ]
+      },
+      "claims": [
+        "K-AR-11"
+      ],
+      "inicio_s": 1985.23,
+      "duracion_s": 37.93
+    },
+    {
+      "id": "c12-05",
+      "narracion": "Y cinco compromisos que me cuestan algo. Ningún dividendo con salarios sin pagar o seguridad aplazada. Representación laboral efectiva aunque la dirección pierda margen. Combatir los acuerdos de exclusión aunque beneficien a mi empresa. Acceso real al patrimonio, sin que el sueldo justo dependa de aceptar acciones ilíquidas. Y juzgar la jornada, la vivienda y la inseguridad por su efecto en la familia. Si estas condiciones no cambian ninguna decisión empresarial, el adjetivo católico está vacío.",
+      "visual": {
+        "k": "puntos",
+        "estilo": "tesis",
+        "titulo": "Cinco compromisos con coste",
+        "puntos": [
+          "Ningún dividendo con salarios o seguridad pendientes",
+          "Representación laboral efectiva y protección frente a represalias",
+          "Contra la exclusión, aunque beneficie a mi empresa",
+          "Acceso al patrimonio sin pagar el salario en acciones ilíquidas",
+          "Jornada, vivienda e inseguridad juzgadas por su efecto en la familia"
+        ]
+      },
+      "claims": [
+        "K-AR-11"
+      ],
+      "inicio_s": 2023.17,
+      "duracion_s": 33.6
+    },
+    {
+      "id": "c12-06",
+      "narracion": "Si un distributista acepta los cinco, reconozco la convergencia. La diferencia residual es la carga de la prueba. Cuando una empresa puede crecer sin cerrar el acceso a otros, sin dominar a sus trabajadores y sin destruir la vida familiar, yo exigiría a quien quiere impedir su crecimiento que identifique el daño. Al empresario le exigiría transparencia para que esa prueba sea posible. Y donde ya tenga poder para imponer condiciones, exigiría garantías antes de dejarle crecer.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "La diferencia residual: la carga de la prueba",
+        "items": [
+          {
+            "texto": "Crecer sin cerrar el acceso ni dominar: prueba el que quiere impedirlo",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Transparencia del empresario para que la prueba sea posible",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Si ya hay poder de imponer condiciones: garantías antes de crecer",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "K-AR-11"
+      ],
+      "inicio_s": 2056.77,
+      "duracion_s": 31.87
+    },
+    {
+      "id": "cf-01",
+      "narracion": "Te concedo que Belloc tiene un programa socioeconómico. En su segundo capítulo encuentro la necesidad de corregir tendencias y de proteger la propiedad recuperada. ¿Dónde encuentras tú que la ley natural exige que una familia no pueda vender un patrimonio concreto? Proteger a mis hijos puede obligarme a conservar la casa, y también a venderla para comprar otra donde pueda vivir mi hija. Si me dices que lo protegido es un mínimo que puede cambiar de forma, tu argumento mejora muchísimo, y cabe perfectamente dentro de una economía de empresa.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "Respuesta directa del narrador",
+        "parrafos": [
+          "Te concedo el programa.",
+          "¿Dónde está la premisa que prohíbe vender?",
+          "Un mínimo sustituible: mucho mejor, y compatible con la empresa."
+        ]
+      },
+      "inicio_s": 2088.63,
+      "duracion_s": 32.4
+    },
+    {
+      "id": "cf-02",
+      "narracion": "En la propuesta que se le atribuye hay un patrono con subordinados, una empresa grande con muchos propietarios e instituciones que conserven esa distribución. Muy bien. Dime qué parte de eso me impide defender sociedades por acciones, trabajo asalariado justo y acceso de las familias al capital. Si me dices que el pequeño accionista no manda nada, de acuerdo: hablemos de votos, de crédito y de quién impone las condiciones. Encontrar la propuesta no es defenderla.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "Respuesta directa · transcripción aportada por el interlocutor (cap. III, sin cotejar)",
+        "parrafos": [
+          "a) pequeño productor, «del que trata con pocos subordinados, a quienes conoce personalmente»",
+          "b) división de la propiedad de «empresas necesariamente grandes»",
+          "c) instituciones que mantengan esa división"
+        ]
+      },
+      "claims": [
+        "K-BE-08"
+      ],
+      "inicio_s": 2121.03,
+      "duracion_s": 29.97
+    },
+    {
+      "id": "cf-03",
+      "narracion": "Fin del turno. Clara sale de la nave. ¿Puede reclamar un impago, rechazar condiciones indignas, entrar como socia si quiere, invertir fuera, cambiar de empresa y cuidar de sus hijos? Si la única respuesta es que firmó voluntariamente, mi defensa es insuficiente. Si la única respuesta del distributista es que figura como propietaria en un registro, aplico exactamente el mismo criterio.",
+      "visual": {
+        "k": "maquina",
+        "capas": {
+          "propietarios": "¿Puede entrar como socia?",
+          "direccion": "¿Puede decir que no?",
+          "trabajadores": "¿Puede marcharse?",
+          "resultados": "¿Puede cuidar de sus hijos?"
+        },
+        "destacar": "resultados",
+        "titulo": "Capa 4 · la prueba final"
+      },
+      "inicio_s": 2151,
+      "duracion_s": 26.4
+    },
+    {
+      "id": "cf-04",
+      "narracion": "De Chesterton me quedo con una pregunta que todo capitalista debería temer: ¿cuánta gente puede permitirse de verdad ser independiente en la economía que defiendes? A Belloc le devuelvo otra: cuando hayas repartido los títulos de propiedad, ¿quién tendrá el poder de decir que no?",
+      "visual": {
+        "k": "puntos",
+        "estilo": "tesis",
+        "titulo": "Dos preguntas",
+        "puntos": [
+          "A Chesterton le debo: ¿cuánta gente puede permitirse ser independiente?",
+          "A Belloc le devuelvo: ¿quién tendrá el poder de decir que no?"
+        ]
+      },
+      "inicio_s": 2177.4,
+      "duracion_s": 16.27
+    },
+    {
+      "id": "cf-05",
+      "narracion": "Defiendo empresas que puedan crecer, trabajadores que puedan marcharse, familias que puedan adquirir patrimonio y asociaciones capaces de plantar cara al poderoso. Si para conservar un negocio hay que sacrificar la dignidad de quien trabaja en él, que cambie el negocio. Y si para conservar un determinado reparto de negocios hay que impedir que una familia mejore su vida, que cambie el reparto. Una escritura puede dar libertad. Una nómina también. La prueba llega el día en que tienes que decir que no y volver a casa con tus hijos.",
+      "visual": {
+        "k": "titulo"
+      },
+      "inicio_s": 2193.67,
+      "duracion_s": 35.3
+    }
+  ]
+}
