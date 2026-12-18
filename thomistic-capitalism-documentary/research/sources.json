@@ -1,0 +1,641 @@
+{
+  "_meta": {
+    "descripcion": "Registro de fuentes del documental 'Antes de Adam Smith'. Cada cita del guion apunta a un id de este archivo.",
+    "protocolo": "estado_cotejo: 'verificada' = cotejada en esta producción con la edición indicada en edicion_consultada; 'pendiente' = texto canónico reproducido por el equipo, NO cotejado todavía (la red del entorno de producción bloqueó corpusthomisticum.org, archive.org y plato.stanford.edu el 2026-12-18); 'secundaria' = conocida a través de la fuente secundaria indicada en via_secundaria; 'no-verificada' = no puede aparecer en el montaje final. Las páginas se dejan en null mientras no se consulte una edición concreta: está prohibido inventarlas.",
+    "traducciones": "Salvo indicación contraria, las traducciones son traducciones de trabajo de la producción, pendientes de revisión frente a una traducción académica publicada (p. ej. BAC para la Summa).",
+    "fecha": "2026-12-18"
+  },
+  "sources": [
+    {
+      "id": "ST-II-II-66-2",
+      "autor": "Tomás de Aquino",
+      "obra": "Summa Theologiae",
+      "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina, t. IX (1897); texto en Corpus Thomisticum",
+      "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 66, "articulo": 2, "lugar": "corpus",
+      "pagina": null,
+      "idioma": "latín",
+      "texto_literal": "Respondeo dicendum quod circa rem exteriorem duo competunt homini. Quorum unum est potestas procurandi et dispensandi. Et quantum ad hoc licitum est quod homo propria possideat. Et est etiam necessarium ad humanam vitam, propter tria. Primo quidem, quia magis sollicitus est unusquisque ad procurandum aliquid quod sibi soli competit quam aliquid quod est commune omnium vel multorum, quia unusquisque, laborem fugiens, relinquit alteri id quod pertinet ad commune; sicut accidit in multitudine ministrorum. Alio modo, quia ordinatius res humanae tractantur si singulis immineat propria cura alicuius rei procurandae, esset autem confusio si quilibet indistincte quaelibet procuraret. Tertio, quia per hoc magis pacificus status hominum conservatur, dum unusquisque re sua contentus est. Unde videmus quod inter eos qui communiter et ex indiviso aliquid possident, frequentius iurgia oriuntur. Aliud vero quod competit homini circa res exteriores est usus ipsarum. Et quantum ad hoc non debet homo habere res exteriores ut proprias, sed ut communes, ut scilicet de facili aliquis ea communicet in necessitates aliorum.",
+      "traduccion": "Respondo que acerca de las cosas exteriores competen al hombre dos cosas. Una es la potestad de gestionarlas y administrarlas; y en cuanto a esto es lícito que el hombre posea cosas propias. Y es además necesario para la vida humana por tres motivos. Primero, porque cada uno es más solícito en gestionar lo que le pertenece a él solo que lo que es común a todos o a muchos, pues cada cual, huyendo del trabajo, deja a otro lo que pertenece a lo común, como sucede cuando hay muchos servidores. Segundo, porque los asuntos humanos se tratan con más orden si a cada uno incumbe el cuidado propio de alguna cosa; habría confusión si cada cual se ocupase indistintamente de todo. Tercero, porque así se conserva mejor la paz entre los hombres, mientras cada uno está contento con lo suyo; por eso vemos que entre quienes poseen algo en común y pro indiviso surgen con más frecuencia las disputas. Lo otro que compete al hombre acerca de las cosas exteriores es su uso; y en cuanto a esto no debe tenerlas como propias, sino como comunes, de modo que fácilmente las comunique a otros en sus necesidades.",
+      "traduccion_tipo": "trabajo",
+      "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Cuestión 66: el hurto y la rapiña. El artículo 1 afirma que la posesión de las cosas exteriores es natural al hombre en cuanto a su uso; el 2 pregunta si es lícito poseer algo como propio.",
+      "interpretacion": "Distingue la potestas procurandi et dispensandi (gestión, administración: privada) del usus (destino: común). Las tres razones son prudenciales y se refieren a la condición humana, no a un derecho absoluto.",
+      "nivel_certeza": "alto (texto canónico muy estable); pendiente de cotejo literal",
+      "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-66-2-ad1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 66, "articulo": 2, "lugar": "ad 1", "pagina": null, "idioma": "latín",
+      "texto_literal": "Ad primum ergo dicendum quod communitas rerum attribuitur iuri naturali, non quia ius naturale dictet omnia esse possidenda communiter et nihil esse quasi proprium possidendum, sed quia secundum ius naturale non est distinctio possessionum, sed magis secundum humanum condictum, quod pertinet ad ius positivum, ut supra dictum est. Unde proprietas possessionum non est contra ius naturale, sed iuri naturali superadditur per adinventionem rationis humanae.",
+      "traduccion": "La comunidad de bienes se atribuye al derecho natural no porque el derecho natural dicte que todo deba poseerse en común y nada como propio, sino porque la división de las posesiones no procede del derecho natural, sino más bien de la convención humana, que pertenece al derecho positivo. Por tanto, la propiedad de las posesiones no es contraria al derecho natural, sino que se añade al derecho natural por obra de la razón humana.",
+      "traduccion_tipo": "trabajo",
+      "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Respuesta a la objeción según la cual por derecho natural todo es común.",
+      "interpretacion": "La división de bienes es una determinación de la razón, compatible con la ley natural, no un derecho ilimitado ni un precepto primario.",
+      "nivel_certeza": "alto; pendiente de cotejo literal", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-66-7",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 66, "articulo": 7, "lugar": "corpus", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] res quas aliqui superabundanter habent, ex naturali iure debentur pauperum sustentationi. [...] Si tamen adeo sit urgens et evidens necessitas ut manifestum sit instanti necessitati de rebus occurrentibus esse subveniendum, puta cum imminet personae periculum et aliter subveniri non potest, tunc licite potest aliquis ex rebus alienis suae necessitati subvenire, sive manifeste sive occulte sublatis. Nec hoc proprie habet rationem furti vel rapinae.",
+      "traduccion": "Los bienes que algunos tienen en sobreabundancia se deben, por derecho natural, al sustento de los pobres. [...] Pero si la necesidad es tan urgente y evidente que resulta manifiesto que hay que remediarla con lo que se tenga a mano —por ejemplo, cuando amenaza un peligro a la persona y no se le puede socorrer de otro modo—, entonces uno puede lícitamente remediar su necesidad con bienes ajenos, tomándolos abierta u ocultamente. Y esto no tiene propiamente razón de hurto ni de rapiña.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Si es lícito hurtar por necesidad.",
+      "interpretacion": "Límite interno de la propiedad: el destino común de los bienes prevalece en la necesidad extrema.",
+      "nivel_certeza": "alto; elipsis marcadas; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-77-1-ad1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 77, "articulo": 1, "lugar": "ad 1", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] iustum pretium rerum quandoque non est punctaliter determinatum, sed magis in quadam aestimatione consistit, ita quod modica additio vel minutio non videtur tollere aequalitatem iustitiae.",
+      "traduccion": "El justo precio de las cosas a veces no está determinado con exactitud puntual, sino que consiste más bien en una cierta estimación, de modo que un pequeño aumento o disminución no parece destruir la igualdad de la justicia.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Si es lícito vender una cosa por más de lo que vale.",
+      "interpretacion": "El justo precio es un rango estimativo, no un punto calculable. Obsérvese el 'quandoque' (a veces): no se debe convertir en tesis general sin matiz.",
+      "nivel_certeza": "alto; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-77-3-ad4",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 77, "articulo": 3, "lugar": "obiectio 4 y ad 4", "pagina": null, "idioma": "latín",
+      "texto_literal": "[ad 4] [...] venditor qui vendit rem secundum pretium quod invenit, non videtur contra iustitiam facere si quod futurum est non exponat. Si tamen exponeret, vel de pretio subtraheret, abundantioris esset virtutis, quamvis ad hoc non videatur teneri ex iustitiae debito.",
+      "traduccion": "El vendedor que vende la cosa según el precio que encuentra no parece obrar contra la justicia si no manifiesta lo que va a suceder. Pero si lo manifestara, o rebajara el precio, sería de una virtud más abundante, aunque no parece estar obligado a ello por deuda de justicia.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "La objeción 4 plantea el caso de quien lleva trigo a un lugar donde hay carestía y sabe que vendrán muchos otros con trigo; la respuesta distingue el defecto de la cosa (que sí debe declararse) de la previsión del precio futuro.",
+      "interpretacion": "Distinción entre justicia estricta (no obligación de revelar la evolución futura del precio) y virtud más perfecta (revelarla o bajar el precio). Relevante para expectativas e información.",
+      "nivel_certeza": "alto; pendiente de cotejo de la objeción 4 completa", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-77-4",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 77, "articulo": 4, "lugar": "corpus", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] negotiatio secundum se considerata quandam turpitudinem habet, inquantum non importat de sui ratione finem honestum vel necessarium. Lucrum tamen, quod est negotiationis finis, etsi in sui ratione non importet aliquod honestum vel necessarium, nihil tamen importat in sui ratione vitiosum vel virtuti contrarium. Unde nihil prohibet lucrum ordinari ad aliquem finem necessarium, vel etiam honestum. Et sic negotiatio licita reddetur. Sicut cum aliquis lucrum moderatum, quod negotiando quaerit, ordinat ad domus suae sustentationem, vel etiam ad subveniendum indigentibus; vel etiam cum aliquis negotiationi intendit propter publicam utilitatem, ne scilicet res necessariae ad vitam patriae desint; et lucrum expetit non quasi finem, sed quasi stipendium laboris.",
+      "traduccion": "El comercio, considerado en sí mismo, tiene cierta torpeza, en cuanto no implica por su razón propia un fin honesto o necesario. Pero la ganancia, que es el fin del comercio, aunque por su razón no implique algo honesto o necesario, tampoco implica nada vicioso o contrario a la virtud. Por eso nada impide que la ganancia se ordene a algún fin necesario o incluso honesto; y así el comercio se vuelve lícito. Como cuando alguien ordena la ganancia moderada que busca comerciando al sustento de su casa o a socorrer a los necesitados; o cuando alguien se dedica al comercio por utilidad pública, para que no falten a la patria las cosas necesarias para la vida, y busca la ganancia no como fin, sino como estipendio de su trabajo.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Si es lícito, al comerciar, vender una cosa más cara de lo que se compró.",
+      "interpretacion": "Pasaje que NO debe ocultarse: Tomás atribuye al comercio 'cierta torpeza' considerado en sí. La licitud depende de la ordenación del lucro. El lucro es moralmente indiferente, no intrínsecamente malo.",
+      "nivel_certeza": "alto; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-78-1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 78, "articulo": 1, "lugar": "corpus", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] accipere usuram pro pecunia mutuata est secundum se iniustum, quia venditur id quod non est, per quod manifeste inaequalitas constituitur, quae iustitiae contrariatur. [...] sunt quaedam res quarum usus est ipsa rerum consumptio [...]",
+      "traduccion": "Recibir usura por el dinero prestado es injusto en sí mismo, porque se vende lo que no existe, con lo cual se constituye manifiestamente una desigualdad contraria a la justicia. [...] Hay cosas cuyo uso es su misma consumición [...]",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Si es pecado recibir usura por el dinero prestado.",
+      "interpretacion": "En el mutuo de bienes consumibles (y del dinero, cuyo uso es gastarlo) no cabe separar uso y sustancia; cobrar por el uso sería cobrar dos veces.",
+      "nivel_certeza": "alto; fragmentos con elipsis; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-78-2-ad1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 78, "articulo": 2, "lugar": "ad 1", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] ille qui mutuum dat potest absque peccato in pactum deducere cum eo qui mutuum accipit recompensationem damni per quod subtrahitur sibi aliquid quod debet habere, hoc enim non est vendere usum pecuniae, sed damnum vitare. [...] Recompensationem vero damni quod consideratur in hoc quod de pecunia non lucratur, non potest in pactum deducere, quia non debet vendere id quod nondum habet et potest impediri multipliciter ab habendo.",
+      "traduccion": "Quien presta puede, sin pecado, pactar con el prestatario la compensación del daño por el que se le sustrae algo que debía tener; esto no es vender el uso del dinero, sino evitar un daño. [...] Pero no puede pactar la compensación del daño que consiste en no lucrarse con el dinero, porque no debe vender lo que aún no tiene y que de muchos modos puede verse impedido de tener.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Títulos extrínsecos de compensación.",
+      "interpretacion": "Aquino admite el damnum emergens pactado, pero rechaza pactar el lucrum cessans. La escolástica tardía ampliará los títulos extrínsecos: aquí hay desarrollo posterior, no doctrina tomista.",
+      "nivel_certeza": "alto; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-78-2-ad5",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 78, "articulo": 2, "lugar": "ad 5", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] ille qui mutuat pecuniam transfert dominium pecuniae in eum cui mutuat. Unde ille cui pecunia mutuatur sub suo periculo tenet eam, et tenetur integre restituere. Unde non debet amplius exigere ille qui mutuavit. Sed ille qui committit pecuniam suam vel mercatori vel artifici per modum societatis cuiusdam, non transfert dominium pecuniae suae in illum, sed remanet eius, ita quod cum periculo ipsius mercator de ea negotiatur vel artifex operatur. Et ideo licite potest partem lucri inde provenientis expetere, tanquam de re sua.",
+      "traduccion": "Quien presta dinero transfiere su dominio a aquel a quien presta; por eso el prestatario lo tiene a su propio riesgo y está obligado a restituirlo íntegro, y el prestamista no debe exigir más. Pero quien confía su dinero a un mercader o a un artesano a modo de cierta sociedad no le transfiere el dominio, sino que el dinero sigue siendo suyo, de modo que el mercader comercia con él, o el artesano trabaja, a riesgo del propietario. Y por eso puede lícitamente reclamar parte de la ganancia que de ello proviene, como de cosa suya.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "IMPORTANTE: el encargo sitúa este pasaje en la 'respuesta tercera'; según la numeración canónica corresponde a la respuesta QUINTA (ad 5). Debe confirmarse en el cotejo y corregirse en todos los materiales.",
+      "interpretacion": "La legitimidad del rendimiento depende de que el propietario conserve dominio y riesgo. Antecedente conceptual de la distinción deuda / capital propio (analogía interpretativa).",
+      "nivel_certeza": "alto en el texto; alto en que es ad 5; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-I-II-96-2",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1269-1271",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "I-II", "cuestion": 96, "articulo": 2, "lugar": "corpus", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] lex humana ponitur multitudini hominum, in qua maior pars est hominum non perfectorum virtute. Et ideo lege humana non prohibentur omnia vitia, a quibus virtuosi abstinent, sed solum graviora, a quibus possibile est maiorem partem multitudinis abstinere; et praecipue quae sunt in nocumentum aliorum, sine quorum prohibitione societas humana conservari non posset, sicut prohibentur homicidia et furta et huiusmodi.",
+      "traduccion": "La ley humana se da a una multitud de hombres en la que la mayor parte no son perfectos en la virtud. Por eso la ley humana no prohíbe todos los vicios de los que se abstienen los virtuosos, sino sólo los más graves, de los que puede abstenerse la mayor parte de la multitud, y sobre todo los que dañan a otros, sin cuya prohibición no podría conservarse la sociedad humana, como el homicidio, el hurto y semejantes.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Si pertenece a la ley humana reprimir todos los vicios.",
+      "interpretacion": "Base para distinguir pecado, delito y conducta económica permitida. No equivale a autonomía moral: lo no prohibido puede seguir siendo moralmente imperfecto.",
+      "nivel_certeza": "alto; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-58-1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 58, "articulo": 1, "lugar": "corpus", "pagina": null, "idioma": "latín",
+      "texto_literal": "[...] iustitia est habitus secundum quem aliquis constanti et perpetua voluntate ius suum unicuique tribuit.",
+      "traduccion": "La justicia es el hábito por el que alguien, con voluntad constante y perpetua, da a cada uno su derecho.",
+      "traduccion_tipo": "trabajo", "url_doi": "https://www.corpusthomisticum.org/",
+      "contexto": "Reformulación tomista de la definición del Digesto (Ulpiano).",
+      "interpretacion": "Marco de la justicia conmutativa (II-II q. 61) y de la justicia general o legal (q. 58 a. 5-6).",
+      "nivel_certeza": "alto; pendiente de cotejo", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-II-II-61-1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "anio_original": "c. 1271-1272",
+      "edicion_objetivo": "Editio Leonina", "edicion_consultada": null,
+      "parte": "II-II", "cuestion": 61, "articulo": "1-2", "lugar": "corpus", "pagina": null, "idioma": "latín",
+      "texto_literal": null,
+      "traduccion": null,
+      "contexto": "Distinción entre justicia conmutativa (de parte a parte; igualdad aritmética) y distributiva (del todo a las partes; igualdad proporcional).",
+      "interpretacion": "Se usa como paráfrasis en la animación 'justicias'; no se cita literalmente.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-I-II-105-1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "parte": "I-II", "cuestion": 105, "articulo": 1,
+      "anio_original": "c. 1269-1271", "edicion_consultada": null, "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Sobre la mejor ordenación del gobierno: régimen mixto (politia bene commixta) de monarquía, aristocracia y democracia.",
+      "interpretacion": "Límite y participación en el poder político. Paráfrasis, sin cita literal.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ST-I-83 / I-II-1",
+      "autor": "Tomás de Aquino", "obra": "Summa Theologiae", "parte": "I q.83; I-II q.1",
+      "anio_original": "c. 1266-1271", "edicion_consultada": null, "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Libre albedrío (I q.83) y fin último (I-II q.1).",
+      "interpretacion": "Paráfrasis: el hombre obra por un fin, y la libertad es facultad de elegir los medios ordenados a él.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ARIST-POL-II-5",
+      "autor": "Aristóteles", "obra": "Política", "anio_original": "s. IV a. C.",
+      "edicion_objetivo": "ed. Ross (OCT) / trad. Gredos", "edicion_consultada": null,
+      "libro": "II", "capitulo": "5", "referencia_bekker": "1263a-b", "pagina": null, "idioma": "griego",
+      "texto_literal": null,
+      "traduccion": null,
+      "contexto": "Crítica a la comunidad de bienes de la República de Platón: lo que es de muchos recibe menos cuidado; la propiedad debe ser privada y el uso, en cierto modo, común.",
+      "interpretacion": "Paráfrasis; se usará cita literal sólo tras cotejo con traducción publicada.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ARIST-POL-I-8-10",
+      "autor": "Aristóteles", "obra": "Política", "libro": "I", "capitulo": "8-10", "referencia_bekker": "1256a-1258b",
+      "anio_original": "s. IV a. C.", "edicion_consultada": null, "pagina": null, "idioma": "griego",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Oikonomia frente a crematística; la adquisición sin límite; condena del tokos (interés) como 'el más contrario a la naturaleza' (1258b).",
+      "interpretacion": "Pasajes críticos que el documental debe mostrar, no ocultar.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "ARIST-EN-V",
+      "autor": "Aristóteles", "obra": "Ética a Nicómaco", "libro": "V", "capitulo": "2-5", "referencia_bekker": "1130b-1133b",
+      "anio_original": "s. IV a. C.", "edicion_consultada": null, "pagina": null, "idioma": "griego",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Justicia distributiva y correctiva; reciprocidad en el intercambio; la necesidad (chreia) como lo que mantiene unido el intercambio y el dinero (nomisma) como su medida convencional.",
+      "interpretacion": "Paráfrasis.", "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "AUG-CIVDEI-XI-16",
+      "autor": "Agustín de Hipona", "obra": "De civitate Dei", "libro": "XI", "capitulo": "16",
+      "anio_original": "c. 417", "edicion_consultada": null, "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Dos órdenes de valoración: según el orden de la naturaleza (un ser vivo está por encima de uno inanimado) y según la utilidad para el uso humano (preferimos tener pan en casa antes que ratones).",
+      "interpretacion": "Antecedente patrístico de la distinción entre valor ontológico y estimación por uso; los escolásticos lo citan en sus discusiones sobre el valor.",
+      "nivel_certeza": "alto (paráfrasis); cita literal pendiente", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "OLIVI-CONTRACTIBUS",
+      "autor": "Pedro de Juan Olivi", "obra": "Tractatus de contractibus", "anio_original": "c. 1293-1295",
+      "edicion_objetivo": "ed. S. Piron, Traité des contrats (Les Belles Lettres, 2012)", "edicion_consultada": null, "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Valor de los bienes según virtuositas (capacidad de satisfacer), raritas (escasez) y complacibilitas (deseabilidad); el capital mercantil como 'capitale' con 'seminalis ratio lucri'.",
+      "interpretacion": "Olivi es franciscano, no tomista. Su influencia sobre Bernardino está documentada (Bernardino reutilizó su texto sin nombrarlo).",
+      "via_secundaria": "Piron (2012); de Roover (1967); Todeschini",
+      "nivel_certeza": "alto en contenido; términos latinos a cotejar", "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "BERNARDINO-ANTONINO",
+      "autor": "Bernardino de Siena; Antonino de Florencia",
+      "obra": "Sermones (De evangelio aeterno); Summa moralis", "anio_original": "s. XV",
+      "edicion_consultada": null, "pagina": null, "idioma": "latín", "texto_literal": null, "traduccion": null,
+      "contexto": "Recepción de Olivi (virtuositas, raritas, complacibilitas); legitimidad de la industria del mercader; Antonino como moralista dominico atento a la vida mercantil florentina.",
+      "via_secundaria": "R. de Roover, San Bernardino of Siena and Sant'Antonino of Florence: The Two Great Economic Thinkers of the Middle Ages (Boston, 1967)",
+      "nivel_certeza": "alto (vía secundaria)", "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "SCOTO-ORD-IV-15",
+      "autor": "Juan Duns Escoto", "obra": "Ordinatio IV, d. 15, q. 2", "anio_original": "c. 1300",
+      "edicion_consultada": null, "pagina": null, "idioma": "latín", "texto_literal": null, "traduccion": null,
+      "contexto": "El mercader que transporta y conserva bienes presta un servicio útil a la república y puede recibir una remuneración que incluya su trabajo, diligencia y riesgo.",
+      "interpretacion": "Escoto no es tomista; sus énfasis (costes y servicio del mercader) difieren de la estimación común.",
+      "nivel_certeza": "medio-alto; distinción y cuestión a cotejar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SUMMENHART-BIEL",
+      "autor": "Conrado Summenhart; Gabriel Biel",
+      "obra": "De contractibus licitis atque illicitis (1499); Collectorium circa quattuor libros Sententiarum, IV",
+      "anio_original": "finales s. XV", "edicion_consultada": null, "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Tübingen: análisis de contratos, rentas y del papel del mercader. Biel es nominalista (via moderna).",
+      "via_secundaria": "Schumpeter, History of Economic Analysis; Noonan, The Scholastic Analysis of Usury (1957)",
+      "nivel_certeza": "medio (vía secundaria)", "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "VITORIA-DE-INDIS",
+      "autor": "Francisco de Vitoria", "obra": "Relectio de Indis", "anio_original": "1539",
+      "edicion_objetivo": "CHP (Corpus Hispanorum de Pace), vol. V, CSIC 1967", "edicion_consultada": null,
+      "lugar": "parte III, primer título legítimo (ius societatis et communicationis)", "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Los indios eran verdaderos señores (domini) de sus bienes antes de la llegada de los españoles; los títulos ilegítimos se rechazan; se propone un 'derecho de sociedad y comunicación natural', que incluye el comercio.",
+      "interpretacion": "Debe contextualizarse críticamente: el ius communicationis podía servir también para justificar la intervención en caso de impedimento.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "VITORIA-POTESTATE-CIVILI",
+      "autor": "Francisco de Vitoria", "obra": "Relectio de potestate civili", "anio_original": "1528",
+      "edicion_consultada": null, "pagina": null, "idioma": "latín", "texto_literal": null, "traduccion": null,
+      "contexto": "Origen natural de la comunidad política y del poder; límites de la autoridad.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SOTO-IUSTITIA",
+      "autor": "Domingo de Soto", "obra": "De iustitia et iure", "anio_original": "1553-1554",
+      "edicion_objetivo": "ed. facsímil bilingüe, Instituto de Estudios Políticos, Madrid 1967-68", "edicion_consultada": null,
+      "lugar": "lib. VI (contratos, precio, cambios)", "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Precio justo por estimación común en ausencia de tasa legal; análisis de los cambios: el dinero vale más donde escasea.",
+      "via_secundaria": "Grice-Hutchinson (1952)",
+      "nivel_certeza": "alto (paráfrasis); cuestión y artículo a cotejar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "AZPILCUETA-CAMBIOS",
+      "autor": "Martín de Azpilcueta", "obra": "Comentario resolutorio de cambios", "anio_original": "1556",
+      "edicion_objetivo": "ed. CSIC (Corpus Hispanorum de Pace, 1965) o ed. princeps Salamanca 1556", "edicion_consultada": null,
+      "capitulo": "12", "numero": "51", "pagina": null, "idioma": "castellano",
+      "texto_literal": "[...] en las tierras do ay gran falta de dinero, todas las otras cosas vendibles, y aun las manos y trabajos de los hombres se dan por menos dinero que donde ay abundancia del [...]",
+      "traduccion": null,
+      "contexto": "Argumento de que el dinero, como mercancía, vale más donde y cuando escasea; ejemplo de Francia frente a España tras la llegada de la plata americana.",
+      "via_secundaria": "Grice-Hutchinson, The School of Salamanca (1952), que reproduce el pasaje",
+      "nivel_certeza": "medio-alto: texto y localización conocidos por vía secundaria; ortografía a cotejar con la princeps",
+      "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "COVARRUBIAS-VARIARUM",
+      "autor": "Diego de Covarrubias y Leyva", "obra": "Variarum ex iure pontificio, regio et caesareo resolutionum libri III",
+      "anio_original": "1552 (fecha de la princeps a confirmar)", "edicion_consultada": null,
+      "libro": "II", "capitulo": "3", "numero": "4", "pagina": null, "idioma": "latín",
+      "texto_literal": null,
+      "traduccion_secundaria": "El valor de una cosa no depende de su naturaleza esencial, sino de la estimación de los hombres, aunque esa estimación sea insensata. Así, en las Indias el trigo es más caro que en España porque allí los hombres lo estiman más, aunque la naturaleza del trigo sea la misma en ambos lugares.",
+      "contexto": "Discusión sobre el justo precio y la lesión en la compraventa.",
+      "via_secundaria": "Grice-Hutchinson (1952; 1978); citada también por Chafuen y Huerta de Soto. Paráfrasis española de trabajo a partir de esa tradición secundaria.",
+      "interpretacion": "Antecedente de la teoría subjetiva del valor de cambio; NO afirma relativismo moral.",
+      "nivel_certeza": "medio: la localización lib. II, cap. 3, n. 4 procede de fuentes secundarias concordantes; texto latino NO cotejado",
+      "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "MERCADO-SUMA",
+      "autor": "Tomás de Mercado", "obra": "Suma de tratos y contratos", "anio_original": "1569 (Tratos y contratos de mercaderes); 1571 (Suma ampliada)",
+      "edicion_objetivo": "ed. N. Sánchez-Albornoz, Instituto de Estudios Fiscales, 1977", "edicion_consultada": null,
+      "libro": "II", "capitulo": null, "pagina": null, "idioma": "castellano",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Los precios varían con la abundancia o falta de mercancías, de mercaderes y de dinero; crítica moral de prácticas abusivas de cambistas y mercaderes de Sevilla.",
+      "nivel_certeza": "alto en contenido; capítulo exacto y texto literal pendientes", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "MOLINA-IUSTITIA",
+      "autor": "Luis de Molina", "obra": "De iustitia et iure", "anio_original": "1593-1609 (tomo II, 1597)",
+      "edicion_consultada": null,
+      "tratado": "II", "disputacion": "347-348 (numeración continua del tratado; a confirmar)", "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "El precio natural justo se determina por la estimación común en ausencia de tasa; varía con la abundancia, el número de compradores y vendedores, la cantidad de dinero y las circunstancias; no se sigue de los costes del vendedor.",
+      "via_secundaria": "Grice-Hutchinson; F. Gómez Camacho (ed. y trad., La teoría del justo precio, Editora Nacional, 1981)",
+      "nivel_certeza": "alto en contenido; número de disputación pendiente de cotejo (la numeración continua de Molina hace verosímil 'disp. 348', pero no se ha comprobado)",
+      "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "MARIANA-MONETAE",
+      "autor": "Juan de Mariana", "obra": "De monetae mutatione (en Tractatus VII, Colonia)", "anio_original": "1609",
+      "edicion_objetivo": "ed. y trad. J. Huerta de Soto / L. Beltrán, Tratado y discurso sobre la moneda de vellón (Tecnos / IEF)", "edicion_consultada": null,
+      "capitulo": "II-III (a confirmar)", "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "El rey no es dueño de los bienes de los súbditos; alterar la ley o el peso de la moneda equivale a un tributo, que exige el consentimiento del reino (Cortes). Contexto: emisiones de vellón bajo Felipe III. La obra le valió un proceso y reclusión temporal.",
+      "nivel_certeza": "alto en contenido; capítulos pendientes", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "MARIANA-DE-REGE",
+      "autor": "Juan de Mariana", "obra": "De rege et regis institutione", "anio_original": "1599",
+      "edicion_consultada": null, "pagina": null, "idioma": "latín", "texto_literal": null, "traduccion": null,
+      "contexto": "Distinción entre rey y tirano; límites del poder; tributos y consentimiento.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SUAREZ-LEGIBUS",
+      "autor": "Francisco Suárez", "obra": "De legibus ac Deo legislatore", "anio_original": "1612",
+      "edicion_objetivo": "CHP, CSIC", "edicion_consultada": null, "lugar": "lib. III (origen del poder civil)", "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "El poder político reside inmediatamente en la comunidad y se transfiere al gobernante; ley natural como participación de la ley eterna.",
+      "interpretacion": "Suárez desarrolla una metafísica propia (suarecianismo), distinta del tomismo estricto.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "LESSIUS-IUSTITIA",
+      "autor": "Leonardo Lessius", "obra": "De iustitia et iure", "anio_original": "1605",
+      "edicion_consultada": null, "lugar": "lib. II (contratos, precio, seguros, cambios)", "pagina": null, "idioma": "latín",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "Jesuita flamenco en Lovaina, en contacto con la plaza de Amberes: precios, seguros, cambios, lucrum cessans, riesgo.",
+      "via_secundaria": "W. Decock, Theologians and Contract Law (Brill, 2013); T. Van Houdt",
+      "nivel_certeza": "alto (vía secundaria)", "estado_cotejo": "secundaria"
+    },
+    {
+      "id": "LUGO-IUSTITIA",
+      "autor": "Juan de Lugo", "obra": "Disputationes de iustitia et iure", "anio_original": "1642",
+      "edicion_consultada": null, "tomo": "II", "disputacion": "26", "seccion": "4", "numero": "40", "pagina": null, "idioma": "latín",
+      "texto_literal_atribuido": "pretium iustum mathematicum, licet soli Deo notum",
+      "traduccion": "el precio justo matemático, aunque conocido sólo por Dios",
+      "contexto": "Discusión sobre la determinación del precio justo; el fragmento atribuido aparece en una frase más larga cuyo sentido debe reconstruirse en el cotejo.",
+      "via_secundaria": "Citado por Hayek y por J. Huerta de Soto con esta localización.",
+      "nivel_certeza": "BAJO para uso literal: fragmento conocido sólo por vía secundaria; no se usa como cita en pantalla hasta cotejarlo",
+      "estado_cotejo": "no-verificada"
+    },
+    {
+      "id": "WEBER-PE",
+      "autor": "Max Weber", "obra": "Die protestantische Ethik und der Geist des Kapitalismus", "anio_original": "1904-1905; revisión 1920 (GARS I)",
+      "edicion_objetivo": "trad. T. Parsons (1930); trad. esp. J. Abellán (Alianza)", "edicion_consultada": null, "pagina": null, "idioma": "alemán",
+      "texto_literal": null, "traduccion": null,
+      "contexto": "La 'Vorbemerkung' (1920) reconoce que empresas capitalistas existieron en China, India, Babilonia, la Antigüedad y la Edad Media; Weber se interesa por el capitalismo burgués de empresa racional y por su 'espíritu'. En el cap. 3 rechaza expresamente la tesis 'necia y doctrinaria' de que el capitalismo como sistema económico sea creación de la Reforma.",
+      "nivel_certeza": "alto en contenido; citas literales pendientes de cotejo con traducción publicada", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SCHUMPETER-HEA",
+      "autor": "Joseph A. Schumpeter", "obra": "History of Economic Analysis", "anio_original": "1954",
+      "edicion_consultada": null, "lugar": "parte II, cap. 2", "pagina": null, "idioma": "inglés",
+      "texto_literal": null,
+      "paráfrasis": "Los escolásticos tardíos son, más que ningún otro grupo, los 'fundadores' de la economía científica; dentro de sus sistemas de teología moral y derecho la economía alcanzó una existencia definida.",
+      "nivel_certeza": "alto en contenido; cita literal pendiente", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SCHUMPETER-CSD",
+      "autor": "Joseph A. Schumpeter", "obra": "Capitalism, Socialism and Democracy", "anio_original": "1942",
+      "edicion_consultada": null, "pagina": null, "idioma": "inglés", "texto_literal": null,
+      "contexto": "Destrucción creadora (cap. 7); el empresario innovador.", "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "GRICE-1952",
+      "autor": "Marjorie Grice-Hutchinson", "obra": "The School of Salamanca: Readings in Spanish Monetary Theory, 1544-1605", "anio_original": "1952",
+      "editorial": "Clarendon Press, Oxford", "edicion_consultada": null, "pagina": null, "idioma": "inglés",
+      "contexto": "Obra pionera que traduce y presenta textos de Soto, Azpilcueta, Covarrubias, Mercado, Molina y otros. La autora fue alumna de Hayek en la LSE.",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "GRICE-1978",
+      "autor": "Marjorie Grice-Hutchinson", "obra": "Early Economic Thought in Spain, 1177-1740", "anio_original": "1978",
+      "editorial": "George Allen & Unwin", "edicion_consultada": null, "pagina": null, "idioma": "inglés",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "DEROOVER-1958",
+      "autor": "Raymond de Roover", "obra": "The Concept of the Just Price: Theory and Economic Policy", "anio_original": "1958",
+      "revista": "Journal of Economic History 18(4): 418-434", "url_doi": "https://doi.org/10.1017/S0022050700107740",
+      "contexto": "Argumenta que para los escolásticos el justo precio era, en general, el precio corriente de mercado en ausencia de fraude y monopolio, frente a la lectura del justo precio como coste de producción.",
+      "nivel_certeza": "alto (dato bibliográfico; DOI a comprobar)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "DEROOVER-MEDICI",
+      "autor": "Raymond de Roover", "obra": "The Rise and Decline of the Medici Bank, 1397-1494", "anio_original": "1963",
+      "editorial": "Harvard University Press", "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "NOONAN-1957",
+      "autor": "John T. Noonan Jr.", "obra": "The Scholastic Analysis of Usury", "anio_original": "1957",
+      "editorial": "Harvard University Press", "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "DECOCK-2013",
+      "autor": "Wim Decock", "obra": "Theologians and Contract Law: The Moral Transformation of the Ius Commune (ca. 1500-1650)", "anio_original": "2013",
+      "editorial": "Brill / Martinus Nijhoff", "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CHAFUEN-2003",
+      "autor": "Alejandro A. Chafuen", "obra": "Faith and Liberty: The Economic Thought of the Late Scholastics", "anio_original": "2003 (ed. ampliada de Christians for Freedom, 1986)",
+      "editorial": "Lexington Books", "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "NOVAK-1982",
+      "autor": "Michael Novak", "obra": "The Spirit of Democratic Capitalism", "anio_original": "1982",
+      "editorial": "Simon & Schuster", "contexto": "Capitalismo democrático como sistema tripartito: economía de mercado, democracia política y sistema moral-cultural pluralista.",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "NOVAK-1993",
+      "autor": "Michael Novak", "obra": "The Catholic Ethic and the Spirit of Capitalism", "anio_original": "1993",
+      "editorial": "Free Press", "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "RHONHEIMER",
+      "autor": "Martin Rhonheimer", "obra": "Ensayos sobre capitalismo, doctrina social y Escuela Austriaca (p. ej. The Common Good of Constitutional Democracy, CUA Press, 2013)",
+      "anio_original": "2013-", "nivel_certeza": "medio: se requiere seleccionar textos concretos antes de atribuir posiciones", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SOMBART-1902",
+      "autor": "Werner Sombart", "obra": "Der moderne Kapitalismus; Der Bourgeois (1913)", "anio_original": "1902; 1913",
+      "contexto": "Sombart difunde el término 'capitalismo' como categoría histórica; en Der Bourgeois sostiene que la moral escolástica (incluidos Antonino y Bernardino) favoreció la racionalización de la vida económica.",
+      "nivel_certeza": "alto en contenido general; pasajes a localizar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "FANFANI-1934",
+      "autor": "Amintore Fanfani", "obra": "Cattolicesimo e protestantesimo nella formazione storica del capitalismo", "anio_original": "1934",
+      "contexto": "El espíritu capitalista aparece antes de la Reforma en ámbitos católicos, pero, según Fanfani, como desviación respecto a la ética católica, que le es contraria.",
+      "interpretacion": "Fanfani es un crítico, no un aliado, de la tesis de compatibilidad: debe presentarse así.",
+      "nivel_certeza": "alto (contenido general)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "TAWNEY-1926",
+      "autor": "R. H. Tawney", "obra": "Religion and the Rise of Capitalism", "anio_original": "1926",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "STARK-2005",
+      "autor": "Rodney Stark", "obra": "The Victory of Reason", "anio_original": "2005",
+      "editorial": "Random House",
+      "interpretacion": "Tesis de origen católico-medieval del capitalismo (monasterios, ciudades-Estado italianas); muy discutida por historiadores profesionales. Se presenta como hipótesis discutida.",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "LEGOFF",
+      "autor": "Jacques Le Goff", "obra": "La bourse et la vie (1986); Le Moyen Âge et l'argent (2010)", "anio_original": "1986; 2010",
+      "interpretacion": "Le Goff sostiene que no debe hablarse de capitalismo en la Edad Media: contrapeso historiográfico necesario.",
+      "nivel_certeza": "alto (contenido general)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "BRAUDEL-1979",
+      "autor": "Fernand Braudel", "obra": "Civilisation matérielle, économie et capitalisme, XVe-XVIIIe siècle", "anio_original": "1979",
+      "interpretacion": "Tres pisos: vida material, economía de mercado y capitalismo (nivel superior de grandes operadores); crítica a la tesis de Weber por demasiado estrecha.",
+      "nivel_certeza": "alto (contenido general)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "IMF-2015",
+      "autor": "Sarwat Jahan y Ahmed Saber Mahmud", "obra": "Back to Basics: What Is Capitalism?", "anio_original": "2015",
+      "revista": "Finance & Development (FMI), 52(2)",
+      "paráfrasis": "Sistema económico en el que actores privados poseen y controlan la propiedad según sus intereses, y la oferta y la demanda fijan libremente los precios en los mercados.",
+      "nivel_certeza": "alto en contenido; cita literal pendiente", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "BRITANNICA-CAPITALISM",
+      "autor": "Encyclopaedia Britannica", "obra": "Capitalism (entrada)", "anio_original": "versión en línea, fecha de revisión a registrar",
+      "paráfrasis": "Sistema económico en el que la mayoría de los medios de producción son de propiedad privada y la producción se orienta y la renta se distribuye en gran medida mediante el funcionamiento de los mercados.",
+      "nivel_certeza": "alto en contenido; cita literal pendiente", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "NORTH-1990",
+      "autor": "Douglass C. North", "obra": "Institutions, Institutional Change and Economic Performance", "anio_original": "1990",
+      "editorial": "Cambridge University Press",
+      "paráfrasis": "Las instituciones son las reglas del juego de una sociedad, las restricciones ideadas por los hombres que dan forma a la interacción humana.",
+      "nivel_certeza": "alto en contenido; cita literal pendiente", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CA-42",
+      "autor": "Juan Pablo II", "obra": "Centesimus annus", "anio_original": "1991", "numero": "42", "idioma": "latín (texto oficial); español (traducción oficial vatican.va)",
+      "url_doi": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html",
+      "texto_literal": "Si por «capitalismo» se entiende un sistema económico que reconoce el papel fundamental y positivo de la empresa, del mercado, de la propiedad privada y de la consiguiente responsabilidad para con los medios de producción, de la libre creatividad humana en el sector de la economía, la respuesta ciertamente es positiva, aunque quizá sería más apropiado hablar de «economía de empresa», «economía de mercado», o simplemente de «economía libre». Pero si por «capitalismo» se entiende un sistema en el cual la libertad, en el ámbito económico, no está encuadrada en un sólido contexto jurídico que la ponga al servicio de la libertad humana integral y la considere como una particular dimensión de la misma, cuyo centro es ético y religioso, entonces la respuesta es absolutamente negativa.",
+      "contexto": "Respuesta a la pregunta de si, tras el fracaso del comunismo, el capitalismo es el modelo que deben proponer los países que buscan reconstruir su economía.",
+      "nivel_certeza": "alto; texto a cotejar letra por letra con vatican.va antes del montaje final",
+      "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CA-35",
+      "autor": "Juan Pablo II", "obra": "Centesimus annus", "anio_original": "1991", "numero": "35",
+      "url_doi": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html",
+      "paráfrasis": "La Iglesia reconoce la justa función de los beneficios como índice de la buena marcha de la empresa, pero no son el único índice: la empresa es una comunidad de personas.",
+      "nivel_certeza": "alto en contenido; cita literal pendiente", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "RN",
+      "autor": "León XIII", "obra": "Rerum novarum", "anio_original": "1891",
+      "url_doi": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
+      "paráfrasis": "Defensa de la propiedad privada frente al socialismo; salario justo; derecho de asociación obrera; deberes del Estado.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "QA",
+      "autor": "Pío XI", "obra": "Quadragesimo anno", "anio_original": "1931",
+      "url_doi": "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html",
+      "paráfrasis": "Principio de subsidiariedad (n. 79); la libre concurrencia, aunque útil dentro de ciertos límites, no puede ser el principio regulador de la economía; crítica a la concentración del poder económico.",
+      "nivel_certeza": "alto (paráfrasis); números a cotejar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CIV",
+      "autor": "Benedicto XVI", "obra": "Caritas in veritate", "anio_original": "2009",
+      "url_doi": "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html",
+      "paráfrasis": "El mercado no es de por sí el lugar de la prepotencia del fuerte sobre el débil; necesita lógica del don y justicia (n. 35-36).",
+      "nivel_certeza": "alto (paráfrasis); números a cotejar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "EG-FT",
+      "autor": "Francisco", "obra": "Evangelii gaudium (2013) n. 53-56; Fratelli tutti (2020) n. 168", "anio_original": "2013; 2020",
+      "paráfrasis": "Crítica a una economía de la exclusión, a la 'autonomía absoluta de los mercados' y a la teoría del 'derrame'; el mercado solo no resuelve todo.",
+      "interpretacion": "Necesario para no presentar un Magisterio unilateral.",
+      "nivel_certeza": "alto (paráfrasis); números a cotejar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CDSI",
+      "autor": "Pontificio Consejo Justicia y Paz", "obra": "Compendio de la Doctrina Social de la Iglesia", "anio_original": "2004",
+      "url_doi": "https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_sp.html",
+      "paráfrasis": "Destino universal de los bienes, propiedad privada, subsidiariedad, solidaridad, función de la empresa y del beneficio.",
+      "nivel_certeza": "alto (paráfrasis)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CHESTERTON-1926",
+      "autor": "G. K. Chesterton", "obra": "The Outline of Sanity", "anio_original": "1926",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "BELLOC-1912",
+      "autor": "Hilaire Belloc", "obra": "The Servile State", "anio_original": "1912",
+      "paráfrasis": "La sociedad capitalista, en la que pocos poseen los medios de producción, tiende hacia un 'Estado servil' que asegura subsistencia a cambio de trabajo obligatorio.",
+      "nivel_certeza": "alto (contenido general)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "BELLOC-1936",
+      "autor": "Hilaire Belloc", "obra": "An Essay on the Restoration of Property", "anio_original": "1936",
+      "nivel_certeza": "alto (dato bibliográfico)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "MARITAIN-1936",
+      "autor": "Jacques Maritain", "obra": "Humanisme intégral", "anio_original": "1936",
+      "interpretacion": "Crítica del orden capitalista por su principio de fecundidad del dinero y primacía del lucro; propuesta de una 'nueva cristiandad'. Posiciones posteriores (Reflections on America, 1958) más matizadas.",
+      "nivel_certeza": "medio-alto; pasajes a localizar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "MACINTYRE",
+      "autor": "Alasdair MacIntyre", "obra": "After Virtue (1981); Ethics in the Conflicts of Modernity (2016)", "anio_original": "1981; 2016",
+      "interpretacion": "Crítica de las instituciones del capitalismo moderno por subordinar bienes internos de las prácticas a bienes externos.",
+      "nivel_certeza": "medio-alto; pasajes a localizar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "FABRO",
+      "autor": "Cornelio Fabro", "obra": "Introduzione all'ateismo moderno (1964) y obras sobre el inmanentismo", "anio_original": "1964",
+      "interpretacion": "Fabro analiza el inmanentismo moderno como principio filosófico. NO se ha localizado en esta producción ninguna fuente primaria en la que Fabro condene específicamente el capitalismo como sistema económico. No se le atribuirá tal condena.",
+      "nivel_certeza": "la atribución de una condena económica es NO VERIFICADA", "estado_cotejo": "no-verificada"
+    },
+    {
+      "id": "GROCIO-1625",
+      "autor": "Hugo Grocio", "obra": "De iure belli ac pacis", "anio_original": "1625",
+      "contexto": "Cita expresamente a teólogos españoles (Vitoria, Vázquez de Menchaca, Covarrubias, Molina, Lessius, entre otros) en sus discusiones de derecho natural y contratos.",
+      "nivel_certeza": "alto en la existencia de citas; pasajes concretos a localizar", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "PUFENDORF-1672",
+      "autor": "Samuel Pufendorf", "obra": "De iure naturae et gentium", "anio_original": "1672",
+      "contexto": "Teoría del precio (pretium eminens y vulgare) heredera de la discusión escolástica y grociana. Su De officio hominis et civis fue comentado en Glasgow por Gershom Carmichael, predecesor de Hutcheson, maestro de Smith.",
+      "nivel_certeza": "alto (cadena docente documentada en la historiografía)", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "SMITH-1776",
+      "autor": "Adam Smith", "obra": "An Inquiry into the Nature and Causes of the Wealth of Nations", "anio_original": "1776",
+      "contexto": "Paradoja del agua y el diamante (libro I, cap. 4); Smith la resuelve distinguiendo valor de uso y valor de cambio, sin teoría de la utilidad marginal.",
+      "nivel_certeza": "alto", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "CANTILLON-TURGOT-SAY",
+      "autor": "Richard Cantillon; A. R. J. Turgot; J.-B. Say",
+      "obra": "Essai sur la nature du commerce en général (1755); Valeurs et monnaies (c. 1769); Traité d'économie politique (1803)",
+      "nivel_certeza": "alto (datos bibliográficos); relación con la escolástica: semejanza conceptual", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "MENGER-1871",
+      "autor": "Carl Menger", "obra": "Grundsätze der Volkswirtschaftslehre", "anio_original": "1871",
+      "nivel_certeza": "alto", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "BOHM-1884",
+      "autor": "Eugen von Böhm-Bawerk", "obra": "Kapital und Kapitalzins, I: Geschichte und Kritik der Kapitalzins-Theorien", "anio_original": "1884",
+      "contexto": "Incluye una exposición crítica de la doctrina canonista y escolástica sobre el interés: contacto textual documentado, aunque crítico.",
+      "nivel_certeza": "alto", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "HAYEK-MISES",
+      "autor": "Friedrich A. Hayek; Ludwig von Mises",
+      "obra": "Hayek, 'The Use of Knowledge in Society' (AER, 1945); Mises, Human Action (1949)",
+      "contexto": "Conocimiento disperso; acción humana. Hayek reconoció en escritos tardíos a los escolásticos españoles como precursores (pasajes a localizar); dirigió a Grice-Hutchinson.",
+      "nivel_certeza": "alto en las obras; medio en el pasaje concreto de Hayek sobre los escolásticos", "estado_cotejo": "pendiente"
+    },
+    {
+      "id": "DELGADO-FJ",
+      "autor": "Francisco José Delgado (sacerdote)",
+      "obra": "Intervenciones públicas sobre catolicismo, capitalismo, liberalismo y distributismo",
+      "edicion_consultada": null,
+      "contexto": "No se ha podido consultar NINGUNA fuente primaria (vídeos, artículos, entrevistas, documentos eclesiásticos) desde el entorno de producción: YouTube, redes sociales, prensa y boletines diocesanos están fuera de la red permitida.",
+      "interpretacion": "No se atribuye ninguna posición, cita, controversia ni sanción. El capítulo XI queda en estado de investigación pendiente.",
+      "nivel_certeza": "ninguno", "estado_cotejo": "no-verificada"
+    }
+  ]
+}

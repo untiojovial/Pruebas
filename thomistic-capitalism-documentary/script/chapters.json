@@ -1,0 +1,282 @@
+{
+  "montados": [
+    {
+      "numero": "0",
+      "id": "apertura",
+      "titulo": "Apertura",
+      "estado": "completo",
+      "inicio": "00:00:00",
+      "duracion_s": 70,
+      "segmentos": [
+        "ap-01",
+        "ap-02",
+        "ap-03",
+        "ap-04",
+        "ap-05",
+        "ap-06"
+      ]
+    },
+    {
+      "numero": "I",
+      "id": "cap1",
+      "titulo": "¿Qué es realmente el capitalismo?",
+      "estado": "completo",
+      "inicio": "00:01:09",
+      "duracion_s": 177,
+      "segmentos": [
+        "c1-00",
+        "c1-01",
+        "c1-02",
+        "c1-03",
+        "c1-04",
+        "c1-05",
+        "c1-06",
+        "c1-07"
+      ]
+    },
+    {
+      "numero": "II",
+      "id": "cap2",
+      "titulo": "Aristóteles y los fundamentos pretomistas",
+      "estado": "completo",
+      "inicio": "00:04:07",
+      "duracion_s": 120.6,
+      "segmentos": [
+        "c2-00",
+        "c2-01",
+        "c2-02",
+        "c2-03",
+        "c2-04",
+        "c2-05"
+      ]
+    },
+    {
+      "numero": "III",
+      "id": "cap3",
+      "titulo": "Santo Tomás de Aquino: los fundamentos",
+      "estado": "completo",
+      "inicio": "00:06:07",
+      "duracion_s": 530.9,
+      "segmentos": [
+        "c3-00",
+        "c3-01",
+        "c3-02",
+        "c3-03",
+        "c3-04",
+        "c3-05",
+        "c3-06",
+        "c3-07",
+        "c3-08",
+        "c3-09",
+        "c3-10",
+        "c3-11",
+        "c3-12",
+        "c3-13",
+        "c3-14",
+        "c3-15",
+        "c3-16",
+        "c3-17",
+        "c3-18",
+        "c3-19"
+      ]
+    },
+    {
+      "numero": "IV",
+      "id": "cap4",
+      "titulo": "Entre Aquino y Salamanca",
+      "estado": "completo",
+      "inicio": "00:14:58",
+      "duracion_s": 167.4,
+      "segmentos": [
+        "c4-00",
+        "c4-01",
+        "c4-02",
+        "c4-03",
+        "c4-04",
+        "c4-05",
+        "c4-06"
+      ]
+    },
+    {
+      "numero": "V",
+      "id": "cap5",
+      "titulo": "La Escuela de Salamanca",
+      "estado": "completo",
+      "inicio": "00:17:45",
+      "duracion_s": 419,
+      "segmentos": [
+        "c5-00",
+        "c5-01",
+        "c5-02",
+        "c5-03",
+        "c5-04",
+        "c5-05",
+        "c5-06",
+        "c5-07",
+        "c5-08",
+        "c5-09",
+        "c5-10",
+        "c5-11",
+        "c5-12",
+        "c5-13",
+        "c5-14",
+        "c5-15",
+        "c5-16"
+      ]
+    },
+    {
+      "numero": "VI",
+      "id": "cap6",
+      "titulo": "De la escolástica a la economía moderna",
+      "estado": "completo",
+      "inicio": "00:24:44",
+      "duracion_s": 105.1,
+      "segmentos": [
+        "c6-00",
+        "c6-01",
+        "c6-02",
+        "c6-03",
+        "c6-04"
+      ]
+    },
+    {
+      "numero": "VII",
+      "id": "cap7",
+      "titulo": "¿Nació el capitalismo del protestantismo?",
+      "estado": "completo",
+      "inicio": "00:26:29",
+      "duracion_s": 129.1,
+      "segmentos": [
+        "c7-00",
+        "c7-01",
+        "c7-02",
+        "c7-03",
+        "c7-04",
+        "c7-05"
+      ]
+    },
+    {
+      "numero": "VIII",
+      "id": "cap8",
+      "titulo": "El Magisterio: de Rerum novarum a Centesimus annus",
+      "estado": "provisional",
+      "inicio": "00:28:39",
+      "duracion_s": 114.1,
+      "segmentos": [
+        "c8-00",
+        "c8-01",
+        "c8-02",
+        "c8-03",
+        "c8-04"
+      ]
+    },
+    {
+      "numero": "IX",
+      "id": "cap9",
+      "titulo": "La recuperación contemporánea",
+      "estado": "provisional",
+      "inicio": "00:30:33",
+      "duracion_s": 56,
+      "segmentos": [
+        "c9-00",
+        "c9-01",
+        "c9-02"
+      ]
+    },
+    {
+      "numero": "XII",
+      "id": "cap12",
+      "titulo": "La refutación filosófica del anticapitalismo necesario",
+      "estado": "completo",
+      "inicio": "00:31:29",
+      "duracion_s": 326.3,
+      "segmentos": [
+        "c12-00",
+        "c12-01",
+        "c12-02",
+        "c12-03",
+        "c12-04",
+        "c12-05",
+        "c12-06",
+        "c12-07",
+        "c12-08",
+        "c12-09",
+        "c12-10",
+        "c12-11",
+        "c12-12"
+      ]
+    },
+    {
+      "numero": "XIII",
+      "id": "cap13",
+      "titulo": "Capitalismo frente a distributismo",
+      "estado": "completo",
+      "inicio": "00:36:55",
+      "duracion_s": 115,
+      "segmentos": [
+        "c13-00",
+        "c13-01",
+        "c13-02",
+        "c13-03",
+        "c13-04"
+      ]
+    },
+    {
+      "numero": "XIV",
+      "id": "cap14",
+      "titulo": "¿Qué capitalismo puede defender un católico?",
+      "estado": "completo",
+      "inicio": "00:38:50",
+      "duracion_s": 67.4,
+      "segmentos": [
+        "c14-00",
+        "c14-01",
+        "c14-02",
+        "c14-03"
+      ]
+    },
+    {
+      "numero": "Fin",
+      "id": "conclusion",
+      "titulo": "Conclusión",
+      "estado": "completo",
+      "inicio": "00:39:57",
+      "duracion_s": 78.8,
+      "segmentos": [
+        "cf-01",
+        "cf-02",
+        "cf-03",
+        "cf-04"
+      ]
+    }
+  ],
+  "no_montados": [
+    {
+      "numero": "X",
+      "titulo": "(sin título)",
+      "motivo": "La especificación del capítulo X no llegó al equipo de producción."
+    },
+    {
+      "numero": "XI",
+      "titulo": "El padre Francisco José Delgado",
+      "motivo": "Bloqueado: no se ha podido consultar ninguna fuente primaria (vídeos, artículos, documentos). No se le atribuye ninguna posición ni cita. Ver research/francisco_jose_delgado.md."
+    }
+  ],
+  "vertical": {
+    "titulo": "¿Tiene el capitalismo raíces católicas?",
+    "duracion_s": 199.4
+  },
+  "fragmentos": [
+    "f01-propiedad",
+    "f02-trigo",
+    "f03-salamanca",
+    "f04-valor",
+    "f05-mariana",
+    "f06-weber",
+    "f07-jp2",
+    "f08-sustancia",
+    "f09-distributismo",
+    "f10-novak",
+    "f11-catolico"
+  ]
+}

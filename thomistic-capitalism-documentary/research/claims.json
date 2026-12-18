@@ -1,0 +1,994 @@
+{
+  "_meta": {
+    "descripcion": "Afirmaciones relevantes del documental vinculadas a sources.json. Cada segmento de src/data/guion/*.ts referencia estos ids.",
+    "tipos": [
+      "hecho_documentado",
+      "cita_textual",
+      "interpretacion_academica",
+      "analogia_conceptual",
+      "argumento_filosofico_propio",
+      "hipotesis_discutida"
+    ],
+    "fecha": "2026-12-18"
+  },
+  "claims": [
+    {
+      "id": "C-CAP-01",
+      "afirmacion": "El término 'capitalismo' se difundió en el s. XIX, a menudo por sus críticos, y Sombart lo consolidó como categoría histórica (Der moderne Kapitalismus, 1902).",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "SOMBART-1902"
+      ],
+      "certeza": "media-alta",
+      "nota": "Precisar primeros usos (Louis Blanc, Proudhon, Marx no usa 'Kapitalismus' sistemáticamente) con bibliografía de historia conceptual."
+    },
+    {
+      "id": "C-CAP-02",
+      "afirmacion": "El FMI (2015) y la Encyclopaedia Britannica definen el capitalismo por la propiedad privada y la coordinación mediante mercados y precios libres.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "IMF-2015",
+        "BRITANNICA-CAPITALISM"
+      ],
+      "certeza": "alta",
+      "nota": "Se presentan como paráfrasis; cita literal pendiente de cotejo."
+    },
+    {
+      "id": "C-CAP-03",
+      "afirmacion": "Weber (empresa racional, contabilidad de capital, trabajo libre), Schumpeter (empresario innovador, crédito, destrucción creadora) y North (instituciones como reglas del juego).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "WEBER-PE",
+        "SCHUMPETER-CSD",
+        "NORTH-1990"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-CAP-04",
+      "afirmacion": "Liberalismo económico/filosófico, individualismo metodológico/moral, consumo/consumismo son pares conceptualmente distintos.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": "Distinción conceptual propia, estándar en filosofía de las ciencias sociales."
+    },
+    {
+      "id": "C-ARG-01",
+      "afirmacion": "La definición operativa (propiedad, mercados, inversión, empresa, trabajo remunerado) no incluye ninguna tesis metafísica.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "IMF-2015",
+        "BRITANNICA-CAPITALISM"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ARG-02",
+      "afirmacion": "La maximización ilimitada del beneficio es una interpretación de la conducta empresarial, no un requisito institucional; el beneficio puede ser fin próximo sin ser fin último.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "ST-II-II-77-4",
+        "CA-35",
+        "ST-I-83 / I-II-1"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ARG-03",
+      "afirmacion": "Un sistema económico no es una sustancia natural, sino una unidad de orden de relaciones reguladas por instituciones (artefactos sociales).",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": "Apoyo en la doctrina tomista del unum ordinis; pendiente seleccionar pasajes (p. ej. In Ethic. I, lect. 1)."
+    },
+    {
+      "id": "C-ARG-04",
+      "afirmacion": "Argumento de compatibilidad institucional (P1-P3 ⇒ no incompatibilidad intrínseca).",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "ST-II-II-66-2",
+        "ST-II-II-77-4",
+        "ST-II-II-78-2-ad5"
+      ],
+      "certeza": "argumento",
+      "nota": "No prueba la justicia de ningún sistema completo."
+    },
+    {
+      "id": "C-ARG-05",
+      "afirmacion": "La dependencia circunstancial del valor de cambio no implica subjetivismo moral.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "COVARRUBIAS-VARIARUM",
+        "AUG-CIVDEI-XI-16"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ARG-06",
+      "afirmacion": "Argumento modal: ◇∃x(C(x)∧¬I(x)) refuta □∀x(C(x)→I(x)); prueba sólo posibilidad conceptual.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ARG-07",
+      "afirmacion": "Falacia genética aplicada simétricamente a ambas partes.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ARG-08",
+      "afirmacion": "Subordinación normativa de la economía al bien humano no implica subordinación administrativa (centralización).",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "ST-I-II-96-2",
+        "QA"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ARG-09",
+      "afirmacion": "Persona/individuo/individualismo ontológico/metodológico/egoísmo; el bien común no es suma de intereses ni poder estatal.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "CDSI"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-ANA-01",
+      "afirmacion": "Las tres razones de II-II q.66 a.2 son análogas a incentivos, costes de coordinación y conflictos sobre recursos.",
+      "tipo": "analogia_conceptual",
+      "fuentes": [
+        "ST-II-II-66-2"
+      ],
+      "certeza": "analogía",
+      "nota": "Tomás no usa estos términos."
+    },
+    {
+      "id": "C-ANA-02",
+      "afirmacion": "El caso del trigo es relevante para pensar información y expectativas de precios.",
+      "tipo": "analogia_conceptual",
+      "fuentes": [
+        "ST-II-II-77-3-ad4"
+      ],
+      "certeza": "analogía",
+      "nota": "No es marginalismo."
+    },
+    {
+      "id": "C-ANA-03",
+      "afirmacion": "La distinción mutuo/sociedad es análoga a deuda/capital propio.",
+      "tipo": "analogia_conceptual",
+      "fuentes": [
+        "ST-II-II-78-2-ad5"
+      ],
+      "certeza": "analogía",
+      "nota": ""
+    },
+    {
+      "id": "C-ANA-04",
+      "afirmacion": "Paradoja agua-diamante explicada por escasez y estimación de cantidades concretas.",
+      "tipo": "analogia_conceptual",
+      "fuentes": [
+        "SMITH-1776",
+        "OLIVI-CONTRACTIBUS"
+      ],
+      "certeza": "analogía",
+      "nota": "El gráfico de oferta y demanda es herramienta moderna."
+    },
+    {
+      "id": "C-ARI-01",
+      "afirmacion": "Aristóteles (Pol. II, 5) critica la comunidad de bienes platónica y propone propiedad privada y uso en cierto modo común.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ARIST-POL-II-5"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-ARI-02",
+      "afirmacion": "Ética a Nicómaco V distingue justicia distributiva y correctiva; Tomás llama conmutativa a la segunda.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ARIST-EN-V",
+        "ST-II-II-61-1"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-ARI-03",
+      "afirmacion": "Aristóteles: la necesidad une el intercambio; la moneda es medida convencional.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ARIST-EN-V"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-ARI-04",
+      "afirmacion": "Aristóteles distingue oikonomía y crematística ilimitada y condena el interés como lo más contrario a la naturaleza (Pol. I, 10, 1258b).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ARIST-POL-I-8-10"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-00",
+      "afirmacion": "Los temas económicos de la Summa aparecen dentro del tratado de la justicia y sus vicios opuestos (II-II qq. 57-79).",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "ST-II-II-58-1"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-01",
+      "afirmacion": "II-II q.66 a.2: potestas procurandi et dispensandi; es lícito poseer cosas propias.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-66-2"
+      ],
+      "certeza": "alta",
+      "nota": "Pendiente de cotejo literal."
+    },
+    {
+      "id": "C-TOM-02",
+      "afirmacion": "Tres razones: solicitud, orden, paz.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-66-2"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-03",
+      "afirmacion": "Uso de los bienes: no como propios sino como comunes.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-66-2"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-04",
+      "afirmacion": "La propiedad se añade al derecho natural por la razón humana (ad 1).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-66-2-ad1"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-05",
+      "afirmacion": "Lo superfluo se debe a los pobres; en necesidad extrema no hay hurto (a.7).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-66-7"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-06",
+      "afirmacion": "El comercio considerado en sí tiene 'cierta torpeza' (q.77 a.4).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-77-4"
+      ],
+      "certeza": "alta",
+      "nota": "Pasaje adverso que se muestra deliberadamente."
+    },
+    {
+      "id": "C-TOM-07",
+      "afirmacion": "La ganancia no es viciosa en sí; puede buscarse como estipendio del trabajo.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-77-4"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-08",
+      "afirmacion": "El justo precio a veces consiste en una estimación, no en un punto (q.77 a.1 ad 1).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-77-1-ad1"
+      ],
+      "certeza": "alta",
+      "nota": "Respetar el 'quandoque'."
+    },
+    {
+      "id": "C-TOM-09",
+      "afirmacion": "Caso del mercader de trigo: no obligación de justicia de revelar la llegada de otros; revelar sería virtud más abundante.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-77-3-ad4"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-10",
+      "afirmacion": "Cobrar usura en el mutuo es injusto en sí: se vende lo que no existe.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-78-1"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-11",
+      "afirmacion": "q.78 a.2 ad 5: en la sociedad el dueño conserva dominio y riesgo y puede recibir parte del lucro.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-78-2-ad5"
+      ],
+      "certeza": "alta",
+      "nota": "El encargo citaba 'respuesta tercera'; la numeración canónica es ad 5."
+    },
+    {
+      "id": "C-TOM-12",
+      "afirmacion": "Tomás admite pactar damnum emergens pero no lucrum cessans (q.78 a.2 ad 1).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-II-II-78-2-ad1"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TOM-13",
+      "afirmacion": "Antropología: libre albedrío, fin último, ley natural como participación de la ley eterna.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ST-I-83 / I-II-1"
+      ],
+      "certeza": "alta",
+      "nota": "Paráfrasis de I q.83, I-II q.1, q.91 a.2."
+    },
+    {
+      "id": "C-TOM-14",
+      "afirmacion": "La ley humana no prohíbe todos los vicios, sino los más graves y dañinos para otros (I-II q.96 a.2).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "ST-I-II-96-2"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TRA-01",
+      "afirmacion": "Entre Aquino y Salamanca intervienen autores de distintas órdenes y escuelas (dominicos, franciscanos, nominalistas).",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "SCOTO-ORD-IV-15",
+        "SUMMENHART-BIEL",
+        "BERNARDINO-ANTONINO"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TRA-02",
+      "afirmacion": "Escoto justifica la remuneración del mercader por servicio, trabajo y riesgo.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "SCOTO-ORD-IV-15"
+      ],
+      "certeza": "media-alta",
+      "nota": ""
+    },
+    {
+      "id": "C-TRA-03",
+      "afirmacion": "Olivi analiza el valor por virtuositas, raritas y complacibilitas y habla del capitale con ratio seminalis lucri.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "OLIVI-CONTRACTIBUS"
+      ],
+      "certeza": "alta (vía secundaria)",
+      "nota": ""
+    },
+    {
+      "id": "C-TRA-04",
+      "afirmacion": "Bernardino reutilizó el análisis de Olivi sin citarlo.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "OLIVI-CONTRACTIBUS",
+        "BERNARDINO-ANTONINO"
+      ],
+      "certeza": "alta (vía secundaria)",
+      "nota": "De Roover 1967; Piron."
+    },
+    {
+      "id": "C-TRA-05",
+      "afirmacion": "La tradición explica el precio por la estimación de cantidades concretas (agua/diamante, trigo en hambruna).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "OLIVI-CONTRACTIBUS",
+        "SMITH-1776"
+      ],
+      "certeza": "media",
+      "nota": "Smith formula la paradoja en WN I.4; la solución marginal es posterior."
+    },
+    {
+      "id": "C-TRA-06",
+      "afirmacion": "Agustín distingue el orden de la naturaleza de la estimación por el uso (Civ. Dei XI, 16).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "AUG-CIVDEI-XI-16"
+      ],
+      "certeza": "alta (paráfrasis)",
+      "nota": ""
+    },
+    {
+      "id": "C-SAL-01",
+      "afirmacion": "Teólogos católicos del s. XVI discutieron propiedad, precio, beneficio, valor y límites del poder antes de 1776.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "SOTO-IUSTITIA",
+        "AZPILCUETA-CAMBIOS",
+        "MOLINA-IUSTITIA",
+        "MARIANA-MONETAE",
+        "GRICE-1952"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-SAL-02",
+      "afirmacion": "Llegada de plata americana por Sevilla, subida de precios en Castilla, ferias de Medina del Campo.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "GRICE-1952",
+        "GRICE-1978"
+      ],
+      "certeza": "alta",
+      "nota": "Añadir E. J. Hamilton, American Treasure and the Price Revolution in Spain (1934) como fuente de historia económica."
+    },
+    {
+      "id": "C-SAL-03",
+      "afirmacion": "La Escuela de Salamanca no es homogénea; comenta la Suma en lugar de las Sentencias; incluye dominicos y jesuitas.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "GRICE-1952",
+        "DECOCK-2013"
+      ],
+      "certeza": "alta",
+      "nota": "Sustitución de las Sentencias por la Suma: Vitoria, c. 1526 (a cotejar)."
+    },
+    {
+      "id": "C-VIT-01",
+      "afirmacion": "Vitoria: los indios eran verdaderos dueños; rechaza títulos ilegítimos; ius communicationis incluye comercio.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "VITORIA-DE-INDIS"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-VIT-02",
+      "afirmacion": "El ius communicationis podía justificar intervención si se impedía; Vitoria limita, no impugna del todo, la conquista.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "VITORIA-DE-INDIS"
+      ],
+      "certeza": "alta",
+      "nota": "Contextualización crítica exigida por el encargo."
+    },
+    {
+      "id": "C-SOT-01",
+      "afirmacion": "Soto: precio por estimación común sin tasa; el dinero vale más donde escasea.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "SOTO-IUSTITIA",
+        "GRICE-1952"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-AZP-01",
+      "afirmacion": "Azpilcueta (1556, cap. 12 n. 51): donde falta dinero, bienes y trabajo valen menos dinero.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "AZPILCUETA-CAMBIOS"
+      ],
+      "certeza": "media-alta",
+      "nota": "Texto conocido vía Grice-Hutchinson; cotejar princeps."
+    },
+    {
+      "id": "C-AZP-02",
+      "afirmacion": "Antecedente de la teoría cuantitativa, no idéntico a sus versiones modernas.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "GRICE-1952",
+        "SCHUMPETER-HEA"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-COV-01",
+      "afirmacion": "Covarrubias: el valor depende de la estimación humana, no de la naturaleza de la cosa (lib. II, cap. 3, n. 4).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "COVARRUBIAS-VARIARUM"
+      ],
+      "certeza": "media",
+      "nota": "Texto latino NO cotejado; se narra explícitamente 'según la tradición historiográfica'."
+    },
+    {
+      "id": "C-MER-01",
+      "afirmacion": "Mercado: precios varían con abundancia/falta de mercancías, compradores, vendedores y dinero; crítico de abusos.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "MERCADO-SUMA"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-MOL-01",
+      "afirmacion": "Molina: precio justo natural por estimación común, no por costes; influido por abundancia, número de agentes, dinero.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "MOLINA-IUSTITIA"
+      ],
+      "certeza": "alta (vía secundaria)",
+      "nota": "Número de disputación pendiente."
+    },
+    {
+      "id": "C-MAR-01",
+      "afirmacion": "Mariana: el rey no es dueño de los bienes de los súbditos; alterar la moneda es tributo que exige consentimiento.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "MARIANA-MONETAE",
+        "MARIANA-DE-REGE"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-MAR-02",
+      "afirmacion": "De monetae mutatione (1609) le valió un proceso y reclusión temporal.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "MARIANA-MONETAE"
+      ],
+      "certeza": "alta",
+      "nota": "Duración exacta de la reclusión a documentar."
+    },
+    {
+      "id": "C-MAR-03",
+      "afirmacion": "Diferencias entre el contexto de Mariana y la política monetaria contemporánea.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-SUA-01",
+      "afirmacion": "Suárez: poder en la comunidad, transferido al gobernante; metafísica propia distinta del tomismo estricto.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "SUAREZ-LEGIBUS"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-LES-01",
+      "afirmacion": "Lessius, jesuita en Lovaina, analizó seguros, cambios, lucro cesante y riesgo; escolástica tardía, no Salamanca.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "LESSIUS-IUSTITIA",
+        "DECOCK-2013"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-LUG-01",
+      "afirmacion": "La frase atribuida a Lugo sobre el precio matemático conocido sólo por Dios NO se muestra hasta cotejarla.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "LUGO-IUSTITIA"
+      ],
+      "certeza": "no verificada",
+      "nota": "El guion sólo menciona la atribución como tal."
+    },
+    {
+      "id": "C-GEN-00",
+      "afirmacion": "Protocolo de evidencia de cuatro niveles.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "metodología",
+      "nota": ""
+    },
+    {
+      "id": "C-GEN-01",
+      "afirmacion": "Grocio cita a Vitoria, Covarrubias, Molina y Lessius.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "GROCIO-1625"
+      ],
+      "certeza": "alta",
+      "nota": "Localizar pasajes concretos (p. ej. lib. II, cap. 12 sobre contratos)."
+    },
+    {
+      "id": "C-GEN-02",
+      "afirmacion": "Cadena Grocio → Pufendorf → Carmichael → Hutcheson → Smith.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "PUFENDORF-1672",
+        "SMITH-1776"
+      ],
+      "certeza": "alta",
+      "nota": "Bibliografía: Hont & Ignatieff (eds.), Wealth and Virtue (1983); J. Moore & M. Silverthorne."
+    },
+    {
+      "id": "C-GEN-03",
+      "afirmacion": "Cantillon, Turgot, Say y Menger: semejanza conceptual con los escolásticos, sin prueba de lectura directa.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "CANTILLON-TURGOT-SAY",
+        "MENGER-1871"
+      ],
+      "certeza": "media",
+      "nota": ""
+    },
+    {
+      "id": "C-GEN-04",
+      "afirmacion": "Böhm-Bawerk estudió la doctrina canonista del interés; Menger→Böhm-Bawerk/Mises→Hayek; Hayek dirigió a Grice-Hutchinson.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "BOHM-1884",
+        "HAYEK-MISES",
+        "GRICE-1952"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-GEN-05",
+      "afirmacion": "Tesis de que los escolásticos españoles fundaron el liberalismo económico / la escuela austriaca.",
+      "tipo": "hipotesis_discutida",
+      "fuentes": [
+        "HAYEK-MISES",
+        "CHAFUEN-2003"
+      ],
+      "certeza": "discutida",
+      "nota": "Atribución a Hayek en conversación, vía Huerta de Soto: no verificada."
+    },
+    {
+      "id": "C-GEN-06",
+      "afirmacion": "Diferencias antropológicas entre escolástica y economía moderna.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-GEN-07",
+      "afirmacion": "Tomás recibe y comenta a Aristóteles (Sententia libri Ethicorum, Sententia libri Politicorum).",
+      "tipo": "hecho_documentado",
+      "fuentes": [],
+      "certeza": "alta",
+      "nota": "Añadir fuentes de los comentarios en sources.json."
+    },
+    {
+      "id": "C-HIS-01",
+      "afirmacion": "Schumpeter considera a los escolásticos tardíos los 'fundadores' de la economía científica; Grice-Hutchinson recuperó los textos.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "SCHUMPETER-HEA",
+        "GRICE-1952"
+      ],
+      "certeza": "alta",
+      "nota": "Cita literal pendiente."
+    },
+    {
+      "id": "C-WEB-01",
+      "afirmacion": "Weber reconoce empresas capitalistas en China, India, Babilonia, Antigüedad y Edad Media.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "WEBER-PE"
+      ],
+      "certeza": "alta",
+      "nota": "Vorbemerkung (1920); cotejar traducción."
+    },
+    {
+      "id": "C-WEB-02",
+      "afirmacion": "Weber rechaza la tesis de que el capitalismo como sistema sea creación de la Reforma.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "WEBER-PE"
+      ],
+      "certeza": "alta",
+      "nota": "Cap. 3; cotejar traducción."
+    },
+    {
+      "id": "C-WEB-03",
+      "afirmacion": "Sombart: moral escolástica favorable a la racionalidad económica.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "SOMBART-1902"
+      ],
+      "certeza": "media-alta",
+      "nota": ""
+    },
+    {
+      "id": "C-WEB-04",
+      "afirmacion": "Fanfani: espíritu capitalista precoz en ámbitos católicos pero contrario a la ética católica.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "FANFANI-1934"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-WEB-05",
+      "afirmacion": "De Roover, Braudel, Le Goff, Novak, Stark: posiciones resumidas.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "DEROOVER-1958",
+        "DEROOVER-MEDICI",
+        "BRAUDEL-1979",
+        "LEGOFF",
+        "NOVAK-1993",
+        "STARK-2005"
+      ],
+      "certeza": "alta",
+      "nota": "Stark: hipótesis muy discutida."
+    },
+    {
+      "id": "C-WEB-06",
+      "afirmacion": "Instituciones comerciales y bancarias anteriores a 1517 (commenda, partida doble, Medici, Pacioli 1494).",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "DEROOVER-MEDICI"
+      ],
+      "certeza": "alta",
+      "nota": "Fecha de registros genoveses en partida doble (1340) a cotejar."
+    },
+    {
+      "id": "C-WEB-07",
+      "afirmacion": "Conclusión: antecedentes católicos impiden reducir la genealogía al protestantismo sin excluir influencias protestantes.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "WEBER-PE"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-MAG-01",
+      "afirmacion": "Rerum novarum: propiedad privada, salario justo, asociación obrera, deberes del Estado.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "RN"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-MAG-02",
+      "afirmacion": "Quadragesimo anno: subsidiariedad (n. 79) y límites de la libre concurrencia.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "QA"
+      ],
+      "certeza": "alta",
+      "nota": "Números a cotejar."
+    },
+    {
+      "id": "C-MAG-03",
+      "afirmacion": "Centesimus annus 42: dos sentidos de capitalismo.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "CA-42"
+      ],
+      "certeza": "alta",
+      "nota": "Cotejar letra por letra con vatican.va."
+    },
+    {
+      "id": "C-MAG-04",
+      "afirmacion": "Caritas in veritate y Francisco: lógica del don; crítica a la economía de la exclusión.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "CIV",
+        "EG-FT"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-REC-01",
+      "afirmacion": "Grice-Hutchinson (1952), Novak (1982), Chafuen (1986/2003), Rhonheimer: recuperación contemporánea.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "GRICE-1952",
+        "NOVAK-1982",
+        "CHAFUEN-2003",
+        "RHONHEIMER"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-REC-02",
+      "afirmacion": "Novak: capitalismo democrático como sistema tripartito.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "NOVAK-1982"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-REC-03",
+      "afirmacion": "Críticas habituales a estas lecturas (anacronismo, selectividad).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [],
+      "certeza": "media",
+      "nota": "Añadir referencias críticas concretas (p. ej. reseñas académicas de Chafuen y Novak)."
+    },
+    {
+      "id": "C-OBJ-01",
+      "afirmacion": "Reconstrucción de la objeción fuerte (capitalismo ⇒ inmanentismo).",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": "Steelman propio; no se atribuye a un autor concreto."
+    },
+    {
+      "id": "C-OBJ-02",
+      "afirmacion": "Chesterton, Belloc, Maritain, Fanfani y MacIntyre formulan críticas católicas o afines al capitalismo.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "CHESTERTON-1926",
+        "BELLOC-1912",
+        "MARITAIN-1936",
+        "FANFANI-1934",
+        "MACINTYRE"
+      ],
+      "certeza": "media-alta",
+      "nota": "Pasajes de Maritain y MacIntyre por localizar."
+    },
+    {
+      "id": "C-OBJ-03",
+      "afirmacion": "No se ha localizado fuente primaria de una condena del capitalismo por Fabro; no se le atribuye.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "FABRO"
+      ],
+      "certeza": "verificado como no localizado",
+      "nota": ""
+    },
+    {
+      "id": "C-DIS-01",
+      "afirmacion": "Distributismo: extender la propiedad productiva; preocupaciones legítimas.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "BELLOC-1912",
+        "BELLOC-1936",
+        "CHESTERTON-1926"
+      ],
+      "certeza": "alta",
+      "nota": "La frase 'demasiado pocos capitalistas' es paráfrasis de una idea de Chesterton; localizar texto exacto antes de presentarla como cita."
+    },
+    {
+      "id": "C-DIS-02",
+      "afirmacion": "La defensa tomista de la propiedad no prescribe una distribución concreta; la justicia distributiva es proporcional.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "ST-II-II-66-2",
+        "ST-II-II-61-1"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-DIS-03",
+      "afirmacion": "Rerum novarum exige salario justo, no la abolición del salario; no se ha identificado documento magisterial que imponga el distributismo.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "RN",
+        "QA",
+        "CA-42"
+      ],
+      "certeza": "alta",
+      "nota": "Búsqueda negativa: debe documentarse el método de búsqueda."
+    },
+    {
+      "id": "C-DIS-04",
+      "afirmacion": "Preguntas empíricas sobre escala, financiación y coordinación.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-DIS-05",
+      "afirmacion": "Tabla comparativa de modelos.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "NOVAK-1982",
+        "QA",
+        "BELLOC-1912"
+      ],
+      "certeza": "media",
+      "nota": "Simplificación didáctica."
+    },
+    {
+      "id": "C-SIN-01",
+      "afirmacion": "Condiciones normativas de una economía de mercado compatible con el catolicismo.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "CDSI",
+        "CA-42",
+        "RN",
+        "QA",
+        "CIV",
+        "EG-FT"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-SIN-02",
+      "afirmacion": "Mercado como instrumento frente a mercado como criterio absoluto.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "CA-42"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    },
+    {
+      "id": "C-CON-01",
+      "afirmacion": "Tomás no fue un economista capitalista ni un enemigo de propiedad, comercio y beneficio; los escolásticos tardíos ocupan un lugar importante en la historia del pensamiento económico.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ST-II-II-66-2",
+        "ST-II-II-77-4",
+        "SCHUMPETER-HEA",
+        "GRICE-1952"
+      ],
+      "certeza": "alta",
+      "nota": ""
+    },
+    {
+      "id": "C-CON-02",
+      "afirmacion": "El mercado puede subordinarse a la moral como instrumento.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "CA-42"
+      ],
+      "certeza": "argumento",
+      "nota": ""
+    }
+  ]
+}

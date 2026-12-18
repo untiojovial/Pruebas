@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "descripcion": "Manifiesto de recursos audiovisuales. Ninguna imagen generada se presenta como documento histórico. Las imágenes de archivo 'pendiente' deben descargarse de la institución indicada, verificar su licencia (dominio público o CC) y registrarse con estado 'disponible'.",
+    "naturalezas": ["documento_historico", "obra_de_arte_historica", "fotografia", "recreacion", "generado_por_codigo", "composicion_original"]
+  },
+  "assets": [
+    {"id": "musica-ambiente", "ruta": "audio/music/ambiente.wav", "naturaleza": "composicion_original", "licencia": "Original de la producción (scripts/generate_music.py)", "origen": "Generado por código; sin muestras de terceros", "estado": "disponible"},
+    {"id": "codice-procedural", "naturaleza": "generado_por_codigo", "licencia": "Original", "origen": "src/components/ManuscriptViewer.tsx", "estado": "disponible", "rotulo_en_pantalla": "Recreación ilustrativa de un códice"},
+    {"id": "moneda-heraldica", "naturaleza": "generado_por_codigo", "licencia": "Original", "origen": "src/components/CastilianCoin.tsx · no reproduce ninguna pieza concreta", "estado": "disponible", "rotulo_en_pantalla": "Recreación ilustrativa"},
+    {"id": "mapa-esquematico", "naturaleza": "generado_por_codigo", "licencia": "Original", "origen": "src/components/TradeMap.tsx · proyección equirectangular sin costas", "estado": "disponible", "rotulo_en_pantalla": "Esquema cartográfico ilustrativo"},
+    {"id": "retrato-tomas", "ruta": "assets/portraits/tomas_de_aquino.jpg", "naturaleza": "obra_de_arte_historica", "licencia": "Dominio público (verificar)", "origen": "Candidato: Carlo Crivelli, Santo Tomás de Aquino (1476), National Gallery, Londres · o Francisco de Zurbarán, Apoteosis de santo Tomás (1631), Museo de Bellas Artes de Sevilla", "estado": "pendiente", "descripcion": "Retrato de santo Tomás de Aquino"},
+    {"id": "salamanca-escuelas", "ruta": "assets/images/salamanca_escuelas_mayores.jpg", "naturaleza": "fotografia", "licencia": "CC BY-SA o propia (verificar)", "origen": "Fachada de las Escuelas Mayores, Universidad de Salamanca", "estado": "pendiente", "descripcion": "Universidad de Salamanca"},
+    {"id": "summa-incunable", "ruta": "assets/manuscripts/summa_secunda_secundae.jpg", "naturaleza": "documento_historico", "licencia": "Según la biblioteca digital (verificar)", "origen": "Candidato: edición incunable de la Secunda Secundae en la Biblioteca Digital Hispánica (BNE) o en la Biblioteca Apostólica Vaticana", "estado": "pendiente", "descripcion": "Folio de la Secunda Secundae, q. 66"},
+    {"id": "azpilcueta-1556", "ruta": "assets/manuscripts/azpilcueta_cambios_1556.jpg", "naturaleza": "documento_historico", "licencia": "Dominio público (verificar)", "origen": "Portada de la edición de Salamanca 1556 (BNE / Biblioteca Digital Hispánica)", "estado": "pendiente", "descripcion": "Comentario resolutorio de cambios"},
+    {"id": "mercado-1571", "ruta": "assets/manuscripts/mercado_suma_1571.jpg", "naturaleza": "documento_historico", "licencia": "Dominio público (verificar)", "origen": "Portada de la Suma de tratos y contratos, Sevilla 1571 (BNE)", "estado": "pendiente"},
+    {"id": "mariana-1609", "ruta": "assets/manuscripts/mariana_tractatus_1609.jpg", "naturaleza": "documento_historico", "licencia": "Dominio público (verificar)", "origen": "Portada de Tractatus VII, Colonia 1609", "estado": "pendiente"},
+    {"id": "smith-retrato", "ruta": "assets/portraits/adam_smith.jpg", "naturaleza": "obra_de_arte_historica", "licencia": "Dominio público (verificar)", "origen": "Candidato: medallón de James Tassie (1787), Scottish National Portrait Gallery", "estado": "pendiente"},
+    {"id": "juan-pablo-ii", "ruta": "assets/portraits/juan_pablo_ii.jpg", "naturaleza": "fotografia", "licencia": "Requiere licencia (Servizio Fotografico Vaticano / agencia) o CC verificada", "origen": "Fotografía oficial", "estado": "pendiente"},
+    {"id": "revolucion-industrial", "ruta": "assets/images/revolucion_industrial.jpg", "naturaleza": "obra_de_arte_historica", "licencia": "Dominio público (verificar)", "origen": "Grabado o pintura del s. XIX (p. ej. Coalbrookdale by Night, P. J. de Loutherbourg, 1801)", "estado": "pendiente"}
+  ]
+}
