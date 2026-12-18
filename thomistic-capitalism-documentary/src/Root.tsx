@@ -1,5 +1,5 @@
 import React from 'react';
-import {Composition, Folder, Still} from 'remotion';
+import {Composition, Folder} from 'remotion';
 import './styles/fonts';
 import {CAPITULOS, duracionFrames, framesCapitulo, framesTotal} from './data/storyboard';
 import {VERTICAL} from './data/vertical';
@@ -48,6 +48,6 @@ export const RemotionRoot: React.FC = () => (
           defaultProps={{s, borrador: true, subtitulos: true}} />
       ))}
     </Folder>
-    <Still id="Miniatura" component={TitleSequence} width={1280} height={720} />
+    <Composition id="Miniatura" component={TitleSequence} durationInFrames={240} fps={FPS} width={W} height={H} />
   </>
 );

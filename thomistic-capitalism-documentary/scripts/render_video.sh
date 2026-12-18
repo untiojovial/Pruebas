@@ -28,6 +28,6 @@ case "${1:-borrador}" in
   vertical)   npx remotion render src/index.ts Vertical output/documentary_vertical.mp4 "${COMUN[@]}" ;;
   fragmentos) for id in $(node -e "import('./src/data/fragmentos.ts').then(m=>console.log(m.FRAGMENTOS.map(f=>f.id).join(' ')))" 2>/dev/null || npx tsx -e "import {FRAGMENTOS} from './src/data/fragmentos'; console.log(FRAGMENTOS.map(f=>f.id).join(' '))"); do
                 mkdir -p output/fragmentos; npx remotion render src/index.ts "Frag-$id" "output/fragmentos/$id.mp4" "${COMUN[@]}"; done ;;
-  miniatura)  npx remotion still src/index.ts Miniatura output/thumbnail.png "${BR[@]}" --scale=1 ;;
+  miniatura)  npx remotion still src/index.ts Miniatura output/thumbnail.png --frame=200 "${BR[@]}" --scale=0.6667 ;;
   *) echo "modo desconocido: $1"; exit 1 ;;
 esac
