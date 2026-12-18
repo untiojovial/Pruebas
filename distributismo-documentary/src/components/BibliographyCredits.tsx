@@ -12,7 +12,14 @@ type S = {id: string; autor: string; obra: string; anio_original?: string; estad
 export const BibliographyCredits: React.FC<{borrador: boolean}> = ({borrador}) => {
   const f = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
-  const lista = (fuentes.sources as S[]).filter((s) => s.estado_cotejo !== 'no-verificada' || borrador);
+  const vistos = new Set<string>();
+  // una línea por obra (varios pasajes de un mismo libro se agrupan)
+  const lista = (fuentes.sources as S[]).filter((s) => s.estado_cotejo !== 'no-verificada' || borrador).filter((s) => {
+    const k = `${s.autor}|${s.obra.replace(/,\s*\d.*$/, '')}`;
+    if (vistos.has(k)) return false;
+    vistos.add(k);
+    return true;
+  });
   const alto = lista.length * 62 + 900;
   const y = interpolate(f, [0, durationInFrames], [1080, -alto + 1080]);
   return (

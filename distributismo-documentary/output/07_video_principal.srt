@@ -1,0 +1,2687 @@
+1
+00:00:00,000 --> 00:00:01,900
+Clara sabe reparar esta máquina.
+
+2
+00:00:01,900 --> 00:00:04,267
+Sabe por qué se ha parado, cuánto cuesta
+
+3
+00:00:04,267 --> 00:00:06,700
+una hora sin producir y qué pieza hay que
+
+4
+00:00:06,700 --> 00:00:07,167
+cambiar.
+
+5
+00:00:07,167 --> 00:00:11,200
+Lo que no tiene son los seiscientos mil euros que cuesta instalarla.
+
+6
+00:00:12,300 --> 00:00:15,733
+Una empresa le ofrece un salario digno, participación
+
+7
+00:00:15,733 --> 00:00:19,400
+en resultados y libertad para invertir sus ahorros donde
+
+8
+00:00:19,400 --> 00:00:19,967
+prefiera.
+
+9
+00:00:19,967 --> 00:00:23,667
+Otra le propone entrar como socia, votar las decisiones y
+
+10
+00:00:23,667 --> 00:00:27,433
+aportar una parte importante del dinero que guarda para su
+
+11
+00:00:27,433 --> 00:00:27,967
+familia.
+
+12
+00:00:27,967 --> 00:00:29,467
+Clara elige la primera.
+
+13
+00:00:29,467 --> 00:00:34,400
+Quiero que alguien me explique qué principio de santo Tomás acaba de violar.
+
+14
+00:00:35,500 --> 00:00:38,067
+Si has pensado que Chesterton la obligaría
+
+15
+00:00:38,067 --> 00:00:40,667
+a comprar la máquina, te voy a complicar el
+
+16
+00:00:40,667 --> 00:00:41,267
+argumento.
+
+17
+00:00:41,267 --> 00:00:43,567
+Chesterton conocía una razón excelente
+
+18
+00:00:43,567 --> 00:00:45,833
+para que Clara invirtiera fuera de su
+
+19
+00:00:45,833 --> 00:00:46,300
+empresa.
+
+20
+00:00:46,300 --> 00:00:50,433
+La dejó escrita: algunos distributistas, cuenta, creen que el obrero
+
+21
+00:00:50,433 --> 00:00:54,567
+sería más independiente si su pequeño capital estuviera invertido en
+
+22
+00:00:54,567 --> 00:00:55,233
+otra parte.
+
+23
+00:00:55,233 --> 00:00:59,067
+Todos coinciden, añade, en que debe tener capital que invertir.
+
+24
+00:01:00,167 --> 00:01:02,400
+Por eso merece la pena discutir con él.
+
+25
+00:01:02,400 --> 00:01:05,600
+Y queda una segunda pregunta abierta: si el gran enemigo
+
+26
+00:01:05,600 --> 00:01:08,867
+de Belloc era la dependencia, ¿qué ocurre cuando el dueño
+
+27
+00:01:08,867 --> 00:01:11,900
+de la tienda depende más de un solo cliente que Clara
+
+28
+00:01:11,900 --> 00:01:12,533
+de su jefe?
+
+29
+00:01:13,633 --> 00:01:17,267
+Antes de contestar a nadie, hay que dejarle hablar entero.
+
+30
+00:01:17,267 --> 00:01:21,367
+Esta es la mejor versión del argumento contrario que sé construir.
+
+31
+00:01:22,467 --> 00:01:26,600
+Podéis concederme la propiedad privada sobre el papel y organizar
+
+32
+00:01:26,600 --> 00:01:30,433
+la sociedad de tal manera que mi hijo jamás pueda comprar un
+
+33
+00:01:30,433 --> 00:01:30,900
+taller.
+
+34
+00:01:30,900 --> 00:01:34,400
+Si unas pocas empresas deciden quién accede al crédito,
+
+35
+00:01:34,400 --> 00:01:37,967
+quién puede distribuir mercancías y bajo qué condiciones
+
+36
+00:01:37,967 --> 00:01:41,867
+se consigue trabajo, darme libertad contractual apenas altera
+
+37
+00:01:41,867 --> 00:01:42,633
+mi posición.
+
+38
+00:01:42,633 --> 00:01:47,600
+Puedo elegir a quién pedir permiso para vivir, pero sigo teniendo que pedirlo.
+
+39
+00:01:48,700 --> 00:01:52,700
+Una familia debe sostener a sus miembros, educar a sus hijos,
+
+40
+00:01:52,700 --> 00:01:57,000
+cuidar a sus mayores y transmitir algo a la generación siguiente.
+
+41
+00:01:57,000 --> 00:01:59,500
+Son obligaciones anteriores al Estado.
+
+42
+00:01:59,500 --> 00:02:03,633
+Si el régimen económico hace materialmente imposible cumplirlas
+
+43
+00:02:03,633 --> 00:02:07,267
+con independencia, hay razones de justicia para cambiar
+
+44
+00:02:07,267 --> 00:02:11,400
+el régimen, aunque cada compraventa aislada parezca voluntaria.
+
+45
+00:02:12,500 --> 00:02:16,433
+Belloc ofrece una respuesta institucional: corregir las fuerzas
+
+46
+00:02:16,433 --> 00:02:20,333
+que concentran, proteger el patrimonio recuperado, favorecer al
+
+47
+00:02:20,333 --> 00:02:24,500
+pequeño patrono y repartir el dominio de las empresas que necesitan
+
+48
+00:02:24,500 --> 00:02:25,267
+gran escala.
+
+49
+00:02:25,267 --> 00:02:29,733
+La ley ya interviene cuando garantiza contratos, sociedades y herencias.
+
+50
+00:02:29,733 --> 00:02:34,667
+¿Por qué sería neutral proteger al acreedor y arbitrario proteger a la familia?
+
+51
+00:02:34,667 --> 00:02:38,333
+Quien rechace el distributismo tendrá que ofrecer una forma
+
+52
+00:02:38,333 --> 00:02:41,767
+más convincente de impedir que la libertad económica de
+
+53
+00:02:41,767 --> 00:02:45,167
+unos pocos se convierta en el gobierno privado de todos
+
+54
+00:02:45,167 --> 00:02:45,800
+los demás.
+
+55
+00:02:46,900 --> 00:02:49,667
+Es un argumento serio, y tiene base textual.
+
+56
+00:02:49,667 --> 00:02:52,867
+En un ensayo sobre la propiedad, Belloc escribe que
+
+57
+00:02:52,867 --> 00:02:56,300
+cobrar un salario suficiente no es lo mismo que poseer,
+
+58
+00:02:56,300 --> 00:02:59,300
+porque quien paga el salario controla a quien lo
+
+59
+00:02:59,300 --> 00:02:59,767
+recibe.
+
+60
+00:02:59,767 --> 00:03:03,000
+Y que todo el sentido de la propiedad es la libertad
+
+61
+00:03:03,000 --> 00:03:06,333
+económica que concede al individuo o a la familia que
+
+62
+00:03:06,333 --> 00:03:06,900
+la posee.
+
+63
+00:03:08,000 --> 00:03:10,667
+Si mi tesis fuera que Belloc nunca formuló
+
+64
+00:03:10,667 --> 00:03:13,233
+un programa económico, acabaría de quedar
+
+65
+00:03:13,233 --> 00:03:13,800
+refutado.
+
+66
+00:03:13,800 --> 00:03:16,733
+Tiene un diagnóstico, unos fines, instrumentos
+
+67
+00:03:16,733 --> 00:03:19,633
+de transición e instituciones de conservación.
+
+68
+00:03:19,633 --> 00:03:22,667
+Así que separemos cuatro afirmaciones distintas.
+
+69
+00:03:23,767 --> 00:03:29,467
+Concedo la A. Concedo la B. La C exige una comparación que todavía no hemos visto.
+
+70
+00:03:29,467 --> 00:03:33,567
+Y la D necesita una premisa que no aparece en ningún texto.
+
+71
+00:03:33,567 --> 00:03:36,967
+Si un defensor de Belloc nunca ha sostenido la D,
+
+72
+00:03:36,967 --> 00:03:40,367
+la retiro de su boca y discutimos la C, que es lo
+
+73
+00:03:40,367 --> 00:03:41,200
+interesante.
+
+74
+00:03:41,200 --> 00:03:45,167
+Lo que sería deshonesto es exigir una prueba de necesidad
+
+75
+00:03:45,167 --> 00:03:49,400
+universal a quien solo ha hecho una recomendación prudencial.
+
+76
+00:03:50,500 --> 00:03:54,500
+Media discusión desaparece cuando se definen los términos.
+
+77
+00:03:54,500 --> 00:03:56,300
+La otra media empieza ahí.
+
+78
+00:03:57,400 --> 00:04:02,367
+Chesterton lo dice con una precisión que muchos de sus lectores olvidan.
+
+79
+00:04:02,367 --> 00:04:06,667
+Si capitalismo significa propiedad privada, él es capitalista.
+
+80
+00:04:06,667 --> 00:04:09,567
+Si significa capital, todo el mundo lo es.
+
+81
+00:04:09,567 --> 00:04:13,800
+Pero si significa esa situación concreta en la que el capital
+
+82
+00:04:13,800 --> 00:04:18,167
+solo llega a la masa en forma de salario, entonces sí significa
+
+83
+00:04:18,167 --> 00:04:18,500
+algo.
+
+84
+00:04:18,500 --> 00:04:21,000
+Y propone otro nombre: proletarismo.
+
+85
+00:04:22,100 --> 00:04:23,667
+Atención al condicional.
+
+86
+00:04:23,667 --> 00:04:27,433
+Chesterton no defiende aquí el capitalismo contemporáneo:
+
+87
+00:04:27,433 --> 00:04:31,200
+critica que la mayoría solo tenga salario porque no tiene
+
+88
+00:04:31,200 --> 00:04:31,733
+capital.
+
+89
+00:04:31,733 --> 00:04:34,767
+Y eso impone una prueba de honestidad a ambos.
+
+90
+00:04:34,767 --> 00:04:37,467
+Si llamo capitalismo a cualquier economía
+
+91
+00:04:37,467 --> 00:04:40,300
+con propiedad privada, gano por definición.
+
+92
+00:04:40,300 --> 00:04:43,667
+Si el distributista llama distributismo a cualquier
+
+93
+00:04:43,667 --> 00:04:46,633
+proyecto con más propietarios, hace lo mismo.
+
+94
+00:04:47,733 --> 00:04:52,933
+El debate real empieza cuando dos personas que quieren más familias propietarias
+
+95
+00:04:52,933 --> 00:04:58,033
+discrepan sobre quién puede invertir, quién manda, quién soporta las pérdidas,
+
+96
+00:04:58,033 --> 00:05:02,600
+qué tamaño puede alcanzar la empresa y hasta dónde debe llegar la ley.
+
+97
+00:05:02,600 --> 00:05:04,567
+Fijaos en la máquina de Clara.
+
+98
+00:05:04,567 --> 00:05:07,367
+Va a quedarse quieta durante todo el vídeo.
+
+99
+00:05:07,367 --> 00:05:09,767
+Lo que cambia son estas cuatro capas.
+
+100
+00:05:10,867 --> 00:05:14,267
+Chesterton tiene una razón más honda que la económica.
+
+101
+00:05:14,267 --> 00:05:18,333
+La propiedad, escribe, es sencillamente el arte de la democracia:
+
+102
+00:05:18,333 --> 00:05:21,900
+que cada hombre tenga algo que pueda moldear a su imagen.
+
+103
+00:05:21,900 --> 00:05:25,100
+Por eso los grandes magnates son, para él, enemigos
+
+104
+00:05:25,100 --> 00:05:28,167
+de la propiedad: enemigos de sus propios límites.
+
+105
+00:05:28,167 --> 00:05:31,233
+Poseer una casa, tener una participación en bolsa
+
+106
+00:05:31,233 --> 00:05:34,800
+y gobernar una empresa realizan bienes humanos distintos.
+
+107
+00:05:34,800 --> 00:05:39,633
+Reducir este argumento al valor del jardín sería no haber entendido el libro.
+
+108
+00:05:40,733 --> 00:05:44,367
+Belloc, en cambio, define con la precisión de un jurista.
+
+109
+00:05:44,367 --> 00:05:48,833
+El Estado servil es aquel en el que un número considerable de familias
+
+110
+00:05:48,833 --> 00:05:53,500
+e individuos está obligado por el derecho positivo a trabajar en provecho
+
+111
+00:05:53,500 --> 00:05:54,067
+de otros.
+
+112
+00:05:54,067 --> 00:05:58,100
+Y lee la frase siguiente, que casi nadie cita: no es servil una
+
+113
+00:05:58,100 --> 00:06:02,767
+sociedad en la que se trabaja, indirectamente, por miedo a la indigencia.
+
+114
+00:06:02,767 --> 00:06:05,833
+La frontera, dice, está en la coacción jurídica.
+
+115
+00:06:06,933 --> 00:06:08,467
+Retened esta definición.
+
+116
+00:06:08,467 --> 00:06:13,500
+En una conferencia posterior, Belloc describe su sociedad como una de esclavos
+
+117
+00:06:13,500 --> 00:06:18,333
+asalariados, en la que un hombre teme perder su empleo más que ninguna otra
+
+118
+00:06:18,333 --> 00:06:18,667
+cosa.
+
+119
+00:06:18,667 --> 00:06:21,867
+No es una contradicción: es una analogía polémica,
+
+120
+00:06:21,867 --> 00:06:24,633
+no la categoría jurídica de mil novecientos
+
+121
+00:06:24,633 --> 00:06:24,967
+doce.
+
+122
+00:06:24,967 --> 00:06:28,500
+Y el argumento del Estado servil depende de la segunda.
+
+123
+00:06:29,600 --> 00:06:33,000
+Hay una genealogía muy repetida: Locke inventa
+
+124
+00:06:33,000 --> 00:06:36,800
+el capitalismo y el dinero bendice la concentración.
+
+125
+00:06:36,800 --> 00:06:38,500
+Merece leerse despacio.
+
+126
+00:06:39,600 --> 00:06:43,700
+En el parágrafo cincuenta del Segundo tratado, Locke sostiene que los
+
+127
+00:06:43,700 --> 00:06:47,833
+hombres, al dar valor al oro y a la plata por un consentimiento tácito
+
+128
+00:06:47,833 --> 00:06:51,800
+y voluntario, han aceptado una posesión desproporcionada y desigual
+
+129
+00:06:51,800 --> 00:06:52,567
+de la tierra.
+
+130
+00:06:52,567 --> 00:06:55,833
+La pregunta católica es legítima: ¿hasta dónde llega el
+
+131
+00:06:55,833 --> 00:06:59,800
+consentimiento de quien nace siglos después sin bienes productivos?
+
+132
+00:06:59,800 --> 00:07:04,300
+Puedo rechazar que el consentimiento al dinero santifique cualquier reparto.
+
+133
+00:07:05,400 --> 00:07:09,200
+Pero hay cuatro afirmaciones que no se siguen unas de otras.
+
+134
+00:07:09,200 --> 00:07:13,600
+Que Locke justifica posesiones desiguales se discute leyendo el texto.
+
+135
+00:07:13,600 --> 00:07:17,700
+Que sus ideas influyeron en ciertas instituciones exige historia.
+
+136
+00:07:17,700 --> 00:07:22,233
+Que esas instituciones concentraron la riqueza exige mecanismos y datos.
+
+137
+00:07:22,233 --> 00:07:26,300
+Y que toda economía de empresa necesite aceptar la justificación
+
+138
+00:07:26,300 --> 00:07:30,133
+de Locke exige una conexión conceptual que nadie ha mostrado.
+
+139
+00:07:31,233 --> 00:07:34,900
+Y es el propio Belloc quien complica la genealogía simple.
+
+140
+00:07:34,900 --> 00:07:38,700
+En El Estado servil, el gran despojo de la propiedad inglesa
+
+141
+00:07:38,700 --> 00:07:42,667
+empieza con la disolución de los monasterios y la concentración
+
+142
+00:07:42,667 --> 00:07:46,467
+de tierras bajo los Tudor, más de un siglo antes del Segundo
+
+143
+00:07:46,467 --> 00:07:46,967
+tratado.
+
+144
+00:07:46,967 --> 00:07:50,700
+Locke pudo racionalizar después, pero no explica el origen.
+
+145
+00:07:50,700 --> 00:07:54,033
+Así que pregunto: si dos familias juntan sus ahorros,
+
+146
+00:07:54,033 --> 00:07:58,200
+abren una empresa y contratan a una tercera persona en condiciones
+
+147
+00:07:58,200 --> 00:08:02,433
+justas, ¿qué premisa de Locke necesito aceptar para que ese acuerdo
+
+148
+00:08:02,433 --> 00:08:03,133
+sea lícito?
+
+149
+00:08:04,233 --> 00:08:09,233
+La réplica es justa: un contrato lícito no justifica una estructura entera.
+
+150
+00:08:09,233 --> 00:08:12,700
+La licitud del contrato desmonta la incompatibilidad
+
+151
+00:08:12,700 --> 00:08:16,433
+intrínseca; el juicio sobre la estructura sigue abierto.
+
+152
+00:08:16,433 --> 00:08:20,800
+Y ahí hay que mirar datos, distinguiendo nivel, tendencia y causa.
+
+153
+00:08:20,800 --> 00:08:25,600
+Según el Banco Central Europeo, el cinco por ciento de hogares más ricos
+
+154
+00:08:25,600 --> 00:08:30,333
+de la zona euro poseía más del cuarenta y tres por ciento de la riqueza
+
+155
+00:08:30,333 --> 00:08:35,400
+neta en dos mil veintitrés, tras un ligero descenso desde dos mil dieciséis.
+
+156
+00:08:36,500 --> 00:08:38,667
+Y un dato incómodo para quien confía
+
+157
+00:08:38,667 --> 00:08:41,300
+en que el patrimonio empresarial se difunda
+
+158
+00:08:41,300 --> 00:08:41,600
+solo.
+
+159
+00:08:41,600 --> 00:08:45,700
+Según el Banco de España, en dos mil veinticuatro solo el nueve coma
+
+160
+00:08:45,700 --> 00:08:49,700
+uno por ciento de los hogares tenía activos en negocios del propio
+
+161
+00:08:49,700 --> 00:08:53,833
+trabajo por cuenta propia, uno coma ocho puntos menos que en dos mil
+
+162
+00:08:53,833 --> 00:08:54,433
+veintidós.
+
+163
+00:08:54,433 --> 00:08:57,767
+No significa que el resto no tenga ahorros ni acciones.
+
+164
+00:08:57,767 --> 00:09:00,867
+Significa que la pregunta de Chesterton sigue viva.
+
+165
+00:09:01,967 --> 00:09:04,600
+Este es el duelo filosófico principal.
+
+166
+00:09:04,600 --> 00:09:09,433
+Y conviene empezar por una palabra que se presta a equívocos: natural.
+
+167
+00:09:10,533 --> 00:09:14,800
+En La restauración de la propiedad, Belloc fija dos principios.
+
+168
+00:09:14,800 --> 00:09:18,833
+El primero: restaurar una buena distribución de la propiedad
+
+169
+00:09:18,833 --> 00:09:22,567
+en una sociedad proletaria solo puede lograrse mediante
+
+170
+00:09:22,567 --> 00:09:26,900
+una inversión deliberada de las tendencias económicas naturales.
+
+171
+00:09:26,900 --> 00:09:30,333
+El segundo: el esfuerzo fracasará si no lo acompaña
+
+172
+00:09:30,333 --> 00:09:34,133
+una reglamentación que conserve la propiedad restaurada.
+
+173
+00:09:34,133 --> 00:09:39,667
+Fijaos en el adjetivo deliberada, que la transcripción española que circula omite.
+
+174
+00:09:40,767 --> 00:09:44,700
+Hay quien acusa aquí a Belloc de contradecirse: ¿cómo puede
+
+175
+00:09:44,700 --> 00:09:48,900
+pedir que se invierta una tendencia que él mismo llama natural?
+
+176
+00:09:48,900 --> 00:09:50,167
+Es un error barato.
+
+177
+00:09:50,167 --> 00:09:53,967
+Tendencia económica natural significa una regularidad que
+
+178
+00:09:53,967 --> 00:09:58,367
+surge dadas ciertas condiciones de crédito, herencia y tecnología.
+
+179
+00:09:58,367 --> 00:10:02,767
+Ley natural significa el orden moral que conoce la razón práctica.
+
+180
+00:10:02,767 --> 00:10:06,233
+Una regularidad espontánea puede requerir corrección
+
+181
+00:10:06,233 --> 00:10:09,500
+moral, y Belloc lo dice abiertamente: deliberada.
+
+182
+00:10:10,600 --> 00:10:12,200
+La crítica seria es otra.
+
+183
+00:10:12,200 --> 00:10:16,167
+Si la restauración exige corregir una tendencia y reglamentar
+
+184
+00:10:16,167 --> 00:10:19,700
+su conservación, ambas condiciones son necesarias, pero
+
+185
+00:10:19,700 --> 00:10:23,200
+nadie ha probado que basten ni que cada reglamento sea
+
+186
+00:10:23,200 --> 00:10:23,567
+justo.
+
+187
+00:10:23,567 --> 00:10:27,200
+Chesterton responde con la imagen del lago: la propiedad
+
+188
+00:10:27,200 --> 00:10:31,133
+repartida no tiene ninguna tendencia económica a desaparecer,
+
+189
+00:10:31,133 --> 00:10:35,133
+salvo cuando es tan pequeña que deja de actuar como propiedad.
+
+190
+00:10:35,133 --> 00:10:38,700
+Concedo la diferencia entre transición y mantenimiento.
+
+191
+00:10:38,700 --> 00:10:42,167
+Pero pregunto qué le pasa al lago cuando la tecnología
+
+192
+00:10:42,167 --> 00:10:45,667
+eleva la inversión mínima o se reparten las herencias.
+
+193
+00:10:46,767 --> 00:10:50,833
+Ahora, el centro de la disputa: el patrimonio familiar mínimo.
+
+194
+00:10:50,833 --> 00:10:53,533
+Empiezo por el mejor argumento contrario.
+
+195
+00:10:53,533 --> 00:10:57,767
+Una familia puede perder su vivienda por la imprudencia de uno de
+
+196
+00:10:57,767 --> 00:11:02,100
+sus miembros, por fraude o por abuso, y los hijos tienen intereses
+
+197
+00:11:02,100 --> 00:11:02,633
+propios.
+
+198
+00:11:02,633 --> 00:11:06,633
+Formulado con rigor: si un bien es insustituible para cumplir
+
+199
+00:11:06,633 --> 00:11:10,967
+un deber natural grave y su venta dejaría sin protección a quienes
+
+200
+00:11:10,967 --> 00:11:14,900
+tienen derecho a ella, la autoridad puede tener razones para
+
+201
+00:11:14,900 --> 00:11:15,533
+impedirla.
+
+202
+00:11:15,533 --> 00:11:16,967
+Es un argumento serio.
+
+203
+00:11:16,967 --> 00:11:21,700
+Lo que pesa es la insustituibilidad, el daño y la falta de alternativas.
+
+204
+00:11:22,800 --> 00:11:25,267
+No todas las protecciones son iguales.
+
+205
+00:11:25,267 --> 00:11:30,167
+No es lo mismo proteger frente al embargo, exigir el consentimiento de ambos
+
+206
+00:11:30,167 --> 00:11:35,133
+cónyuges, controlar ventas que afectan a menores, proteger un valor que puede
+
+207
+00:11:35,133 --> 00:11:40,300
+pasar a otro bien equivalente o prohibir para siempre vender un activo concreto.
+
+208
+00:11:40,300 --> 00:11:44,167
+Llamar inalienabilidad a las cinco es esconder la discusión.
+
+209
+00:11:44,167 --> 00:11:47,833
+Son modelos hipotéticos; no describo ninguna ley vigente.
+
+210
+00:11:48,933 --> 00:11:49,800
+Cuatro casos.
+
+211
+00:11:49,800 --> 00:11:52,700
+Primero: un padre quiere vender la vivienda
+
+212
+00:11:52,700 --> 00:11:55,233
+sin contar con nadie para malgastar el
+
+213
+00:11:55,233 --> 00:11:55,700
+dinero.
+
+214
+00:11:55,700 --> 00:11:58,933
+El argumento a favor de la protección es fuerte.
+
+215
+00:11:58,933 --> 00:12:02,200
+Segundo: los dos cónyuges quieren vender una casa
+
+216
+00:12:02,200 --> 00:12:05,567
+con escaleras para comprar otra accesible junto al
+
+217
+00:12:05,567 --> 00:12:08,767
+hospital donde atienden a su hija, y reinvierten
+
+218
+00:12:08,767 --> 00:12:09,767
+todo el precio.
+
+219
+00:12:09,767 --> 00:12:14,867
+Si tu regla lo impide, dime cómo sirve ahora al deber natural que invocabas.
+
+220
+00:12:15,967 --> 00:12:18,833
+Tercero: una pareja sin sucesores quiere vender
+
+221
+00:12:18,833 --> 00:12:21,567
+una finca improductiva para comprar un taller
+
+222
+00:12:21,567 --> 00:12:22,100
+rentable.
+
+223
+00:12:22,100 --> 00:12:26,633
+Inmovilizar la finca destruye justo el patrimonio que se quería conservar.
+
+224
+00:12:26,633 --> 00:12:30,033
+Cuarto: ante una venta forzosa a un comprador dominante,
+
+225
+00:12:30,033 --> 00:12:33,267
+un derecho de tanteo para una cooperativa local o una
+
+226
+00:12:33,267 --> 00:12:36,800
+financiación transitoria sí podrían salvar la explotación.
+
+227
+00:12:36,800 --> 00:12:39,533
+Aquí la protección tiene sentido, si contamos
+
+228
+00:12:39,533 --> 00:12:42,400
+quién la paga y qué ocurre si el retraso agrava
+
+229
+00:12:42,400 --> 00:12:42,933
+la deuda.
+
+230
+00:12:44,033 --> 00:12:46,000
+Santo Tomás da el marco exacto.
+
+231
+00:12:46,000 --> 00:12:51,033
+El deber de criar y educar a los hijos es de ley natural y exige medios reales.
+
+232
+00:12:51,033 --> 00:12:55,233
+Pero en la cuestión noventa y cinco de la Prima Secundae distingue
+
+233
+00:12:55,233 --> 00:12:59,567
+dos maneras de derivar la ley humana de la natural: como conclusión,
+
+234
+00:12:59,567 --> 00:13:03,833
+igual que no matar se sigue de no hacer daño; y como determinación,
+
+235
+00:13:03,833 --> 00:13:08,167
+igual que el arquitecto concreta la forma común de casa en esta casa
+
+236
+00:13:08,167 --> 00:13:09,000
+o en aquella.
+
+237
+00:13:09,000 --> 00:13:13,900
+Un régimen de protección patrimonial es una determinación, no una conclusión.
+
+238
+00:13:15,000 --> 00:13:16,233
+Y añade la equidad.
+
+239
+00:13:16,233 --> 00:13:20,367
+Ninguna ley general acierta en todos los casos: los legisladores
+
+240
+00:13:20,367 --> 00:13:24,100
+atienden a lo que sucede la mayoría de las veces, y cuando
+
+241
+00:13:24,100 --> 00:13:27,767
+cumplir la letra iría contra la justicia y el bien común,
+
+242
+00:13:27,767 --> 00:13:31,767
+la virtud de la epiqueya manda seguir lo que pide la justicia.
+
+243
+00:13:31,767 --> 00:13:34,467
+Afirmar que una excepción bien justificada
+
+244
+00:13:34,467 --> 00:13:37,267
+viola la ley natural presupone lo que había
+
+245
+00:13:37,267 --> 00:13:37,967
+que probar.
+
+246
+00:13:39,067 --> 00:13:42,467
+El defensor de Belloc puede replicar: mi mínimo protegido
+
+247
+00:13:42,467 --> 00:13:45,833
+puede cambiar de soporte; solo exijo que no desaparezca.
+
+248
+00:13:45,833 --> 00:13:50,800
+Entonces has corregido la versión absoluta, y tu propuesta es mucho más defendible.
+
+249
+00:13:50,800 --> 00:13:54,867
+Queda por justificar el umbral, las excepciones y por qué esa tutela
+
+250
+00:13:54,867 --> 00:13:59,300
+exigiría abandonar una economía de empresa que también puede incorporarla.
+
+251
+00:13:59,300 --> 00:14:02,900
+Una familia puede tener el deber de conservar los medios con
+
+252
+00:14:02,900 --> 00:14:06,533
+que cuida a sus hijos y cumplirlo precisamente vendiendo esta
+
+253
+00:14:06,533 --> 00:14:06,833
+casa.
+
+254
+00:14:06,833 --> 00:14:11,800
+Si conservar la piedra destruye el bien de la familia, dime a quién protege tu ley.
+
+255
+00:14:12,900 --> 00:14:16,300
+Primero, una pregunta para quien defiende el capitalismo.
+
+256
+00:14:16,300 --> 00:14:20,033
+Si el precio de que una empresa sea competitiva es que ninguno
+
+257
+00:14:20,033 --> 00:14:23,533
+de sus trabajadores pueda formar una familia, ¿a qué llamas
+
+258
+00:14:23,533 --> 00:14:23,900
+éxito?
+
+259
+00:14:23,900 --> 00:14:27,600
+Y ahora otra para el adversario: si un joven aún no ha fundado
+
+260
+00:14:27,600 --> 00:14:31,500
+una familia, ¿deja por ello de ser sujeto de derechos económicos?
+
+261
+00:14:32,600 --> 00:14:36,067
+La objeción mejorada no niega que existan individuos.
+
+262
+00:14:36,067 --> 00:14:41,133
+Denuncia horarios, salarios, vivienda y crédito pensados como si cada persona
+
+263
+00:14:41,133 --> 00:14:46,133
+fuera un consumidor sin hijos ni mayores a su cargo y disponible a cualquier
+
+264
+00:14:46,133 --> 00:14:46,433
+hora.
+
+265
+00:14:46,433 --> 00:14:48,933
+Si un tipo de capitalismo necesita que
+
+266
+00:14:48,933 --> 00:14:51,833
+el cuidado sea invisible, merece una condena
+
+267
+00:14:51,833 --> 00:14:52,233
+moral.
+
+268
+00:14:52,233 --> 00:14:53,800
+Lo concedo sin reservas.
+
+269
+00:14:54,900 --> 00:14:56,133
+Ahora, los textos.
+
+270
+00:14:56,133 --> 00:14:59,067
+El Concilio dice que el hombre es el autor,
+
+271
+00:14:59,067 --> 00:15:02,600
+el centro y el fin de toda la vida económico-social.
+
+272
+00:15:02,600 --> 00:15:06,100
+El Compendio de doctrina social dice que la familia
+
+273
+00:15:06,100 --> 00:15:09,700
+debe ser considerada protagonista esencial de la vida
+
+274
+00:15:09,700 --> 00:15:10,400
+económica.
+
+275
+00:15:10,400 --> 00:15:15,033
+Y Gaudium et spes, en el número setenta y uno, dice que la propiedad
+
+276
+00:15:15,033 --> 00:15:19,467
+asegura una zona necesaria para la autonomía personal y familiar.
+
+277
+00:15:19,467 --> 00:15:24,600
+Personal y familiar. Esa conjunción vale más que cinco minutos de retórica.
+
+278
+00:15:25,700 --> 00:15:27,367
+Y Belloc no lo contradice.
+
+279
+00:15:27,367 --> 00:15:30,100
+Recordad su frase: la propiedad da libertad
+
+280
+00:15:30,100 --> 00:15:32,700
+económica al individuo o a la familia que
+
+281
+00:15:32,700 --> 00:15:33,300
+la posee.
+
+282
+00:15:33,300 --> 00:15:34,567
+Individuo o familia.
+
+283
+00:15:34,567 --> 00:15:38,567
+Eso basta para no usarle como prueba de que el individuo carece
+
+284
+00:15:38,567 --> 00:15:42,967
+de relevancia propia, aunque tampoco le convierte en un personalista.
+
+285
+00:15:42,967 --> 00:15:46,167
+Santo Tomás añade el límite decisivo: el hombre no
+
+286
+00:15:46,167 --> 00:15:49,433
+se ordena a la comunidad política según todo lo que
+
+287
+00:15:49,433 --> 00:15:53,000
+es y tiene; todo lo que es, puede y tiene debe ordenarse
+
+288
+00:15:53,000 --> 00:15:53,433
+a Dios.
+
+289
+00:15:54,533 --> 00:15:57,033
+Pongámoslo en forma de silogismo.
+
+290
+00:15:58,133 --> 00:16:01,067
+Dos empresas privadas pagan el mismo sueldo.
+
+291
+00:16:01,067 --> 00:16:05,167
+Una publica los turnos con antelación, respeta los descansos,
+
+292
+00:16:05,167 --> 00:16:09,800
+admite representación laboral y permite atender urgencias familiares.
+
+293
+00:16:09,800 --> 00:16:15,033
+La otra cambia los horarios la víspera y penaliza a quien cuida de sus padres.
+
+294
+00:16:15,033 --> 00:16:20,300
+Ser privadas no las iguala: la segunda merece un reproche que la primera evita.
+
+295
+00:16:20,300 --> 00:16:25,333
+Y en un taller familiar donde una hija adulta trabaja sin cobrar y no puede
+
+296
+00:16:25,333 --> 00:16:30,500
+decidir su futuro, la etiqueta familiar no decide si se le ha hecho justicia.
+
+297
+00:16:31,600 --> 00:16:36,000
+Se invoca a menudo a los primeros cristianos como modelo económico.
+
+298
+00:16:36,000 --> 00:16:38,100
+Hay que leer los textos enteros.
+
+299
+00:16:39,200 --> 00:16:43,333
+Los Hechos cuentan que nadie consideraba sus bienes como propios,
+
+300
+00:16:43,333 --> 00:16:47,033
+que ninguno padecía necesidad y que quienes tenían tierras
+
+301
+00:16:47,033 --> 00:16:50,767
+o casas las vendían y ponían el dinero a disposición de los
+
+302
+00:16:50,767 --> 00:16:51,400
+apóstoles.
+
+303
+00:16:51,400 --> 00:16:56,300
+Y dan un ejemplo: José, llamado Bernabé, vendió un campo y entregó el dinero.
+
+304
+00:16:56,300 --> 00:16:58,867
+El gesto que Lucas celebra es una venta.
+
+305
+00:16:58,867 --> 00:17:01,833
+¿Cómo se deduce de él, sin otra premisa, que la
+
+306
+00:17:01,833 --> 00:17:04,900
+autoridad civil deba prohibir la venta de cierto
+
+307
+00:17:04,900 --> 00:17:05,600
+patrimonio?
+
+308
+00:17:06,700 --> 00:17:10,067
+El distributista puede responder que no sabemos si
+
+309
+00:17:10,067 --> 00:17:13,433
+aquel campo era el patrimonio imprescindible de su
+
+310
+00:17:13,433 --> 00:17:13,967
+familia.
+
+311
+00:17:13,967 --> 00:17:19,600
+Es verdad. Pero el texto tampoco prueba que toda protección patrimonial sea injusta.
+
+312
+00:17:19,600 --> 00:17:21,933
+Simplemente no especifica la regla.
+
+313
+00:17:21,933 --> 00:17:24,500
+Y en el capítulo quinto, Pedro le dice
+
+314
+00:17:24,500 --> 00:17:27,400
+a Ananías: ¿acaso no eras dueño de quedarte
+
+315
+00:17:27,400 --> 00:17:27,867
+con él?
+
+316
+00:17:27,867 --> 00:17:31,500
+Y después de venderlo, ¿no podías guardarte el dinero?
+
+317
+00:17:31,500 --> 00:17:33,167
+El pecado fue la mentira.
+
+318
+00:17:34,267 --> 00:17:38,033
+Benedicto dieciséis da la interpretación católica: a medida
+
+319
+00:17:38,033 --> 00:17:41,600
+que la Iglesia se extendía, resultaba imposible mantener
+
+320
+00:17:41,600 --> 00:17:45,300
+aquella forma radical de comunión material, pero el núcleo
+
+321
+00:17:45,300 --> 00:17:46,000
+permaneció.
+
+322
+00:17:46,000 --> 00:17:49,700
+En la comunidad de los creyentes no debe haber una pobreza
+
+323
+00:17:49,700 --> 00:17:53,333
+que niegue a alguien lo necesario para una vida decorosa.
+
+324
+00:17:53,333 --> 00:17:57,867
+Inspiración, sí; identidad institucional con el programa de Belloc, no.
+
+325
+00:17:58,967 --> 00:18:01,267
+Pero la pregunta se vuelve contra mí.
+
+326
+00:18:01,267 --> 00:18:05,267
+¿Qué me queda de los Hechos, aparte de que Ananías podía vender?
+
+327
+00:18:05,267 --> 00:18:08,967
+Una obligación concreta: que nadie carezca de lo necesario,
+
+328
+00:18:08,967 --> 00:18:12,233
+que el salario alcance, que el enfermo sea atendido.
+
+329
+00:18:12,233 --> 00:18:16,967
+Si mi defensa de la empresa no produce nada de eso, mi lectura es selectiva.
+
+330
+00:18:18,067 --> 00:18:20,433
+Vamos ahora a santo Tomás, y en forma
+
+331
+00:18:20,433 --> 00:18:23,000
+de disputa: cada artículo responde a una
+
+332
+00:18:23,000 --> 00:18:23,567
+pregunta.
+
+333
+00:18:24,667 --> 00:18:27,300
+¿Para qué es buena la propiedad privada?
+
+334
+00:18:27,300 --> 00:18:30,167
+Tomás da tres razones: cada uno cuida mejor
+
+335
+00:18:30,167 --> 00:18:33,000
+lo suyo, los asuntos se ordenan mejor y hay
+
+336
+00:18:33,000 --> 00:18:33,533
+más paz.
+
+337
+00:18:33,533 --> 00:18:37,700
+Un distributista puede usarlas con fuerza contra el propietario
+
+338
+00:18:37,700 --> 00:18:41,767
+ausente y la gestión irresponsable, y tiene razón al hacerlo.
+
+339
+00:18:41,767 --> 00:18:45,867
+Pero una dirección profesional identificable, sujeta a control
+
+340
+00:18:45,867 --> 00:18:49,633
+y que puede ser destituida, también realiza parte de esos
+
+341
+00:18:49,633 --> 00:18:50,100
+bienes.
+
+342
+00:18:50,100 --> 00:18:52,700
+Saber cuál lo hace mejor exige estudiar
+
+343
+00:18:52,700 --> 00:18:55,267
+incentivos, conocimiento y rendición de
+
+344
+00:18:55,267 --> 00:18:55,800
+cuentas.
+
+345
+00:18:56,900 --> 00:19:00,933
+Y en la cuestión cincuenta y siete añade algo que ningún bando debe
+
+346
+00:19:00,933 --> 00:19:05,100
+olvidar: este campo, considerado en sí mismo, no tiene por qué ser de
+
+347
+00:19:05,100 --> 00:19:09,167
+uno más que de otro; pero considerado en cuanto a la oportunidad de
+
+348
+00:19:09,167 --> 00:19:13,333
+cultivarlo y su uso pacífico, tiene cierta conmensuración para ser de
+
+349
+00:19:13,333 --> 00:19:14,367
+uno y no de otro.
+
+350
+00:19:14,367 --> 00:19:16,900
+La razón natural justifica la apropiación.
+
+351
+00:19:16,900 --> 00:19:18,767
+No revela un tamaño de empresa.
+
+352
+00:19:19,867 --> 00:19:22,733
+¿Puede ser honesto ganar dinero comerciando?
+
+353
+00:19:22,733 --> 00:19:26,667
+Tomás desconfía del comercio que busca ganancia sin término,
+
+354
+00:19:26,667 --> 00:19:30,967
+pero admite el beneficio moderado ordenado al sustento de la casa,
+
+355
+00:19:30,967 --> 00:19:35,800
+al socorro del necesitado y a la utilidad pública, buscado como estipendio
+
+356
+00:19:35,800 --> 00:19:36,600
+del trabajo.
+
+357
+00:19:36,600 --> 00:19:40,633
+El intermediario que transporta y abastece cumple una función.
+
+358
+00:19:40,633 --> 00:19:45,800
+Ni la ganancia es explotación por definición, ni todo precio aceptado es justo.
+
+359
+00:19:46,900 --> 00:19:51,100
+¿Puede participar en el beneficio quien no trabaja en la fábrica?
+
+360
+00:19:51,100 --> 00:19:56,533
+Esta es la pieza clave. En el préstamo, la propiedad del dinero pasa al prestatario.
+
+361
+00:19:56,533 --> 00:20:00,667
+Pero quien confía su dinero a un mercader o a un artesano a modo
+
+362
+00:20:00,667 --> 00:20:04,633
+de sociedad conserva el dominio, el mercader negocia con él a
+
+363
+00:20:04,633 --> 00:20:08,567
+riesgo del dueño, y por eso puede pedir lícitamente una parte
+
+364
+00:20:08,567 --> 00:20:09,467
+del beneficio.
+
+365
+00:20:10,567 --> 00:20:15,100
+Si existe al menos una aportación lícita de capital a riesgo con
+
+366
+00:20:15,100 --> 00:20:19,600
+participación en el beneficio, cae la máxima de que cobrar parte
+
+367
+00:20:19,600 --> 00:20:23,900
+de un beneficio sin trabajar en el oficio sea siempre usura o
+
+368
+00:20:23,900 --> 00:20:24,767
+parasitismo.
+
+369
+00:20:24,767 --> 00:20:30,133
+No vendo más de lo demostrado: el accionista moderno es titular de acciones,
+
+370
+00:20:30,133 --> 00:20:35,267
+no dueño de cada máquina, y el riesgo no santifica una operación injusta.
+
+371
+00:20:35,267 --> 00:20:38,800
+El distributista dirá: también admitimos acciones.
+
+372
+00:20:38,800 --> 00:20:39,300
+Exacto.
+
+373
+00:20:39,300 --> 00:20:44,167
+Entonces explícame qué vuelve ilegítima la inversión externa a partir
+
+374
+00:20:44,167 --> 00:20:49,033
+de cierto tamaño, o reconoce que tu reparo es prudencial y se refiere
+
+375
+00:20:49,033 --> 00:20:49,667
+al poder.
+
+376
+00:20:49,667 --> 00:20:51,367
+Ahí sí podemos discutir.
+
+377
+00:20:52,467 --> 00:20:57,867
+Queda la objeción metafísica: el capitalismo tendría una esencia moral invariable.
+
+378
+00:20:57,867 --> 00:21:01,867
+Su versión seria dice que una institución puede empujar hacia
+
+379
+00:21:01,867 --> 00:21:05,833
+la acumulación sin término aunque sus directivos sean buenas
+
+380
+00:21:05,833 --> 00:21:06,400
+personas.
+
+381
+00:21:06,400 --> 00:21:07,067
+Es verdad.
+
+382
+00:21:07,067 --> 00:21:09,900
+Pero el tamaño, la concentración del voto y
+
+383
+00:21:09,900 --> 00:21:12,867
+la sumisión al rendimiento financiero admiten
+
+384
+00:21:12,867 --> 00:21:13,333
+grados.
+
+385
+00:21:13,333 --> 00:21:16,800
+Si alguien define capitalismo como soberanía absoluta
+
+386
+00:21:16,800 --> 00:21:19,967
+del capital, condeno esa soberanía; ahora que me
+
+387
+00:21:19,967 --> 00:21:23,133
+pruebe que toda empresa con salarios y beneficio
+
+388
+00:21:23,133 --> 00:21:23,933
+la necesita.
+
+389
+00:21:23,933 --> 00:21:26,733
+Y si yo llamo abuso a todo mal sistemático,
+
+390
+00:21:26,733 --> 00:21:30,100
+que me exija probar que mis correcciones funcionan.
+
+391
+00:21:30,100 --> 00:21:32,800
+Nadie puede blindarse con el diccionario.
+
+392
+00:21:33,900 --> 00:21:37,033
+Llegamos a la predicción más audaz de Belloc.
+
+393
+00:21:37,033 --> 00:21:39,633
+Y merece leerse con el libro abierto.
+
+394
+00:21:40,733 --> 00:21:45,700
+En la sección novena de El Estado servil, Belloc sostiene que el principio
+
+395
+00:21:45,700 --> 00:21:51,200
+del salario mínimo implica, como su reverso, el principio del trabajo obligatorio.
+
+396
+00:21:51,200 --> 00:21:55,567
+Y no lo da por supuesto: dice que hay que establecerlo razonando.
+
+397
+00:21:55,567 --> 00:21:56,700
+Propone dos vías.
+
+398
+00:21:57,800 --> 00:22:01,867
+Primera vía: si un grupo de trabajadores pacta un salario y los
+
+399
+00:22:01,867 --> 00:22:05,733
+tribunales obligan al empresario a pagarlo, por reciprocidad
+
+400
+00:22:05,733 --> 00:22:09,867
+los tribunales tendrán que poder obligar al trabajador que rompe
+
+401
+00:22:09,867 --> 00:22:10,467
+el pacto.
+
+402
+00:22:10,467 --> 00:22:15,033
+Segunda vía: si la sociedad garantiza a la vez suficiencia y seguridad,
+
+403
+00:22:15,033 --> 00:22:19,500
+tendrá que mantener a quienes el salario mínimo deja fuera del empleo
+
+404
+00:22:19,500 --> 00:22:23,767
+normal, y acabará imponiéndoles trabajo; Belloc cita como síntomas
+
+405
+00:22:23,767 --> 00:22:27,967
+el seguro obligatorio y las colonias de trabajo para los llamados
+
+406
+00:22:27,967 --> 00:22:28,800
+inempleables.
+
+407
+00:22:28,800 --> 00:22:31,500
+No es una confusión de definiciones: es un
+
+408
+00:22:31,500 --> 00:22:34,167
+argumento acumulativo sobre instituciones
+
+409
+00:22:34,167 --> 00:22:34,667
+y poder.
+
+410
+00:22:35,767 --> 00:22:37,200
+Contesto por niveles.
+
+411
+00:22:37,200 --> 00:22:41,600
+Un suelo salarial obliga al empleador respecto del trabajo hecho.
+
+412
+00:22:41,600 --> 00:22:46,633
+Pasar de ahí al deber de celebrar o mantener el contrato exige otra norma.
+
+413
+00:22:46,633 --> 00:22:51,300
+Exigir el pago de lo trabajado, fijar consecuencias al incumplimiento
+
+414
+00:22:51,300 --> 00:22:55,933
+y ordenar la ejecución personal forzosa son tres remedios distintos.
+
+415
+00:22:55,933 --> 00:22:59,600
+Y existe al menos un ordenamiento que separa los tres.
+
+416
+00:23:00,700 --> 00:23:04,000
+En el Reino Unido, la Ley del Salario Mínimo de mil
+
+417
+00:23:04,000 --> 00:23:07,733
+novecientos noventa y ocho obliga al empleador a remunerar
+
+418
+00:23:07,733 --> 00:23:11,100
+a quien reúne los requisitos con al menos el salario
+
+419
+00:23:11,100 --> 00:23:11,567
+mínimo.
+
+420
+00:23:11,567 --> 00:23:15,233
+Y la Ley sindical de mil novecientos noventa y dos, en su
+
+421
+00:23:15,233 --> 00:23:19,333
+sección doscientos treinta y seis, titulada «Ninguna obligación
+
+422
+00:23:19,333 --> 00:23:23,200
+de trabajar», prohíbe a los tribunales obligar a un empleado
+
+423
+00:23:23,200 --> 00:23:26,833
+a trabajar mediante órdenes de cumplimiento específico o
+
+424
+00:23:26,833 --> 00:23:27,600
+interdictos.
+
+425
+00:23:27,600 --> 00:23:29,667
+Las dos están en vigor a la vez.
+
+426
+00:23:30,767 --> 00:23:33,233
+Si lo segundo fuera consecuencia lógica
+
+427
+00:23:33,233 --> 00:23:35,933
+de lo primero, estas dos normas no podrían
+
+428
+00:23:35,933 --> 00:23:36,500
+convivir.
+
+429
+00:23:36,500 --> 00:23:41,833
+Conviven porque obligar a pagar el trabajo no es disponer de la persona que trabaja.
+
+430
+00:23:41,833 --> 00:23:44,767
+Pero no vendo más de lo demostrado: el ejemplo
+
+431
+00:23:44,767 --> 00:23:48,033
+refuta una necesidad lógica, no un riesgo político.
+
+432
+00:23:48,033 --> 00:23:52,400
+No descarta sanciones sobre las prestaciones ni presiones materiales.
+
+433
+00:23:52,400 --> 00:23:56,300
+Y una ley posterior no convierte al Belloc de mil novecientos
+
+434
+00:23:56,300 --> 00:23:59,800
+doce en un ignorante: solo pone a prueba su predicción.
+
+435
+00:24:00,900 --> 00:24:03,433
+Bajemos de los principios a las tiendas, que
+
+436
+00:24:03,433 --> 00:24:06,533
+es donde Chesterton y Belloc concretan sus propuestas.
+
+437
+00:24:07,633 --> 00:24:10,800
+Chesterton escribe que hay muchos más errores en un
+
+438
+00:24:10,800 --> 00:24:14,033
+gran comercio de los que nunca ocurren en una tienda
+
+439
+00:24:14,033 --> 00:24:17,400
+pequeña, donde el cliente puede maldecir personalmente
+
+440
+00:24:17,400 --> 00:24:18,100
+al tendero.
+
+441
+00:24:18,100 --> 00:24:20,500
+Hagamos la cuenta con datos inventados.
+
+442
+00:24:20,500 --> 00:24:24,500
+Una tienda familiar se equivoca en cinco entregas de quinientas.
+
+443
+00:24:24,500 --> 00:24:27,167
+Un gran comercio, en cien de cincuenta mil.
+
+444
+00:24:27,167 --> 00:24:31,200
+El grande acumula veinte veces más errores, pero su tasa de error
+
+445
+00:24:31,200 --> 00:24:35,133
+es cinco veces menor: cero coma dos por ciento frente a uno por
+
+446
+00:24:35,133 --> 00:24:35,567
+ciento.
+
+447
+00:24:36,667 --> 00:24:40,467
+La mejor respuesta chestertoniana es que un error que nadie
+
+448
+00:24:40,467 --> 00:24:44,067
+repara importa más que uno que el tendero arregla en dos
+
+449
+00:24:44,067 --> 00:24:44,567
+minutos.
+
+450
+00:24:44,567 --> 00:24:45,333
+Tiene razón.
+
+451
+00:24:45,333 --> 00:24:48,567
+Así que ampliemos el cuadro: tiempo de reparación,
+
+452
+00:24:48,567 --> 00:24:51,700
+coste de reclamar, precio de la cesta, tiempo del
+
+453
+00:24:51,700 --> 00:24:52,367
+comprador.
+
+454
+00:24:52,367 --> 00:24:56,867
+La experiencia personal descubre daños que una hoja de cálculo ignora.
+
+455
+00:24:56,867 --> 00:25:00,900
+Pero sin denominadores no se sabe quién trata mejor al cliente.
+
+456
+00:25:02,000 --> 00:25:04,467
+Ahora, Belloc y su impuesto diferencial.
+
+457
+00:25:04,467 --> 00:25:09,167
+El principio, escribe, es facilitar que el pobre compre y que el rico venda.
+
+458
+00:25:09,167 --> 00:25:13,067
+Y aplicado a las cadenas: que cada tienda pague progresivamente
+
+459
+00:25:13,067 --> 00:25:16,567
+más a medida que crece el número de tiendas de la cadena,
+
+460
+00:25:16,567 --> 00:25:20,100
+hasta que, a cierto límite, el impuesto haga imposible su
+
+461
+00:25:20,100 --> 00:25:20,833
+crecimiento.
+
+462
+00:25:20,833 --> 00:25:25,767
+Hay que reconocerle que prevé tasaciones, gradualidad y destino de lo recaudado.
+
+463
+00:25:25,767 --> 00:25:28,867
+Nadie puede acusarle de olvidar la administración.
+
+464
+00:25:29,967 --> 00:25:34,267
+Conoced a Teresa. Tiene una tienda, se jubila y no tiene sucesor.
+
+465
+00:25:34,267 --> 00:25:37,633
+Un vecino puede ofrecerle ciento sesenta mil euros.
+
+466
+00:25:37,633 --> 00:25:41,167
+Una cadena valora el negocio hasta en doscientos mil.
+
+467
+00:25:41,167 --> 00:25:44,067
+Supongamos un gravamen pedagógico de treinta
+
+468
+00:25:44,067 --> 00:25:46,900
+mil euros sobre esa compra; no es la tarifa
+
+469
+00:25:46,900 --> 00:25:47,567
+de Belloc.
+
+470
+00:25:47,567 --> 00:25:52,267
+Lo máximo que la cadena puede pagar a Teresa baja a ciento setenta mil.
+
+471
+00:25:52,267 --> 00:25:55,133
+La protección del pequeño comercio la paga,
+
+472
+00:25:55,133 --> 00:25:57,967
+en parte, la pequeña comerciante que quiere
+
+473
+00:25:57,967 --> 00:25:58,433
+vender.
+
+474
+00:25:59,533 --> 00:26:04,567
+Segunda toma: una mutua apoya al vecino y este puede ofrecer ciento noventa mil.
+
+475
+00:26:04,567 --> 00:26:07,467
+Teresa cobra más que en la primera simulación.
+
+476
+00:26:07,467 --> 00:26:10,733
+Pero hay que contar el coste de ese apoyo, el riesgo
+
+477
+00:26:10,733 --> 00:26:14,200
+público y qué pasa si se financia un proyecto inviable.
+
+478
+00:26:14,200 --> 00:26:17,400
+Mejorar a una parte no es una ganancia social neta.
+
+479
+00:26:17,400 --> 00:26:21,000
+Así que pregunto: ¿quién protege a Teresa de una política
+
+480
+00:26:21,000 --> 00:26:24,400
+que cuenta su tienda como patrimonio familiar mientras
+
+481
+00:26:24,400 --> 00:26:27,800
+está abierta y olvida que también es su pensión cuando
+
+482
+00:26:27,800 --> 00:26:28,233
+cierra?
+
+483
+00:26:29,333 --> 00:26:34,667
+Un último contraste. Una cadena propiedad de miles de familias abre su sexta tienda.
+
+484
+00:26:34,667 --> 00:26:37,900
+Cinco comercios formalmente independientes dependen
+
+485
+00:26:37,900 --> 00:26:40,867
+en exclusiva de un mayorista con un solo dueño.
+
+486
+00:26:40,867 --> 00:26:45,867
+Un impuesto que cuenta locales castiga al primero y no ve el poder del segundo.
+
+487
+00:26:45,867 --> 00:26:48,967
+Belloc propone para las corporaciones financieras
+
+488
+00:26:48,967 --> 00:26:52,267
+otro criterio, el número de miembros genuinos, y eso
+
+489
+00:26:52,267 --> 00:26:52,833
+le honra.
+
+490
+00:26:52,833 --> 00:26:57,900
+Pero el criterio debe ser el control, la exclusividad y las barreras de entrada.
+
+491
+00:26:59,000 --> 00:27:03,933
+Volvamos al lago de Chesterton, a sus dos fincas de treinta y de cuarenta acres.
+
+492
+00:27:05,033 --> 00:27:07,300
+Chesterton tiene razón en algo: diez
+
+493
+00:27:07,300 --> 00:27:09,700
+acres de diferencia no obligan a nadie
+
+494
+00:27:09,700 --> 00:27:10,267
+a vender.
+
+495
+00:27:10,267 --> 00:27:13,600
+Ahora introduzcamos una máquina hipotética que cuesta
+
+496
+00:27:13,600 --> 00:27:16,800
+doce mil euros al año y ahorra doscientos euros por
+
+497
+00:27:16,800 --> 00:27:17,133
+acre.
+
+498
+00:27:17,133 --> 00:27:21,800
+Por separado, las fincas ahorran seis mil y ocho mil: ninguna la amortiza.
+
+499
+00:27:21,800 --> 00:27:24,567
+Juntas ahorran catorce mil, y les quedan dos
+
+500
+00:27:24,567 --> 00:27:27,833
+mil de excedente antes de los costes de coordinarse.
+
+501
+00:27:28,933 --> 00:27:33,800
+Comparemos ahora fusionar las fincas con crear una cooperativa de maquinaria.
+
+502
+00:27:33,800 --> 00:27:38,167
+Si coordinar la cooperativa cuesta quinientos euros y fusionar cuesta
+
+503
+00:27:38,167 --> 00:27:43,167
+mil quinientos, gana la cooperativa: quedan mil quinientos frente a quinientos.
+
+504
+00:27:43,167 --> 00:27:48,167
+Si la coordinación de la cooperativa sube a dos mil quinientos, gana la fusión.
+
+505
+00:27:48,167 --> 00:27:51,567
+El resultado exacto es este: hay una presión económica
+
+506
+00:27:51,567 --> 00:27:55,000
+a compartir escala aunque las dos fincas sean viables.
+
+507
+00:27:55,000 --> 00:27:57,833
+Chesterton se equivoca si niega toda presión.
+
+508
+00:27:57,833 --> 00:28:01,500
+Acierta si niega que esa presión obligue siempre a vender.
+
+509
+00:28:02,600 --> 00:28:05,633
+Y aquí Chesterton se adelanta a la objeción.
+
+510
+00:28:05,633 --> 00:28:09,767
+En la medida en que la máquina no pueda repartirse, escribe,
+
+511
+00:28:09,767 --> 00:28:14,167
+querría que se repartiera su propiedad: es decir, su dirección y
+
+512
+00:28:14,167 --> 00:28:15,200
+sus beneficios.
+
+513
+00:28:15,200 --> 00:28:20,000
+Fijaos: habla de dirección y de beneficios reales, no solo de títulos.
+
+514
+00:28:20,000 --> 00:28:25,500
+Ese es el argumento distributista más fuerte sobre la maquinaria, y lo hago mío.
+
+515
+00:28:26,600 --> 00:28:29,333
+Porque titularidad y poder no son lo mismo.
+
+516
+00:28:29,333 --> 00:28:34,300
+Una empresa con cien mil pequeños accionistas puede ejercer poder de monopolio.
+
+517
+00:28:34,300 --> 00:28:38,667
+Cien comercios independientes pueden depender del mismo distribuidor.
+
+518
+00:28:38,667 --> 00:28:41,500
+Y cincuenta familias pueden quedar encerradas
+
+519
+00:28:41,500 --> 00:28:44,433
+en un gremio que veta la entrada al hijo de un
+
+520
+00:28:44,433 --> 00:28:45,133
+inmigrante.
+
+521
+00:28:45,133 --> 00:28:48,667
+No acuso a Belloc de defender un gremio cerrado; concedo
+
+522
+00:28:48,667 --> 00:28:52,433
+que hacen falta instituciones que conserven la distribución.
+
+523
+00:28:52,433 --> 00:28:56,633
+Pero con reglas de admisión y libertad para crear otra asociación.
+
+524
+00:28:56,633 --> 00:29:00,400
+Repartir cien escrituras dejando en una sola mano el crédito
+
+525
+00:29:00,400 --> 00:29:04,467
+y las condiciones puede repartir los títulos y conservar intacto
+
+526
+00:29:04,467 --> 00:29:04,900
+al amo.
+
+527
+00:29:06,000 --> 00:29:08,533
+Lo mismo vale para el pequeño patrono.
+
+528
+00:29:08,533 --> 00:29:12,000
+En la propuesta que se atribuye a Belloc, el pequeño
+
+529
+00:29:12,000 --> 00:29:15,867
+patrono tiene subordinados a quienes conoce personalmente.
+
+530
+00:29:15,867 --> 00:29:18,800
+El conocimiento personal tiene valor propio:
+
+531
+00:29:18,800 --> 00:29:21,600
+capta necesidades que una dirección lejana
+
+532
+00:29:21,600 --> 00:29:22,067
+ignora.
+
+533
+00:29:22,067 --> 00:29:23,600
+Pero cambiemos el caso.
+
+534
+00:29:23,600 --> 00:29:27,333
+El pequeño patrono conoce a todos, es el único empleador
+
+535
+00:29:27,333 --> 00:29:31,000
+del pueblo y toma represalias contra quien se organiza.
+
+536
+00:29:31,000 --> 00:29:34,733
+La gran empresa tiene representación laboral, protocolos
+
+537
+00:29:34,733 --> 00:29:38,800
+de seguridad y un procedimiento de reclamación independiente.
+
+538
+00:29:38,800 --> 00:29:41,867
+La cercanía a veces protege y a veces asfixia.
+
+539
+00:29:41,867 --> 00:29:44,133
+Por sí sola no garantiza justicia.
+
+540
+00:29:45,233 --> 00:29:49,900
+Volvamos a Clara. Ahora tiene treinta mil euros ahorrados.
+
+541
+00:29:51,000 --> 00:29:54,067
+Comparemos dos decisiones: poner veinticuatro mil
+
+542
+00:29:54,067 --> 00:29:57,433
+euros en su propia empresa, o solo tres mil y el resto
+
+543
+00:29:57,433 --> 00:29:57,800
+fuera.
+
+544
+00:29:57,800 --> 00:30:01,167
+Si la participación cae un setenta y cinco por ciento,
+
+545
+00:30:01,167 --> 00:30:05,600
+Clara pierde dieciocho mil euros en el primer caso y dos mil doscientos
+
+546
+00:30:05,600 --> 00:30:07,100
+cincuenta en el segundo.
+
+547
+00:30:07,100 --> 00:30:10,600
+Y esa caída puede coincidir con la pérdida de su empleo.
+
+548
+00:30:10,600 --> 00:30:15,033
+Es una prueba de tensión hipotética, no una recomendación de inversión.
+
+549
+00:30:16,133 --> 00:30:19,467
+La mejor réplica: una cooperativa puede permitir
+
+550
+00:30:19,467 --> 00:30:23,400
+aportaciones pequeñas, reservas colectivas y financiación
+
+551
+00:30:23,400 --> 00:30:27,300
+externa, y tener voz puede reducir el riesgo de despido.
+
+552
+00:30:27,300 --> 00:30:31,800
+Es cierto; la literatura sobre participación de los trabajadores,
+
+553
+00:30:31,800 --> 00:30:35,667
+como Blasi, Kruse y Markowitz en dos mil ocho, distingue
+
+554
+00:30:35,667 --> 00:30:39,267
+entre gestionar ese riesgo y declararlo prohibitivo.
+
+555
+00:30:39,267 --> 00:30:42,333
+Mi cálculo critica concentrar por obligación
+
+556
+00:30:42,333 --> 00:30:45,367
+el riesgo familiar, no la buena cooperativa.
+
+557
+00:30:46,467 --> 00:30:48,300
+Y ahora cambio un solo dato.
+
+558
+00:30:48,300 --> 00:30:53,500
+La empresa de Clara se convierte en el único empleador accesible de la comarca.
+
+559
+00:30:53,500 --> 00:30:54,933
+Ya no puede marcharse.
+
+560
+00:30:54,933 --> 00:30:58,967
+La OCDE, en sus Perspectivas del empleo de dos mil veintidós,
+
+561
+00:30:58,967 --> 00:31:02,633
+explica cómo el poder de un solo empleador puede reducir
+
+562
+00:31:02,633 --> 00:31:06,700
+salarios y oportunidades cuando cambiar de trabajo es difícil.
+
+563
+00:31:06,700 --> 00:31:10,400
+En ese caso, tener voz en las decisiones vale mucho más,
+
+564
+00:31:10,400 --> 00:31:14,867
+y mi defensa de la empresa privada me obliga: negociación colectiva,
+
+565
+00:31:14,867 --> 00:31:20,133
+participación, entrada de competidores, transporte, una cooperativa alternativa,
+
+566
+00:31:20,133 --> 00:31:22,300
+control de prácticas excluyentes.
+
+567
+00:31:22,300 --> 00:31:26,500
+Aunque reducir esa dependencia cueste dinero a los propietarios.
+
+568
+00:31:27,600 --> 00:31:31,833
+Los textos del Magisterio deben aparecer enteros, también los que incomodan.
+
+569
+00:31:32,933 --> 00:31:36,567
+Pío once, en Quadragesimo anno, dice que quienes sostienen
+
+570
+00:31:36,567 --> 00:31:39,933
+que el contrato de trabajo es de por sí injusto y debe
+
+571
+00:31:39,933 --> 00:31:43,367
+sustituirse por el de sociedad afirman una inexactitud.
+
+572
+00:31:43,367 --> 00:31:47,367
+Y en el número siguiente estima más conforme con las condiciones
+
+573
+00:31:47,367 --> 00:31:50,667
+actuales que, en la medida de lo posible, el contrato
+
+574
+00:31:50,667 --> 00:31:54,467
+de trabajo se suavice con elementos del contrato de sociedad.
+
+575
+00:31:54,467 --> 00:31:57,533
+Las dos cosas. Nadie puede quedarse solo con una.
+
+576
+00:31:58,633 --> 00:32:02,700
+Juan veintitrés, en Mater et magistra, recoge una norma de Pío
+
+577
+00:32:02,700 --> 00:32:06,667
+doce que resume casi todo este vídeo: proteger y fomentar la
+
+578
+00:32:06,667 --> 00:32:10,667
+pequeña y mediana propiedad en la agricultura, el artesanado,
+
+579
+00:32:10,667 --> 00:32:15,000
+el comercio y la industria; que las cooperativas den a esas formas
+
+580
+00:32:15,000 --> 00:32:19,367
+de propiedad las ventajas de la gran empresa; y que en las grandes
+
+581
+00:32:19,367 --> 00:32:23,300
+empresas el contrato de trabajo se suavice con elementos del
+
+582
+00:32:23,300 --> 00:32:24,667
+contrato de sociedad.
+
+583
+00:32:24,667 --> 00:32:26,067
+Tres formas a la vez.
+
+584
+00:32:26,067 --> 00:32:29,367
+La pregunta ya no es acciones o familias, sino qué
+
+585
+00:32:29,367 --> 00:32:32,567
+clase de participación favorece de verdad a estas
+
+586
+00:32:32,567 --> 00:32:33,167
+familias.
+
+587
+00:32:34,267 --> 00:32:38,000
+Pero el número anterior de la misma encíclica me incomoda,
+
+588
+00:32:38,000 --> 00:32:42,467
+y lo leo: si las estructuras productivas ponen en peligro la dignidad
+
+589
+00:32:42,467 --> 00:32:46,867
+del trabajador, ese orden es injusto aunque la riqueza sea alta y se
+
+590
+00:32:46,867 --> 00:32:48,167
+reparta con equidad.
+
+591
+00:32:48,167 --> 00:32:52,633
+El Catecismo rechaza en la práctica del capitalismo el individualismo
+
+592
+00:32:52,633 --> 00:32:56,433
+y la primacía absoluta del mercado sobre el trabajo humano.
+
+593
+00:32:56,433 --> 00:33:00,133
+Y Juan Pablo segundo, que aprueba una economía de empresa
+
+594
+00:33:00,133 --> 00:33:04,133
+responsable, añade: la Iglesia no tiene modelos para proponer.
+
+595
+00:33:05,233 --> 00:33:07,100
+Así que me atrevo a elegir.
+
+596
+00:33:07,100 --> 00:33:10,800
+A igualdad de fines, prefiero la pluralidad de formas
+
+597
+00:33:10,800 --> 00:33:14,500
+de empresa, con reglas exigentes de justicia y acceso
+
+598
+00:33:14,500 --> 00:33:18,400
+real al capital, antes que una presunción general contra
+
+599
+00:33:18,400 --> 00:33:19,433
+el crecimiento.
+
+600
+00:33:19,433 --> 00:33:23,467
+Pensad en una empresa de maquinaria que necesita inversión
+
+601
+00:33:23,467 --> 00:33:27,600
+a largo plazo y diez trabajadores excelentes que no quieren
+
+602
+00:33:27,600 --> 00:33:31,967
+arriesgar sus casas: el inversor externo pone el dinero y asume
+
+603
+00:33:31,967 --> 00:33:32,733
+la pérdida.
+
+604
+00:33:32,733 --> 00:33:37,400
+Y pensad en una red de artesanos que conoce a sus clientes y compra
+
+605
+00:33:37,400 --> 00:33:42,067
+en común: ahí defiendo la cooperativa frente al inversor dominante.
+
+606
+00:33:43,167 --> 00:33:45,800
+Y cinco compromisos que me cuestan algo.
+
+607
+00:33:45,800 --> 00:33:49,833
+Ningún dividendo con salarios sin pagar o seguridad aplazada.
+
+608
+00:33:49,833 --> 00:33:54,200
+Representación laboral efectiva aunque la dirección pierda margen.
+
+609
+00:33:54,200 --> 00:33:58,567
+Combatir los acuerdos de exclusión aunque beneficien a mi empresa.
+
+610
+00:33:58,567 --> 00:34:01,467
+Acceso real al patrimonio, sin que el sueldo
+
+611
+00:34:01,467 --> 00:34:04,367
+justo dependa de aceptar acciones ilíquidas.
+
+612
+00:34:04,367 --> 00:34:09,533
+Y juzgar la jornada, la vivienda y la inseguridad por su efecto en la familia.
+
+613
+00:34:09,533 --> 00:34:12,700
+Si estas condiciones no cambian ninguna decisión
+
+614
+00:34:12,700 --> 00:34:15,667
+empresarial, el adjetivo católico está vacío.
+
+615
+00:34:16,767 --> 00:34:20,933
+Si un distributista acepta los cinco, reconozco la convergencia.
+
+616
+00:34:20,933 --> 00:34:24,067
+La diferencia residual es la carga de la prueba.
+
+617
+00:34:24,067 --> 00:34:28,033
+Cuando una empresa puede crecer sin cerrar el acceso a otros,
+
+618
+00:34:28,033 --> 00:34:32,167
+sin dominar a sus trabajadores y sin destruir la vida familiar,
+
+619
+00:34:32,167 --> 00:34:36,400
+yo exigiría a quien quiere impedir su crecimiento que identifique
+
+620
+00:34:36,400 --> 00:34:36,900
+el daño.
+
+621
+00:34:36,900 --> 00:34:41,600
+Al empresario le exigiría transparencia para que esa prueba sea posible.
+
+622
+00:34:41,600 --> 00:34:44,733
+Y donde ya tenga poder para imponer condiciones,
+
+623
+00:34:44,733 --> 00:34:47,533
+exigiría garantías antes de dejarle crecer.
+
+624
+00:34:48,633 --> 00:34:51,867
+Te concedo que Belloc tiene un programa socioeconómico.
+
+625
+00:34:51,867 --> 00:34:54,667
+En su segundo capítulo encuentro la necesidad de
+
+626
+00:34:54,667 --> 00:34:58,067
+corregir tendencias y de proteger la propiedad recuperada.
+
+627
+00:34:58,067 --> 00:35:00,700
+¿Dónde encuentras tú que la ley natural exige
+
+628
+00:35:00,700 --> 00:35:03,333
+que una familia no pueda vender un patrimonio
+
+629
+00:35:03,333 --> 00:35:03,833
+concreto?
+
+630
+00:35:03,833 --> 00:35:07,167
+Proteger a mis hijos puede obligarme a conservar la casa,
+
+631
+00:35:07,167 --> 00:35:10,467
+y también a venderla para comprar otra donde pueda vivir
+
+632
+00:35:10,467 --> 00:35:10,933
+mi hija.
+
+633
+00:35:10,933 --> 00:35:14,967
+Si me dices que lo protegido es un mínimo que puede cambiar de forma,
+
+634
+00:35:14,967 --> 00:35:19,300
+tu argumento mejora muchísimo, y cabe perfectamente dentro de una economía
+
+635
+00:35:19,300 --> 00:35:19,933
+de empresa.
+
+636
+00:35:21,033 --> 00:35:25,267
+En la propuesta que se le atribuye hay un patrono con subordinados,
+
+637
+00:35:25,267 --> 00:35:29,800
+una empresa grande con muchos propietarios e instituciones que conserven
+
+638
+00:35:29,800 --> 00:35:30,867
+esa distribución.
+
+639
+00:35:30,867 --> 00:35:31,433
+Muy bien.
+
+640
+00:35:31,433 --> 00:35:35,533
+Dime qué parte de eso me impide defender sociedades por acciones,
+
+641
+00:35:35,533 --> 00:35:39,367
+trabajo asalariado justo y acceso de las familias al capital.
+
+642
+00:35:39,367 --> 00:35:42,667
+Si me dices que el pequeño accionista no manda nada,
+
+643
+00:35:42,667 --> 00:35:46,367
+de acuerdo: hablemos de votos, de crédito y de quién impone
+
+644
+00:35:46,367 --> 00:35:47,367
+las condiciones.
+
+645
+00:35:47,367 --> 00:35:49,900
+Encontrar la propuesta no es defenderla.
+
+646
+00:35:51,000 --> 00:35:53,467
+Fin del turno. Clara sale de la nave.
+
+647
+00:35:53,467 --> 00:35:57,267
+¿Puede reclamar un impago, rechazar condiciones indignas,
+
+648
+00:35:57,267 --> 00:36:01,600
+entrar como socia si quiere, invertir fuera, cambiar de empresa y
+
+649
+00:36:01,600 --> 00:36:02,933
+cuidar de sus hijos?
+
+650
+00:36:02,933 --> 00:36:08,167
+Si la única respuesta es que firmó voluntariamente, mi defensa es insuficiente.
+
+651
+00:36:08,167 --> 00:36:12,033
+Si la única respuesta del distributista es que figura como
+
+652
+00:36:12,033 --> 00:36:15,700
+propietaria en un registro, aplico exactamente el mismo
+
+653
+00:36:15,700 --> 00:36:16,300
+criterio.
+
+654
+00:36:17,400 --> 00:36:20,033
+De Chesterton me quedo con una pregunta que todo
+
+655
+00:36:20,033 --> 00:36:23,200
+capitalista debería temer: ¿cuánta gente puede permitirse
+
+656
+00:36:23,200 --> 00:36:26,333
+de verdad ser independiente en la economía que defiendes?
+
+657
+00:36:26,333 --> 00:36:29,267
+A Belloc le devuelvo otra: cuando hayas repartido los
+
+658
+00:36:29,267 --> 00:36:32,167
+títulos de propiedad, ¿quién tendrá el poder de decir
+
+659
+00:36:32,167 --> 00:36:32,567
+que no?
+
+660
+00:36:33,667 --> 00:36:36,867
+Defiendo empresas que puedan crecer, trabajadores
+
+661
+00:36:36,867 --> 00:36:40,133
+que puedan marcharse, familias que puedan adquirir
+
+662
+00:36:40,133 --> 00:36:43,333
+patrimonio y asociaciones capaces de plantar cara
+
+663
+00:36:43,333 --> 00:36:44,133
+al poderoso.
+
+664
+00:36:44,133 --> 00:36:47,200
+Si para conservar un negocio hay que sacrificar
+
+665
+00:36:47,200 --> 00:36:50,200
+la dignidad de quien trabaja en él, que cambie
+
+666
+00:36:50,200 --> 00:36:50,933
+el negocio.
+
+667
+00:36:50,933 --> 00:36:54,733
+Y si para conservar un determinado reparto de negocios hay
+
+668
+00:36:54,733 --> 00:36:58,467
+que impedir que una familia mejore su vida, que cambie el
+
+669
+00:36:58,467 --> 00:36:58,967
+reparto.
+
+670
+00:36:58,967 --> 00:37:01,133
+Una escritura puede dar libertad.
+
+671
+00:37:01,133 --> 00:37:02,367
+Una nómina también.
+
+672
+00:37:02,367 --> 00:37:07,867
+La prueba llega el día en que tienes que decir que no y volver a casa con tus hijos.
