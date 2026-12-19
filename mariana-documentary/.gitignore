@@ -1,0 +1,11 @@
+node_modules
+output/partes*
+output/tmp
+output/stills
+audio/narration/*.wav
+audio/music/*.wav
+__pycache__/
+output/*_1080p.mp4
+research/fuentes/
+output/07_video_principal.mp4
+output/muestras_voz

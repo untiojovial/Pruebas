@@ -1,0 +1,1394 @@
+{
+  "fps": 30,
+  "segmentos": [
+    {
+      "id": "ap-01",
+      "narracion": "Madrid, mil seiscientos nueve. Un jesuita de setenta y tres años es procesado por un delito de lesa majestad. No ha conspirado contra nadie. Ha escrito un tratado sobre monedas de cobre.",
+      "visual": {
+        "k": "moneda",
+        "leyenda": "Recreación ilustrativa · moneda de vellón"
+      },
+      "claims": [
+        "M-BI-04"
+      ],
+      "inicio_frame": 0,
+      "duracion_frames": 445,
+      "inicio_s": 0,
+      "duracion_s": 14.83
+    },
+    {
+      "id": "ap-02",
+      "narracion": "En él compara al rey que rebaja la moneda con quien saca sangre a un cuerpo: hágalo de golpe o poco a poco, el cuerpo se debilita. Y concluye que el príncipe no puede sacar hacienda sin daño de sus vasallos, porque donde uno gana, otro pierde.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. III",
+        "original": "como á un cuerpo no le pueden sacar sangre, sea á pausas, sea como quisieren, sin que se enflaquezca ó reciba daño, asi el príncipe, por mas que se desvele, no puede sacar hacienda ni interés sin daño de sus vasallos",
+        "traduccion": "como a un cuerpo no le pueden sacar sangre, sea a pausas o como quieran, sin que se debilite o reciba daño, así el príncipe, por más que se desvele, no puede sacar hacienda ni provecho sin daño de sus vasallos",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-III"
+      },
+      "claims": [
+        "M-MA-05"
+      ],
+      "inicio_frame": 445,
+      "duracion_frames": 465,
+      "inicio_s": 14.83,
+      "duracion_s": 15.5
+    },
+    {
+      "id": "ap-03",
+      "narracion": "Ese hombre es Juan de Mariana. Cuatro siglos después, economistas de la escuela austriaca le citan como un precursor. ¿Lo era? ¿Defendía algo parecido al capitalismo, o le estamos leyendo con gafas modernas?",
+      "visual": {
+        "k": "titulo"
+      },
+      "inicio_frame": 910,
+      "duracion_frames": 445,
+      "inicio_s": 30.33,
+      "duracion_s": 14.83
+    },
+    {
+      "id": "c1-00",
+      "narracion": "Primero, el hombre.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "I",
+        "titulo": "Vida y obra",
+        "subtitulo": "1536 – 1624"
+      },
+      "inicio_frame": 1355,
+      "duracion_frames": 88,
+      "inicio_s": 45.17,
+      "duracion_s": 2.93
+    },
+    {
+      "id": "c1-01",
+      "narracion": "Juan de Mariana nace en mil quinientos treinta y seis en tierras de Toledo. Estudia en la Universidad de Alcalá y en mil quinientos cincuenta y cuatro entra en la recién fundada Compañía de Jesús. Su talento le lleva pronto fuera de España: enseña teología en el colegio jesuita de Roma, después en Sicilia y, con poco más de treinta años, en la Universidad de París. En total, trece años de docencia, entre mil quinientos sesenta y uno y mil quinientos setenta y cuatro.",
+      "visual": {
+        "k": "linea",
+        "titulo": "Formación y docencia",
+        "hitos": [
+          {
+            "anio": "1536",
+            "texto": "Nace en tierras de Toledo"
+          },
+          {
+            "anio": "1553",
+            "texto": "Estudiante en Alcalá"
+          },
+          {
+            "anio": "1554",
+            "texto": "Ingresa en la Compañía de Jesús"
+          },
+          {
+            "anio": "1561",
+            "texto": "Profesor en Roma"
+          },
+          {
+            "anio": "década de 1560",
+            "texto": "Sicilia"
+          },
+          {
+            "anio": "1569-1574",
+            "texto": "Universidad de París"
+          }
+        ]
+      },
+      "claims": [
+        "M-BI-01"
+      ],
+      "inicio_frame": 1443,
+      "duracion_frames": 913,
+      "inicio_s": 48.1,
+      "duracion_s": 30.43
+    },
+    {
+      "id": "c1-02",
+      "narracion": "Su salud le obliga a volver y se instala en Toledo, donde vivirá medio siglo más. No es un retiro: los poderosos le consultan y él escribe sin descanso. Firma una monumental Historia de España, primero en latín y después en castellano, que durante siglos se leyó como un modelo de prosa. En mil quinientos noventa y nueve publica De rege, Sobre el rey y la institución real, dedicado al joven Felipe tercero.",
+      "visual": {
+        "k": "autor",
+        "nombre": "Juan de Mariana",
+        "fechas": "1536 – 1624",
+        "rasgos": [
+          "Historia de España (latín y castellano)",
+          "De rege et regis institutione (1599)",
+          "De monetae mutatione (1609)",
+          "Discurso de las enfermedades de la Compañía"
+        ],
+        "motivo": "retrato"
+      },
+      "claims": [
+        "M-BI-02"
+      ],
+      "inicio_frame": 2356,
+      "duracion_frames": 786,
+      "inicio_s": 78.53,
+      "duracion_s": 26.2
+    },
+    {
+      "id": "c1-03",
+      "narracion": "En mil seiscientos nueve aparece en Colonia una colección de siete tratados suyos. Uno trata de la alteración de la moneda, y él mismo lo traduce al castellano. Le cuesta el proceso con el que empezaba este vídeo y una reclusión de meses: Rothbard habla de cuatro; otras biografías la alargan. El rey manda recoger los ejemplares y, más tarde, la Inquisición los expurga. Al año siguiente, tras el asesinato de Enrique cuarto de Francia, el Parlamento de París hace quemar De rege por su doctrina sobre el tiranicidio.",
+      "visual": {
+        "k": "linea",
+        "titulo": "La tormenta",
+        "hitos": [
+          {
+            "anio": "1599",
+            "texto": "De rege"
+          },
+          {
+            "anio": "1609",
+            "texto": "Septem tractatus (Colonia): De monetae mutatione"
+          },
+          {
+            "anio": "1609",
+            "texto": "Proceso por lesa majestad"
+          },
+          {
+            "anio": "1610",
+            "texto": "De rege quemado en París"
+          },
+          {
+            "anio": "1624",
+            "texto": "Muere en Toledo"
+          }
+        ]
+      },
+      "claims": [
+        "M-BI-03",
+        "M-BI-04"
+      ],
+      "inicio_frame": 3142,
+      "duracion_frames": 971,
+      "inicio_s": 104.73,
+      "duracion_s": 32.37
+    },
+    {
+      "id": "c1-04",
+      "narracion": "Murió en Toledo en mil seiscientos veinticuatro, con cerca de noventa años. Dejó además un escrito durísimo sobre el gobierno de su propia orden, el Discurso de las enfermedades de la Compañía. En mil ochocientos cincuenta y cuatro, la Biblioteca de Autores Españoles reunió sus obras con un prólogo de Pi y Margall que se preguntaba quién era ese hombre que, sin más armas que la pluma, se atrevía a desafiar a la Inquisición y a los reyes. Esa es la edición que citaremos.",
+      "visual": {
+        "k": "papel",
+        "autor": "Francisco Pi y Margall",
+        "obra": "Discurso preliminar a las Obras del padre Juan de Mariana, BAE t. 30, Madrid, 1854",
+        "localizador": "primeras líneas",
+        "original": "¿Quién era Mariana? Quién era ese hombre, que sin mas armas que la pluma se atrevía á desafiar los dos mas formidables poderes de su siglo, la Inquisición y los reyes?",
+        "traduccion": "¿Quién era Mariana? ¿Quién era ese hombre que, sin más armas que la pluma, se atrevía a desafiar los dos poderes más formidables de su siglo, la Inquisición y los reyes?",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "PYM-1854"
+      },
+      "claims": [
+        "M-BI-05"
+      ],
+      "inicio_frame": 4113,
+      "duracion_frames": 894,
+      "inicio_s": 137.1,
+      "duracion_s": 29.8
+    },
+    {
+      "id": "c2-00",
+      "narracion": "Para entender el escándalo hay que entender una moneda humilde: el vellón.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "II",
+        "titulo": "El negocio del vellón",
+        "subtitulo": "Castilla, principios del siglo XVII"
+      },
+      "inicio_frame": 5007,
+      "duracion_frames": 182,
+      "inicio_s": 166.9,
+      "duracion_s": 6.07
+    },
+    {
+      "id": "c2-01",
+      "narracion": "En Castilla circulaban monedas de oro, de plata y de vellón, la calderilla de la vida diaria, hecha de cobre con un poco de plata. Mariana explica que la que ahora se labra ya no lleva plata ninguna, y hace la cuenta. De un marco de cobre se acuñan doscientos ochenta maravedís. Labrarlo cuesta un real, treinta y cuatro maravedís, y el cobre cuarenta y seis. Total, ochenta. En cada marco, la Corona gana doscientos: de siete partes, cinco.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "La cuenta de Mariana (cap. IV)",
+        "filas": [
+          {
+            "concepto": "Valor legal de un marco de cobre acuñado",
+            "valor": "280 mrs"
+          },
+          {
+            "concepto": "Coste del cobre",
+            "valor": "46 mrs"
+          },
+          {
+            "concepto": "Coste de labrarlo (un real)",
+            "valor": "34 mrs"
+          },
+          {
+            "concepto": "Ganancia por marco: 280 − 80",
+            "valor": "200 mrs",
+            "destacado": true
+          },
+          {
+            "concepto": "200 / 280 = «de siete partes las cinco»",
+            "valor": "≈ 71 %"
+          }
+        ],
+        "nota": "Cifras del propio Mariana, Tratado… cap. IV (BAE t. 31). 1 real = 34 maravedís."
+      },
+      "claims": [
+        "M-MA-07"
+      ],
+      "inicio_frame": 5189,
+      "duracion_frames": 895,
+      "inicio_s": 172.97,
+      "duracion_s": 29.83
+    },
+    {
+      "id": "c2-02",
+      "narracion": "Ese margen enorme es el corazón del problema. El valor que el rey estampa en la moneda se separa de lo que vale el metal que contiene. Y, añade Mariana, con una ganancia así la gente la falsificará por todas partes, porque esos dos valores acaban siempre ajustándose: nadie quiere dar por la moneda más de lo que vale en sí.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. IV",
+        "original": "de todas partes la gente la falseará alentada con tan grande ganancia; porque estos valores forzosamente con tiempo se ajustan, y nadie quiere dar por la moneda mas del valor intrínseco que tiene",
+        "traduccion": "de todas partes la gente la falsificará, animada por tan grande ganancia, porque estos valores forzosamente se ajustan con el tiempo y nadie quiere dar por la moneda más de su valor intrínseco",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-IV"
+      },
+      "claims": [
+        "M-MA-07"
+      ],
+      "inicio_frame": 6084,
+      "duracion_frames": 609,
+      "inicio_s": 202.8,
+      "duracion_s": 20.3
+    },
+    {
+      "id": "c2-02b",
+      "narracion": "Mariana no ridiculiza a sus adversarios: expone sus razones antes de contestarlas. Los defensores del arbitrio decían que con esta moneda el rey socorrería sus necesidades, pagaría sus deudas y quitaría los juros que le consumían sin hacer agravio a ninguna persona, y citaban precedentes, de los romanos a varios reyes de Castilla. Todo el tratado es la respuesta a esa última frase: sin hacer agravio a nadie.",
+      "visual": {
+        "k": "debate",
+        "rotulo": "El argumento de los arbitristas, según lo expone Mariana (cap. VII)",
+        "parrafos": [
+          "El rey socorrerá sus necesidades",
+          "Pagará sus deudas y quitará los juros que le consumen",
+          "«sin hacer agravio á ninguna persona»"
+        ]
+      },
+      "claims": [
+        "M-MA-18"
+      ],
+      "inicio_frame": 6693,
+      "duracion_frames": 838,
+      "inicio_s": 223.1,
+      "duracion_s": 27.93
+    },
+    {
+      "id": "c2-03",
+      "narracion": "Rothbard resume la operación así: Felipe tercero se libró de su deuda pública rebajando la moneda de cobre y multiplicó la cantidad de vellón en circulación. Para Mariana no era un tecnicismo financiero. Era una cuestión de justicia.",
+      "visual": {
+        "k": "anim",
+        "nombre": "mariana"
+      },
+      "claims": [
+        "M-AU-01"
+      ],
+      "inicio_frame": 7531,
+      "duracion_frames": 478,
+      "inicio_s": 251.03,
+      "duracion_s": 15.93
+    },
+    {
+      "id": "c2b-00",
+      "narracion": "Antes de comparar a Mariana con economistas modernos, conviene situarlo en su propia tradición.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "III",
+        "titulo": "Un escolástico, no un economista",
+        "subtitulo": "La herencia que Mariana recibe"
+      },
+      "inicio_frame": 8009,
+      "duracion_frames": 213,
+      "inicio_s": 266.97,
+      "duracion_s": 7.1
+    },
+    {
+      "id": "c2b-01",
+      "narracion": "Mariana es uno de los últimos escolásticos españoles. Es jesuita, pero no pertenece a la Escuela de Salamanca: se formó en Alcalá. Hereda, sin embargo, su manera de pensar. La economía no es para él una ciencia aparte, sino un capítulo de la justicia y del buen gobierno. Por eso su tratado sobre la moneda empieza preguntando de quién son los bienes, y no qué conviene a la hacienda real.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Dos maneras de pensar la moneda",
+        "izquierda": "Escolástica (Mariana)",
+        "derecha": "Economía moderna",
+        "pares": [
+          [
+            "Parte de la justicia y del buen gobierno",
+            "Ciencia autónoma de la acción o del intercambio"
+          ],
+          [
+            "Pregunta: ¿de quién son los bienes?",
+            "Pregunta: ¿qué efectos tiene?"
+          ],
+          [
+            "Fundamento: ley natural",
+            "Fundamento: teoría económica"
+          ]
+        ]
+      },
+      "claims": [
+        "M-AU-01",
+        "M-AR-05"
+      ],
+      "inicio_frame": 8222,
+      "duracion_frames": 805,
+      "inicio_s": 274.07,
+      "duracion_s": 26.83
+    },
+    {
+      "id": "c2b-02",
+      "narracion": "Y apoya su tesis en santo Tomás. Recuerda que el Aquinate aconseja en su tratado sobre el gobierno de los príncipes que no alteren fácilmente la moneda a su antojo. Es una tradición que viene de la Edad Media: en el siglo catorce, Nicolás Oresme ya había escrito un tratado contra la manipulación de la moneda, y medio siglo antes de Mariana, en Salamanca, Martín de Azpilcueta había mostrado que donde abunda el dinero suben los precios.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. V",
+        "original": "aun santo Tomás, lib. ii De regim. princ., cap. 14, aconseja que los príncipes no fácilmente por su antojo alteren la moneda",
+        "traduccion": "incluso santo Tomás, en De regimine principum, libro II, capítulo 14, aconseja que los príncipes no alteren fácilmente la moneda a su antojo",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-V",
+        "nota": "Los libros II-IV del De regimine principum se atribuyen hoy en su mayor parte a Tolomeo de Lucca, discípulo de santo Tomás."
+      },
+      "claims": [
+        "M-MA-19",
+        "M-HI-01"
+      ],
+      "inicio_frame": 9027,
+      "duracion_frames": 864,
+      "inicio_s": 300.9,
+      "duracion_s": 28.8
+    },
+    {
+      "id": "c2b-03",
+      "narracion": "Un detalle que el rigor obliga a añadir: los libros del De regimine principum que cita Mariana, del segundo en adelante, se atribuyen hoy en su mayor parte a Tolomeo de Lucca, discípulo de santo Tomás. Mariana los leía como obra del maestro, como era común en su tiempo. La doctrina, en cualquier caso, es tomista de escuela.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "La fuente tomista de Mariana",
+        "items": [
+          {
+            "texto": "Mariana cita De regimine principum, lib. II, cap. 14",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Autoría de ese libro: Tolomeo de Lucca, según la crítica actual",
+            "estado": "abierto"
+          },
+          {
+            "texto": "Doctrina coherente con la tradición tomista",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "M-HI-02"
+      ],
+      "inicio_frame": 9891,
+      "duracion_frames": 653,
+      "inicio_s": 329.7,
+      "duracion_s": 21.77
+    },
+    {
+      "id": "c3-00",
+      "narracion": "Todo el tratado descansa en una tesis de filosofía política. Y Mariana la pone en el primer capítulo.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IV",
+        "titulo": "El rey no es dueño",
+        "subtitulo": "Propiedad y consentimiento"
+      },
+      "inicio_frame": 10544,
+      "duracion_frames": 246,
+      "inicio_s": 351.47,
+      "duracion_s": 8.2
+    },
+    {
+      "id": "c3-01",
+      "narracion": "El primer capítulo pregunta si el rey es señor de los bienes particulares de sus vasallos. La respuesta es que no. El tirano, escribe, es el que todo lo atropella y todo lo tiene por suyo; el rey, en cambio, estrecha sus codicias dentro de los términos de la razón y de la justicia, y no tiene por suyos los bienes de sus súbditos.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. I, «Si el rey es señor de los bienes particulares de sus vasallos»",
+        "original": "El tirano es el que todo lo atropella y todo lo tiene por suyo; el rey estrecha sus codicias dentro de los términos de la razón y de la justicia, gobierna los particulares, y sus bienes no los tiene por suyos",
+        "traduccion": "El tirano es el que todo lo atropella y todo lo tiene por suyo; el rey contiene sus codicias dentro de los límites de la razón y de la justicia, gobierna a los particulares y no tiene sus bienes por suyos",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-I"
+      },
+      "claims": [
+        "M-MA-01"
+      ],
+      "inicio_frame": 10790,
+      "duracion_frames": 668,
+      "inicio_s": 359.67,
+      "duracion_s": 22.27
+    },
+    {
+      "id": "c3-02",
+      "narracion": "De ahí se sigue el segundo capítulo: el rey no puede imponer tributos sin el consentimiento del pueblo. Es, dice, doctrina muy llana, saludable y cierta que no se pueden poner nuevos impuestos sin la voluntad de los que representan al pueblo, es decir, de las Cortes. Y en De rege recuerda que en España el rey no puede imponer tributos sin el consentimiento de los pueblos.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. II",
+        "original": "es doctrina muy llana, saludable y cierta que no se pueden poner nuevos pechos sin la voluntad de los que representan el pueblo",
+        "traduccion": "es doctrina muy clara, saludable y cierta que no se pueden imponer nuevos tributos sin la voluntad de quienes representan al pueblo",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-II"
+      },
+      "claims": [
+        "M-MA-02",
+        "M-MA-11"
+      ],
+      "inicio_frame": 11458,
+      "duracion_frames": 692,
+      "inicio_s": 381.93,
+      "duracion_s": 23.07
+    },
+    {
+      "id": "c3-03",
+      "narracion": "Y ahora el paso decisivo. Si el príncipe no es señor, sino administrador de los bienes de los particulares, no puede tomarles parte de su hacienda por ningún camino, tampoco bajando la moneda, porque les dan por más lo que vale menos. Rebajar la moneda, imponer un tributo o crear un monopolio, dice Mariana, todo es uno: todo es quitar al pueblo sus bienes, por mucho que se disfrace.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. III, «El rey no puede bajar la moneda de peso ó de ley sin la voluntad del pueblo»",
+        "original": "si el príncipe no es señor, sino administrador de los bienes de particulares, ni por este camino ni por otro les podrá tomar parte de sus haciendas, como se hace todas las veces que se baja la moneda, pues les dan por mas lo que vale menos",
+        "traduccion": "si el príncipe no es señor, sino administrador de los bienes de los particulares, ni por este camino ni por otro podrá tomarles parte de su hacienda, como se hace cada vez que se rebaja la moneda, pues les dan por más lo que vale menos",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-III"
+      },
+      "claims": [
+        "M-MA-03"
+      ],
+      "inicio_frame": 12150,
+      "duracion_frames": 754,
+      "inicio_s": 405,
+      "duracion_s": 25.13
+    },
+    {
+      "id": "c3-04",
+      "narracion": "Tres siglos después, Ludwig von Mises escribió algo que podría servir de comentario. La idea de la moneda sana, dice, se concibió como un instrumento para proteger las libertades civiles frente a las incursiones despóticas de los gobiernos, y pertenece a la misma clase que las constituciones y las declaraciones de derechos. Y añade que ese postulado surgió como respuesta a la práctica de los príncipes de rebajar la moneda.",
+      "visual": {
+        "k": "papel",
+        "autor": "Ludwig von Mises",
+        "obra": "The Theory of Money and Credit (ed. inglesa de 1953)",
+        "localizador": "parte IV, «The Principle of Sound Money»",
+        "original": "it was devised as an instrument for the protection of civil liberties against despotic inroads on the part of governments. Ideologically it belongs in the same class with political constitutions and bills of rights. […] The postulate of sound money was first brought up as a response to the princely practice of debasing the coinage.",
+        "traduccion": "se concibió como un instrumento para proteger las libertades civiles frente a las incursiones despóticas de los gobiernos. Ideológicamente pertenece a la misma clase que las constituciones políticas y las declaraciones de derechos. […] El postulado de la moneda sana surgió por primera vez como respuesta a la práctica principesca de rebajar la moneda.",
+        "ref": "MISES-TMC"
+      },
+      "claims": [
+        "M-AU-02"
+      ],
+      "inicio_frame": 12904,
+      "duracion_frames": 813,
+      "inicio_s": 430.13,
+      "duracion_s": 27.1
+    },
+    {
+      "id": "c3-05",
+      "narracion": "Hay que precisar el tipo de relación. Mises no cita a Mariana en ese libro. No es una influencia: es una convergencia. Dos pensadores, separados por tres siglos y por metafísicas muy distintas, llegan a la misma conclusión institucional: la moneda es una propiedad de quien la usa, y alterarla sin su consentimiento es una forma de despojo.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Mariana y Mises: ¿qué tipo de relación?",
+        "items": [
+          {
+            "texto": "Misma conclusión: alterar la moneda despoja a sus usuarios",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Influencia directa de Mariana en Mises",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Convergencia desde fundamentos distintos: ley natural frente a praxeología",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "M-AU-07"
+      ],
+      "inicio_frame": 13717,
+      "duracion_frames": 726,
+      "inicio_s": 457.23,
+      "duracion_s": 24.2
+    },
+    {
+      "id": "c4-00",
+      "narracion": "El capítulo cuarto contiene el núcleo técnico del tratado.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "V",
+        "titulo": "Los dos valores de la moneda",
+        "subtitulo": "Intrínseco y legal"
+      },
+      "inicio_frame": 14443,
+      "duracion_frames": 153,
+      "inicio_s": 481.43,
+      "duracion_s": 5.1
+    },
+    {
+      "id": "c4-01",
+      "narracion": "Dos valores tiene la moneda, escribe. Uno intrínseco y natural, según la calidad del metal y su peso, más el trabajo de acuñarla. Otro legal y extrínseco, el que el príncipe le pone por ley. Lo que siempre han procurado las repúblicas bien ordenadas es que esos dos valores vayan ajustados.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. IV, «De los valores que tiene la moneda»",
+        "original": "Dos valores tiene la moneda, el uno intrínseco natural, que será según la calidad del metal y según el peso que tiene […]; el segundo valor se puede llamar legal y extrínseco, que es el que el príncipe le pone por su ley",
+        "traduccion": "La moneda tiene dos valores: uno intrínseco y natural, según la calidad del metal y su peso […]; el segundo puede llamarse legal y extrínseco, y es el que el príncipe le pone por su ley",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-IV"
+      },
+      "claims": [
+        "M-MA-04"
+      ],
+      "inicio_frame": 14596,
+      "duracion_frames": 608,
+      "inicio_s": 486.53,
+      "duracion_s": 20.27
+    },
+    {
+      "id": "c4-02",
+      "narracion": "Hay un matiz que conviene no esconder. Mariana no exige que el rey acuñe gratis: acepta que al valor del metal se añada el coste de acuñar y aun un poquito de ganancia por el señoreaje. Lo que rechaza es separar los dos valores. Y lanza una advertencia asombrosa: si eso fuera lícito, que hagan la moneda de cuero o de cartones.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. IV",
+        "original": "si es lícito apartar estos valores, lábrenla de cuero, lábrenla de cartones ó de plomo, como en ocasiones se hizo […] no seria muy injusto que por el señoraje quedase algún poquito de ganancia al príncipe",
+        "traduccion": "si es lícito separar estos valores, que la hagan de cuero, de cartón o de plomo, como a veces se hizo […] no sería muy injusto que por el señoreaje le quedase al príncipe alguna pequeña ganancia",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-IV"
+      },
+      "claims": [
+        "M-MA-04"
+      ],
+      "inicio_frame": 15204,
+      "duracion_frames": 638,
+      "inicio_s": 506.8,
+      "duracion_s": 21.27
+    },
+    {
+      "id": "c4-02b",
+      "narracion": "Mariana amplía el argumento a los pesos y las medidas. El peso, la medida y el dinero, escribe, son el fundamento sobre el que descansa toda la contratación y los nervios que la traban. Por eso critica que, por causa del impuesto de los millones, se alterara el azumbre, la medida del vino y del aceite: otra forma de cobrar sin decirlo, que siembra confusión en todo el comercio.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. V, «El fundamento de la contratación es la moneda, pesos y medidas»",
+        "original": "el peso, medida y dinero son el fundamento sobre que estriba toda la contratación y los nervios con que ella toda se traba",
+        "traduccion": "el peso, la medida y el dinero son el fundamento sobre el que descansa toda la contratación y los nervios con que toda ella se traba",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-V"
+      },
+      "claims": [
+        "M-MA-20"
+      ],
+      "inicio_frame": 15842,
+      "duracion_frames": 707,
+      "inicio_s": 528.07,
+      "duracion_s": 23.57
+    },
+    {
+      "id": "c4-03",
+      "narracion": "Moneda de cartón. Dicho en mil seiscientos nueve, suena a profecía del dinero fiduciario, cuyo valor ya no depende de ningún metal. Friedrich Hayek, en La desnacionalización del dinero, de mil novecientos setenta y seis, escribe que la historia es en gran medida una historia de inflación, y casi siempre de inflaciones provocadas por los gobiernos y en beneficio de los gobiernos. Y recuerda que, desde Roma hasta el siglo diecisiete, la historia de la moneda es la de una rebaja casi ininterrumpida de su contenido metálico.",
+      "visual": {
+        "k": "papel",
+        "autor": "Friedrich A. Hayek",
+        "obra": "Denationalisation of Money (IEA, 1976; 2.ª ed. 1978)",
+        "localizador": "sección «History is largely inflation engineered by government»",
+        "original": "I do not think it an exaggeration to say that history is largely a history of inflation, and usually of inflations engineered by governments and for the gain of governments",
+        "traduccion": "No creo exagerar si digo que la historia es en gran medida una historia de inflación, y normalmente de inflaciones provocadas por los gobiernos y en beneficio de los gobiernos",
+        "ref": "HAYEK-DM"
+      },
+      "claims": [
+        "M-AU-03"
+      ],
+      "inicio_frame": 16549,
+      "duracion_frames": 1009,
+      "inicio_s": 551.63,
+      "duracion_s": 33.63
+    },
+    {
+      "id": "c4-04",
+      "narracion": "Pero las soluciones divergen, y la diferencia es instructiva. Mariana quiere que el rey respete el valor del metal y que cualquier alteración pase por las Cortes: un límite constitucional dentro de la moneda real. Hayek propone quitar a los Estados el monopolio de emitir dinero y dejar que monedas privadas compitan. Uno pone al poder bajo la ley y el consentimiento; el otro lo pone bajo la competencia.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Mismo diagnóstico, remedios distintos",
+        "izquierda": "Mariana (1609)",
+        "derecha": "Hayek (1976)",
+        "pares": [
+          [
+            "Moneda del rey, valor ajustado al metal",
+            "Fin del monopolio estatal de emisión"
+          ],
+          [
+            "Alterarla exige el consentimiento de las Cortes",
+            "Monedas privadas en competencia"
+          ],
+          [
+            "Fundamento: ley natural y propiedad",
+            "Fundamento: conocimiento disperso y competencia"
+          ]
+        ]
+      },
+      "claims": [
+        "M-AU-04"
+      ],
+      "inicio_frame": 17558,
+      "duracion_frames": 800,
+      "inicio_s": 585.27,
+      "duracion_s": 26.67
+    },
+    {
+      "id": "c5-00",
+      "narracion": "Si la rebaja de la moneda es un impuesto, Mariana tiene que explicar por qué se disfraza.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VI",
+        "titulo": "El impuesto disfrazado",
+        "subtitulo": "Moneda, monopolios y tributos"
+      },
+      "inicio_frame": 18358,
+      "duracion_frames": 184,
+      "inicio_s": 611.93,
+      "duracion_s": 6.13
+    },
+    {
+      "id": "c5-01",
+      "narracion": "Su ejemplo es luminoso. En Castilla se intentaba poner un impuesto sobre la harina y el reino se resistía. Pero si el rey se apoderara de todo el trigo, como ya hacía con la sal, podría venderlo más caro y sacar el mismo dinero, o más, sin llamarlo impuesto. Por eso, concluye, lo mismo es poner estancos que poner tributos, y unos y otros necesitan los mismos requisitos.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. II",
+        "original": "solo pretendo probar que lo mismo es decir poner estanques que pechos y que son menester los mismos requisitos",
+        "traduccion": "solo pretendo probar que lo mismo es poner estancos (monopolios) que tributos, y que hacen falta los mismos requisitos",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-II"
+      },
+      "claims": [
+        "M-MA-06"
+      ],
+      "inicio_frame": 18542,
+      "duracion_frames": 743,
+      "inicio_s": 618.07,
+      "duracion_s": 24.77
+    },
+    {
+      "id": "c5-02",
+      "narracion": "Tres instrumentos distintos, un mismo efecto: el tributo directo, el monopolio legal y la moneda envilecida. Los tres transfieren riqueza del vasallo a la Corona. La diferencia está en lo visible. El tributo se ve, y por eso exige Cortes. El monopolio y la moneda pasan inadvertidos, y por eso tientan más al gobernante.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Tres caminos hacia el mismo bolsillo",
+        "columnas": [
+          "Instrumento",
+          "Cómo extrae riqueza",
+          "Visibilidad"
+        ],
+        "filas": [
+          [
+            "Tributo («pecho»)",
+            "Cobro directo",
+            "Alta: exige Cortes"
+          ],
+          [
+            "Monopolio («estanco»)",
+            "Precio por encima del mercado",
+            "Media"
+          ],
+          [
+            "Moneda envilecida",
+            "Se da por más lo que vale menos",
+            "Baja: «invenciones aparentes y doradas»"
+          ]
+        ],
+        "nota": "Síntesis de los caps. II-III del Tratado (BAE t. 31)"
+      },
+      "claims": [
+        "M-MA-03",
+        "M-MA-06"
+      ],
+      "inicio_frame": 19285,
+      "duracion_frames": 710,
+      "inicio_s": 642.83,
+      "duracion_s": 23.67
+    },
+    {
+      "id": "c5-02b",
+      "narracion": "Mariana señala también quién paga. El rey cobra sus rentas en plata y paga en vellón los juros, los criados y los ministros, de modo que se queda con la plata. Pierden los que reciben un ingreso fijo en la moneda envilecida: rentistas, asalariados, acreedores del rey. Es la idea, que Richard Cantillon desarrollará en el siglo dieciocho y que la escuela austriaca hará central, de que el nuevo dinero no reparte sus efectos por igual: beneficia a quien lo recibe primero y perjudica a quien lo recibe el último. Mariana no formula esa teoría; describe un caso concreto de ella.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "¿Quién gana y quién pierde con el vellón?",
+        "columnas": [
+          "Agente",
+          "Efecto"
+        ],
+        "filas": [
+          [
+            "La Corona: cobra en plata y paga en vellón",
+            "Gana"
+          ],
+          [
+            "Titulares de juros y acreedores",
+            "Pierden"
+          ],
+          [
+            "Criados, ministros y asalariados",
+            "Pierden"
+          ],
+          [
+            "Quien recibe el vellón al final, con los precios ya subidos",
+            "Pierde"
+          ]
+        ],
+        "nota": "Mariana, cap. IX (BAE t. 31). La relación con Cantillon y la escuela austriaca es una semejanza conceptual."
+      },
+      "claims": [
+        "M-MA-09",
+        "M-AR-06"
+      ],
+      "inicio_frame": 19995,
+      "duracion_frames": 1146,
+      "inicio_s": 666.5,
+      "duracion_s": 38.2
+    },
+    {
+      "id": "c5-03",
+      "narracion": "Jesús Huerta de Soto, catedrático español de tradición austriaca, sostiene en Dinero, crédito bancario y ciclos económicos que Mariana fue el primer español en analizar correctamente este proceso inflacionario de expropiación. Y le atribuye otra intuición: la relación estrecha entre militarismo e inflación. Mariana lo observa en la historia de Francia y de Castilla: las guerras vacían el tesoro, y el tesoro vacío tienta a tocar la moneda.",
+      "visual": {
+        "k": "papel",
+        "autor": "Jesús Huerta de Soto",
+        "obra": "Money, Bank Credit, and Economic Cycles (2.ª ed. inglesa, 2009; orig. 1998)",
+        "localizador": "dos pasajes sobre Mariana (trad. de Melinda A. Stroup)",
+        "original": "The first Spaniard to correctly analyze this inflationary process of expropriation was the scholastic Father Juan de Mariana […] the first to point out the close connection between militarism and inflation was, again, Father Juan de Mariana",
+        "traduccion": "El primer español en analizar correctamente este proceso inflacionario de expropiación fue el escolástico padre Juan de Mariana […] el primero en señalar la estrecha relación entre militarismo e inflación fue, de nuevo, el padre Juan de Mariana",
+        "ref": "HDS-MBCEC"
+      },
+      "claims": [
+        "M-AU-05"
+      ],
+      "inicio_frame": 21141,
+      "duracion_frames": 872,
+      "inicio_s": 704.7,
+      "duracion_s": 29.07
+    },
+    {
+      "id": "c5-04",
+      "narracion": "La afirmación de que fue el primero es discutible: Nicolás Oresme ya había escrito en el siglo catorce un tratado contra la manipulación de la moneda. Pero la idea central se sostiene en el texto. Para Mariana, la inflación provocada por el gobernante no es un fenómeno natural: es una decisión política que traslada riqueza sin pedir permiso.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Valoración",
+        "items": [
+          {
+            "texto": "Mariana analiza la rebaja de la moneda como expropiación",
+            "estado": "concedido"
+          },
+          {
+            "texto": "«El primero»: discutible (Oresme, s. XIV)",
+            "estado": "abierto"
+          },
+          {
+            "texto": "La inflación del gobernante es una decisión, no un fenómeno natural",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "M-HI-01"
+      ],
+      "inicio_frame": 22013,
+      "duracion_frames": 678,
+      "inicio_s": 733.77,
+      "duracion_s": 22.6
+    },
+    {
+      "id": "c6-00",
+      "narracion": "Mariana no se queda en el derecho. Describe también, con mucha precisión, lo que pasa en el mercado.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VII",
+        "titulo": "Precios, tasas y la huida de la plata",
+        "subtitulo": "Lo que pasa en el mercado"
+      },
+      "inicio_frame": 22691,
+      "duracion_frames": 234,
+      "inicio_s": 756.37,
+      "duracion_s": 7.8
+    },
+    {
+      "id": "c6-01",
+      "narracion": "Primer efecto: los precios. Si baja el dinero de su valor legal, escribe, suben todas las mercaderías sin remedio, en la misma proporción en que se rebajó la moneda. Lo había visto en Francia: cuando allí se rebajaban los sueldos, los reales castellanos subían de valor. Es la intuición que medio siglo antes había formulado Azpilcueta en Salamanca, y que hoy llamamos teoría cuantitativa del dinero.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. IV",
+        "original": "si baja el dinero del valor legal, suben todas las mercadurías sin remedio, á la misma proporción que abajaron la moneda, y todo se sale á una cuenta",
+        "traduccion": "si el dinero baja de su valor legal, suben sin remedio todas las mercancías, en la misma proporción en que se rebajó la moneda, y todo viene a ser la misma cuenta",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-IV"
+      },
+      "claims": [
+        "M-MA-08"
+      ],
+      "inicio_frame": 22925,
+      "duracion_frames": 825,
+      "inicio_s": 764.17,
+      "duracion_s": 27.5
+    },
+    {
+      "id": "c6-02",
+      "narracion": "Y lo ilustra con una imagen que cualquiera entiende: ¿podría el príncipe conseguir que el paño basto se vendiera como terciopelo? No, por mucho que lo pretendiera. Lo mismo ocurre con la mala moneda. Un decreto puede cambiar el nombre de las cosas, pero no lo que valen para quien las compra.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. IV",
+        "original": "¿podría el príncipe salir con que el sayal se vendiese por terciopelo, el veintedoceno por brocado? No por cierto, por mas que lo pretendiese",
+        "traduccion": "¿podría el príncipe conseguir que el paño basto se vendiera como terciopelo, o un tejido corriente como brocado? Desde luego que no, por más que lo pretendiera",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-IV"
+      },
+      "claims": [
+        "M-MA-08"
+      ],
+      "inicio_frame": 23750,
+      "duracion_frames": 545,
+      "inicio_s": 791.67,
+      "duracion_s": 18.17
+    },
+    {
+      "id": "c6-03",
+      "narracion": "Segundo efecto: la buena moneda desaparece. El vellón, cuando es mucho, destierra la plata y la hunde, porque el rey cobra sus rentas en plata y paga a sus acreedores en vellón, y todos prefieren gastar el vellón y guardar la plata. Es lo que siglos más tarde se llamará ley de Gresham: la mala moneda expulsa a la buena.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. IX",
+        "original": "el vellón cuando es mucho destierra la plata y la hunde",
+        "traduccion": "el vellón, cuando es mucho, destierra la plata y la hace desaparecer",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-IX"
+      },
+      "claims": [
+        "M-MA-09"
+      ],
+      "inicio_frame": 24295,
+      "duracion_frames": 644,
+      "inicio_s": 809.83,
+      "duracion_s": 21.47
+    },
+    {
+      "id": "c6-04",
+      "narracion": "Tercer efecto: la tentación de fijar los precios por decreto. Mariana recuerda que cuando Alfonso décimo alteró la moneda y los precios se dispararon, puso tasa en todo lo que se vendía, remedio que empeoró la llaga y no se pudo mantener, porque nadie quería vender. Un economista austriaco lo firmaría: si el precio legal queda por debajo del que fija la estimación común, la mercancía desaparece del mercado.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. X",
+        "original": "puso tasa en todo lo que se vendía, remedio que empeoró la llaga y no se pudo llevar adelante, porque nadie quería vender y fué fuerza alzar la tasa",
+        "traduccion": "fijó un precio máximo para todo lo que se vendía, remedio que empeoró la herida y no pudo mantenerse, porque nadie quería vender y hubo que levantar la tasa",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-X",
+        "cotejo": [
+          "puso tasa en todo lo que se vendía, remedio",
+          "que empeoró la llaga y no se pudo llevar adelante",
+          "que nadie quería vender y fué fuerza alzar la tasa"
+        ]
+      },
+      "claims": [
+        "M-MA-10"
+      ],
+      "inicio_frame": 24939,
+      "duracion_frames": 799,
+      "inicio_s": 831.3,
+      "duracion_s": 26.63
+    },
+    {
+      "id": "c6-05",
+      "narracion": "Pero aquí hay que ser honrado con el texto, porque Mariana no es un liberal de manual. En De rege defiende que la tasa del trigo, que se usaba en España en tiempos de escasez, no se aplique a los labradores pobres que trabajan tierras arrendadas, sino a los grandes propietarios. Y que no sea general ni para siempre, sino ajustada cada año y en cada ciudad según la abundancia de grano. No rechaza el control de precios: quiere hacerlo prudente y que no recaiga sobre el débil.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Del rey y de la institución real (De rege, 1599), trad. castellana en BAE t. 31, Madrid, 1854",
+        "localizador": "pasaje sobre la abundancia de granos (libro no identificado en el texto escaneado)",
+        "original": "Seria empero preciso que esta ley no fuese general ni para todos los tiempos ni para todo el reino […] antes bien se la modificase cada año y en cada ciudad, acomodando la tasación á la mayor abundancia de granos",
+        "traduccion": "Sería preciso, sin embargo, que esta ley no fuera general, ni para siempre, ni para todo el reino […], sino que se modificara cada año y en cada ciudad, ajustando la tasa a la abundancia de grano",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-R-III",
+        "nota": "Traducción castellana del siglo XIX del original latino."
+      },
+      "claims": [
+        "M-MA-12"
+      ],
+      "inicio_frame": 25738,
+      "duracion_frames": 889,
+      "inicio_s": 857.93,
+      "duracion_s": 29.63
+    },
+    {
+      "id": "c7-00",
+      "narracion": "Si no se debe tocar la moneda, ¿de dónde saca el rey el dinero? Mariana dedica el último capítulo a responder.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VIII",
+        "titulo": "Los remedios",
+        "subtitulo": "Gastar menos y administrar mejor"
+      },
+      "inicio_frame": 26627,
+      "duracion_frames": 253,
+      "inicio_s": 887.57,
+      "duracion_s": 8.43
+    },
+    {
+      "id": "c7-01",
+      "narracion": "Su primera receta es recortar el gasto de la Corte, y en especial las mercedes, los premios y pensiones con que el rey compraba lealtades. No pide un rey mísero; recuerda que ningún reino tiene tantos premios públicos, encomiendas, pensiones y oficios, y que repartidos con orden bastarían. Y avisa de que las mercedes excesivas ni siquiera compran fidelidad, porque los hombres se mueven más por la esperanza que por el agradecimiento.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. XIII",
+        "original": "que el Rey, nuestro señor, se acortase en las mercedes; yo no soy de parecer que el rey se muestre miserable ni que deje de remunerar á sus vasallos y sus servicios",
+        "traduccion": "que el rey, nuestro señor, se moderase en las mercedes; no soy de la opinión de que el rey se muestre mezquino ni deje de remunerar a sus vasallos y sus servicios",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-XIII"
+      },
+      "claims": [
+        "M-MA-13"
+      ],
+      "inicio_frame": 26880,
+      "duracion_frames": 795,
+      "inicio_s": 896,
+      "duracion_s": 26.5
+    },
+    {
+      "id": "c7-02",
+      "narracion": "La segunda, que la hacienda real se administre bien y fielmente. Escribe que, tal como iban las cosas, se tenía por cierto que de cada escudo recaudado no llegaba al rey ni medio, porque pasaba por muchas manos y en cada una se quedaba algo. Un economista de la escuela de la elección pública hablaría de costes de agencia y de captura burocrática.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "El escudo que se pierde por el camino",
+        "filas": [
+          {
+            "concepto": "Recaudado al vasallo",
+            "valor": "1 escudo"
+          },
+          {
+            "concepto": "Llega al rey, según Mariana",
+            "valor": "< ½ escudo",
+            "destacado": true
+          },
+          {
+            "concepto": "Se queda «en cada parte»",
+            "valor": "> ½ escudo"
+          }
+        ],
+        "nota": "«se tiene por cierto que de un escudo no llega á poder del rey medio; como pasa por muchas manos, en cada parte deja algo» (Tratado, cap. XIII). Estimación de Mariana, no medición."
+      },
+      "claims": [
+        "M-MA-13"
+      ],
+      "inicio_frame": 27675,
+      "duracion_frames": 646,
+      "inicio_s": 922.5,
+      "duracion_s": 21.53
+    },
+    {
+      "id": "c7-03",
+      "narracion": "La tercera sorprenderá a quien le busque un libertario: gravar las mercaderías de lujo, brocados, sedas, especias y azúcares, que usan sobre todo los ricos, y los tapices y telas que vienen de fuera. Mariana prefiere un impuesto selectivo, visible y aprobado por las Cortes a un impuesto oculto en la moneda que pagan todos, y sobre todo los pobres.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "cap. XIII",
+        "original": "La sexta traza seria cargar las mercadurías curiosas, como brocados, sedas, especias, azúcares y lo demás, y de que por la mayor parte usan los ricos",
+        "traduccion": "El sexto remedio sería gravar las mercancías de lujo, como brocados, sedas, especias, azúcares y demás, que usan sobre todo los ricos",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-XIII"
+      },
+      "claims": [
+        "M-MA-14"
+      ],
+      "inicio_frame": 28321,
+      "duracion_frames": 697,
+      "inicio_s": 944.03,
+      "duracion_s": 23.23
+    },
+    {
+      "id": "c7-04",
+      "narracion": "Aquí la comparación con la escuela austriaca se tensa. Un austriaco aplaudiría el recorte del gasto y la crítica a la administración, pero vería con recelo un impuesto sobre el lujo y aranceles a los tejidos extranjeros. Para Mariana, el criterio no es la eficiencia del mercado, sino la justicia del tributo y la carga sobre el pobre.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Coincidencias y desacuerdos",
+        "izquierda": "Un austriaco aplaudiría",
+        "derecha": "Un austriaco recelaría",
+        "pares": [
+          [
+            "Recortar el gasto y las mercedes",
+            "Gravar el lujo"
+          ],
+          [
+            "Denunciar las pérdidas de la administración",
+            "Cargar los tejidos importados"
+          ],
+          [
+            "No tocar la moneda",
+            "Tasa del trigo «prudente»"
+          ]
+        ]
+      },
+      "claims": [
+        "M-AR-01"
+      ],
+      "inicio_frame": 29018,
+      "duracion_frames": 693,
+      "inicio_s": 967.27,
+      "duracion_s": 23.1
+    },
+    {
+      "id": "c8-00",
+      "narracion": "Hay un texto de Mariana que no trata de economía y que, sin embargo, es el que más se cita al compararle con la escuela austriaca.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IX",
+        "titulo": "El ciego que guía al que ve",
+        "subtitulo": "Discurso de las enfermedades de la Compañía"
+      },
+      "inicio_frame": 29711,
+      "duracion_frames": 257,
+      "inicio_s": 990.37,
+      "duracion_s": 8.57
+    },
+    {
+      "id": "c8-01",
+      "narracion": "En el Discurso de las enfermedades de la Compañía critica que su orden se gobierne desde Roma con todo el poder concentrado en una cabeza. Y escribe: ¿cómo puede ir bien enderezado un gobierno de cosas particulares sin noticia de todo y de todos? Por fuerza se caerá en errores muchos y graves. Y más adelante, que el que manda, que es uno, prevalece contra toda la comunidad, que forzosamente sabe más; y que es gran desatino que el ciego quiera guiar al que ve.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Discurso de las enfermedades de la Compañía; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "sobre el gobierno de la orden",
+        "original": "¿cómo puede ir bien enderezado el gobierno particular sin noticia de todo y de todos? Forzoso es se caiga en yerros muchos y graves […] Que es gran desatino que el ciego quiera guiar al que ve",
+        "traduccion": "¿cómo puede ir bien encaminado el gobierno de lo particular sin conocimiento de todo y de todos? Por fuerza se caerá en errores muchos y graves […] Es gran desatino que el ciego quiera guiar al que ve",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-E"
+      },
+      "claims": [
+        "M-MA-15"
+      ],
+      "inicio_frame": 29968,
+      "duracion_frames": 825,
+      "inicio_s": 998.93,
+      "duracion_s": 27.5
+    },
+    {
+      "id": "c8-02",
+      "narracion": "Ahora escuchad a Hayek en mil novecientos cuarenta y cinco: el conocimiento de las circunstancias que debemos utilizar nunca existe de forma concentrada o integrada, sino solo como fragmentos dispersos, incompletos y a menudo contradictorios, que poseen los distintos individuos. Es el argumento austriaco contra la planificación central.",
+      "visual": {
+        "k": "papel",
+        "autor": "Friedrich A. Hayek",
+        "obra": "«The Use of Knowledge in Society», American Economic Review 35(4), 1945",
+        "localizador": "sección I",
+        "original": "the knowledge of the circumstances of which we must make use never exists in concentrated or integrated form, but solely as the dispersed bits of incomplete and frequently contradictory knowledge which all the separate individuals possess",
+        "traduccion": "el conocimiento de las circunstancias que debemos utilizar nunca existe en forma concentrada o integrada, sino solo como fragmentos dispersos de conocimiento incompleto y a menudo contradictorio que poseen los distintos individuos",
+        "ref": "HAYEK-UKS"
+      },
+      "claims": [
+        "M-AU-06"
+      ],
+      "inicio_frame": 30793,
+      "duracion_frames": 697,
+      "inicio_s": 1026.43,
+      "duracion_s": 23.23
+    },
+    {
+      "id": "c8-03",
+      "narracion": "El parecido es real, pero cuidado con el salto. Mariana habla del gobierno de una orden religiosa de unos miles de jesuitas, no de los precios ni de una economía nacional, y su remedio es moderar y descentralizar la autoridad dentro de la orden. Lo que comparte con Hayek es una intuición epistemológica: quien está lejos de los hechos sabe menos que quienes los viven, y concentrar las decisiones en él multiplica los errores. Es una semejanza conceptual, no una teoría económica de Mariana.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "¿Mariana anticipó a Hayek?",
+        "items": [
+          {
+            "texto": "Intuición común: el centro sabe menos que la periferia",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Mariana formuló el problema del cálculo económico",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Semejanza conceptual, no influencia documentada",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "M-AR-02"
+      ],
+      "inicio_frame": 31490,
+      "duracion_frames": 997,
+      "inicio_s": 1049.67,
+      "duracion_s": 33.23
+    },
+    {
+      "id": "c9-00",
+      "narracion": "No se puede hablar de Mariana sin hablar de su doctrina más incendiaria.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "X",
+        "titulo": "El tirano y los límites del poder",
+        "subtitulo": "De rege"
+      },
+      "inicio_frame": 32487,
+      "duracion_frames": 167,
+      "inicio_s": 1082.9,
+      "duracion_s": 5.57
+    },
+    {
+      "id": "c9-01",
+      "narracion": "En De rege, Mariana se pregunta qué hacer si el rey se convierte en tirano: si desprecia las leyes, sustituye la razón por su capricho y grava a los pueblos con nuevos y mayores tributos. La tradición escolástica admitía resistir al tirano. Rothbard, en su historia del pensamiento económico, subraya lo que Mariana añade: incluye entre los signos de la tiranía imponer tributos sin el consentimiento del pueblo, y admite en casos extremos que un particular pueda darle muerte.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Del rey y de la institución real (De rege, 1599), trad. castellana en BAE t. 31, Madrid, 1854",
+        "localizador": "libro I",
+        "original": "¿y si se convierte el rey en tirano, si menospreciando las leyes sustituye á la razón su antojo? […] ¿Cómo se ha de evitar que no grave los pueblos con nuevos y mayores tributos",
+        "traduccion": "¿Y si el rey se convierte en tirano, si despreciando las leyes sustituye la razón por su capricho? […] ¿Cómo evitar que grave a los pueblos con nuevos y mayores tributos?",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-R-I",
+        "nota": "Traducción castellana del siglo XIX del original latino."
+      },
+      "claims": [
+        "M-MA-16",
+        "M-AU-01"
+      ],
+      "inicio_frame": 32654,
+      "duracion_frames": 886,
+      "inicio_s": 1088.47,
+      "duracion_s": 29.53
+    },
+    {
+      "id": "c9-02",
+      "narracion": "Esa doctrina le costó cara a él y a su orden. Tras el asesinato de Enrique cuarto, el general de los jesuitas prohibió enseñar que fuera lícito matar a los tiranos. No hace falta compartirla para ver su núcleo, que reaparece en el pensamiento liberal posterior: el poder político es una delegación de la comunidad, y quien lo usa para expoliar a sus administrados pierde su legitimidad. Rothbard llega a decir que Mariana, más que Suárez, puede considerarse un antecesor de la teoría lockeana del consentimiento.",
+      "visual": {
+        "k": "papel",
+        "autor": "Murray N. Rothbard",
+        "obra": "An Austrian Perspective on the History of Economic Thought, vol. I (1995)",
+        "localizador": "cap. 4.7, «The learned extremist: Juan de Mariana»",
+        "original": "It should already be clear that it was Mariana, rather than Suarez, who might be called the forebear of John Locke's theory of popular consent and the continuing superiority of the people to the government.",
+        "traduccion": "Debería estar ya claro que fue Mariana, más que Suárez, quien podría ser llamado el precursor de la teoría de John Locke del consentimiento popular y de la superioridad permanente del pueblo sobre el gobierno.",
+        "ref": "ROTH-1995"
+      },
+      "claims": [
+        "M-AU-01"
+      ],
+      "inicio_frame": 33540,
+      "duracion_frames": 959,
+      "inicio_s": 1118,
+      "duracion_s": 31.97
+    },
+    {
+      "id": "c10-00",
+      "narracion": "Llegamos a la pregunta del título. ¿Fue Mariana un germen del capitalismo?",
+      "visual": {
+        "k": "capitulo",
+        "numero": "XI",
+        "titulo": "¿Protocapitalismo?",
+        "subtitulo": "Lo que Mariana defendía y lo que no"
+      },
+      "inicio_frame": 34499,
+      "duracion_frames": 183,
+      "inicio_s": 1149.97,
+      "duracion_s": 6.1
+    },
+    {
+      "id": "c10-01",
+      "narracion": "Pongamos sobre la mesa lo que sí defendía: la propiedad de los particulares frente al rey; ningún tributo sin consentimiento; una moneda estable cuyo valor legal no se separe del real; la crítica de los monopolios estatales como impuestos encubiertos; la constatación de que fijar precios por debajo del mercado vacía las tiendas; la austeridad del gasto público; y la sospecha ante el poder concentrado que decide sin conocer.",
+      "visual": {
+        "k": "puntos",
+        "estilo": "tesis",
+        "titulo": "Lo que Mariana defendía",
+        "puntos": [
+          "Propiedad de los particulares frente al rey",
+          "Ningún tributo sin consentimiento",
+          "Moneda estable: valor legal = valor real",
+          "Monopolios del Estado = impuestos encubiertos",
+          "Las tasas por debajo del mercado vacían las tiendas",
+          "Austeridad del gasto de la Corte",
+          "Recelo del poder que decide sin conocer"
+        ]
+      },
+      "claims": [
+        "M-AR-03"
+      ],
+      "inicio_frame": 34682,
+      "duracion_frames": 786,
+      "inicio_s": 1156.07,
+      "duracion_s": 26.2
+    },
+    {
+      "id": "c10-02",
+      "narracion": "Y ahora lo que no aparece en su obra: ninguna teoría del capital ni de la acumulación; ninguna defensa del beneficio empresarial como motor de la sociedad; ningún elogio del libre comercio; ninguna idea de que la búsqueda del interés propio produzca por sí sola el bien común. Al contrario: acepta tasas prudentes del trigo, grava el lujo, carga los tejidos importados y escribe como moralista, con el horizonte de la ley natural y del bien común.",
+      "visual": {
+        "k": "puntos",
+        "titulo": "Lo que no está en Mariana",
+        "puntos": [
+          "Teoría del capital o de la acumulación",
+          "Elogio del beneficio empresarial",
+          "Defensa del libre comercio",
+          "Interés propio → bien común",
+          "Además: tasa prudente del trigo, impuesto al lujo, cargas a importaciones"
+        ]
+      },
+      "claims": [
+        "M-AR-03"
+      ],
+      "inicio_frame": 35468,
+      "duracion_frames": 883,
+      "inicio_s": 1182.27,
+      "duracion_s": 29.43
+    },
+    {
+      "id": "c10-03",
+      "narracion": "Con el mismo protocolo que en otros vídeos de esta serie, clasifiquemos las relaciones. La de Mariana con la escuela austriaca es una semejanza conceptual en la moneda y en la crítica de la inflación, y una recepción documentada en Rothbard y Huerta de Soto. No hay influencia directa demostrada en Menger, Mises o Hayek: Mises no le cita en su Teoría del dinero y del crédito, ni Hayek en La desnacionalización del dinero. Con Locke y la tradición del consentimiento, la conexión es una tesis historiográfica, la de Rothbard, que merece discusión.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Protocolo de evidencia",
+        "columnas": [
+          "Relación",
+          "Nivel"
+        ],
+        "filas": [
+          [
+            "Mariana ~ Mises: moneda sana y libertades",
+            "Semejanza conceptual"
+          ],
+          [
+            "Mariana ~ Hayek: inflación del gobierno; conocimiento disperso",
+            "Semejanza conceptual"
+          ],
+          [
+            "Mariana → Rothbard, Huerta de Soto",
+            "Recepción documentada (s. XX)"
+          ],
+          [
+            "Mariana → Locke: consentimiento",
+            "Hipótesis historiográfica (Rothbard)"
+          ],
+          [
+            "Mariana → Menger, Mises o Hayek",
+            "No documentada"
+          ]
+        ]
+      },
+      "claims": [
+        "M-AU-07"
+      ],
+      "inicio_frame": 36351,
+      "duracion_frames": 1018,
+      "inicio_s": 1211.7,
+      "duracion_s": 33.93
+    },
+    {
+      "id": "c10-03b",
+      "narracion": "¿Y hoy? Sería tramposo ponerle a Mariana un carné de economista contemporáneo. Pero su criterio se puede aplicar. Hoy no hay un rey que acuñe calderilla, sino bancos centrales que actúan con un mandato legal y, en muchos países, con independencia del gobierno. Mariana preguntaría si ese poder responde ante quienes usan el dinero. Un austriaco como Hayek desconfiaría de cualquier monopolio de emisión; un economista convencional diría que la independencia y las metas de inflación son precisamente el límite que Mariana pedía. El texto de mil seiscientos nueve no zanja ese debate moderno, pero sí fija su pregunta.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "La pregunta de Mariana hoy",
+        "izquierda": "Lectura austriaca",
+        "derecha": "Lectura convencional",
+        "pares": [
+          [
+            "El monopolio de emisión invita a abusar",
+            "La independencia del banco central limita al gobierno"
+          ],
+          [
+            "Competencia de monedas (Hayek)",
+            "Mandatos y metas de inflación"
+          ],
+          [
+            "Mariana: consentimiento y valor estable",
+            "Mariana: ley y rendición de cuentas"
+          ]
+        ]
+      },
+      "claims": [
+        "M-AR-07"
+      ],
+      "inicio_frame": 37369,
+      "duracion_frames": 1224,
+      "inicio_s": 1245.63,
+      "duracion_s": 40.8
+    },
+    {
+      "id": "c10-04",
+      "narracion": "Mi veredicto. Llamar a Mariana protocapitalista es un anacronismo: no defendía un sistema económico, sino un orden político justo. Pero es legítimo verlo como un germen de algo que las economías de mercado necesitan para funcionar: un poder sometido a la ley, una propiedad que el gobernante no puede confiscar a su arbitrio, impuestos consentidos y una moneda que no se envilece. No sembró el capitalismo. Sembró algunas de las instituciones sin las cuales el capitalismo degenera en el expolio que él denunció.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Veredicto",
+        "items": [
+          {
+            "texto": "«Protocapitalista»: anacronismo",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Germen institucional: Estado limitado, propiedad segura, moneda sana",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Precursor de la escuela austriaca en teoría monetaria: convergencia, no genealogía",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "M-AR-04"
+      ],
+      "inicio_frame": 38593,
+      "duracion_frames": 990,
+      "inicio_s": 1286.43,
+      "duracion_s": 33
+    },
+    {
+      "id": "cf-01",
+      "narracion": "En su prólogo, Mariana explica por qué escribió a pesar del riesgo. Todo el reino, dice, clama y gime bajo la carga, viejos y mozos, ricos y pobres, y unos callan por miedo, otros por ambición y otros con la boca tapada con dones. Él quiso que se supiera que en el reino aún había quien volviera por la verdad.",
+      "visual": {
+        "k": "papel",
+        "autor": "Juan de Mariana",
+        "obra": "Tratado y discurso sobre la moneda de vellón (1609), trad. castellana del propio Mariana; ed. BAE t. 31, Madrid, 1854",
+        "localizador": "Prólogo al lector",
+        "original": "ya que unos están impedidos de miedo, otros en hierros de sus pretensiones y ambición, y algunos con dones tapada la boca y trabada la lengua) que no falta en el reino y por los rincones quien vuelva por la verdad",
+        "traduccion": "(ya que unos están impedidos por el miedo, otros presos de sus pretensiones y ambición, y algunos tienen la boca tapada y la lengua trabada con regalos) que no falta en el reino, y por los rincones, quien vuelva por la verdad",
+        "etiquetaTrad": "EN CASTELLANO ACTUAL",
+        "ref": "MA-T-P"
+      },
+      "claims": [
+        "M-MA-17"
+      ],
+      "inicio_frame": 39583,
+      "duracion_frames": 644,
+      "inicio_s": 1319.43,
+      "duracion_s": 21.47
+    },
+    {
+      "id": "cf-02",
+      "narracion": "Cuatrocientos años después, la moneda ya no es de plata ni de cobre, y los reyes han dejado paso a bancos centrales con mandatos legales. Sus argumentos no se trasladan tal cual. Pero su pregunta sigue en pie: quién decide el valor del dinero que guardamos, y con qué permiso. Mariana respondió que nadie podía hacerlo sin el consentimiento de quienes lo usan. Esa respuesta le llevó a prisión. Y es la razón por la que todavía le leemos.",
+      "visual": {
+        "k": "titulo"
+      },
+      "claims": [
+        "M-AR-04"
+      ],
+      "inicio_frame": 40227,
+      "duracion_frames": 870,
+      "inicio_s": 1340.9,
+      "duracion_s": 29
+    }
+  ]
+}

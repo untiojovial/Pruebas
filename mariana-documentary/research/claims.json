@@ -1,0 +1,338 @@
+{
+  "claims": [
+    {
+      "id": "M-BI-01",
+      "afirmacion": "Nace en 1536 en tierras de Toledo; Alcalá 1553; jesuita 1554; profesor en Roma, Sicilia y París entre 1561 y 1574.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "ROTH-1995",
+        "PYM-1854"
+      ]
+    },
+    {
+      "id": "M-BI-02",
+      "afirmacion": "Vuelve a Toledo; Historia de España en latín y castellano; De rege (1599) dedicado a Felipe III.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "ROTH-1995"
+      ]
+    },
+    {
+      "id": "M-BI-03",
+      "afirmacion": "Septem tractatus (Colonia, 1609) con De monetae mutatione, traducido por él al castellano; ejemplares recogidos y expurgados; De rege quemado en París en 1610.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "ROTH-1995",
+        "PYM-1854",
+        "MA-T-P"
+      ]
+    },
+    {
+      "id": "M-BI-04",
+      "afirmacion": "Procesado por lesa majestad con 73 años; reclusión de meses (cuatro según Rothbard; otras biografías la alargan).",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "ROTH-1995"
+      ]
+    },
+    {
+      "id": "M-BI-05",
+      "afirmacion": "Obras reunidas en la BAE (1854) con discurso preliminar de Pi y Margall.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "PYM-1854"
+      ]
+    },
+    {
+      "id": "M-MA-01",
+      "afirmacion": "El tirano lo tiene todo por suyo; el rey no tiene por suyos los bienes de los súbditos.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-I"
+      ]
+    },
+    {
+      "id": "M-MA-02",
+      "afirmacion": "No se pueden poner nuevos tributos sin la voluntad de los representantes del pueblo.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-II"
+      ]
+    },
+    {
+      "id": "M-MA-03",
+      "afirmacion": "El príncipe es administrador, no señor; bajar la moneda equivale a quitar parte de la hacienda.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-III"
+      ]
+    },
+    {
+      "id": "M-MA-04",
+      "afirmacion": "Dos valores de la moneda; señoreaje moderado admitido; «lábrenla de cuero, lábrenla de cartones».",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-IV"
+      ]
+    },
+    {
+      "id": "M-MA-05",
+      "afirmacion": "Metáfora de la sangre: el príncipe no puede sacar hacienda sin daño de sus vasallos.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-III"
+      ]
+    },
+    {
+      "id": "M-MA-06",
+      "afirmacion": "Lo mismo es poner estancos que tributos; ejemplo del trigo y la sal.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-II"
+      ]
+    },
+    {
+      "id": "M-MA-07",
+      "afirmacion": "Cuenta del marco de cobre: 280 mrs de valor legal, 80 de coste, 200 de ganancia (5/7); incentivo a falsificar.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-IV"
+      ]
+    },
+    {
+      "id": "M-MA-08",
+      "afirmacion": "Al bajar el valor legal suben los precios en la misma proporción; sayal y terciopelo.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-IV"
+      ]
+    },
+    {
+      "id": "M-MA-09",
+      "afirmacion": "El vellón abundante destierra la plata; el rey cobra en plata y paga en vellón.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-IX"
+      ]
+    },
+    {
+      "id": "M-MA-10",
+      "afirmacion": "La tasa de Alfonso X empeoró la llaga porque nadie quería vender.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-X"
+      ]
+    },
+    {
+      "id": "M-MA-11",
+      "afirmacion": "En España el rey no puede imponer tributos sin consentimiento de los pueblos (De rege).",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-R-I"
+      ]
+    },
+    {
+      "id": "M-MA-12",
+      "afirmacion": "Tasa del trigo: exención de los labradores arrendatarios y ajuste anual y local.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-R-III"
+      ]
+    },
+    {
+      "id": "M-MA-13",
+      "afirmacion": "Remedios: acortar las mercedes; de un escudo no llega al rey medio.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-XIII"
+      ]
+    },
+    {
+      "id": "M-MA-14",
+      "afirmacion": "Sexta traza: gravar las mercaderías de lujo y las telas extranjeras.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-XIII"
+      ]
+    },
+    {
+      "id": "M-MA-15",
+      "afirmacion": "Discurso de las enfermedades: el gobierno sin noticia de todos yerra; el ciego que guía al que ve.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-E"
+      ]
+    },
+    {
+      "id": "M-MA-16",
+      "afirmacion": "De rege: el rey convertido en tirano que grava con nuevos tributos.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-R-I"
+      ]
+    },
+    {
+      "id": "M-MA-17",
+      "afirmacion": "Prólogo: escribe para que se sepa que hay quien vuelva por la verdad.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-P"
+      ]
+    },
+    {
+      "id": "M-MA-18",
+      "afirmacion": "Los defensores del arbitrio decían que el rey pagaría sus deudas «sin hacer agravio á ninguna persona».",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-IX"
+      ]
+    },
+    {
+      "id": "M-MA-19",
+      "afirmacion": "Mariana cita a santo Tomás, De regimine principum II, 14, contra alterar la moneda.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-V"
+      ]
+    },
+    {
+      "id": "M-MA-20",
+      "afirmacion": "Peso, medida y dinero, fundamento de la contratación; crítica de la alteración del azumbre.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MA-T-V"
+      ]
+    },
+    {
+      "id": "M-AU-01",
+      "afirmacion": "Rothbard: Mariana, último escolástico, no salmantino; amplía la tiranía a los tributos sin consentimiento; precursor de Locke; Felipe III saldó deuda rebajando el cobre.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ROTH-1995"
+      ]
+    },
+    {
+      "id": "M-AU-02",
+      "afirmacion": "Mises: la moneda sana es un instrumento de las libertades civiles; surgió contra la rebaja principesca de la moneda.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "MISES-TMC"
+      ]
+    },
+    {
+      "id": "M-AU-03",
+      "afirmacion": "Hayek: la historia es en gran medida una historia de inflaciones provocadas por los gobiernos.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "HAYEK-DM"
+      ]
+    },
+    {
+      "id": "M-AU-04",
+      "afirmacion": "Hayek propone desnacionalizar el dinero; Mariana, someter la moneda al consentimiento.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "HAYEK-DM",
+        "MA-T-III"
+      ]
+    },
+    {
+      "id": "M-AU-05",
+      "afirmacion": "Huerta de Soto: Mariana, primer español en analizar la inflación como expropiación y en ligar militarismo e inflación.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "HDS-MBCEC"
+      ]
+    },
+    {
+      "id": "M-AU-06",
+      "afirmacion": "Hayek: el conocimiento nunca existe en forma concentrada.",
+      "tipo": "cita_textual",
+      "fuentes": [
+        "HAYEK-UKS"
+      ]
+    },
+    {
+      "id": "M-AU-07",
+      "afirmacion": "Mises (TMC) y Hayek (DM) no citan a Mariana: semejanza, no influencia.",
+      "tipo": "hecho_documentado",
+      "fuentes": [
+        "MISES-TMC",
+        "HAYEK-DM"
+      ]
+    },
+    {
+      "id": "M-HI-01",
+      "afirmacion": "Antecedentes medievales (Oresme) y salmantinos (Azpilcueta).",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "ORESME",
+        "AZPILCUETA"
+      ]
+    },
+    {
+      "id": "M-HI-02",
+      "afirmacion": "Los libros II-IV del De regimine principum se atribuyen a Tolomeo de Lucca.",
+      "tipo": "interpretacion_academica",
+      "fuentes": [
+        "TOLOMEO"
+      ]
+    },
+    {
+      "id": "M-AR-01",
+      "afirmacion": "Coincidencias y desacuerdos entre Mariana y la escuela austriaca.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "MA-T-XIII",
+        "MA-R-III"
+      ]
+    },
+    {
+      "id": "M-AR-02",
+      "afirmacion": "Semejanza epistemológica con Hayek sin teoría del cálculo económico.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "MA-E",
+        "HAYEK-UKS"
+      ]
+    },
+    {
+      "id": "M-AR-03",
+      "afirmacion": "Lo que Mariana defendía y lo que no aparece en su obra.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "MA-T-I",
+        "MA-T-II",
+        "MA-T-XIII",
+        "MA-R-III"
+      ]
+    },
+    {
+      "id": "M-AR-04",
+      "afirmacion": "Veredicto: germen institucional, no protocapitalismo.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": []
+    },
+    {
+      "id": "M-AR-05",
+      "afirmacion": "Para el escolástico la economía es parte de la justicia.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": []
+    },
+    {
+      "id": "M-AR-06",
+      "afirmacion": "Distribución desigual del daño del vellón; semejanza con Cantillon.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": [
+        "MA-T-IX",
+        "CANTILLON"
+      ]
+    },
+    {
+      "id": "M-AR-07",
+      "afirmacion": "La pregunta de Mariana aplicada a los bancos centrales actuales.",
+      "tipo": "argumento_filosofico_propio",
+      "fuentes": []
+    }
+  ]
+}
