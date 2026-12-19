@@ -1,0 +1,32 @@
+import type {Capitulo, Segmento} from './types';
+import {apertura, cap1, cap2, cap3, cap4, cap5, cap6} from './guion/a-0-6';
+import {cap7, cap8, cap9, cap10, cap11, cap12, cap13, cierre} from './guion/b-7-final';
+import duracionesReales from './duraciones.json';
+
+export const CAPITULOS: Capitulo[] = [apertura, cap1, cap2, cap3, cap4, cap5, cap6, cap7, cap8, cap9, cap10, cap11, cap12, cap13, cierre];
+
+export const CAPITULOS_PENDIENTES: {numero: string; titulo: string; motivo: string}[] = [];
+
+export const FPS = 30;
+/** Ritmo de lectura estimado para locución académica pausada en español de España. */
+export const PALABRAS_POR_SEGUNDO = 2.45;
+const MARGEN_S = 1.1; // respiración tras cada bloque
+const MIN_S = 4;
+
+export const palabras = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+
+/**
+ * Duración de un segmento. Si existe locución real (audio/narration/<id>.*),
+ * scripts/measure_narration.py escribe su duración en duraciones.json y se usa ésa:
+ * así la animación termina exactamente con la voz.
+ */
+export const duracionSegundos = (s: Segmento): number => {
+  const real = (duracionesReales as Record<string, number>)[s.id];
+  if (typeof real === 'number' && real > 0) return real + MARGEN_S;
+  return Math.max(MIN_S, palabras(s.narracion) / PALABRAS_POR_SEGUNDO + MARGEN_S);
+};
+
+export const duracionFrames = (s: Segmento) => Math.ceil(duracionSegundos(s) * FPS);
+export const framesCapitulo = (c: Capitulo) => c.segmentos.reduce((a, s) => a + duracionFrames(s), 0);
+export const framesTotal = (caps: Capitulo[] = CAPITULOS) => caps.reduce((a, c) => a + framesCapitulo(c), 0);
+export const tieneAudio = (id: string) => typeof (duracionesReales as Record<string, number>)[id] === 'number';

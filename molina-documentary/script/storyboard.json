@@ -1,0 +1,1692 @@
+{
+  "fps": 30,
+  "segmentos": [
+    {
+      "id": "ap-01",
+      "narracion": "Portugal, finales del siglo dieciséis. Un año de escasez en el Alentejo, la región al sur del Tajo. La ley mantiene el precio del trigo en seis vinténs, el mismo del año anterior. Los labradores del país, obligados por la tasa, no quieren vender a ese precio. Los únicos que venden en el mercado son los forasteros, a quienes la ley no alcanza. Y venden a dieciséis.",
+      "visual": {
+        "k": "anim",
+        "nombre": "tasaTrigo"
+      },
+      "claims": [
+        "MO-TA-01"
+      ],
+      "inicio_frame": 0,
+      "duracion_frames": 775,
+      "inicio_s": 0,
+      "duracion_s": 25.83
+    },
+    {
+      "id": "ap-02",
+      "narracion": "Un profesor de teología de Évora explicó lo que pasaba. Cuanto más aprieta la tasa a los naturales, escribe, más sube, por la naturaleza misma de la cosa, el valor del trigo de los forasteros, porque ellos son los únicos vendedores. Y si no hubiera tasa, añade, no habría tal subida.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 364",
+        "original": "quo plus incolae lege taxationis premuntur, viliori pretio vendere praecipiuntur, eo plus ex natura rei accrescat valor tritici exterorum, dum ipsi soli sunt venditores, nolentibus incolis vendere tam vili pretio, quam lege est ipsis taxatum. Quod si nulla esset taxa, certe nullum esset incrementum pretii",
+        "traduccion": "cuanto más aprieta a los naturales la ley de la tasa y se les manda vender más barato, tanto más sube, por la naturaleza de la cosa, el valor del trigo de los forasteros, mientras ellos son los únicos vendedores, porque los naturales no quieren vender tan barato como la ley les tasa. Y si no hubiera tasa, ciertamente no habría tal subida de precio",
+        "ref": "MOL2-364",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-TA-01"
+      ],
+      "inicio_frame": 775,
+      "duracion_frames": 555,
+      "inicio_s": 25.83,
+      "duracion_s": 18.5
+    },
+    {
+      "id": "ap-03",
+      "narracion": "Ese profesor era Luis de Molina, jesuita, teólogo y uno de los grandes juristas de su siglo. Murray Rothbard le llamó un sólido liberal económico. Jesús Huerta de Soto, de la misma escuela austriaca, le reprocha haber justificado una banca que presta el dinero de sus depositantes. ¿Fue Molina un precursor del capitalismo? ¿O le estamos leyendo con gafas modernas?",
+      "visual": {
+        "k": "titulo"
+      },
+      "claims": [
+        "MO-AU-01",
+        "MO-BA-04"
+      ],
+      "inicio_frame": 1330,
+      "duracion_frames": 718,
+      "inicio_s": 44.33,
+      "duracion_s": 23.93
+    },
+    {
+      "id": "c1-00",
+      "narracion": "Primero, el hombre.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "I",
+        "titulo": "Vida y obra",
+        "subtitulo": "1535 – 1600"
+      },
+      "inicio_frame": 2048,
+      "duracion_frames": 86,
+      "inicio_s": 68.27,
+      "duracion_s": 2.87
+    },
+    {
+      "id": "c1-01",
+      "narracion": "Luis de Molina nace en Cuenca en septiembre de mil quinientos treinta y cinco, según cuenta él mismo en una carta de mil quinientos ochenta y dos. Estudia un año de leyes en Salamanca y pasa después a Alcalá. Allí, en agosto de mil quinientos cincuenta y tres, con dieciocho años, entra en la Compañía de Jesús, fundada hacía poco. La orden le envía a Portugal, a Coimbra, para el noviciado y los estudios de filosofía y teología.",
+      "visual": {
+        "k": "linea",
+        "titulo": "Formación",
+        "hitos": [
+          {
+            "anio": "1535",
+            "texto": "Nace en Cuenca (septiembre)"
+          },
+          {
+            "anio": "h. 1552",
+            "texto": "Un año de leyes en Salamanca; después, Alcalá"
+          },
+          {
+            "anio": "1553",
+            "texto": "Ingresa en la Compañía de Jesús (10 de agosto)"
+          },
+          {
+            "anio": "1554-1558",
+            "texto": "Filosofía en Coimbra"
+          },
+          {
+            "anio": "1558-1563",
+            "texto": "Teología en Coimbra y Évora"
+          }
+        ]
+      },
+      "claims": [
+        "MO-BI-01"
+      ],
+      "inicio_frame": 2134,
+      "duracion_frames": 798,
+      "inicio_s": 71.13,
+      "duracion_s": 26.6
+    },
+    {
+      "id": "c1-02",
+      "narracion": "En mil quinientos sesenta y ocho, Molina llega a la Universidad de Évora, fundada pocos años antes por el cardenal infante don Enrique. Allí comenta la Suma Teológica de santo Tomás hasta mil quinientos ochenta y tres, cuando la salud le aparta de las clases. Rothbard habla de veinte años de docencia en Évora; las fechas de su biógrafo moderno dan unos quince. Molina vivió en Portugal hasta mil quinientos noventa y uno, como él mismo recuerda, y se nota en su obra: sus ejemplos son el trigo del Alentejo, los cambios con Flandes y el comercio portugués con África y la India.",
+      "visual": {
+        "k": "autor",
+        "nombre": "Luis de Molina",
+        "fechas": "1535 – 1600",
+        "rasgos": [
+          "Profesor en Évora (1568-1583)",
+          "Concordia liberi arbitrii (Lisboa, 1588)",
+          "Comentarios a la Suma, I parte (Cuenca, 1592)",
+          "De iustitia et iure (6 tomos, desde 1593)"
+        ],
+        "motivo": "libro"
+      },
+      "claims": [
+        "MO-BI-02",
+        "MO-BI-03"
+      ],
+      "inicio_frame": 2932,
+      "duracion_frames": 1139,
+      "inicio_s": 97.73,
+      "duracion_s": 37.97
+    },
+    {
+      "id": "c1-03",
+      "narracion": "Su primer libro, la Concordia, se publica en Lisboa en mil quinientos ochenta y ocho. Intenta conciliar la libertad humana con la gracia y la presciencia de Dios, y desata una de las grandes polémicas teológicas de la época, frente a los dominicos encabezados por Domingo Báñez. Hubo comisiones, condenas de proposiciones y años de debates ante dos papas. En mil seiscientos siete, Paulo quinto cerró la disputa sin resolverla: prohibió a dominicos y jesuitas calificar de herética la doctrina contraria.",
+      "visual": {
+        "k": "linea",
+        "titulo": "La polémica «de auxiliis»",
+        "hitos": [
+          {
+            "anio": "1588",
+            "texto": "Concordia, Lisboa"
+          },
+          {
+            "anio": "1595",
+            "texto": "2.ª edición, Amberes"
+          },
+          {
+            "anio": "1598-1601",
+            "texto": "Comisiones romanas censuran proposiciones"
+          },
+          {
+            "anio": "1602-1607",
+            "texto": "Congregaciones ante Clemente VIII y Paulo V"
+          },
+          {
+            "anio": "1607",
+            "texto": "Paulo V cierra sin definir"
+          }
+        ]
+      },
+      "claims": [
+        "MO-BI-04"
+      ],
+      "inicio_frame": 4071,
+      "duracion_frames": 1014,
+      "inicio_s": 135.7,
+      "duracion_s": 33.8
+    },
+    {
+      "id": "c1-04",
+      "narracion": "Mientras tanto, de vuelta en Cuenca, publica su gran obra jurídica: De iustitia et iure, De la justicia y el derecho, en seis tomos. Los tres primeros aparecen en mil quinientos noventa y tres, mil quinientos noventa y siete y mil seiscientos; el resto, después de su muerte. En mil seiscientos le llaman para enseñar teología moral en el Colegio Imperial de Madrid, pero muere allí el doce de octubre de ese año, sin llegar a empezar. Rothbard da como fecha mil seiscientos uno; las fuentes jesuitas, mil seiscientos.",
+      "visual": {
+        "k": "linea",
+        "titulo": "De iustitia et iure",
+        "hitos": [
+          {
+            "anio": "1593",
+            "texto": "Tomo I: la justicia y el dominio"
+          },
+          {
+            "anio": "1597",
+            "texto": "Tomo II: los contratos"
+          },
+          {
+            "anio": "1600",
+            "texto": "Tomo III"
+          },
+          {
+            "anio": "12 oct. 1600",
+            "texto": "Muere en Madrid (Rothbard: 1601)"
+          },
+          {
+            "anio": "después",
+            "texto": "Tomos póstumos"
+          }
+        ]
+      },
+      "claims": [
+        "MO-BI-05",
+        "MO-BI-06"
+      ],
+      "inicio_frame": 5085,
+      "duracion_frames": 920,
+      "inicio_s": 169.5,
+      "duracion_s": 30.67
+    },
+    {
+      "id": "c1-05",
+      "narracion": "El bibliógrafo jesuita Nathanael Sotwell cuenta que, a sus sesenta y cinco años y consumido por el estudio, nunca consintió que le dieran nada más allá de la comida y el vestido comunes. Y que, cuando al final le preguntaron qué hacer con sus libros acabados, respondió como si no fueran suyos: que la Compañía haga con ellos lo que quiera. Es el hombre que vamos a leer: un religioso pobre que escribió con enorme detalle sobre mercaderes, banqueros y precios.",
+      "visual": {
+        "k": "papel",
+        "autor": "Nathanael Sotwell",
+        "obra": "Bibliotheca scriptorum Societatis Iesu, p. 568 ss.; noticia reproducida en la Concordia, ed. París, 1876",
+        "localizador": "«De vita scriptis auctoris»",
+        "original": "nunquam est passus aliquid ultra communem victum, vestitumque sibi dari […] «Faciat, inquit, de illis Societas pro suo arbitratu.» Obiit vir religiosissimus, et doctissimus Pater Matriti […] die 12 octobris anno salutis 1600, aetatis 65.",
+        "traduccion": "nunca consintió que se le diera nada más allá de la comida y el vestido comunes […] «Que la Compañía —dijo— haga con ellos lo que quiera.» Murió este padre religiosísimo y doctísimo en Madrid […] el 12 de octubre del año de salvación de 1600, a los 65 años.",
+        "ref": "SOTW-1876"
+      },
+      "claims": [
+        "MO-BI-05",
+        "MO-BI-07"
+      ],
+      "inicio_frame": 6005,
+      "duracion_frames": 853,
+      "inicio_s": 200.17,
+      "duracion_s": 28.43
+    },
+    {
+      "id": "c2-00",
+      "narracion": "Antes de leerle, conviene saber qué clase de libro estamos abriendo.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "II",
+        "titulo": "Un teólogo ante el mercado",
+        "subtitulo": "La justicia de los contratos"
+      },
+      "inicio_frame": 6858,
+      "duracion_frames": 146,
+      "inicio_s": 228.6,
+      "duracion_s": 4.87
+    },
+    {
+      "id": "c2-01",
+      "narracion": "De iustitia et iure no es un tratado de economía. Es teología moral. Molina estudia la compraventa, el préstamo, el cambio o la sociedad como casos de justicia conmutativa, la que rige los intercambios entre particulares. Su pregunta no es qué resulta más eficiente, sino cuándo un contrato es justo, cuándo hay pecado y cuándo hay que restituir. Precisamente por eso necesita describir con exactitud cómo funcionan los mercados: no se puede juzgar un precio sin saber de qué depende.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Dos preguntas sobre el mismo contrato",
+        "izquierda": "Molina: teología moral",
+        "derecha": "Economía moderna",
+        "pares": [
+          [
+            "¿Es justo este precio?",
+            "¿Cómo se forma este precio?"
+          ],
+          [
+            "¿Hay pecado? ¿Hay que restituir?",
+            "¿Qué efectos tiene?"
+          ],
+          [
+            "Justicia conmutativa",
+            "Teoría de los precios"
+          ]
+        ]
+      },
+      "claims": [
+        "MO-CT-01"
+      ],
+      "inicio_frame": 7004,
+      "duracion_frames": 971,
+      "inicio_s": 233.47,
+      "duracion_s": 32.37
+    },
+    {
+      "id": "c2-02",
+      "narracion": "Joseph Schumpeter, nada sospechoso de escolástico, se lo tomó en serio. En su Historia del análisis económico eligió a tres jesuitas, Lessius, Molina y De Lugo, y escribió: estoy seguro de que deben figurar en cualquier historia de la economía. Y añadió: nuestro guía principal será Molina.",
+      "visual": {
+        "k": "papel",
+        "autor": "Joseph A. Schumpeter",
+        "obra": "History of Economic Analysis (1954)",
+        "localizador": "parte II, cap. 2, «The Scholastic Doctors and the Philosophers of Natural Law»",
+        "original": "But I am positive that the latter three must be included in any history of economics […] Our chief guide will be Molina.",
+        "traduccion": "Pero estoy seguro de que estos tres últimos [Lessius, Molina y De Lugo] deben figurar en cualquier historia de la economía […] Nuestro guía principal será Molina.",
+        "ref": "SCHUMP-HEA"
+      },
+      "claims": [
+        "MO-CT-02"
+      ],
+      "inicio_frame": 7975,
+      "duracion_frames": 575,
+      "inicio_s": 265.83,
+      "duracion_s": 19.17
+    },
+    {
+      "id": "c2-03",
+      "narracion": "¿Pertenece Molina a la Escuela de Salamanca? Rothbard dice que era salmantino de pies a cabeza, aunque solo estudió allí brevemente y nunca enseñó en esa universidad. Marjorie Grice-Hutchinson, pionera en el estudio de estos autores, acabó dudando, y así lo recoge Huerta de Soto: la inclusión de Molina en la Escuela le parecía ya más dudosa. Lo seguro es que Molina hereda los temas de los salmantinos, a quienes cita sin cesar, Vitoria, Soto, Azpilcueta, y los desarrolla con un detalle casuístico enorme.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "¿Molina, «Escuela de Salamanca»?",
+        "items": [
+          {
+            "texto": "Hereda los temas y cita constantemente a Vitoria, Soto y Azpilcueta",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Estudió y enseñó en Salamanca (solo un año de estudios)",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Rothbard: «a Salamancan through and through»",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Grice-Hutchinson, según Huerta de Soto: inclusión «más dudosa»",
+            "estado": "abierto"
+          }
+        ]
+      },
+      "claims": [
+        "MO-CT-03"
+      ],
+      "inicio_frame": 8550,
+      "duracion_frames": 989,
+      "inicio_s": 285,
+      "duracion_s": 32.97
+    },
+    {
+      "id": "c3-00",
+      "narracion": "Empecemos por el centro de su doctrina: el precio justo.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "III",
+        "titulo": "Un precio con margen",
+        "subtitulo": "Precio legal y precio natural"
+      },
+      "inicio_frame": 9539,
+      "duracion_frames": 165,
+      "inicio_s": 317.97,
+      "duracion_s": 5.5
+    },
+    {
+      "id": "c3-01",
+      "narracion": "Molina distingue dos precios. Uno es el legal, el que fija la autoridad pública por ley o decreto: tanto la medida de trigo, tanto la libra de carne. El otro es el natural. Se llama natural, explica, porque surge de las cosas mismas, apartada cualquier ley humana; pero depende de muchas circunstancias que lo hacen variar, y del afecto y la estimación de los hombres.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 347",
+        "original": "sed naturale dicitur, quoniam ex ipsismet rebus, seclusa quacunque humana lege ac decreto consurgit, dependenter tamen a multis circumstantiis, quibus variatur, atque ab hominum affectu, ac aestimatione",
+        "traduccion": "se llama natural porque surge de las cosas mismas, apartada cualquier ley o decreto humano, aunque depende de muchas circunstancias que lo hacen variar, y del afecto y la estimación de los hombres",
+        "ref": "MOL2-347",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "sed naturale dicitur, quoniam ex ipsismet rebus",
+          "seclusa quacunque humana lege ac decreto consurgit",
+          "a multis circumstantiis, quibus variatur",
+          "ab hominum affectu, ac aestimatione"
+        ]
+      },
+      "claims": [
+        "MO-PR-01"
+      ],
+      "inicio_frame": 9704,
+      "duracion_frames": 747,
+      "inicio_s": 323.47,
+      "duracion_s": 24.9
+    },
+    {
+      "id": "c3-02",
+      "narracion": "Y aquí viene lo decisivo: el precio natural no es un punto. Tiene una anchura, una latitud. Por eso los doctores distinguen tres precios justos: el riguroso, el medio y el pío. Si el precio medio de algo es cien, dice Molina, el riguroso será, por ejemplo, ciento cinco, y el pío, noventa y cinco. Mientras no se salga de esa latitud, no se viola la justicia conmutativa.",
+      "visual": {
+        "k": "anim",
+        "nombre": "latitud"
+      },
+      "claims": [
+        "MO-PR-02"
+      ],
+      "inicio_frame": 10451,
+      "duracion_frames": 820,
+      "inicio_s": 348.37,
+      "duracion_s": 27.33
+    },
+    {
+      "id": "c3-03",
+      "narracion": "De ahí saca consecuencias prácticas. Sin violar la justicia, se puede vender la misma cosa más cara a uno que a otro, dentro del margen. Y la ley, cuando tasa un precio, no lo crea de la nada: el precio legal es posterior al natural, y la ley se limita a fijar un precio concreto dentro de la latitud del justo natural. Para Molina, el precio justo no es una cifra que un sabio pueda calcular, sino un intervalo que se forma en el trato entre personas.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 347",
+        "original": "merito distingui a doctoribus triplex rerum pretium iustum. Supremum videlicet, seu rigorosum, medium, seu moderatum, et pium […] Legitimum pretium ex natura rei posterius est naturali […] determinat certum pretium intra latitudinem iusti naturalis",
+        "traduccion": "con razón distinguen los doctores un triple precio justo de las cosas: el supremo o riguroso, el medio o moderado, y el pío […] El precio legal es, por la naturaleza de la cosa, posterior al natural […] [la ley] determina un precio cierto dentro de la latitud del justo natural",
+        "ref": "MOL2-347",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "rerum pretium iustum. Supremum",
+          "seu rigorosum, medium, seu moderatum",
+          "Legitimum pretium ex natura rei posterius est",
+          "determinat certum pretium intra latitudinem iusti naturalis"
+        ]
+      },
+      "claims": [
+        "MO-PR-02",
+        "MO-PR-03"
+      ],
+      "inicio_frame": 11271,
+      "duracion_frames": 886,
+      "inicio_s": 375.7,
+      "duracion_s": 29.53
+    },
+    {
+      "id": "c4-00",
+      "narracion": "¿De qué depende entonces ese precio natural? Molina responde en la disputa trescientos cuarenta y ocho.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IV",
+        "titulo": "El valor está en el uso",
+        "subtitulo": "Utilidad y estimación"
+      },
+      "inicio_frame": 12157,
+      "duracion_frames": 250,
+      "inicio_s": 405.23,
+      "duracion_s": 8.33
+    },
+    {
+      "id": "c4-01",
+      "narracion": "Primero, de los usos humanos, no de la dignidad de las cosas. Los ratones, dice, son por su naturaleza más nobles que el trigo; y, sin embargo, no valen nada entre los hombres, porque no les sirven para nada. Del mismo modo, una casa suele venderse justamente más cara que un caballo, y aun que un esclavo, aunque el caballo y el esclavo sean de una naturaleza mucho más excelente. Esa última comparación no es retórica: Molina escribe en un mundo con esclavitud, y volveremos sobre ello.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348",
+        "original": "quamvis mures nobiliores secundum suam naturam sint, quam frumenta, nullius tamen pretii sint inter homines, eo quod inutiles ad humanos usus sint. Inde etiam provenit, quod domus iuste maiori pretio vendi soleat, quam equus, imo et quam mancipium, esto equus, et mancipium, longe excellentioris sint naturae",
+        "traduccion": "aunque los ratones sean, según su naturaleza, más nobles que el trigo, no tienen ningún precio entre los hombres, porque son inútiles para los usos humanos. De ahí viene también que una casa suela venderse justamente a mayor precio que un caballo, e incluso que un esclavo, aunque el caballo y el esclavo sean de una naturaleza mucho más excelente",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-VA-01"
+      ],
+      "inicio_frame": 12407,
+      "duracion_frames": 908,
+      "inicio_s": 413.57,
+      "duracion_s": 30.27
+    },
+    {
+      "id": "c4-02",
+      "narracion": "Segundo, y más importante, de la estimación. La cuantía del precio, escribe, depende sobre todo de la estimación con que los hombres quieren apreciar más o menos una cosa para su uso. Por eso una gema que solo sirve de adorno vale más que una gran cantidad de trigo, de vino o de paño, cuyo uso es más útil. En Japón, añade, piezas viejas de hierro y de barro que aquí no se estiman alcanzan precios enormes por su antigüedad. Todo eso, concluye, lo hace solo la estimación.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348",
+        "original": "pretii quantitatem pendere plurimum ex aestimatione, qua homines plus, vel minus aestimare volunt rem aliquam ad eius usum […] Haec vero omnia, et multa alia eis similia, efficit sola aestimatio",
+        "traduccion": "la cuantía del precio depende sobre todo de la estimación con que los hombres quieren apreciar más o menos una cosa para su uso […] Todo esto, y muchas otras cosas semejantes, lo produce solo la estimación",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "pretii quantitatem pendere plurimum ex aestimatione",
+          "qua homines plus, vel minus aestimare volunt rem aliquam ad eius",
+          "efficit sola aestimatio, qua homines variis"
+        ]
+      },
+      "claims": [
+        "MO-VA-02"
+      ],
+      "inicio_frame": 13315,
+      "duracion_frames": 948,
+      "inicio_s": 443.83,
+      "duracion_s": 31.6
+    },
+    {
+      "id": "c4-03",
+      "narracion": "Pero no se trata del capricho de cada uno. El precio justo depende de la estimación común de los hombres en cada región. Y la regla práctica es esta: el precio al que una cosa suele venderse en un lugar, sin fraude, sin monopolios y sin otras astucias, es la medida del precio justo, mientras no cambien las circunstancias.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348",
+        "original": "Iustum itaque pretium rerum multum pendet a communi hominum aestimatione, in unaquaque regione: quare quoniam absque fraude, monopoliis, atque aliis versutiis, communiter res aliqua vendi consuevit pretio aliquo in aliqua regione, aut loco, id habendum est, pro mensura, et regula iudicandi pretium iustum",
+        "traduccion": "Así pues, el precio justo de las cosas depende mucho de la estimación común de los hombres en cada región; por eso, el precio al que, sin fraude, monopolios ni otras astucias, suele venderse comúnmente una cosa en una región o lugar ha de tenerse por medida y regla para juzgar su precio justo",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "Iustum itaque pretium rerum multum pendet a communi",
+          "aestimatione, in unaquaque regione: quare quoniam absque fraude",
+          "communiter res aliqua vendi consuevit pretio",
+          "id habendum est, pro mensura"
+        ]
+      },
+      "claims": [
+        "MO-VA-03"
+      ],
+      "inicio_frame": 14263,
+      "duracion_frames": 662,
+      "inicio_s": 475.43,
+      "duracion_s": 22.07
+    },
+    {
+      "id": "c4-04",
+      "narracion": "Tres siglos después, la escuela austriaca hizo de la valoración subjetiva el punto de partida de la economía. Ludwig von Mises escribe que la valoración subjetiva, eje de toda actividad económica, solo ordena los bienes según su importancia; no la mide.",
+      "visual": {
+        "k": "papel",
+        "autor": "Ludwig von Mises",
+        "obra": "The Theory of Money and Credit (ed. inglesa de 1953)",
+        "localizador": "parte I, cap. 2, «On the Measurement of Value»",
+        "original": "subjective valuation, which is the pivot of all economic activity, only arranges commodities in order of their significance; it does not measure this significance",
+        "traduccion": "la valoración subjetiva, que es el eje de toda actividad económica, solo ordena los bienes según su importancia; no mide esa importancia",
+        "ref": "MISES-TMC"
+      },
+      "claims": [
+        "MO-AU-02"
+      ],
+      "inicio_frame": 14925,
+      "duracion_frames": 500,
+      "inicio_s": 497.5,
+      "duracion_s": 16.67
+    },
+    {
+      "id": "c4-05",
+      "narracion": "La semejanza es real, pero no hay que exagerarla. Molina no tiene una teoría de la utilidad marginal, y su estimación es sobre todo común, social, no la escala de preferencias de cada individuo. Además, el juicio final sigue siendo moral: el precio corriente es justo porque se forma sin fraude ni monopolio. Es una convergencia notable, no una anticipación de Menger.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Molina y la valoración subjetiva",
+        "items": [
+          {
+            "texto": "El valor depende del uso y de la estimación, no de la naturaleza de la cosa",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Estimación común (social) frente a valoración individual",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Teoría de la utilidad marginal",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Influencia directa en Menger o Mises: no documentada",
+            "estado": "abierto"
+          }
+        ]
+      },
+      "claims": [
+        "MO-AU-03"
+      ],
+      "inicio_frame": 15425,
+      "duracion_frames": 761,
+      "inicio_s": 514.17,
+      "duracion_s": 25.37
+    },
+    {
+      "id": "c5-00",
+      "narracion": "Si el precio depende de la estimación, cambia cuando cambian las circunstancias. Molina las enumera una a una.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "V",
+        "titulo": "Escasez, compradores y dinero",
+        "subtitulo": "Lo que mueve el precio justo"
+      },
+      "inicio_frame": 16186,
+      "duracion_frames": 280,
+      "inicio_s": 539.53,
+      "duracion_s": 9.33
+    },
+    {
+      "id": "c5-01",
+      "narracion": "La escasez, por mala cosecha o por otra causa, hace subir el precio justo; la abundancia lo hace bajar. Muchos compradores que concurren a la vez, y con más avidez, lo suben; la falta de compradores lo baja. Y una necesidad mayor de algo, con la misma cantidad disponible, también lo encarece: los caballos valen más cuando amenaza la guerra que en tiempo de paz.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348",
+        "original": "rerum penuria, propter sterilitatem aut aliud simile, accrescere facit pretium iustum: abundantia vero facit illud decrescere. Multitudo emptorum concurrentium plus uno tempore, quam alio […] facit pretium accrescere […] ut equi plus valent bello imminente",
+        "traduccion": "la escasez de las cosas, por esterilidad u otra causa semejante, hace subir el precio justo; la abundancia, en cambio, lo hace bajar. La multitud de compradores que concurren más en un tiempo que en otro […] hace subir el precio […] como los caballos valen más cuando amenaza la guerra",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "rerum penuria, propter sterilitatem aut aliud simile accrescere facit pretium",
+          "abundantia vero facit illud decrescere",
+          "Multitudo emptorum concurrentium plus uno tempore",
+          "ut equi plus valent bello imminente"
+        ]
+      },
+      "claims": [
+        "MO-PR-04"
+      ],
+      "inicio_frame": 16466,
+      "duracion_frames": 707,
+      "inicio_s": 548.87,
+      "duracion_s": 23.57
+    },
+    {
+      "id": "c5-02",
+      "narracion": "Cuenta también el dinero: donde falta, bajan los precios de las demás cosas; donde abunda, suben, siempre que lo demás permanezca igual. Molina usa expresamente esa cláusula, caeteris paribus. Y cuenta el modo de vender: vender al por menor y por partes, como hacen los regatones, encarece el precio, porque las cosas se venden más baratas cuando se venden muchas de una vez.",
+      "visual": {
+        "k": "puntos",
+        "titulo": "Lo que mueve el precio justo (disp. 348)",
+        "puntos": [
+          "Escasez o abundancia de la cosa",
+          "Número y avidez de los compradores",
+          "Necesidad del uso: caballos en vísperas de guerra",
+          "Cantidad de dinero en el lugar, «caeteris paribus»",
+          "Modo de vender: al por menor, más caro"
+        ]
+      },
+      "claims": [
+        "MO-PR-04",
+        "MO-PR-05"
+      ],
+      "inicio_frame": 17173,
+      "duracion_frames": 713,
+      "inicio_s": 572.43,
+      "duracion_s": 23.77
+    },
+    {
+      "id": "c5-03",
+      "narracion": "Pero hay algo que no cuenta: la necesidad particular de un comprador. Que alguien necesite mucho una cosa no aumenta su precio común. Si contara, dice Molina, sería lícito vender más caro al pobre que al rico, o a quien está en necesidad extrema. Y lo apoya en santo Tomás.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348 (cita a santo Tomás, II-II, q. 77, a. 1)",
+        "original": "Alioquin fas esset vendere carius pauperi, quam diviti, et constituto in extrema necessitate",
+        "traduccion": "De lo contrario, sería lícito vender más caro al pobre que al rico, y a quien está en necesidad extrema",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "Alioquin fas esset, vendere carius pauperi",
+          "constituto in extrema necessitate"
+        ]
+      },
+      "claims": [
+        "MO-PR-06"
+      ],
+      "inicio_frame": 17886,
+      "duracion_frames": 584,
+      "inicio_s": 596.2,
+      "duracion_s": 19.47
+    },
+    {
+      "id": "c5-04",
+      "narracion": "Aquí la comparación con la escuela austriaca es inevitable. Friedrich Hayek explicó en mil novecientos cuarenta y cinco que el sistema de precios es un mecanismo para comunicar información dispersa: una escasez se transmite a miles de personas que no conocen su causa. Y añadió que cumple peor esa función cuanto más rígidos se vuelven los precios.",
+      "visual": {
+        "k": "papel",
+        "autor": "Friedrich A. Hayek",
+        "obra": "«The Use of Knowledge in Society», American Economic Review 35(4), 1945",
+        "localizador": "sección VI",
+        "original": "We must look at the price system as such a mechanism for communicating information if we want to understand its real function—a function which, of course, it fulfills less perfectly as prices grow more rigid.",
+        "traduccion": "Debemos ver el sistema de precios como un mecanismo para comunicar información si queremos entender su verdadera función, una función que, desde luego, cumple peor a medida que los precios se vuelven más rígidos.",
+        "ref": "HAYEK-UKS"
+      },
+      "claims": [
+        "MO-AU-04"
+      ],
+      "inicio_frame": 18470,
+      "duracion_frames": 695,
+      "inicio_s": 615.67,
+      "duracion_s": 23.17
+    },
+    {
+      "id": "c5-05",
+      "narracion": "Molina no habla de información, sino de estimación y de justicia. Pero su lista de circunstancias describe lo mismo que Hayek: el precio corriente resume datos que nadie conoce por entero, la cosecha, la guerra, la llegada de compradores, la cantidad de dinero. De nuevo, una convergencia desde fundamentos distintos, no una influencia.",
+      "visual": {
+        "k": "anim",
+        "nombre": "feria"
+      },
+      "claims": [
+        "MO-AU-04"
+      ],
+      "inicio_frame": 19165,
+      "duracion_frames": 685,
+      "inicio_s": 638.83,
+      "duracion_s": 22.83
+    },
+    {
+      "id": "c6-00",
+      "narracion": "De todo ello se sigue una de sus tesis más audaces.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VI",
+        "titulo": "Contra el precio de coste",
+        "subtitulo": "El mercader y su riesgo"
+      },
+      "inicio_frame": 19850,
+      "duracion_frames": 136,
+      "inicio_s": 661.67,
+      "duracion_s": 4.53
+    },
+    {
+      "id": "c6-01",
+      "narracion": "Una regla atribuida a Duns Escoto, y seguida por John Mair, decía que el precio justo está en manos de los mercaderes: deben sumar sus gastos de compra, transporte y almacenaje, más una recompensa justa por su trabajo y sus riesgos. Molina la declara falsa. Los precios, escribe, no se miden por la ganancia o la pérdida de los mercaderes, sino por la estimación común en el lugar donde se venden.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348",
+        "original": "falsam esse illam Scoti regulam […] rerum pretia non ex lucro mercatorum, ac damno metienda sunt, sed ex communi earum aestimatione in loco ubi venduntur",
+        "traduccion": "es falsa aquella regla de Escoto […] los precios de las cosas no se han de medir por la ganancia o la pérdida de los mercaderes, sino por su estimación común en el lugar donde se venden",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "falsam esse illam Scoti regu",
+          "pretia non ex lucro mer",
+          "ac damno metienda sunt, sed ex communi",
+          "aestimatione in loco ubi venduntur"
+        ]
+      },
+      "claims": [
+        "MO-CO-01"
+      ],
+      "inicio_frame": 19986,
+      "duracion_frames": 828,
+      "inicio_s": 666.2,
+      "duracion_s": 27.6
+    },
+    {
+      "id": "c6-02",
+      "narracion": "La consecuencia es dura para el comerciante, pero coherente. Si su barco se hunde o se le quema el almacén, no puede compensarlo vendiendo más caro lo que le queda. Y si tiene suerte o es hábil, puede ganar mucho sin injusticia. Las mercancías, dice, se pierden, se abaratan o se encarecen para sus dueños, no para la república. Y cuando alguien trae una mercancía nueva, su precio lo fija el juicio de los prudentes, sea la autoridad o los propios compradores y vendedores; y no hay que condenarlo porque la ganancia sea grande, si la cosa es rara o nueva y tiene muchos compradores.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 348",
+        "original": "Merces quippe eis, quorum sunt, pereunt, aut vilescunt, vel accrescunt in pretio: non vero Reipublicae […] Neque idcirco pretium tanquam iniustum est damnandum, quod lucrum multum sit, si res sui raritate ac novitate pretiosa habeatur",
+        "traduccion": "Las mercancías se pierden, se abaratan o se encarecen para sus dueños, no para la república […] Y no ha de condenarse el precio como injusto porque la ganancia sea mucha, si la cosa se tiene por preciosa por su rareza y novedad",
+        "ref": "MOL2-348",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "eis, quorum sunt, pereunt, aut vilescunt",
+          "scunt in pretio: non vero Reipublicae",
+          "Neque idcirco pretium tanquam iniustum est",
+          "quod lucrum multum sit"
+        ]
+      },
+      "claims": [
+        "MO-CO-02",
+        "MO-CO-03"
+      ],
+      "inicio_frame": 20814,
+      "duracion_frames": 1139,
+      "inicio_s": 693.8,
+      "duracion_s": 37.97
+    },
+    {
+      "id": "c6-03",
+      "narracion": "Para la teoría austriaca, los costes no determinan los precios: es la valoración de los consumidores la que da valor a los bienes, y el beneficio o la pérdida del empresario premian o castigan su acierto al prever el mercado. Molina no formula esa teoría. Pero rechaza el precio de coste y deja la ganancia y la pérdida en manos de quien asume el riesgo. Es una semejanza conceptual, y bastante precisa.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Dos reglas para el precio justo",
+        "columnas": [
+          "",
+          "Regla de Escoto",
+          "Molina"
+        ],
+        "filas": [
+          [
+            "Qué fija el precio",
+            "Costes del mercader + recompensa por trabajo y riesgo",
+            "Estimación común en el lugar de venta"
+          ],
+          [
+            "Si el barco se hunde",
+            "La pérdida se puede repercutir en el precio",
+            "La pérdida es del mercader"
+          ],
+          [
+            "Si la ganancia es grande",
+            "Limitada a costes + recompensa",
+            "Lícita si la cosa es rara o nueva"
+          ],
+          [
+            "Paralelo moderno",
+            "Teorías del valor-coste",
+            "Escuela austriaca (semejanza conceptual)"
+          ]
+        ],
+        "nota": "Molina, De iustitia et iure, t. II, disp. 348."
+      },
+      "claims": [
+        "MO-CO-01",
+        "MO-AU-05"
+      ],
+      "inicio_frame": 21953,
+      "duracion_frames": 851,
+      "inicio_s": 731.77,
+      "duracion_s": 28.37
+    },
+    {
+      "id": "c7-00",
+      "narracion": "Si el precio justo es el que se forma sin fraude ni monopolio, Molina tiene que decir qué es un monopolio. Lo hace en la disputa trescientos cuarenta y cinco.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VII",
+        "titulo": "Monopolios y privilegios",
+        "subtitulo": "Cuándo puede el poder restringir el comercio"
+      },
+      "inicio_frame": 22804,
+      "duracion_frames": 335,
+      "inicio_s": 760.13,
+      "duracion_s": 11.17
+    },
+    {
+      "id": "c7-01",
+      "narracion": "Monopolio viene del griego y significa un solo vendedor. Lo hay, explica, cuando uno o varios consiguen que solo ellos puedan vender ciertas mercancías. Y eso, por regla general, es inicuo y dañoso para la república: los ciudadanos se ven obligados a comprar más caro, y los forasteros quedan impedidos de comerciar con justicia y comodidad. Por eso condena también que los mercaderes se pongan de acuerdo para no vender por debajo de cierto precio o no comprar por encima.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 345",
+        "original": "Est autem monopolium proprie, quando aliquis, aut aliqui, obtinent, ipsos tantum merces aliquas vendere, quod regulariter est iniquum, Reipublicaeque iniuriosum: eo quod cives emere cogantur carius merces de eorum manu",
+        "traduccion": "Hay monopolio en sentido propio cuando uno o varios obtienen que solo ellos vendan ciertas mercancías, lo cual, por regla general, es inicuo y dañoso para la república, porque los ciudadanos se ven obligados a comprarles las mercancías más caras",
+        "ref": "MOL2-345",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-MO-01"
+      ],
+      "inicio_frame": 23139,
+      "duracion_frames": 906,
+      "inicio_s": 771.3,
+      "duracion_s": 30.2
+    },
+    {
+      "id": "c7-02",
+      "narracion": "Pero Molina no es un abolicionista del privilegio. Dice por regla general porque a veces el monopolio no es inicuo: cuando lo concede la autoridad pública porque el bien común lo exige. Si la república necesita una mercancía y nadie quiere traerla por el trabajo y el riesgo, puede darse el privilegio a uno solo, con un precio moderado y tasado. Lo mismo con los libros, para que haya quien los imprima. Y en una necesidad pública, el rey puede vender a algunos mercaderes el derecho exclusivo de vender. La regla, concluye, es conceder privilegios cuando lo piden la recta razón y el bien común.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 345",
+        "original": "hac de re commodiorem aliam tradi non posse regulam, quam tunc licere eiusmodi privilegia concedere, quando id postulat recta ratio ac commune bonum",
+        "traduccion": "en esta materia no puede darse otra regla más adecuada que esta: es lícito conceder tales privilegios cuando lo piden la recta razón y el bien común",
+        "ref": "MOL2-345",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-MO-02"
+      ],
+      "inicio_frame": 24045,
+      "duracion_frames": 1217,
+      "inicio_s": 801.5,
+      "duracion_s": 40.57
+    },
+    {
+      "id": "c7-03",
+      "narracion": "Compárese con Juan de Mariana, que doce años después equiparaba los estancos a los tributos para exigir que pasaran por las Cortes. Molina hace la misma equiparación, pero con la conclusión contraria: si en una necesidad pública el rey podía exigir a sus súbditos una contribución, también puede imponerles ese gravamen, con tal de que sea moderado. Aquí no se pide el consentimiento de nadie.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Monopolio y tributo: la misma equiparación, dos conclusiones",
+        "izquierda": "Molina (1597)",
+        "derecha": "Mariana (1609)",
+        "pares": [
+          [
+            "Monopolio regio ≈ contribución",
+            "Estanco = tributo («pecho»)"
+          ],
+          [
+            "Lícito en necesidad pública, si es moderado",
+            "Exige los mismos requisitos que un tributo"
+          ],
+          [
+            "Criterio: recta razón y bien común",
+            "Criterio: consentimiento del reino en Cortes"
+          ]
+        ]
+      },
+      "claims": [
+        "MO-MO-03"
+      ],
+      "inicio_frame": 25262,
+      "duracion_frames": 730,
+      "inicio_s": 842.07,
+      "duracion_s": 24.33
+    },
+    {
+      "id": "c8-00",
+      "narracion": "Volvamos al trigo del Alentejo con el que empezamos.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VIII",
+        "titulo": "La tasa del trigo",
+        "subtitulo": "Lo que Molina vio en Portugal"
+      },
+      "inicio_frame": 25992,
+      "duracion_frames": 138,
+      "inicio_s": 866.4,
+      "duracion_s": 4.6
+    },
+    {
+      "id": "c8-01",
+      "narracion": "Molina no niega que la autoridad pueda tasar precios: el precio legal es legítimo si queda dentro de la latitud del natural. El problema aparece cuando la tasa queda por debajo. En la disputa trescientos sesenta y cuatro cuenta un caso que conoció de cerca: el año en que explicaba esto, en el Alentejo se mantuvo la tasa de seis vinténs del año anterior, mientras los forasteros vendían a dieciséis en el mercado público. Un exceso así, dice, prueba que la tasa había sido más benigna de lo justo, por no decir abiertamente injusta.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 364",
+        "original": "videant, qui in Transtagana Lusitana regione eo anno, quo haec ibi exposui, taxam sex vigenorum anni antecedentis perseverare fecerunt, num tantus excessus, quantus fuit triticum ab exteris sedecim vigenis vendi in publico foro, sufficienter arguat plus iusto benignam fuisse, ne dicam aperte iniustam",
+        "traduccion": "vean quienes, en la región portuguesa del otro lado del Tajo, el año en que expliqué esto allí, hicieron que se mantuviera la tasa de seis vinténs del año anterior, si un exceso tan grande como vender los forasteros el trigo a dieciséis vinténs en el mercado público no prueba suficientemente que [la tasa] fue más benigna de lo justo, por no decir abiertamente injusta",
+        "ref": "MOL2-364",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-TA-01",
+        "MO-TA-02"
+      ],
+      "inicio_frame": 26130,
+      "duracion_frames": 997,
+      "inicio_s": 871,
+      "duracion_s": 33.23
+    },
+    {
+      "id": "c8-02",
+      "narracion": "Y resume el mecanismo en una frase que cualquier economista de hoy firmaría: si el precio tasado es bajo y por esa causa faltan vendedores, sube el precio natural del trigo.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 364",
+        "original": "quod si pretium taxatum sit vile, eaque de causa deficiant venditores, accrescit pretium naturale tritici",
+        "traduccion": "si el precio tasado es bajo y por esa causa faltan vendedores, sube el precio natural del trigo",
+        "ref": "MOL2-364",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-TA-03"
+      ],
+      "inicio_frame": 27127,
+      "duracion_frames": 349,
+      "inicio_s": 904.23,
+      "duracion_s": 11.63
+    },
+    {
+      "id": "c8-03",
+      "narracion": "¿Convenía entonces tasar el trigo en Portugal? En la disputa siguiente, Molina cuenta que, tras la experiencia de muchos años, juzgó que esas tasas no convenían, y que contestó por escrito a quienes las defendían, con la esperanza de que no volvieran a ponerse. No se pusieron, dice, hasta su salida de Portugal en mil quinientos noventa y uno. Pero atención a su razón principal: le movían más los gravísimos peligros para las almas que las ventajas o desventajas temporales.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 365, «Utrum expediat, in Lusitano praesertim Regno, taxari frumentum»",
+        "original": "cum longa multorum annorum experientia, ego quoque minime eas taxas expedire iudicarem, ductus potius gravissimis animarum periculis, quae deprehendebam, quam commodis aut incommodis temporalibus",
+        "traduccion": "como yo también, por la larga experiencia de muchos años, juzgaba que esas tasas en modo alguno convenían, movido más por los gravísimos peligros de las almas que advertía que por las ventajas o desventajas temporales",
+        "ref": "MOL2-365",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-TA-04"
+      ],
+      "inicio_frame": 27476,
+      "duracion_frames": 922,
+      "inicio_s": 915.87,
+      "duracion_s": 30.73
+    },
+    {
+      "id": "c8-04",
+      "narracion": "¿Qué peligros? Ante una tasa muy por debajo del precio natural, los dueños del trigo acababan incumpliendo la ley convencidos de pecar gravemente, mientras sus confesores les mandaban restituir. Molina llega a la misma conclusión práctica que Hayek, pero por un camino completamente distinto: Hayek mira la información que se pierde cuando los precios se vuelven rígidos; Molina, las conciencias que una ley injusta pone en peligro.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Molina ante la tasa del trigo",
+        "items": [
+          {
+            "texto": "Una tasa demasiado baja deja el mercado sin vendedores",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Juzga inconveniente tasar el trigo en Portugal",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Motivo principal: el peligro para las conciencias",
+            "estado": "premisa"
+          },
+          {
+            "texto": "Rechazo de todo precio legal",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "MO-TA-04",
+        "MO-TA-05"
+      ],
+      "inicio_frame": 28398,
+      "duracion_frames": 818,
+      "inicio_s": 946.6,
+      "duracion_s": 27.27
+    },
+    {
+      "id": "c9-00",
+      "narracion": "Rothbard sostiene que Molina fue, en economía, ante todo un teórico del dinero. Veamos por qué.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IX",
+        "titulo": "El valor del dinero",
+        "subtitulo": "Cantidad y necesidad de dinero"
+      },
+      "inicio_frame": 29216,
+      "duracion_frames": 234,
+      "inicio_s": 973.87,
+      "duracion_s": 7.8
+    },
+    {
+      "id": "c9-01",
+      "narracion": "En la disputa cuatrocientos seis, sobre el doble valor de una misma moneda en lugares distintos, Molina distingue dos razones por las que el dinero puede valer más en un sitio que en otro. Una es legal: por ley o costumbre, el ducado vale cuatrocientos maravedís en Portugal y trescientos setenta y cinco en Castilla. La otra no depende de ninguna ley: el dinero vale más allí donde hay menos. Lo demás igual, escribe, cuanto más abundante es el dinero en un lugar, menos vale allí para comprar. Igual que la abundancia de mercancías las abarata, la abundancia de dinero las encarece.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 406, «De duplici valore eiusdem pecuniae in diversis locis»",
+        "original": "Caeteris enim paribus, quo maior est pecuniae copia in aliquo loco, eo minus in eo valet ad res emendas […] Quemadmodum enim abundantia mercium facit eas decrescere in pretio, existente aequali pecunia ac mercatorum copia, sic etiam pecuniae abundantia facit merces accrescere in pretio, existente eadem mercium ac mercatorum copia",
+        "traduccion": "En igualdad de condiciones, cuanto mayor es la cantidad de dinero en un lugar, menos vale allí para comprar las cosas […] Pues así como la abundancia de mercancías hace bajar su precio, siendo igual la cantidad de dinero y de mercaderes, así también la abundancia de dinero hace subir el precio de las mercancías, siendo igual la cantidad de mercancías y de mercaderes",
+        "ref": "MOL2-406",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "paribus, quo maior est pecuniae copia in aliquo",
+          "in eo valet ad res emendas",
+          "enim abundantia mercium facit eas decrescere in pretio",
+          "pecuniae abundantia facit merces accrescere in pretio",
+          "mercium ac mercatorum copia"
+        ]
+      },
+      "claims": [
+        "MO-DI-01",
+        "MO-DI-02"
+      ],
+      "inicio_frame": 29450,
+      "duracion_frames": 1087,
+      "inicio_s": 981.67,
+      "duracion_s": 36.23
+    },
+    {
+      "id": "c9-02",
+      "narracion": "Y lo aplica a su propio país. Hoy, dice, el dinero vale en España mucho menos para comprar que hace ochenta años, por su abundancia. Lo que entonces se compraba por dos, hoy se compra por cinco, por seis y quizá por más, y en la misma proporción han subido los salarios, las dotes, el valor de las tierras y las rentas de los beneficios. En el Nuevo Mundo, sobre todo en el Perú, donde hay más plata, vale todavía menos; y dentro de España vale menos en Sevilla, adonde llegan las flotas de América, que en otros lugares.",
+      "visual": {
+        "k": "calculo",
+        "titulo": "Lo que observa Molina (disp. 406)",
+        "filas": [
+          {
+            "concepto": "Lo que hace ochenta años costaba",
+            "valor": "2"
+          },
+          {
+            "concepto": "Hoy cuesta",
+            "valor": "5, 6 o más"
+          },
+          {
+            "concepto": "Pérdida de poder adquisitivo del dinero",
+            "valor": "× 2,5 a 3",
+            "destacado": true
+          },
+          {
+            "concepto": "Suben «en la misma proporción»",
+            "valor": "salarios, dotes, tierras, rentas"
+          },
+          {
+            "concepto": "Donde el dinero vale menos",
+            "valor": "Perú; en España, Sevilla"
+          }
+        ],
+        "nota": "El latín no da unidad monetaria («quod tunc duobus emebatur»); la traducción de Rothbard dice «ducados»."
+      },
+      "claims": [
+        "MO-DI-03"
+      ],
+      "inicio_frame": 30537,
+      "duracion_frames": 989,
+      "inicio_s": 1017.9,
+      "duracion_s": 32.97
+    },
+    {
+      "id": "c9-03",
+      "narracion": "Pero Molina no se queda en la cantidad. Añade la necesidad de dinero: una mayor necesidad de dinero en un lugar, para comprar mercancías y transportarlas, para otros negocios, para los gastos de una guerra o de la corte del rey, hace que allí valga más. Es lo que hoy llamaríamos demanda de dinero.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 406",
+        "original": "maior pecuniae necessitas in uno loco quam in alio, sive id sit ad merces ibi emendas, indeque eas transportandas, sive ad aliam negotiationem, aut ad sumptus belli, vel curiae Regis in eo loco, vel ad quodvis aliud, facit pecuniam plus valere in uno loco, quam in alio",
+        "traduccion": "una mayor necesidad de dinero en un lugar que en otro, ya sea para comprar allí mercancías y transportarlas, ya para otro negocio, o para los gastos de la guerra o de la corte del rey en ese lugar, o para cualquier otra cosa, hace que el dinero valga más en un lugar que en otro",
+        "ref": "MOL2-406",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-DI-04"
+      ],
+      "inicio_frame": 31526,
+      "duracion_frames": 593,
+      "inicio_s": 1050.87,
+      "duracion_s": 19.77
+    },
+    {
+      "id": "c9-04",
+      "narracion": "Rothbard considera este análisis el más sutil hasta entonces sobre el valor del dinero, por el uso explícito del caeteris paribus y por atender a la demanda de dinero. Pero no surge de la nada. En estas mismas disputas, Molina cita a Domingo de Soto, a Martín de Azpilcueta y a Tomás de Mercado. Es la culminación de una tradición, no una invención solitaria.",
+      "visual": {
+        "k": "papel",
+        "autor": "Murray N. Rothbard",
+        "obra": "An Austrian Perspective on the History of Economic Thought, vol. I (1995)",
+        "localizador": "cap. 4.6, «The late Salamancans»",
+        "original": "Molina's analysis of the determination of the value of money and its changes was the most subtle to date, using explicit 'other things being equal' (ceteris paribus) clauses, and developing the analysis of the determinants of the demand for money.",
+        "traduccion": "El análisis de Molina sobre la determinación del valor del dinero y sus cambios fue el más sutil hasta la fecha: usaba cláusulas explícitas de «lo demás igual» (ceteris paribus) y desarrollaba el análisis de los determinantes de la demanda de dinero.",
+        "ref": "ROTH-1995"
+      },
+      "claims": [
+        "MO-DI-05"
+      ],
+      "inicio_frame": 32119,
+      "duracion_frames": 717,
+      "inicio_s": 1070.63,
+      "duracion_s": 23.9
+    },
+    {
+      "id": "c10-00",
+      "narracion": "De ahí sale su doctrina sobre los cambios, el gran negocio financiero de la época.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "X",
+        "titulo": "El dinero como mercancía",
+        "subtitulo": "Los cambios entre plazas"
+      },
+      "inicio_frame": 32836,
+      "duracion_frames": 189,
+      "inicio_s": 1094.53,
+      "duracion_s": 6.3
+    },
+    {
+      "id": "c10-01",
+      "narracion": "El dinero de un lugar, cambiado por dinero de otro, se comporta, dice Molina, como una mercancía cuyo precio no está tasado por ley: su valor unas veces sube y otras baja, según la necesidad que haya de él en un sitio y en otro. Por eso es lícito, por ejemplo, entregar trescientos sesenta maravedís en Flandes para recibir cuatrocientos en Medina, si en Flandes escasea el dinero y en Medina abunda. No es usura: se cambian dos cosas de igual valor, aunque de distinta cantidad.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 406 (el ejemplo de Flandes y Medina, en la disp. 410)",
+        "original": "Pecunia quippe unius loci, commutanda pro pecunia in alio […] habet se instar mercis lege minime taxatae, cuius valor modo accrescit, modo decrescit",
+        "traduccion": "El dinero de un lugar, que se ha de cambiar por dinero de otro […], se comporta como una mercancía no tasada por la ley, cuyo valor unas veces sube y otras baja",
+        "ref": "MOL2-406",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "Pecunia quippe unius loci, commutanda pro",
+          "habet se instar mercis lege minime taxatae",
+          "cuius valor modo accrescit, modo decrescit"
+        ]
+      },
+      "claims": [
+        "MO-CA-01",
+        "MO-CA-02"
+      ],
+      "inicio_frame": 33025,
+      "duracion_frames": 918,
+      "inicio_s": 1100.83,
+      "duracion_s": 30.6
+    },
+    {
+      "id": "c10-02",
+      "narracion": "¿Y si la república fijara por ley el valor de ese cambio? Molina responde que las leyes que tasan las monedas se refieren a su uso dentro de un mismo lugar, nunca a su cambio por dinero de otras plazas. Porque ese valor es inconstante, y porque fijarlo causaría el máximo perjuicio a las propias repúblicas, que se quedarían sin las mercancías necesarias. Y recuerda que el papa Pío quinto aprobó en una bula este tipo de cambios con ganancia.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 406",
+        "original": "Nunquam tamen Respub. taxare eas intenderunt quoad valorem, de quo loquimur, in commutationem pro pecuniis in aliis locis; quoniam hic valor inconstans est […] quoniam id fieret in maximum ipsarummet Rerumpub. detrimentum, quae eo ipso mercibus necessariis carerent",
+        "traduccion": "Pero nunca pretendieron las repúblicas tasarlas en cuanto al valor del que hablamos, el de su cambio por dinero de otros lugares, porque ese valor es inconstante […] y porque ello redundaría en el máximo perjuicio de las propias repúblicas, que por eso mismo carecerían de las mercancías necesarias",
+        "ref": "MOL2-406",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "taxare eas intenderunt quoad valorem, de quo loquimur",
+          "commutationem pro pecuniis in aliis locis",
+          "quoniam hic valor inconstans est",
+          "mercibus necessariis carerent"
+        ]
+      },
+      "claims": [
+        "MO-CA-03"
+      ],
+      "inicio_frame": 33943,
+      "duracion_frames": 861,
+      "inicio_s": 1131.43,
+      "duracion_s": 28.7
+    },
+    {
+      "id": "c10-03",
+      "narracion": "Rothbard ve aquí la teoría de la paridad del poder adquisitivo, que Molina recibe de Soto y de Azpilcueta y en la que llega a apoyarse incluso en su adversario teológico, Báñez. Y subraya su rechazo de los cambios fijos. La analogía con el debate moderno entre tipos de cambio fijos y flexibles es tentadora, pero hay que hacerla con cuidado: Molina habla de letras de cambio entre ferias y plazas comerciales, no de política monetaria.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Molina y los cambios",
+        "items": [
+          {
+            "texto": "El valor del dinero entre plazas lo fija la necesidad y la abundancia",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Fijar por ley ese valor perjudicaría a la república",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Paridad del poder adquisitivo (lectura de Rothbard)",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Una doctrina sobre tipos de cambio flexibles en sentido moderno",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "MO-CA-04"
+      ],
+      "inicio_frame": 34804,
+      "duracion_frames": 875,
+      "inicio_s": 1160.13,
+      "duracion_s": 29.17
+    },
+    {
+      "id": "c11-00",
+      "narracion": "Y llegamos al punto en que la escuela austriaca, que tanto elogia a Molina, se separa de él.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "XI",
+        "titulo": "El banquero, dueño del depósito",
+        "subtitulo": "Donde la escuela austriaca discrepa"
+      },
+      "inicio_frame": 35679,
+      "duracion_frames": 203,
+      "inicio_s": 1189.3,
+      "duracion_s": 6.77
+    },
+    {
+      "id": "c11-01",
+      "narracion": "En la disputa cuatrocientos ocho, Molina describe a los banqueros de su tiempo, que guardan el dinero de mercaderes de Lisboa, Génova, Florencia, Venecia, Medina o Toledo. Y afirma algo decisivo: son verdaderos dueños del dinero que tienen en depósito. No lo reciben para custodiar esas mismas monedas, sino para devolver una cantidad igual cuando se les pida. Lo reciben, dice, casi como un préstamo, y por tanto a su propio riesgo: si se pierde, se pierde para ellos.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 408",
+        "original": "bancarii, veri domini pecuniae, quam apud se depositam habent […] Etenim illam recipiunt, non ut eandem numero custodiant, ac reddant, sed ut parati sint aequalem pecuniae quantitatem reddere […] quasi precario mutuo, ac proinde suo periculo eam recipiant",
+        "traduccion": "los banqueros son verdaderos dueños del dinero que tienen depositado […] Pues no lo reciben para custodiar y devolver las mismas monedas, sino para estar dispuestos a devolver una cantidad igual de dinero […] lo reciben casi como un préstamo en precario y, por tanto, a su propio riesgo",
+        "ref": "MOL2-408",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "bancarii, veri domini pecuniae",
+          "Etenim illam recipiunt, non ut eandem numero custodiant",
+          "quasi precario mutuo, ac proinde suo"
+        ]
+      },
+      "claims": [
+        "MO-BA-01"
+      ],
+      "inicio_frame": 35882,
+      "duracion_frames": 884,
+      "inicio_s": 1196.07,
+      "duracion_s": 29.47
+    },
+    {
+      "id": "c11-02",
+      "narracion": "Y como nunca ocurre, observa, que todos los depositantes necesiten su dinero a la vez, siempre quedan en depósito muchos miles de ducados con los que el banquero puede negociar, para su provecho o para su pérdida. Es, en germen, la lógica de la banca de reserva fraccionaria.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. II: De contractibus (1.ª ed. 1597); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 408",
+        "original": "nunquam evenit, ut depositores omnes ita pecunia indigeant, quin semper multa ducatorum millia maneant in deposito, quibus bancarii negotiari suo commodo, ac detrimento possint",
+        "traduccion": "nunca ocurre que todos los depositantes necesiten su dinero de tal modo que no queden siempre en depósito muchos miles de ducados, con los que los banqueros puedan negociar para su provecho o su pérdida",
+        "ref": "MOL2-408",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-BA-02"
+      ],
+      "inicio_frame": 36766,
+      "duracion_frames": 546,
+      "inicio_s": 1225.53,
+      "duracion_s": 18.2
+    },
+    {
+      "id": "c11-03",
+      "narracion": "Molina no es ingenuo. Advierte que los banqueros pecan mortalmente si emplean en sus negocios tanto dinero depositado que no pueden pagar a tiempo lo que les piden los depositantes, y que deben restituir los daños. Y pecan también si se exponen a ese riesgo, por ejemplo enviando tantas mercancías a ultramar que, si el barco naufraga o lo apresan los enemigos, no podrían devolver los depósitos ni vendiendo todo su patrimonio. No solo cuando el negocio sale mal: también cuando sale bien, por el peligro al que exponen a los depositantes.",
+      "visual": {
+        "k": "anim",
+        "nombre": "deposito"
+      },
+      "claims": [
+        "MO-BA-03"
+      ],
+      "inicio_frame": 37312,
+      "duracion_frames": 1019,
+      "inicio_s": 1243.73,
+      "duracion_s": 33.97
+    },
+    {
+      "id": "c11-04",
+      "narracion": "Para Jesús Huerta de Soto, esto es un error de doctrina. En Dinero, crédito bancario y ciclos económicos escribe que Molina es el autor que ha sostenido con más claridad una doctrina errónea sobre el depósito irregular de dinero. Admira su advertencia sobre el pecado mortal, pero señala una contradicción: por prudente que sea el banquero, la única forma segura de que los depósitos estén siempre disponibles es mantener en todo momento un coeficiente de caja del cien por cien.",
+      "visual": {
+        "k": "papel",
+        "autor": "Jesús Huerta de Soto",
+        "obra": "Money, Bank Credit, and Economic Cycles (2.ª ed. inglesa, 2009; orig. Dinero, crédito bancario y ciclos económicos, 1998)",
+        "localizador": "cap. 2 (trad. de Melinda A. Stroup)",
+        "original": "Nevertheless, the Jesuit Luis de Molina is the scholar who has most clearly maintained an erroneous doctrine on the bank contract of monetary irregular deposit […] the only surefire way to avoid risks and ensure that deposits are permanently available to depositors is to maintain a 100-percent reserve ratio at all times.",
+        "traduccion": "Sin embargo, el jesuita Luis de Molina es el autor que ha sostenido con mayor claridad una doctrina errónea sobre el contrato bancario de depósito irregular de dinero […] la única forma segura de evitar riesgos y garantizar que los depósitos estén permanentemente a disposición de los depositantes es mantener en todo momento un coeficiente de reserva del cien por cien.",
+        "ref": "HDS-MBCEC"
+      },
+      "claims": [
+        "MO-BA-04"
+      ],
+      "inicio_frame": 38331,
+      "duracion_frames": 933,
+      "inicio_s": 1277.7,
+      "duracion_s": 31.1
+    },
+    {
+      "id": "c11-05",
+      "narracion": "El propio Huerta de Soto llega a situar a Molina, junto a Juan de Lugo, en una corriente próxima a la que siglos después se llamará Banking School, frente a otra, la de Saravia de la Calle, Azpilcueta y Mercado, más próxima a la Currency School. Es decir: en la banca, el gran elogio austriaco a los escolásticos tiene una excepción, y esa excepción es Molina.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Molina y la banca",
+        "items": [
+          {
+            "texto": "Molina: el depósito de dinero transfiere la propiedad; el banquero puede negociar con él",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Molina: pecado mortal si arriesga no poder devolver",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Huerta de Soto: error doctrinal; exige reserva del 100 %",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Molina, precursor de la doctrina bancaria austriaca",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "MO-BA-05"
+      ],
+      "inicio_frame": 39264,
+      "duracion_frames": 657,
+      "inicio_s": 1308.8,
+      "duracion_s": 21.9
+    },
+    {
+      "id": "c12-00",
+      "narracion": "Queda una pregunta de fondo: qué idea de la persona sostiene todo esto.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "XII",
+        "titulo": "Derechos, libertad y una sombra",
+        "subtitulo": "El ius, la Concordia y la esclavitud"
+      },
+      "inicio_frame": 39921,
+      "duracion_frames": 172,
+      "inicio_s": 1330.7,
+      "duracion_s": 5.73
+    },
+    {
+      "id": "c12-01",
+      "narracion": "En el primer tomo, Molina define el derecho, el ius, como una facultad: la de hacer algo, obtenerlo, mantenerse en ello o comportarse de algún modo, de tal manera que si alguien la contraría sin causa legítima, comete una injuria contra quien la tiene. Sus ejemplos son cotidianos: usar las cosas propias, comer el propio alimento, vestir la propia ropa, pasear por la propia casa o por la vía pública.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. I (1.ª ed. 1593); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 1, «Quid sit ius»",
+        "original": "Est facultas aliquid faciendi, sive obtinendi, aut in eo insistendi, vel aliquo alio modo se habendi, cui si, sine legitima causa, contraveniatur, iniuria fit eam habenti.",
+        "traduccion": "Es la facultad de hacer algo, de obtenerlo, de mantenerse en ello o de comportarse de algún otro modo, de tal suerte que, si se la contraría sin causa legítima, se hace injuria a quien la tiene.",
+        "ref": "MOL1-T2D1",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org."
+      },
+      "claims": [
+        "MO-DE-01"
+      ],
+      "inicio_frame": 40093,
+      "duracion_frames": 736,
+      "inicio_s": 1336.43,
+      "duracion_s": 24.53
+    },
+    {
+      "id": "c12-02",
+      "narracion": "Rothbard da mucha importancia a este pasaje: ve en Molina a quien revitalizó una teoría activa de los derechos naturales y de la propiedad, y lo relaciona con su defensa del libre albedrío frente a Báñez. En su lectura, el derecho del mercader a vender sus mercancías es una facultad suya, no una concesión. El vínculo entre la Concordia y esta teoría de los derechos es una hipótesis de Rothbard, sugerente, pero Molina no lo formula así.",
+      "visual": {
+        "k": "papel",
+        "autor": "Murray N. Rothbard",
+        "obra": "An Austrian Perspective on the History of Economic Thought, vol. I (1995)",
+        "localizador": "cap. 4.6, «The late Salamancans»",
+        "original": "Luis de Molina also played an important role in reviving active natural rights and private-property rights theory",
+        "traduccion": "Luis de Molina también desempeñó un papel importante en la revitalización de una teoría activa de los derechos naturales y de los derechos de propiedad privada",
+        "ref": "ROTH-1995"
+      },
+      "claims": [
+        "MO-DE-02"
+      ],
+      "inicio_frame": 40829,
+      "duracion_frames": 916,
+      "inicio_s": 1360.97,
+      "duracion_s": 30.53
+    },
+    {
+      "id": "c12-03",
+      "narracion": "Y ahora la sombra, que no se puede omitir. Ese mismo tomo dedica varias disputas a la esclavitud. Molina admite que hay títulos legítimos para ser esclavo, como la guerra justa, y describe con detalle el comercio portugués de esclavos en Guinea, el Congo, Angola y Asia. Su principio es claro: los esclavizados por un título legítimo pueden ser transportados y poseídos lícitamente; los demás, no pueden ser ni transportados ni retenidos, por mucho que se hayan comprado.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. I (1.ª ed. 1593); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 35, «De mancipiis et commercio Lusitano quid sentiendum»",
+        "original": "nihil facilius ac certius dici potest, quam ea mancipia, quae aliquo illorum titulorum […] in servitutem sunt redacta, licite asportari ac possideri: quae vero non ita servituti sunt subiecta, neque licite asportari, neque posse retineri",
+        "traduccion": "nada puede decirse con más facilidad y certeza que esto: los esclavos que fueron reducidos a servidumbre por alguno de aquellos títulos […] pueden ser transportados y poseídos lícitamente; los que no están sometidos así a servidumbre, ni pueden ser transportados lícitamente ni retenidos",
+        "ref": "MOL1-T2D35",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "nihil facilius ac certius dici potest",
+          "licite asportari ac",
+          "quae vero non ita servituti sunt subiecta"
+        ]
+      },
+      "claims": [
+        "MO-ES-01"
+      ],
+      "inicio_frame": 41745,
+      "duracion_frames": 903,
+      "inicio_s": 1391.5,
+      "duracion_s": 30.1
+    },
+    {
+      "id": "c12-04",
+      "narracion": "Su juicio sobre el comercio real es severo. Escribe que el asunto está lleno, en muchos casos, no solo de escrúpulos, sino de peligros manifiestos para las almas; duda de que los mercaderes examinen si los esclavos que compran fueron capturados justamente; y pide que el rey de Portugal mande examinar los títulos por hombres doctos y temerosos de Dios, como, recuerda, hizo Carlos quinto con los indios del Nuevo Mundo, a quienes declaró libres.",
+      "visual": {
+        "k": "papel",
+        "autor": "Luis de Molina",
+        "obra": "De iustitia et iure, t. I (1.ª ed. 1593); ed. Maguncia, 1659",
+        "localizador": "tract. II, disp. 35",
+        "original": "rem hanc, non solum scrupulis, sed et apertis animarum periculis in multis esse plenam",
+        "traduccion": "que este asunto está lleno, en muchos casos, no solo de escrúpulos, sino de peligros manifiestos para las almas",
+        "ref": "MOL1-T2D35",
+        "nota": "Latín con grafía normalizada (s larga, u/v, ae). Cotejado sobre el OCR del escaneo de la ed. de 1659 en archive.org.",
+        "cotejo": [
+          "apertis animarum periculis in"
+        ]
+      },
+      "claims": [
+        "MO-ES-02"
+      ],
+      "inicio_frame": 42648,
+      "duracion_frames": 877,
+      "inicio_s": 1421.6,
+      "duracion_s": 29.23
+    },
+    {
+      "id": "c12-05",
+      "narracion": "Molina denuncia los abusos de la trata, pero no condena la esclavitud como institución, y en su teoría del precio la menciona como una mercancía más. Es un límite serio de su pensamiento y, a la vez, una advertencia: su teoría de los derechos todavía no tenía el alcance universal que hoy le damos.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Derechos y esclavitud en Molina",
+        "items": [
+          {
+            "texto": "El derecho como facultad del sujeto",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Denuncia de capturas injustas y exigencia de examen",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Condena de la esclavitud como institución",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Derechos de alcance universal",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "MO-ES-03"
+      ],
+      "inicio_frame": 43525,
+      "duracion_frames": 614,
+      "inicio_s": 1450.83,
+      "duracion_s": 20.47
+    },
+    {
+      "id": "c13-00",
+      "narracion": "Con todo esto sobre la mesa, ¿podemos llamar a Molina protocapitalista?",
+      "visual": {
+        "k": "capitulo",
+        "numero": "XIII",
+        "titulo": "¿Protocapitalismo?",
+        "subtitulo": "El veredicto"
+      },
+      "inicio_frame": 44139,
+      "duracion_frames": 154,
+      "inicio_s": 1471.3,
+      "duracion_s": 5.13
+    },
+    {
+      "id": "c13-01",
+      "narracion": "Recapitulemos con el criterio de todo el vídeo. En el valor, en la formación de los precios, en el rechazo del precio de coste y en los efectos de las tasas, hay convergencias reales con la escuela austriaca, aunque desde fundamentos distintos. En la teoría del dinero hay algo más: una recepción explícita, porque Schumpeter y Rothbard leen a Molina y lo reivindican. En los derechos, una hipótesis interesante. Y en la banca, una divergencia frontal.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Molina y la escuela austriaca: tipo de relación",
+        "columnas": [
+          "Tema",
+          "Molina",
+          "Escuela austriaca",
+          "Relación"
+        ],
+        "filas": [
+          [
+            "Valor",
+            "Uso y estimación común",
+            "Valoración subjetiva (Mises)",
+            "Convergencia"
+          ],
+          [
+            "Precios",
+            "Intervalo según las circunstancias",
+            "Precios como información (Hayek)",
+            "Convergencia"
+          ],
+          [
+            "Costes",
+            "Rechaza la regla de Escoto",
+            "Los costes no fijan el precio",
+            "Semejanza conceptual"
+          ],
+          [
+            "Tasas",
+            "Tasa baja: faltan vendedores",
+            "Precios rígidos: peor información",
+            "Convergencia, motivos distintos"
+          ],
+          [
+            "Dinero y cambios",
+            "Cantidad y necesidad de dinero",
+            "Rothbard lo reivindica",
+            "Recepción documentada"
+          ],
+          [
+            "Banca",
+            "El depósito es casi un préstamo",
+            "Reserva del 100 % (Huerta de Soto)",
+            "Divergencia"
+          ],
+          [
+            "Derechos",
+            "Ius como facultad",
+            "Derechos de propiedad",
+            "Hipótesis (Rothbard)"
+          ]
+        ],
+        "nota": "Convergencia: misma conclusión sin influencia documentada. Recepción: el autor moderno cita y usa a Molina."
+      },
+      "claims": [
+        "MO-VE-01"
+      ],
+      "inicio_frame": 44293,
+      "duracion_frames": 996,
+      "inicio_s": 1476.43,
+      "duracion_s": 33.2
+    },
+    {
+      "id": "c13-02",
+      "narracion": "Lo que se puede conceder es mucho. Molina describe el mercado como un orden que funciona por sí mismo, donde los precios dependen de la estimación, la escasez, los compradores y el dinero, y donde el mercader asume sus pérdidas y puede quedarse sus ganancias. Defiende la libertad de comerciar frente a los monopolios y desconfía de las tasas que dejan el mercado sin vendedores.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que se puede conceder",
+        "items": [
+          {
+            "texto": "Análisis del precio por estimación común y circunstancias",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Ganancia y pérdida del mercader como suyas",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Monopolio privado: por regla general, inicuo",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Teoría del valor del dinero con cantidad y demanda",
+            "estado": "concedido"
+          }
+        ]
+      },
+      "claims": [
+        "MO-VE-02"
+      ],
+      "inicio_frame": 45289,
+      "duracion_frames": 763,
+      "inicio_s": 1509.63,
+      "duracion_s": 25.43
+    },
+    {
+      "id": "c13-03",
+      "narracion": "Lo que no se puede conceder es que defendiera el capitalismo como sistema. Para Molina, el mercado está dentro de la justicia, no por encima de ella. El precio corriente es justo porque se forma sin fraude ni monopolio; la autoridad puede tasar precios dentro del intervalo y conceder privilegios por el bien común; y la última palabra la tiene la conciencia. Además, sigue sosteniendo que cobrar por el préstamo mismo es usura, aunque amplía los títulos, como el lucro cesante o el riesgo, que permiten cobrar algo.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que no se puede conceder",
+        "items": [
+          {
+            "texto": "El mercado como esfera autónoma de la moral",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Rechazo de toda tasa y de todo privilegio",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "El interés como precio legítimo del préstamo en sí",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Amplía los títulos de lucro cesante y riesgo (Rothbard)",
+            "estado": "comparacion"
+          }
+        ]
+      },
+      "claims": [
+        "MO-VE-03"
+      ],
+      "inicio_frame": 46052,
+      "duracion_frames": 993,
+      "inicio_s": 1535.07,
+      "duracion_s": 33.1
+    },
+    {
+      "id": "c13-04",
+      "narracion": "Así que la respuesta más honrada es esta. Molina no es un protocapitalista, pero sí uno de los mejores analistas del mercado antes de la economía moderna. En él no hay un sistema capitalista, sino algo anterior y quizá más interesante: una teoría moral que, para juzgar los precios con justicia, tuvo que entender cómo se forman. Si hay un germen, no es ideológico. Es analítico.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Veredicto",
+        "items": [
+          {
+            "texto": "Analista del mercado de primer orden",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Germen analítico de la teoría de los precios y del dinero",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Defensor del capitalismo como sistema",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Precursor de la doctrina bancaria austriaca",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "MO-VE-04"
+      ],
+      "inicio_frame": 47045,
+      "duracion_frames": 794,
+      "inicio_s": 1568.17,
+      "duracion_s": 26.47
+    },
+    {
+      "id": "ci-01",
+      "narracion": "Molina murió pobre, en Madrid, sin llegar a estrenar su cátedra, y dejó dicho que la Compañía hiciera con sus libros lo que quisiera. Cuatro siglos después, esos libros los leen sobre todo economistas. Quizá a él le habría sorprendido: escribía para confesores, para que supieran cuándo un mercader tenía que devolver lo que no era suyo.",
+      "visual": {
+        "k": "puntos",
+        "titulo": "Luis de Molina, en cinco tesis",
+        "estilo": "tesis",
+        "puntos": [
+          "El precio justo es un intervalo, no un punto",
+          "El valor nace del uso y de la estimación común",
+          "Una tasa demasiado baja deja el mercado sin vendedores",
+          "Cuanto más dinero, menos vale el dinero",
+          "El banquero es dueño del depósito: aquí la escuela austriaca discrepa"
+        ]
+      },
+      "claims": [
+        "MO-BI-05",
+        "MO-VE-04"
+      ],
+      "inicio_frame": 47839,
+      "duracion_frames": 633,
+      "inicio_s": 1594.63,
+      "duracion_s": 21.1
+    },
+    {
+      "id": "ci-02",
+      "narracion": "Y quizá esa sea la lección. Una de las mejores descripciones del mercado de su siglo no la escribió alguien que quisiera justificarlo, sino alguien que quería juzgarlo.",
+      "visual": {
+        "k": "gancho",
+        "pregunta": "¿Germen del capitalismo, o la mejor descripción del mercado escrita para juzgarlo?"
+      },
+      "inicio_frame": 48472,
+      "duracion_frames": 362,
+      "inicio_s": 1615.73,
+      "duracion_s": 12.07
+    }
+  ]
+}

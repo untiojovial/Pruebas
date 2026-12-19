@@ -1,0 +1,511 @@
+{
+ "claims": [
+  {
+   "id": "MO-BI-01",
+   "afirmacion": "Nace en Cuenca en septiembre de 1535 (carta propia de 1582); un año de leyes en Salamanca, después Alcalá; jesuita el 10-VIII-1553 a los 18 años; noviciado y estudios en Coimbra; teología en Coimbra y Évora.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "HEVIA-2007",
+    "SOTW-1876",
+    "ROTH-1995"
+   ],
+   "nota": "«h. 1552» para Salamanca es aproximado: Hevia dice que empezó tras estudiar latín entre los 12 y los 16 años."
+  },
+  {
+   "id": "MO-BI-02",
+   "afirmacion": "Profesor en Évora desde 1568; comenta la Suma hasta 1583, cuando deja la docencia por salud. Rothbard habla de 20 años; Hevia da 1568-1583.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "HEVIA-2007",
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-BI-03",
+   "afirmacion": "Vivió en Portugal hasta 1591, según él mismo (disp. 365).",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOL2-365",
+    "HEVIA-2007"
+   ],
+   "nota": "El OCR lee «1^91»; Rothbard dice «29 años» en Portugal, cifra que no casa con 1553-1591."
+  },
+  {
+   "id": "MO-BI-04",
+   "afirmacion": "Concordia, Lisboa 1588; 2.ª ed. Amberes 1595; polémica con los dominicos (Báñez); censuras romanas 1598-1601; congregaciones de auxiliis bajo Clemente VIII y Paulo V; el 28-VIII-1607 Paulo V prohíbe calificar de herética la doctrina contraria.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "HEVIA-2007",
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-BI-05",
+   "afirmacion": "De iustitia et iure en 6 tomos: 1593, 1597, 1600 y póstumos; llamado al Colegio Imperial de Madrid en 1600, muere en Madrid el 12-X-1600 sin empezar a enseñar. Rothbard da 1601.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "ROTH-1995",
+    "SCHUMP-HEA",
+    "HEVIA-2007",
+    "SOTW-1876"
+   ]
+  },
+  {
+   "id": "MO-BI-06",
+   "afirmacion": "Publicó De iustitia et iure tras volver a Cuenca.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "ROTH-1995",
+    "HEVIA-2007"
+   ]
+  },
+  {
+   "id": "MO-BI-07",
+   "afirmacion": "Pobreza personal y respuesta sobre sus libros, según Sotwell.",
+   "tipo": "testimonio",
+   "fuentes": [
+    "SOTW-1876"
+   ],
+   "nota": "Testimonio hagiográfico jesuita del s. XVII; se presenta como tal."
+  },
+  {
+   "id": "MO-CT-01",
+   "afirmacion": "De iustitia et iure trata los contratos como materia de justicia conmutativa (pecado, restitución).",
+   "tipo": "interpretacion_textual",
+   "fuentes": [
+    "MOL2-347",
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-CT-02",
+   "afirmacion": "Schumpeter considera a Lessius, Molina y De Lugo imprescindibles y toma a Molina como guía principal.",
+   "tipo": "cita",
+   "fuentes": [
+    "SCHUMP-HEA"
+   ]
+  },
+  {
+   "id": "MO-CT-03",
+   "afirmacion": "Pertenencia de Molina a la Escuela de Salamanca: Rothbard sí; Grice-Hutchinson (citada por Huerta de Soto) lo duda. Molina cita a Vitoria, Soto y Azpilcueta.",
+   "tipo": "debate_historiografico",
+   "fuentes": [
+    "ROTH-1995",
+    "HDS-MBCEC",
+    "MOL2-364",
+    "MOL2-410"
+   ],
+   "nota": "La opinión de Grice-Hutchinson se conoce aquí solo a través de la cita de Huerta de Soto (fuente secundaria)."
+  },
+  {
+   "id": "MO-PR-01",
+   "afirmacion": "Distinción entre precio legal y precio natural; el natural depende de circunstancias y de la estimación.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-347"
+   ]
+  },
+  {
+   "id": "MO-PR-02",
+   "afirmacion": "Triple precio justo (riguroso, medio, pío) dentro de una latitud; ejemplo 105/100/95; dentro de la latitud no se viola la justicia conmutativa.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-347"
+   ]
+  },
+  {
+   "id": "MO-PR-03",
+   "afirmacion": "El precio legal es posterior al natural y la ley lo fija dentro de la latitud; dentro del margen se puede vender más caro a uno que a otro.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-347"
+   ]
+  },
+  {
+   "id": "MO-PR-04",
+   "afirmacion": "Escasez, abundancia, número y avidez de compradores, necesidad (caballos ante la guerra) y cantidad de dinero (caeteris paribus) mueven el precio justo.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-PR-05",
+   "afirmacion": "La venta al por menor eleva el precio; las ventas en grueso son más baratas.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348",
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-PR-06",
+   "afirmacion": "La necesidad particular del comprador no eleva el precio común (cita de santo Tomás, II-II q. 77 a. 1).",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-VA-01",
+   "afirmacion": "Ratones más nobles que el trigo y sin precio; casa más cara que caballo y esclavo.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-VA-02",
+   "afirmacion": "La cuantía del precio depende sobre todo de la estimación; gema frente a trigo; ejemplo japonés.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-VA-03",
+   "afirmacion": "El precio justo depende de la estimación común en cada región; el precio corriente sin fraude ni monopolio es la regla.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-AU-01",
+   "afirmacion": "Rothbard califica a Molina de «solid economic liberal».",
+   "tipo": "cita",
+   "fuentes": [
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-AU-02",
+   "afirmacion": "Mises: la valoración subjetiva ordena, no mide.",
+   "tipo": "cita",
+   "fuentes": [
+    "MISES-TMC"
+   ]
+  },
+  {
+   "id": "MO-AU-03",
+   "afirmacion": "Valor por estimación (Molina) y valoración subjetiva (escuela austriaca): convergencia, sin teoría marginalista en Molina ni influencia documentada en Menger o Mises.",
+   "tipo": "semejanza_conceptual",
+   "fuentes": [
+    "MOL2-348",
+    "MISES-TMC"
+   ]
+  },
+  {
+   "id": "MO-AU-04",
+   "afirmacion": "Precios como información (Hayek) y circunstancias del precio (Molina): convergencia desde fundamentos distintos.",
+   "tipo": "semejanza_conceptual",
+   "fuentes": [
+    "HAYEK-UKS",
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-AU-05",
+   "afirmacion": "Rechazo del precio de coste y escuela austriaca: semejanza conceptual.",
+   "tipo": "semejanza_conceptual",
+   "fuentes": [
+    "MOL2-348"
+   ],
+   "nota": "La tesis austriaca sobre costes se resume sin cita textual."
+  },
+  {
+   "id": "MO-CO-01",
+   "afirmacion": "Molina declara falsa la regla de Escoto (seguida por Mair) que fija el precio por costes más recompensa.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-CO-02",
+   "afirmacion": "Las pérdidas y ganancias del mercader son suyas; no puede repercutir un naufragio subiendo precios.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-CO-03",
+   "afirmacion": "Mercancías nuevas: precio por juicio de los prudentes (autoridad o compradores y vendedores); gran ganancia no injusta si la cosa es rara o nueva.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-MO-01",
+   "afirmacion": "Monopolio: regularmente inicuo y dañoso; prohibidos los acuerdos de precios entre mercaderes.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-345"
+   ]
+  },
+  {
+   "id": "MO-MO-02",
+   "afirmacion": "Excepciones: privilegio con precio moderado cuando nadie trae una mercancía necesaria, privilegios de impresión, venta de privilegios por el rey en necesidad pública; regla de la recta razón y el bien común.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-345"
+   ]
+  },
+  {
+   "id": "MO-MO-03",
+   "afirmacion": "Comparación con Mariana (estancos = tributos, requisitos de Cortes): Molina admite el gravamen moderado en necesidad pública sin exigir consentimiento.",
+   "tipo": "interpretacion_textual",
+   "fuentes": [
+    "MOL2-345",
+    "MARIANA-T"
+   ]
+  },
+  {
+   "id": "MO-TA-01",
+   "afirmacion": "Región transtagana: tasa de 6 vinténs mantenida del año anterior; forasteros venden a 16; tasa «plus iusto benignam, ne dicam aperte iniustam».",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-364"
+   ],
+   "nota": "Que el caso ocurriera en un año de escasez se infiere de la diferencia de precios y de la exposición de Molina; no se da el año exacto."
+  },
+  {
+   "id": "MO-TA-02",
+   "afirmacion": "El precio legal es legítimo dentro de la latitud del natural.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-347",
+    "MOL2-364"
+   ]
+  },
+  {
+   "id": "MO-TA-03",
+   "afirmacion": "Si el precio tasado es bajo y faltan vendedores, sube el precio natural.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-364"
+   ]
+  },
+  {
+   "id": "MO-TA-04",
+   "afirmacion": "Molina juzga inconveniente la tasa del trigo en Portugal, movido sobre todo por el peligro para las almas; no se impuso hasta su marcha en 1591.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-365"
+   ]
+  },
+  {
+   "id": "MO-TA-05",
+   "afirmacion": "Los dueños del trigo incumplían la tasa creyendo pecar gravemente y los confesores les mandaban restituir; convergencia práctica con Hayek por motivos distintos.",
+   "tipo": "interpretacion_textual",
+   "fuentes": [
+    "MOL2-365",
+    "HAYEK-UKS"
+   ]
+  },
+  {
+   "id": "MO-DI-01",
+   "afirmacion": "Dos razones del distinto valor del dinero: legal (ducado 400 mrs en Portugal, 375 en Castilla) y por la cantidad.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-406"
+   ],
+   "nota": "El OCR da «37^» para el valor castellano."
+  },
+  {
+   "id": "MO-DI-02",
+   "afirmacion": "Caeteris paribus, la abundancia de dinero reduce su valor y sube los precios.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-406"
+   ]
+  },
+  {
+   "id": "MO-DI-03",
+   "afirmacion": "En España el dinero vale mucho menos que 80 años antes: lo que costaba 2 cuesta 5, 6 o más; suben salarios, dotes, tierras, rentas; vale menos en el Perú y en Sevilla.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-406",
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-DI-04",
+   "afirmacion": "La mayor necesidad de dinero (comercio, guerra, corte) aumenta su valor.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-406"
+   ]
+  },
+  {
+   "id": "MO-DI-05",
+   "afirmacion": "Rothbard: el análisis monetario de Molina, el más sutil hasta entonces; Molina cita a Soto, Azpilcueta y Mercado.",
+   "tipo": "cita",
+   "fuentes": [
+    "ROTH-1995",
+    "MOL2-410"
+   ]
+  },
+  {
+   "id": "MO-CA-01",
+   "afirmacion": "El dinero de un lugar cambiado por el de otro se comporta como mercancía no tasada.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-406"
+   ]
+  },
+  {
+   "id": "MO-CA-02",
+   "afirmacion": "Ejemplo: 360 maravedís en Flandes por 400 en Medina, por escasez allí y abundancia aquí; intercambio de valores iguales.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-410"
+   ]
+  },
+  {
+   "id": "MO-CA-03",
+   "afirmacion": "Las leyes no tasan el valor del cambio entre plazas; fijarlo causaría máximo perjuicio; Pío V aprobó estos cambios.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-406"
+   ]
+  },
+  {
+   "id": "MO-CA-04",
+   "afirmacion": "Rothbard: paridad del poder adquisitivo, apoyo en Báñez, rechazo de los cambios fijos.",
+   "tipo": "recepcion_documentada",
+   "fuentes": [
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-BA-01",
+   "afirmacion": "Los banqueros son dueños del depósito, lo reciben «quasi precario mutuo» y a su riesgo.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-408"
+   ]
+  },
+  {
+   "id": "MO-BA-02",
+   "afirmacion": "Nunca piden todos los depositantes a la vez; quedan miles de ducados con los que negociar.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-408"
+   ]
+  },
+  {
+   "id": "MO-BA-03",
+   "afirmacion": "Pecado mortal si no pueden devolver a tiempo o si se exponen a ese riesgo; deben restituir daños.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL2-408"
+   ]
+  },
+  {
+   "id": "MO-BA-04",
+   "afirmacion": "Huerta de Soto: Molina sostuvo con más claridad que nadie una doctrina errónea sobre el depósito irregular; solo el 100 % de reserva garantiza la disponibilidad.",
+   "tipo": "cita",
+   "fuentes": [
+    "HDS-MBCEC"
+   ]
+  },
+  {
+   "id": "MO-BA-05",
+   "afirmacion": "Huerta de Soto distingue dos corrientes: Saravia, Azpilcueta, Mercado (próxima a la Currency School) frente a Molina, De Lugo y en menor medida Soto (próxima a la Banking School).",
+   "tipo": "cita",
+   "fuentes": [
+    "HDS-MBCEC"
+   ]
+  },
+  {
+   "id": "MO-DE-01",
+   "afirmacion": "Definición del ius como facultas y ejemplos de uso de lo propio.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL1-T2D1"
+   ]
+  },
+  {
+   "id": "MO-DE-02",
+   "afirmacion": "Rothbard atribuye a Molina la revitalización de los derechos naturales activos y la vincula con el libre albedrío.",
+   "tipo": "hipotesis_historiografica",
+   "fuentes": [
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-ES-01",
+   "afirmacion": "Molina admite títulos legítimos de esclavitud; los esclavizados sin título no pueden transportarse ni retenerse; describe la trata portuguesa en África y Asia.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL1-T2D35"
+   ]
+  },
+  {
+   "id": "MO-ES-02",
+   "afirmacion": "Juicio severo: asunto lleno de peligros para las almas; duda del examen de los mercaderes; pide examen al rey; ejemplo de Carlos V.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOL1-T2D35"
+   ]
+  },
+  {
+   "id": "MO-ES-03",
+   "afirmacion": "No condena la esclavitud como institución; la menciona en su teoría del precio.",
+   "tipo": "interpretacion_textual",
+   "fuentes": [
+    "MOL1-T2D35",
+    "MOL2-348"
+   ]
+  },
+  {
+   "id": "MO-VE-01",
+   "afirmacion": "Cuadro de relaciones Molina - escuela austriaca con nivel de evidencia.",
+   "tipo": "sintesis",
+   "fuentes": [
+    "MOL2-348",
+    "MOL2-364",
+    "MOL2-406",
+    "MOL2-408",
+    "ROTH-1995",
+    "HDS-MBCEC",
+    "HAYEK-UKS",
+    "MISES-TMC"
+   ]
+  },
+  {
+   "id": "MO-VE-02",
+   "afirmacion": "Lo concedido: análisis del precio, riesgo del mercader, monopolio inicuo, teoría del dinero.",
+   "tipo": "sintesis",
+   "fuentes": [
+    "MOL2-345",
+    "MOL2-348",
+    "MOL2-406"
+   ]
+  },
+  {
+   "id": "MO-VE-03",
+   "afirmacion": "Lo no concedido: mercado dentro de la justicia; tasas y privilegios admitidos; cobrar por el préstamo en sí es usura, aunque amplía lucro cesante y riesgo.",
+   "tipo": "sintesis",
+   "fuentes": [
+    "MOL2-347",
+    "MOL2-345",
+    "MOL2-348",
+    "ROTH-1995"
+   ]
+  },
+  {
+   "id": "MO-VE-04",
+   "afirmacion": "Veredicto: analista de primer orden; germen analítico, no ideológico; no precursor de la banca austriaca.",
+   "tipo": "juicio_del_autor",
+   "fuentes": [
+    "MOL2-348",
+    "MOL2-406",
+    "HDS-MBCEC"
+   ]
+  }
+ ]
+}
