@@ -1,0 +1,436 @@
+{
+ "claims": [
+  {
+   "id": "GA-IS-01",
+   "afirmacion": "Corán 23:13-14: gota, ʿalaqa, muḍga, huesos, carne.",
+   "tipo": "cita",
+   "fuentes": [
+    "TAB-23"
+   ]
+  },
+  {
+   "id": "GA-IS-02",
+   "afirmacion": "Corán 86:5-7: agua que sale de entre el ṣulb y los tarāʾib.",
+   "tipo": "cita",
+   "fuentes": [
+    "TAB-86",
+    "TAB-86-7"
+   ]
+  },
+  {
+   "id": "GA-IS-03",
+   "afirmacion": "Hadiz de Ibn Masʿūd: 40 días, ʿalaqa y muḍga «otro tanto».",
+   "tipo": "cita",
+   "fuentes": [
+    "BUJ-3208"
+   ]
+  },
+  {
+   "id": "GA-IS-04",
+   "afirmacion": "Hadiz del parecido según qué agua se adelanta.",
+   "tipo": "cita",
+   "fuentes": [
+    "BUJ-3329"
+   ]
+  },
+  {
+   "id": "GA-IS-05",
+   "afirmacion": "Hadiz de Ṯawbān: el agua que domina decide el sexo.",
+   "tipo": "cita",
+   "fuentes": [
+    "MUS-315"
+   ]
+  },
+  {
+   "id": "GA-IS-06",
+   "afirmacion": "Hadiz de Umm Sulaym: agua del hombre espesa y blanca, de la mujer fina y amarilla; parecido según cuál «sube o se adelanta».",
+   "tipo": "cita",
+   "fuentes": [
+    "MUS-315"
+   ],
+   "nota": "Muslim nº 311 en la misma edición."
+  },
+  {
+   "id": "GA-GA-01",
+   "afirmacion": "Galeno nace en Pérgamo (131 según Brock), estudia en Pérgamo, Esmirna y Alejandría, cirujano de gladiadores, médico de Marco Aurelio.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "BROCK",
+    "MOORE07"
+   ],
+   "nota": "Moore y Persaud dan «circa 130-201»."
+  },
+  {
+   "id": "GA-GR-01",
+   "afirmacion": "Sobre la generación: el semen procede de todo el humor; su parte activa va a la médula dorsal y pasa junto a los riñones.",
+   "tipo": "cita",
+   "fuentes": [
+    "HIP-GEN1"
+   ]
+  },
+  {
+   "id": "GA-GR-02",
+   "afirmacion": "Platón une el conducto del semen con la médula espinal.",
+   "tipo": "cita",
+   "fuentes": [
+    "PLAT-TIM"
+   ]
+  },
+  {
+   "id": "GA-GR-03",
+   "afirmacion": "Sobre la generación: ambos sexos tienen semilla; predominio decide el sexo; parecido según la aportación de cada parte.",
+   "tipo": "cita",
+   "fuentes": [
+    "HIP-GEN6"
+   ]
+  },
+  {
+   "id": "GA-GR-04",
+   "afirmacion": "Aristóteles: la mujer aporta sangre menstrual activada por el semen.",
+   "tipo": "fuente_secundaria",
+   "fuentes": [
+    "MOORE07"
+   ],
+   "nota": "Resumen de Moore y Persaud; no se cita el texto aristotélico de la Generación de los animales."
+  },
+  {
+   "id": "GA-GR-05",
+   "afirmacion": "Aristóteles: embrión varón articulado hacia el día 40; antes, sustancia carnosa sin partes. Hipocráticos: 30 días varón, 42 niña.",
+   "tipo": "cita",
+   "fuentes": [
+    "ARIST-HA7",
+    "HIP-GEN6"
+   ]
+  },
+  {
+   "id": "GA-GR-06",
+   "afirmacion": "Galeno: cuatro tiempos de la formación del feto.",
+   "tipo": "cita",
+   "fuentes": [
+    "GAL-SEM1-9",
+    "MUSALLAM"
+   ]
+  },
+  {
+   "id": "GA-GR-07",
+   "afirmacion": "Galeno: la naturaleza siembra la carne sobre todos los huesos; lo carnoso nace de la sangre.",
+   "tipo": "cita",
+   "fuentes": [
+    "GAL-SEM"
+   ]
+  },
+  {
+   "id": "GA-GR-08",
+   "afirmacion": "Galeno defiende la semilla femenina y refuta a Aristóteles.",
+   "tipo": "cita",
+   "fuentes": [
+    "GAL-SEM"
+   ]
+  },
+  {
+   "id": "GA-PA-01",
+   "afirmacion": "Siete paralelos de contenido entre textos islámicos y medicina griega.",
+   "tipo": "sintesis",
+   "fuentes": [
+    "TAB-23",
+    "BUJ-3208",
+    "BUJ-3329",
+    "MUS-315",
+    "GAL-SEM1-9",
+    "GAL-SEM",
+    "HIP-GEN6",
+    "ARIST-HA7",
+    "HIP-GEN1",
+    "PLAT-TIM"
+   ]
+  },
+  {
+   "id": "GA-PA-02",
+   "afirmacion": "Los paralelos no son exactos; los del hadiz son sobre todo hipocráticos.",
+   "tipo": "juicio_del_autor",
+   "fuentes": [
+    "HIP-GEN6",
+    "GAL-SEM1-9",
+    "MUSALLAM"
+   ]
+  },
+  {
+   "id": "GA-AC-01",
+   "afirmacion": "Musallam: hadiz paralelo a los hipocráticos; Corán coincide en detalle con Galeno.",
+   "tipo": "cita",
+   "fuentes": [
+    "MUSALLAM"
+   ]
+  },
+  {
+   "id": "GA-AC-02",
+   "afirmacion": "Musallam: la ciencia árabe (Ibn Sina) usó los términos coránicos para las etapas galénicas.",
+   "tipo": "cita",
+   "fuentes": [
+    "MUSALLAM"
+   ]
+  },
+  {
+   "id": "GA-AC-03",
+   "afirmacion": "Edis: lectura moderna proyectada; los versículos encajan con la medicina antigua. Bucaille: correspondencia exacta (citado por Edis).",
+   "tipo": "cita",
+   "fuentes": [
+    "EDIS"
+   ]
+  },
+  {
+   "id": "GA-AC-04",
+   "afirmacion": "Moore 1983: ʿalaqa como embrión presomítico con aspecto de sanguijuela.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOORE83"
+   ]
+  },
+  {
+   "id": "GA-AC-05",
+   "afirmacion": "Los especialistas citados hablan de coincidencia, no de plagio demostrado.",
+   "tipo": "interpretacion_textual",
+   "fuentes": [
+    "MUSALLAM",
+    "EDIS"
+   ]
+  },
+  {
+   "id": "GA-TF-01",
+   "afirmacion": "al-Tabari: ʿalaqa = trozo de sangre; muḍga = trozo de carne.",
+   "tipo": "cita",
+   "fuentes": [
+    "TAB-23-14"
+   ]
+  },
+  {
+   "id": "GA-TF-02",
+   "afirmacion": "Moore 1983 reconoce que la lectura «coágulo» era la de los sabios antiguos.",
+   "tipo": "cita",
+   "fuentes": [
+    "MOORE83"
+   ]
+  },
+  {
+   "id": "GA-TF-03",
+   "afirmacion": "ʿIkrima en al-Tabari: ṣulb del hombre, tarāʾib de la mujer; al-Tabari elige «lugar del collar» en la mujer.",
+   "tipo": "cita",
+   "fuentes": [
+    "TAB-86-7"
+   ]
+  },
+  {
+   "id": "GA-TF-04",
+   "afirmacion": "al-Tabari recoge que la sulāla de 23:12 es la gota extraída de la espalda del varón (opinión de «otros»).",
+   "tipo": "cita",
+   "fuentes": [
+    "TAB-23-14"
+   ]
+  },
+  {
+   "id": "GA-TF-05",
+   "afirmacion": "La exégesis temprana no es unánime (costillas, hombros, miembros, ojos).",
+   "tipo": "cita",
+   "fuentes": [
+    "TAB-86-7"
+   ]
+  },
+  {
+   "id": "GA-RE-01",
+   "afirmacion": "Musallam: en Ibn Qayyim, Hipócrates explica el Corán y viceversa.",
+   "tipo": "cita",
+   "fuentes": [
+    "MUSALLAM"
+   ]
+  },
+  {
+   "id": "GA-RE-02",
+   "afirmacion": "Ibn Qayyim, Tibyān: Galeno contra Aristóteles sobre el semen femenino, «por la naturaleza como por la ley revelada».",
+   "tipo": "cita",
+   "fuentes": [
+    "IQ-TIB",
+    "GAL-SEM"
+   ]
+  },
+  {
+   "id": "GA-RE-03",
+   "afirmacion": "Ibn Qayyim, Ṭibb: Galeno, «el más excelente de los médicos», sobre el agua fría en la fiebre.",
+   "tipo": "cita",
+   "fuentes": [
+    "IQ-TN"
+   ]
+  },
+  {
+   "id": "GA-RE-04",
+   "afirmacion": "Ibn Qayyim atribuye el sexo a la voluntad divina, no a una causa natural; su obra es recepción, no fuente.",
+   "tipo": "cita",
+   "fuentes": [
+    "IQ-TIB"
+   ]
+  },
+  {
+   "id": "GA-TR-01",
+   "afirmacion": "Currículo galénico en Emesa y Gundishapur, con versiones siríacas.",
+   "tipo": "cita",
+   "fuentes": [
+    "OLEARY"
+   ]
+  },
+  {
+   "id": "GA-TR-02",
+   "afirmacion": "Cronología: Sergio (m. h. 536), Corán (s. VII), Hunayn (m. 873/877), al-Bujari (m. 870), Muslim (m. 875), al-Tabari (m. 923).",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "WRIGHT",
+    "BROWNE",
+    "OLEARY"
+   ],
+   "nota": "Fechas de muerte de los autores árabes según la numeración de OpenITI (año de la hégira)."
+  },
+  {
+   "id": "GA-TR-03",
+   "afirmacion": "Sergio de Resaina tradujo a Hipócrates y Galeno al siríaco; Gundishapur en su apogeo al nacer Mahoma.",
+   "tipo": "cita",
+   "fuentes": [
+    "BROWNE",
+    "WRIGHT"
+   ]
+  },
+  {
+   "id": "GA-TR-04",
+   "afirmacion": "al-Hariz ibn Kalada, formado en Gundishapur según biógrafos medievales; Browne: ideas médicas del Profeta «muy probablemente» en parte de él.",
+   "tipo": "hipotesis_historiografica",
+   "fuentes": [
+    "BROWNE"
+   ],
+   "nota": "Browne advierte que el relato puede ser «authentic or otherwise»."
+  },
+  {
+   "id": "GA-TR-05",
+   "afirmacion": "Traducciones árabes de Galeno en el s. IX (Hunayn); ningún documento muestra lectura directa de Galeno por Mahoma.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "OLEARY"
+   ]
+  },
+  {
+   "id": "GA-TR-06",
+   "afirmacion": "Ideas aristotélico-galénicas en el Talmud (según Needham, resumido por Moore y Persaud).",
+   "tipo": "fuente_secundaria",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-01",
+   "afirmacion": "El óvulo fue descrito por von Baer en 1827; no hay semilla femenina.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-02",
+   "afirmacion": "El sexo genético se decide en la fecundación por el espermatozoide.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-03",
+   "afirmacion": "Los espermatozoides se forman en los túbulos seminíferos de los testículos.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-04",
+   "afirmacion": "Los tejidos del embrión proceden de tres capas germinales.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-05",
+   "afirmacion": "Galeno: cerebro, corazón e hígado como principios (médula, aorta, cava); hoy: el corazón late hacia el día 22 y el sistema cardiovascular es el primero en funcionar.",
+   "tipo": "cita",
+   "fuentes": [
+    "GAL-SEM1-8",
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-06",
+   "afirmacion": "Rasgos sexuales desde la 7.ª semana en ambos sexos.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-ER-07",
+   "afirmacion": "Esbozos óseos y masas musculares en la 5.ª semana; cartílago en la 6.ª; osificación desde la 8.ª.",
+   "tipo": "hecho_documentado",
+   "fuentes": [
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-VE-01",
+   "afirmacion": "Cuadro de niveles de evidencia.",
+   "tipo": "sintesis",
+   "fuentes": [
+    "MUSALLAM",
+    "EDIS",
+    "TAB-23-14",
+    "IQ-TIB",
+    "MOORE07",
+    "BROWNE",
+    "OLEARY"
+   ]
+  },
+  {
+   "id": "GA-VE-02",
+   "afirmacion": "Conclusión: embriología de raíz griega, con sus errores; copia directa no demostrada.",
+   "tipo": "juicio_del_autor",
+   "fuentes": [
+    "MUSALLAM",
+    "EDIS",
+    "MOORE07"
+   ]
+  },
+  {
+   "id": "GA-VE-03",
+   "afirmacion": "Ironía histórica: la tradición clásica asumía el parecido; la lectura «milagrosa» es del s. XX.",
+   "tipo": "juicio_del_autor",
+   "fuentes": [
+    "MUSALLAM",
+    "MOORE83",
+    "EDIS"
+   ]
+  },
+  {
+   "id": "GA-TF-06",
+   "afirmacion": "Moore 1983 relaciona la muḍga con las somitas; al-Tabari la glosa como «trozo de carne».",
+   "tipo": "cita",
+   "fuentes": [
+    "MOORE83",
+    "TAB-23-14"
+   ]
+  },
+  {
+   "id": "GA-TR-07",
+   "afirmacion": "Explicación alternativa: parte de los paralelos (fases visibles en abortos) pudo venir de la observación; las doctrinas de la semilla femenina, el semen por la espalda y el predominio son teoría médica.",
+   "tipo": "juicio_del_autor",
+   "fuentes": [
+    "ARIST-HA7",
+    "MOORE83",
+    "HIP-GEN6",
+    "HIP-GEN1"
+   ]
+  }
+ ]
+}

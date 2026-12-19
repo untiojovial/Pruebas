@@ -1,0 +1,1371 @@
+1
+00:00:00,000 --> 00:00:01,600
+Corán, sura veintitrés.
+
+2
+00:00:01,600 --> 00:00:06,100
+Luego lo pusimos como una gota, nutfa, en un receptáculo seguro.
+
+3
+00:00:06,100 --> 00:00:09,667
+Luego hicimos de la gota una alaqa, de la alaqa una
+
+4
+00:00:09,667 --> 00:00:13,167
+mudga, de la mudga huesos, y revestimos los huesos
+
+5
+00:00:13,167 --> 00:00:13,800
+de carne.
+
+6
+00:00:13,800 --> 00:00:16,967
+Después lo hicimos surgir como otra criatura.
+
+7
+00:00:18,067 --> 00:00:21,633
+En mil novecientos ochenta y tres, el embriólogo Keith
+
+8
+00:00:21,633 --> 00:00:25,733
+Moore publicó una edición de su manual con añadidos islámicos.
+
+9
+00:00:25,733 --> 00:00:31,200
+Allí leía la alaqa como un embrión de unas tres semanas con aspecto de sanguijuela.
+
+10
+00:00:31,200 --> 00:00:34,633
+Maurice Bucaille había ido más lejos: la descripción
+
+11
+00:00:34,633 --> 00:00:38,133
+coránica, decía, corresponde exactamente a lo que hoy
+
+12
+00:00:38,133 --> 00:00:38,667
+sabemos.
+
+13
+00:00:39,767 --> 00:00:44,467
+Hay otra lectura, mucho más antigua: que estos textos reflejan la medicina
+
+14
+00:00:44,467 --> 00:00:47,833
+griega de su tiempo, la de Hipócrates, Aristóteles y,
+
+15
+00:00:47,833 --> 00:00:49,033
+sobre todo, Galeno.
+
+16
+00:00:49,033 --> 00:00:52,767
+Vamos a ponerlos frente a frente con sus textos originales,
+
+17
+00:00:52,767 --> 00:00:56,800
+ver qué dicen los especialistas y cómo los leyeron los primeros
+
+18
+00:00:56,800 --> 00:01:00,333
+comentaristas musulmanes, y repasar en qué se equivocaba
+
+19
+00:01:00,333 --> 00:01:00,800
+Galeno.
+
+20
+00:01:00,800 --> 00:01:03,633
+Una advertencia desde el principio: semejanza
+
+21
+00:01:03,633 --> 00:01:07,133
+no es lo mismo que préstamo, y lo iremos distinguiendo.
+
+22
+00:01:08,233 --> 00:01:10,133
+Primero, el médico.
+
+23
+00:01:11,233 --> 00:01:14,700
+Claudio Galeno nació en Pérgamo, en Asia Menor; su
+
+24
+00:01:14,700 --> 00:01:18,567
+traductor inglés, Arthur Brock, da el año ciento treinta
+
+25
+00:01:18,567 --> 00:01:18,967
+y uno.
+
+26
+00:01:18,967 --> 00:01:22,667
+Estudió las grandes escuelas filosóficas y, desde los
+
+27
+00:01:22,667 --> 00:01:26,800
+diecisiete años, medicina, en Pérgamo, Esmirna y Alejandría.
+
+28
+00:01:26,800 --> 00:01:30,600
+Fue cirujano de gladiadores y, en Roma, ganó tanta fama
+
+29
+00:01:30,600 --> 00:01:34,400
+como anatomista que acabó atendiendo al emperador Marco
+
+30
+00:01:34,400 --> 00:01:34,967
+Aurelio.
+
+31
+00:01:36,067 --> 00:01:38,700
+Escribió muchísimo, y para nuestro tema
+
+32
+00:01:38,700 --> 00:01:41,267
+importa sobre todo su tratado Sobre la
+
+33
+00:01:41,267 --> 00:01:41,800
+semilla.
+
+34
+00:01:41,800 --> 00:01:43,500
+Su autoridad fue inmensa.
+
+35
+00:01:43,500 --> 00:01:47,167
+Según el historiador De Lacy O'Leary, una selección de
+
+36
+00:01:47,167 --> 00:01:51,333
+sus tratados se convirtió en el currículo oficial de medicina,
+
+37
+00:01:51,333 --> 00:01:55,800
+y ese currículo se reprodujo en Emesa, en Siria, y en Gundishapur,
+
+38
+00:01:55,800 --> 00:01:59,667
+en Persia, con versiones en siríaco para los estudiantes.
+
+39
+00:02:00,767 --> 00:02:02,433
+Galeno no partía de cero.
+
+40
+00:02:02,433 --> 00:02:08,067
+Heredaba seis siglos de embriología griega, y no siempre estaba de acuerdo con ella.
+
+41
+00:02:08,067 --> 00:02:11,933
+Para entender los paralelos hay que distinguir tres voces:
+
+42
+00:02:11,933 --> 00:02:15,833
+los tratados hipocráticos, Aristóteles y el propio Galeno.
+
+43
+00:02:15,833 --> 00:02:19,967
+Y fijar las fechas: Galeno llega al siríaco en el siglo sexto,
+
+44
+00:02:19,967 --> 00:02:24,867
+al árabe en el noveno; el Corán es del séptimo, y las grandes colecciones
+
+45
+00:02:24,867 --> 00:02:26,267
+de hadiz, del noveno.
+
+46
+00:02:27,367 --> 00:02:30,400
+Empecemos por lo que decían los griegos.
+
+47
+00:02:31,500 --> 00:02:34,800
+El tratado hipocrático Sobre la generación sostiene
+
+48
+00:02:34,800 --> 00:02:38,133
+que el esperma procede de todo el humor del cuerpo.
+
+49
+00:02:38,133 --> 00:02:41,833
+Su parte más activa y grasa, dice, va a la médula dorsal,
+
+50
+00:02:41,833 --> 00:02:46,067
+y desde allí, pasando junto a los riñones, llega a los genitales.
+
+51
+00:02:46,067 --> 00:02:51,233
+Platón, en el Timeo, une igualmente el conducto del semen con la médula espinal.
+
+52
+00:02:51,233 --> 00:02:54,367
+Retened esta idea: el semen viene de la espalda.
+
+53
+00:02:55,467 --> 00:02:58,667
+Platón lo dice con su lenguaje mítico en el Timeo: los
+
+54
+00:02:58,667 --> 00:03:02,133
+dioses unieron el conducto de los líquidos con el principio
+
+55
+00:03:02,133 --> 00:03:05,400
+vivo de la médula espinal, que el varón desea emitir en
+
+56
+00:03:05,400 --> 00:03:09,000
+el seno fértil de la mujer, como en un campo donde la semilla
+
+57
+00:03:09,000 --> 00:03:09,467
+germina.
+
+58
+00:03:10,567 --> 00:03:14,067
+El mismo tratado afirma que la mujer también tiene semilla.
+
+59
+00:03:14,067 --> 00:03:17,600
+Hombre y mujer tienen ambos semilla fuerte y semilla débil.
+
+60
+00:03:17,600 --> 00:03:20,867
+Si predomina la fuerte, nace un varón; si la débil, una
+
+61
+00:03:20,867 --> 00:03:24,233
+niña: la que se impone en cantidad, dice, prevalece en el
+
+62
+00:03:24,233 --> 00:03:24,800
+producto.
+
+63
+00:03:24,800 --> 00:03:27,700
+Y el hijo se parece más a aquel de los dos padres
+
+64
+00:03:27,700 --> 00:03:30,733
+que aporta más semilla desde cada parte del cuerpo.
+
+65
+00:03:31,833 --> 00:03:35,400
+Aristóteles pensaba otra cosa: la mujer no aporta semen,
+
+66
+00:03:35,400 --> 00:03:38,833
+sino sangre menstrual, que el semen del varón activa y
+
+67
+00:03:38,833 --> 00:03:39,400
+da forma.
+
+68
+00:03:39,400 --> 00:03:43,300
+Pero dejó una observación que importa para los cuarenta días.
+
+69
+00:03:43,300 --> 00:03:46,933
+Un embrión varón abortado hacia el día cuarenta, escribe,
+
+70
+00:03:46,933 --> 00:03:51,133
+ya muestra todos sus miembros; antes era una sustancia carnosa sin
+
+71
+00:03:51,133 --> 00:03:52,200
+partes distintas.
+
+72
+00:03:52,200 --> 00:03:57,300
+Los hipocráticos daban treinta días para el varón y cuarenta y dos para la niña.
+
+73
+00:03:58,400 --> 00:03:59,367
+Y ahora Galeno.
+
+74
+00:03:59,367 --> 00:04:04,100
+En Sobre la semilla divide toda la formación del feto en cuatro tiempos.
+
+75
+00:04:04,100 --> 00:04:06,900
+En el primero domina el aspecto de semilla.
+
+76
+00:04:06,900 --> 00:04:10,100
+En el segundo, el feto está lleno de sangre, y el
+
+77
+00:04:10,100 --> 00:04:13,433
+corazón, el cerebro y el hígado aún no tienen forma
+
+78
+00:04:13,433 --> 00:04:14,033
+definida.
+
+79
+00:04:14,033 --> 00:04:16,500
+En el tercero se ven con claridad esos
+
+80
+00:04:16,500 --> 00:04:18,933
+tres órganos principales y se esbozan
+
+81
+00:04:18,933 --> 00:04:19,600
+los demás.
+
+82
+00:04:19,600 --> 00:04:23,833
+En el cuarto, todas las partes de los miembros están articuladas.
+
+83
+00:04:24,933 --> 00:04:26,600
+Dos detalles más de Galeno.
+
+84
+00:04:26,600 --> 00:04:29,900
+En el capítulo siguiente describe cómo la naturaleza,
+
+85
+00:04:29,900 --> 00:04:33,800
+una vez formados los huesos, siembra la carne sobre todos ellos
+
+86
+00:04:33,800 --> 00:04:37,700
+y a su alrededor; y en el siguiente explica que todo lo carnoso
+
+87
+00:04:37,700 --> 00:04:38,800
+nace de la sangre.
+
+88
+00:04:38,800 --> 00:04:42,167
+Y en el libro segundo toma partido contra Aristóteles:
+
+89
+00:04:42,167 --> 00:04:46,233
+es mucho mejor, escribe, creer lo que se ve, que existe la semilla
+
+90
+00:04:46,233 --> 00:04:50,267
+femenina; las mujeres, como los varones, tienen emisiones durante
+
+91
+00:04:50,267 --> 00:04:50,833
+el sueño.
+
+92
+00:04:51,933 --> 00:04:54,100
+Ahora, los textos islámicos.
+
+93
+00:04:54,100 --> 00:04:57,800
+Los leemos en árabe, en ediciones de referencia.
+
+94
+00:04:58,900 --> 00:05:02,533
+Además de la secuencia de la sura veintitrés, el Corán dice
+
+95
+00:05:02,533 --> 00:05:06,200
+en la sura ochenta y seis: que mire el ser humano de qué fue
+
+96
+00:05:06,200 --> 00:05:06,633
+creado.
+
+97
+00:05:06,633 --> 00:05:09,700
+Fue creado de un agua que brota, que sale de entre
+
+98
+00:05:09,700 --> 00:05:12,900
+el sulb, la espalda o el espinazo, y los taraib, una
+
+99
+00:05:12,900 --> 00:05:16,033
+palabra rara cuyo sentido discutían ya los primeros
+
+100
+00:05:16,033 --> 00:05:16,900
+comentaristas.
+
+101
+00:05:18,000 --> 00:05:20,000
+En el hadiz aparecen los plazos.
+
+102
+00:05:20,000 --> 00:05:23,367
+Según al-Bujari, el Profeta dijo: cada uno de vosotros
+
+103
+00:05:23,367 --> 00:05:26,933
+es reunido en el vientre de su madre cuarenta días; luego
+
+104
+00:05:26,933 --> 00:05:30,200
+es una alaqa otro tanto, luego una mudga otro tanto;
+
+105
+00:05:30,200 --> 00:05:33,567
+luego Dios envía un ángel que escribe su destino, y se
+
+106
+00:05:33,567 --> 00:05:35,000
+le insufla el espíritu.
+
+107
+00:05:36,100 --> 00:05:39,067
+También en al-Bujari, el parecido de los hijos.
+
+108
+00:05:39,067 --> 00:05:42,633
+Cuando el hombre se une a la mujer y su agua se adelanta,
+
+109
+00:05:42,633 --> 00:05:46,100
+el parecido es para él; si se adelanta el agua de ella,
+
+110
+00:05:46,100 --> 00:05:47,667
+el parecido es para ella.
+
+111
+00:05:48,767 --> 00:05:50,533
+Y en Muslim, dos hadices más.
+
+112
+00:05:50,533 --> 00:05:54,200
+En uno, Umm Sulaym pregunta si la mujer tiene sueños como el
+
+113
+00:05:54,200 --> 00:05:57,600
+hombre, y el Profeta responde: ¿de dónde vendría, si no,
+
+114
+00:05:57,600 --> 00:05:58,333
+el parecido?
+
+115
+00:05:58,333 --> 00:06:02,667
+El agua del hombre es espesa y blanca; la de la mujer, fina y amarilla.
+
+116
+00:06:02,667 --> 00:06:05,967
+En el otro, ante un judío que le pregunta por el hijo:
+
+117
+00:06:05,967 --> 00:06:09,300
+cuando se juntan las dos aguas, si la del hombre domina
+
+118
+00:06:09,300 --> 00:06:12,667
+a la de la mujer, sale varón; si domina la de la mujer,
+
+119
+00:06:12,667 --> 00:06:13,400
+sale hembra.
+
+120
+00:06:14,500 --> 00:06:18,300
+Pongamos ahora los dos grupos de textos uno junto a otro.
+
+121
+00:06:19,400 --> 00:06:22,367
+Primero, las etapas: gota, alaqa, mudga, huesos y
+
+122
+00:06:22,367 --> 00:06:25,667
+carne, frente a los cuatro tiempos de Galeno: semilla,
+
+123
+00:06:25,667 --> 00:06:29,333
+feto lleno de sangre, esbozo carnoso y miembros articulados.
+
+124
+00:06:29,333 --> 00:06:31,567
+Segundo, una fase de sangre en ambos.
+
+125
+00:06:31,567 --> 00:06:35,600
+Tercero, la carne que reviste los huesos, en el Corán y en Galeno.
+
+126
+00:06:35,600 --> 00:06:38,800
+Cuarto, los cuarenta días del hadiz y de Aristóteles.
+
+127
+00:06:38,800 --> 00:06:41,433
+Quinto, la semilla de la mujer, en el hadiz
+
+128
+00:06:41,433 --> 00:06:43,800
+de Umm Sulaym, en los hipocráticos y en
+
+129
+00:06:43,800 --> 00:06:44,233
+Galeno.
+
+130
+00:06:44,233 --> 00:06:49,267
+Sexto, el sexo decidido por el agua que domina, en Muslim y en Sobre la generación.
+
+131
+00:06:49,267 --> 00:06:51,900
+Séptimo, el agua que sale de la espalda, en
+
+132
+00:06:51,900 --> 00:06:54,400
+el Corán y en la fisiología hipocrática y
+
+133
+00:06:54,400 --> 00:06:55,000
+platónica.
+
+134
+00:06:56,100 --> 00:06:58,433
+Pero miremos el cuadro con honradez.
+
+135
+00:06:58,433 --> 00:07:02,233
+Los paralelos más estrechos con el hadiz no son de Galeno,
+
+136
+00:07:02,233 --> 00:07:06,033
+sino de los tratados hipocráticos, seis siglos anteriores.
+
+137
+00:07:06,033 --> 00:07:09,600
+Las etapas no coinciden una a una: Galeno cuenta cuatro
+
+138
+00:07:09,600 --> 00:07:13,400
+tiempos y habla de los huesos y la carne en otro capítulo.
+
+139
+00:07:13,400 --> 00:07:16,533
+Y los cuarenta días de Aristóteles se refieren a
+
+140
+00:07:16,533 --> 00:07:19,800
+cuándo el embrión está articulado, no a tres fases
+
+141
+00:07:19,800 --> 00:07:20,300
+iguales.
+
+142
+00:07:20,300 --> 00:07:23,967
+Lo que el cuadro muestra es un parentesco, no una copia.
+
+143
+00:07:25,067 --> 00:07:29,267
+¿Es esto solo una impresión, o lo han señalado los historiadores?
+
+144
+00:07:30,367 --> 00:07:33,867
+El historiador Basim Musallam, en un libro publicado por
+
+145
+00:07:33,867 --> 00:07:37,367
+Cambridge en mil novecientos ochenta y tres, lo dice sin
+
+146
+00:07:37,367 --> 00:07:37,800
+rodeos.
+
+147
+00:07:37,800 --> 00:07:41,800
+Lo que el hadiz afirma sobre la aportación de cada progenitor es
+
+148
+00:07:41,800 --> 00:07:45,767
+paralelo a los escritos hipocráticos, y la visión del desarrollo
+
+149
+00:07:45,767 --> 00:07:49,767
+fetal del Corán coincide en detalle con los escritos científicos
+
+150
+00:07:49,767 --> 00:07:50,400
+de Galeno.
+
+151
+00:07:51,500 --> 00:07:54,133
+Y añade un dato muy revelador: los propios
+
+152
+00:07:54,133 --> 00:07:56,767
+sabios medievales vieron esa coincidencia.
+
+153
+00:07:56,767 --> 00:08:00,867
+La ciencia árabe usaba los mismos términos coránicos para nombrar
+
+154
+00:08:00,867 --> 00:08:04,800
+las etapas de Galeno, como hace Avicena: nutfa para la primera,
+
+155
+00:08:04,800 --> 00:08:08,133
+alaqa para la segunda, y mudga, sin formar y formada,
+
+156
+00:08:08,133 --> 00:08:09,900
+para la tercera y la cuarta.
+
+157
+00:08:11,000 --> 00:08:14,867
+El físico Taner Edis, en An Illusion of Harmony, de dos mil
+
+158
+00:08:14,867 --> 00:08:19,333
+siete, critica la lectura de Moore y Bucaille: consiste en proyectar
+
+159
+00:08:19,333 --> 00:08:23,733
+detalles médicos modernos sobre afirmaciones muy vagas y generales.
+
+160
+00:08:23,733 --> 00:08:28,100
+Y concluye que, como era de esperar, estos versículos encajan mejor
+
+161
+00:08:28,100 --> 00:08:32,633
+con las creencias médicas antiguas que con las concepciones modernas.
+
+162
+00:08:33,733 --> 00:08:35,400
+Fijémonos en las palabras.
+
+163
+00:08:35,400 --> 00:08:39,100
+Musallam dice que los textos coinciden; Edis, que encajan.
+
+164
+00:08:39,100 --> 00:08:43,933
+Ninguno de los dos habla de plagio ni demuestra que alguien leyera a Galeno.
+
+165
+00:08:43,933 --> 00:08:47,933
+Lo que establecen es otra cosa, y es importante: la embriología
+
+166
+00:08:47,933 --> 00:08:51,267
+del Corán y del hadiz es la de la Antigüedad tardía,
+
+167
+00:08:51,267 --> 00:08:52,667
+no la del microscopio.
+
+168
+00:08:53,767 --> 00:08:57,867
+Y ahora, la prueba que más pesa: cómo entendieron estos versículos
+
+169
+00:08:57,867 --> 00:09:01,867
+los primeros comentaristas musulmanes, antes de cualquier ciencia
+
+170
+00:09:01,867 --> 00:09:02,367
+moderna.
+
+171
+00:09:03,467 --> 00:09:06,933
+Al-Tabari, muerto en novecientos veintitrés, reunió en su
+
+172
+00:09:06,933 --> 00:09:10,967
+gran comentario las interpretaciones de las primeras generaciones.
+
+173
+00:09:10,967 --> 00:09:14,067
+Sobre la sura veintitrés, catorce, escribe: hicimos
+
+174
+00:09:14,067 --> 00:09:17,200
+de la gota una alaqa, y esta es el trozo de sangre;
+
+175
+00:09:17,200 --> 00:09:20,233
+e hicimos de esa sangre una mudga, que es el trozo
+
+176
+00:09:20,233 --> 00:09:20,800
+de carne.
+
+177
+00:09:20,800 --> 00:09:24,200
+No hay sanguijuelas ni embriones adheridos: hay una fase
+
+178
+00:09:24,200 --> 00:09:27,500
+de sangre seguida de una de carne, exactamente como en
+
+179
+00:09:27,500 --> 00:09:27,933
+Galeno.
+
+180
+00:09:29,033 --> 00:09:32,900
+El propio Keith Moore lo reconoció en mil novecientos ochenta
+
+181
+00:09:32,900 --> 00:09:36,700
+y tres: la idea de que alaqa significa coágulo de sangre era
+
+182
+00:09:36,700 --> 00:09:40,500
+la de los antiguos sabios, que se fiaban del aspecto externo
+
+183
+00:09:40,500 --> 00:09:41,467
+de los abortos.
+
+184
+00:09:41,467 --> 00:09:45,400
+Es decir, la lectura de la sanguijuela es una reinterpretación
+
+185
+00:09:45,400 --> 00:09:49,333
+moderna; la lectura antigua es la que coincide con la medicina
+
+186
+00:09:49,333 --> 00:09:49,767
+griega.
+
+187
+00:09:50,867 --> 00:09:52,800
+Lo mismo ocurre con la mudga.
+
+188
+00:09:52,800 --> 00:09:56,067
+Moore la relacionaba con las somitas del embrión,
+
+189
+00:09:56,067 --> 00:09:59,467
+que recuerdan, decía, las marcas de dientes de algo
+
+190
+00:09:59,467 --> 00:10:00,133
+masticado.
+
+191
+00:10:00,133 --> 00:10:02,700
+Para al-Tabari, la mudga es simplemente
+
+192
+00:10:02,700 --> 00:10:05,300
+el trozo de carne que sigue al trozo de
+
+193
+00:10:05,300 --> 00:10:05,767
+sangre.
+
+194
+00:10:05,767 --> 00:10:10,300
+Una lectura nace del microscopio; la otra, del aspecto de un aborto.
+
+195
+00:10:11,400 --> 00:10:13,833
+Sobre el agua que sale de entre el sulb
+
+196
+00:10:13,833 --> 00:10:16,133
+y los taraib, al-Tabari recoge muchas
+
+197
+00:10:16,133 --> 00:10:16,767
+opiniones.
+
+198
+00:10:16,767 --> 00:10:21,833
+Una, atribuida a Ikrima, es tajante: el sulb del hombre y los taraib de la mujer.
+
+199
+00:10:21,833 --> 00:10:24,500
+La que al-Tabari da por correcta es que los
+
+200
+00:10:24,500 --> 00:10:27,333
+taraib son el lugar del collar en el pecho de
+
+201
+00:10:27,333 --> 00:10:27,900
+la mujer.
+
+202
+00:10:27,900 --> 00:10:30,933
+Y en el versículo doce recoge a quienes entienden
+
+203
+00:10:30,933 --> 00:10:33,867
+la gota como la que se extrae de la espalda del
+
+204
+00:10:33,867 --> 00:10:34,267
+varón.
+
+205
+00:10:34,267 --> 00:10:39,433
+Es decir: dos aguas, la del varón desde la espalda y la de la mujer desde el pecho.
+
+206
+00:10:39,433 --> 00:10:43,933
+Es la fisiología de las dos semillas y del semen que baja por la médula.
+
+207
+00:10:45,033 --> 00:10:49,000
+Para ser justos, al-Tabari también recoge otras opiniones:
+
+208
+00:10:49,000 --> 00:10:52,667
+que los taraib son las costillas, el espacio entre los
+
+209
+00:10:52,667 --> 00:10:56,433
+hombros y el pecho, o incluso las manos, los pies y los
+
+210
+00:10:56,433 --> 00:10:56,767
+ojos.
+
+211
+00:10:56,767 --> 00:10:59,233
+La exégesis temprana no era unánime.
+
+212
+00:10:59,233 --> 00:11:02,500
+Pero ninguna de sus lecturas anticipa la ciencia
+
+213
+00:11:02,500 --> 00:11:06,067
+moderna, y las más repetidas encajan con la medicina
+
+214
+00:11:06,067 --> 00:11:06,600
+antigua.
+
+215
+00:11:07,700 --> 00:11:12,200
+Siglos después, un gran ulema hizo explícito lo que estaba implícito.
+
+216
+00:11:13,300 --> 00:11:16,300
+Ibn Qayyim al-Yawziyya, teólogo hanbalí del siglo
+
+217
+00:11:16,300 --> 00:11:19,300
+catorce, comentó el Corán con Hipócrates y Galeno
+
+218
+00:11:19,300 --> 00:11:19,967
+en la mano.
+
+219
+00:11:19,967 --> 00:11:24,333
+Musallam lo resume así: en su obra, las palabras de Hipócrates explican
+
+220
+00:11:24,333 --> 00:11:27,567
+el Corán y al Profeta, y estos explican a Hipócrates,
+
+221
+00:11:27,567 --> 00:11:29,400
+en un único discurso continuo.
+
+222
+00:11:30,500 --> 00:11:34,167
+Y en su comentario sobre los juramentos del Corán, tras citar
+
+223
+00:11:34,167 --> 00:11:37,900
+el hadiz de Umm Sulaym, escribe: Galeno reprochó a Aristóteles
+
+224
+00:11:37,900 --> 00:11:41,400
+que dijera que la mujer no tiene semen; establezcamos esta
+
+225
+00:11:41,400 --> 00:11:44,967
+cuestión por la naturaleza, como ha quedado establecida por
+
+226
+00:11:44,967 --> 00:11:45,933
+la ley revelada.
+
+227
+00:11:45,933 --> 00:11:50,567
+Es exactamente la polémica que vimos en el libro segundo de Sobre la semilla.
+
+228
+00:11:51,667 --> 00:11:56,000
+En su medicina del Profeta hace lo mismo con el hadiz de la fiebre:
+
+229
+00:11:56,000 --> 00:12:00,333
+el más excelente de los médicos, Galeno, reconoció que el agua fría
+
+230
+00:12:00,333 --> 00:12:01,000
+la alivia.
+
+231
+00:12:01,000 --> 00:12:06,433
+Para estos sabios, Galeno no era un rival de la revelación, sino un testigo a favor.
+
+232
+00:12:07,533 --> 00:12:10,933
+Esto no prueba de dónde salieron el Corán y el hadiz:
+
+233
+00:12:10,933 --> 00:12:16,000
+Ibn Qayyim escribe siete siglos después y lo hace para confirmar la revelación,
+
+234
+00:12:16,000 --> 00:12:17,333
+no para cuestionarla.
+
+235
+00:12:17,333 --> 00:12:20,667
+Incluso se aparta de los médicos cuando le conviene:
+
+236
+00:12:20,667 --> 00:12:24,967
+la causa de que nazca varón o hembra, dice, es la voluntad de Dios,
+
+237
+00:12:24,967 --> 00:12:26,333
+no una causa natural.
+
+238
+00:12:26,333 --> 00:12:29,733
+Pero muestra algo que los apologistas modernos suelen
+
+239
+00:12:29,733 --> 00:12:32,933
+omitir: para la tradición clásica, la coincidencia
+
+240
+00:12:32,933 --> 00:12:36,200
+con la medicina griega era evidente, y se veía como
+
+241
+00:12:36,200 --> 00:12:36,900
+una virtud.
+
+242
+00:12:38,000 --> 00:12:41,467
+Si hay influencia, tuvo que haber un camino.
+
+243
+00:12:41,467 --> 00:12:42,167
+¿Lo hubo?
+
+244
+00:12:43,267 --> 00:12:45,900
+Sí, al menos hasta las puertas de Arabia.
+
+245
+00:12:45,900 --> 00:12:48,900
+En el siglo sexto, Sergio de Resaina, sacerdote
+
+246
+00:12:48,900 --> 00:12:52,267
+y médico, tradujo a Hipócrates y a Galeno al siríaco;
+
+247
+00:12:52,267 --> 00:12:55,533
+murió en Constantinopla hacia el quinientos treinta
+
+248
+00:12:55,533 --> 00:12:56,000
+y seis.
+
+249
+00:12:56,000 --> 00:13:00,400
+Y la escuela persa de Gundishapur, dice el historiador Edward Browne,
+
+250
+00:13:00,400 --> 00:13:04,933
+estaba en su apogeo cuando nació Mahoma: allí confluían el saber griego
+
+251
+00:13:04,933 --> 00:13:05,833
+y el oriental.
+
+252
+00:13:06,933 --> 00:13:10,133
+Browne menciona además al primer médico árabe del
+
+253
+00:13:10,133 --> 00:13:13,367
+que hablan los biógrafos medievales: al-Hariz ibn
+
+254
+00:13:13,367 --> 00:13:16,700
+Kalada, algo mayor que Mahoma, que habría estudiado
+
+255
+00:13:16,700 --> 00:13:17,667
+en Gundishapur.
+
+256
+00:13:17,667 --> 00:13:22,733
+El propio Browne advierte que parte de su biografía puede ser auténtica o no.
+
+257
+00:13:22,733 --> 00:13:26,133
+Y propone, como hipótesis, que las ideas médicas del
+
+258
+00:13:26,133 --> 00:13:29,667
+Profeta procedían en parte, muy probablemente, de este
+
+259
+00:13:29,667 --> 00:13:30,267
+al-Hariz.
+
+260
+00:13:31,367 --> 00:13:34,633
+Estas ideas circulaban por todo el Oriente Próximo.
+
+261
+00:13:34,633 --> 00:13:38,500
+El manual de Moore, en su edición de dos mil siete, recuerda
+
+262
+00:13:38,500 --> 00:13:42,467
+que los sabios del Talmud creían que los huesos y los tendones
+
+263
+00:13:42,467 --> 00:13:46,533
+venían del padre, que siembra lo blanco, y la carne y la sangre
+
+264
+00:13:46,533 --> 00:13:50,833
+de la madre, que siembra lo rojo; y añade, siguiendo al historiador
+
+265
+00:13:50,833 --> 00:13:55,000
+Joseph Needham, que eso respondía a las enseñanzas de Aristóteles
+
+266
+00:13:55,000 --> 00:13:55,767
+y de Galeno.
+
+267
+00:13:56,867 --> 00:13:57,933
+Ahora, el límite.
+
+268
+00:13:57,933 --> 00:14:01,667
+Las traducciones árabes de Galeno llegan en el siglo noveno,
+
+269
+00:14:01,667 --> 00:14:05,567
+con Hunayn ibn Ishaq, muerto hacia ochocientos setenta y tres;
+
+270
+00:14:05,567 --> 00:14:10,167
+es decir, después del Corán, aunque a la vez que se compilaban las grandes
+
+271
+00:14:10,167 --> 00:14:11,500
+colecciones de hadiz.
+
+272
+00:14:11,500 --> 00:14:16,667
+No hay ningún documento que muestre a Mahoma, o a sus compañeros, leyendo a Galeno.
+
+273
+00:14:16,667 --> 00:14:20,000
+Lo que sí hay es un camino plausible: medicina griega
+
+274
+00:14:20,000 --> 00:14:23,167
+en siríaco, escuelas como Gundishapur y médicos que
+
+275
+00:14:23,167 --> 00:14:23,733
+viajaban.
+
+276
+00:14:24,833 --> 00:14:28,733
+Hay además una explicación alternativa que no conviene esconder.
+
+277
+00:14:28,733 --> 00:14:32,300
+Parte de los paralelos pudo nacer de la simple observación.
+
+278
+00:14:32,300 --> 00:14:36,800
+Los abortos eran frecuentes, y Aristóteles describe precisamente embriones
+
+279
+00:14:36,800 --> 00:14:41,467
+abortados; Moore reconoce que la lectura del coágulo se basaba en su aspecto.
+
+280
+00:14:41,467 --> 00:14:43,833
+Una fase de sangre, luego algo carnoso,
+
+281
+00:14:43,833 --> 00:14:46,133
+luego miembros: cualquiera pudo verlo,
+
+282
+00:14:46,133 --> 00:14:46,800
+sin libros.
+
+283
+00:14:46,800 --> 00:14:51,400
+Pero otras coincidencias no se ven, se aprenden: que la mujer tiene semilla,
+
+284
+00:14:51,400 --> 00:14:55,967
+que el semen baja por la espalda, que el sexo lo decide el agua que domina.
+
+285
+00:14:55,967 --> 00:14:59,667
+Esas son teoría médica, y apuntan a la tradición hipocrática.
+
+286
+00:15:00,767 --> 00:15:04,800
+Y queda la otra mitad de la pregunta: ¿acertaba el médico de Pérgamo?
+
+287
+00:15:05,900 --> 00:15:09,733
+En lo esencial, no. Primero: no existe semilla femenina.
+
+288
+00:15:09,733 --> 00:15:12,733
+Lo que aporta la mujer es un óvulo, que Karl
+
+289
+00:15:12,733 --> 00:15:16,567
+Ernst von Baer describió en mil ochocientos veintisiete.
+
+290
+00:15:16,567 --> 00:15:20,667
+Y el sexo no lo decide qué agua domina, ni cuál se adelanta:
+
+291
+00:15:20,667 --> 00:15:24,367
+lo decide en la fecundación el tipo de espermatozoide,
+
+292
+00:15:24,367 --> 00:15:27,367
+con cromosoma X o Y, que fecunda el ovocito.
+
+293
+00:15:28,467 --> 00:15:33,867
+Segundo: el semen no baja del cerebro por la médula espinal, ni sale de la espalda.
+
+294
+00:15:33,867 --> 00:15:38,900
+Los espermatozoides se producen en los túbulos seminíferos de los testículos.
+
+295
+00:15:38,900 --> 00:15:44,067
+Tercero: el embrión no es primero un coágulo de sangre que luego se hace carne.
+
+296
+00:15:44,067 --> 00:15:46,667
+Todos sus tejidos proceden de tres capas
+
+297
+00:15:46,667 --> 00:15:49,600
+germinales, ectodermo, mesodermo y endodermo.
+
+298
+00:15:50,700 --> 00:15:54,933
+Cuarto: Galeno pensaba que el hígado es el principio de las venas,
+
+299
+00:15:54,933 --> 00:15:59,267
+como el corazón lo es de la aorta y el cerebro de la médula espinal.
+
+300
+00:15:59,267 --> 00:16:02,667
+Hoy sabemos que el aparato circulatorio es el primero
+
+301
+00:16:02,667 --> 00:16:06,067
+que funciona: el corazón empieza a latir hacia el día
+
+302
+00:16:06,067 --> 00:16:06,700
+veintidós.
+
+303
+00:16:06,700 --> 00:16:07,900
+Quinto: los plazos.
+
+304
+00:16:07,900 --> 00:16:11,633
+Los rasgos de varón y de mujer no empiezan a desarrollarse
+
+305
+00:16:11,633 --> 00:16:15,133
+hasta la séptima semana, en ambos sexos por igual; no a
+
+306
+00:16:15,133 --> 00:16:18,867
+los treinta días para el varón y a los cuarenta y dos para
+
+307
+00:16:18,867 --> 00:16:19,367
+la niña.
+
+308
+00:16:20,467 --> 00:16:24,000
+Sexto, y aquí hay que ser preciso, porque es el argumento
+
+309
+00:16:24,000 --> 00:16:27,200
+favorito de los apologistas: huesos y después carne.
+
+310
+00:16:27,200 --> 00:16:31,233
+En el embrión, los esbozos de los huesos de los miembros aparecen
+
+311
+00:16:31,233 --> 00:16:34,633
+en la quinta semana, a la vez que las masas musculares;
+
+312
+00:16:34,633 --> 00:16:38,600
+se convierten en cartílago en la sexta, y la osificación empieza
+
+313
+00:16:38,600 --> 00:16:39,600
+hacia la octava.
+
+314
+00:16:39,600 --> 00:16:43,433
+No hay una secuencia limpia de huesos primero y carne después.
+
+315
+00:16:43,433 --> 00:16:46,033
+Es la imagen de Galeno, no la del embrión.
+
+316
+00:16:47,133 --> 00:16:50,567
+Recapitulemos, separando lo que está probado de lo que no.
+
+317
+00:16:51,667 --> 00:16:55,800
+Está probado que la embriología del Corán y del hadiz coincide
+
+318
+00:16:55,800 --> 00:16:59,833
+en contenido con la medicina griega: con Galeno en las etapas
+
+319
+00:16:59,833 --> 00:17:03,767
+y con los hipocráticos en las dos semillas, el predominio y
+
+320
+00:17:03,767 --> 00:17:04,567
+el parecido.
+
+321
+00:17:04,567 --> 00:17:08,433
+Está probado que los primeros comentaristas la entendieron
+
+322
+00:17:08,433 --> 00:17:11,733
+en esos términos, sangre y carne, espalda y pecho,
+
+323
+00:17:11,733 --> 00:17:15,133
+y que la tradición clásica vio en Galeno un aliado.
+
+324
+00:17:15,133 --> 00:17:18,200
+Y está probado que esa embriología es errónea.
+
+325
+00:17:19,300 --> 00:17:22,767
+Lo que no está probado es que el Corán copiara a Galeno.
+
+326
+00:17:22,767 --> 00:17:26,233
+La explicación más sencilla es otra: el Corán y el hadiz
+
+327
+00:17:26,233 --> 00:17:29,600
+hablan con la medicina de su mundo, una medicina griega
+
+328
+00:17:29,600 --> 00:17:33,333
+que llevaba siglos circulando en siríaco por todo el Oriente
+
+329
+00:17:33,333 --> 00:17:33,800
+Próximo.
+
+330
+00:17:33,800 --> 00:17:38,500
+Por eso coinciden con ella, y por eso se equivocan donde ella se equivocaba.
+
+331
+00:17:38,500 --> 00:17:42,400
+Y eso basta para desmontar el argumento del milagro científico:
+
+332
+00:17:42,400 --> 00:17:46,467
+un texto que repite los errores de su época no anticipa la ciencia
+
+333
+00:17:46,467 --> 00:17:46,967
+moderna.
+
+334
+00:17:48,067 --> 00:17:50,467
+Hay una ironía en toda esta historia.
+
+335
+00:17:50,467 --> 00:17:54,833
+Los sabios musulmanes que mejor conocían la medicina no necesitaban
+
+336
+00:17:54,833 --> 00:17:58,733
+esconder el parecido con Galeno: Avicena nombraba sus etapas
+
+337
+00:17:58,733 --> 00:18:03,400
+con palabras del Corán, e Ibn Qayyim lo celebraba como una confirmación.
+
+338
+00:18:03,400 --> 00:18:07,100
+Fue en el siglo veinte, cuando Galeno ya estaba refutado,
+
+339
+00:18:07,100 --> 00:18:11,600
+cuando hizo falta leer en el Corán sanguijuelas y somitas para salvar
+
+340
+00:18:11,600 --> 00:18:12,567
+su embriología.
+
+341
+00:18:13,667 --> 00:18:17,100
+Quizá la pregunta honrada no sea si el Corán copió a Galeno,
+
+342
+00:18:17,100 --> 00:18:20,900
+sino por qué, durante mil años, a nadie le pareció un problema que
+
+343
+00:18:20,900 --> 00:18:21,700
+se parecieran.

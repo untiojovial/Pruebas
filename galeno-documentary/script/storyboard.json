@@ -1,0 +1,1273 @@
+{
+  "fps": 30,
+  "segmentos": [
+    {
+      "id": "ap-01",
+      "narracion": "Corán, sura veintitrés. Luego lo pusimos como una gota, nutfa, en un receptáculo seguro. Luego hicimos de la gota una alaqa, de la alaqa una mudga, de la mudga huesos, y revestimos los huesos de carne. Después lo hicimos surgir como otra criatura.",
+      "visual": {
+        "k": "papel",
+        "autor": "Corán 23:13-14",
+        "obra": "texto citado como lema en al-Tabari, Ŷāmiʿ al-bayān (Tafsir), ed. A. M. Šākir, Muʾassasat al-Risāla; texto OpenITI",
+        "localizador": "sura de los creyentes (al-Muʾminūn), vv. 13-14",
+        "original": "ثم جعلناه نطفة في قرار مكين ثم خلقنا النطفة علقة فخلقنا العلقة مضغة فخلقنا المضغة عظاما فكسونا العظام لحما ثم أنشأناه خلقا آخر",
+        "traduccion": "Luego lo pusimos como gota (nuṭfa) en un receptáculo seguro. Luego hicimos de la gota una ʿalaqa, e hicimos de la ʿalaqa una muḍga [un bocado masticado], e hicimos de la muḍga huesos, y revestimos los huesos de carne. Después lo hicimos surgir como otra criatura.",
+        "ref": "TAB-23",
+        "nota": "ʿAlaqa: «coágulo» o «trozo de sangre» en la exégesis clásica; «sanguijuela» o «lo que se adhiere» en lecturas modernas."
+      },
+      "claims": [
+        "GA-IS-01"
+      ],
+      "inicio_frame": 0,
+      "duracion_frames": 542,
+      "inicio_s": 0,
+      "duracion_s": 18.07
+    },
+    {
+      "id": "ap-02",
+      "narracion": "En mil novecientos ochenta y tres, el embriólogo Keith Moore publicó una edición de su manual con añadidos islámicos. Allí leía la alaqa como un embrión de unas tres semanas con aspecto de sanguijuela. Maurice Bucaille había ido más lejos: la descripción coránica, decía, corresponde exactamente a lo que hoy sabemos.",
+      "visual": {
+        "k": "papel",
+        "autor": "Keith L. Moore",
+        "obra": "The Developing Human, 3.ª ed. con «Islamic Additions» (1983)",
+        "localizador": "glosario de términos coránicos",
+        "original": "‘ALAQAH (Leech or Blood Clot, or any thing suspended or attached to a surface): This term in Qur’an refers to the pre-somite embryo (of about 15-22 ± 2 days) which looks like a leech.",
+        "traduccion": "ʿALAQA (sanguijuela o coágulo, o cualquier cosa suspendida o adherida a una superficie): en el Corán, este término se refiere al embrión presomítico (de unos 15-22 ± 2 días), que parece una sanguijuela.",
+        "ref": "MOORE83"
+      },
+      "claims": [
+        "GA-AC-04"
+      ],
+      "inicio_frame": 542,
+      "duracion_frames": 651,
+      "inicio_s": 18.07,
+      "duracion_s": 21.7
+    },
+    {
+      "id": "ap-03",
+      "narracion": "Hay otra lectura, mucho más antigua: que estos textos reflejan la medicina griega de su tiempo, la de Hipócrates, Aristóteles y, sobre todo, Galeno. Vamos a ponerlos frente a frente con sus textos originales, ver qué dicen los especialistas y cómo los leyeron los primeros comentaristas musulmanes, y repasar en qué se equivocaba Galeno. Una advertencia desde el principio: semejanza no es lo mismo que préstamo, y lo iremos distinguiendo.",
+      "visual": {
+        "k": "titulo"
+      },
+      "claims": [
+        "GA-AC-03"
+      ],
+      "inicio_frame": 1193,
+      "duracion_frames": 854,
+      "inicio_s": 39.77,
+      "duracion_s": 28.47
+    },
+    {
+      "id": "c1-00",
+      "narracion": "Primero, el médico.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "I",
+        "titulo": "Galeno de Pérgamo",
+        "subtitulo": "h. 130 – h. 200"
+      },
+      "inicio_frame": 2047,
+      "duracion_frames": 90,
+      "inicio_s": 68.23,
+      "duracion_s": 3
+    },
+    {
+      "id": "c1-01",
+      "narracion": "Claudio Galeno nació en Pérgamo, en Asia Menor; su traductor inglés, Arthur Brock, da el año ciento treinta y uno. Estudió las grandes escuelas filosóficas y, desde los diecisiete años, medicina, en Pérgamo, Esmirna y Alejandría. Fue cirujano de gladiadores y, en Roma, ganó tanta fama como anatomista que acabó atendiendo al emperador Marco Aurelio.",
+      "visual": {
+        "k": "autor",
+        "nombre": "Galeno de Pérgamo",
+        "fechas": "h. 130 – h. 200",
+        "rasgos": [
+          "Sobre las facultades naturales",
+          "Sobre la semilla (De semine)",
+          "Sobre la formación del feto",
+          "Médico de Marco Aurelio"
+        ],
+        "motivo": "libro"
+      },
+      "claims": [
+        "GA-GA-01"
+      ],
+      "inicio_frame": 2137,
+      "duracion_frames": 745,
+      "inicio_s": 71.23,
+      "duracion_s": 24.83
+    },
+    {
+      "id": "c1-02",
+      "narracion": "Escribió muchísimo, y para nuestro tema importa sobre todo su tratado Sobre la semilla. Su autoridad fue inmensa. Según el historiador De Lacy O'Leary, una selección de sus tratados se convirtió en el currículo oficial de medicina, y ese currículo se reprodujo en Emesa, en Siria, y en Gundishapur, en Persia, con versiones en siríaco para los estudiantes.",
+      "visual": {
+        "k": "papel",
+        "autor": "De Lacy O'Leary",
+        "obra": "How Greek Science Passed to the Arabs (1949)",
+        "localizador": "cap. III, «The Legacy of Greece»",
+        "original": "a selection of his treatises formed the official curriculum for medical study. This curriculum was reproduced at Emesa and Jundi-Shapur and Syriac versions were prepared for the use of Syriac-speaking students.",
+        "traduccion": "una selección de sus tratados formó el currículo oficial de los estudios de medicina. Este currículo se reprodujo en Emesa y en Gundishapur, y se prepararon versiones siríacas para uso de los estudiantes de lengua siríaca.",
+        "ref": "OLEARY"
+      },
+      "claims": [
+        "GA-TR-01"
+      ],
+      "inicio_frame": 2882,
+      "duracion_frames": 741,
+      "inicio_s": 96.07,
+      "duracion_s": 24.7
+    },
+    {
+      "id": "c1-03",
+      "narracion": "Galeno no partía de cero. Heredaba seis siglos de embriología griega, y no siempre estaba de acuerdo con ella. Para entender los paralelos hay que distinguir tres voces: los tratados hipocráticos, Aristóteles y el propio Galeno. Y fijar las fechas: Galeno llega al siríaco en el siglo sexto, al árabe en el noveno; el Corán es del séptimo, y las grandes colecciones de hadiz, del noveno.",
+      "visual": {
+        "k": "linea",
+        "titulo": "Fechas que importan",
+        "hitos": [
+          {
+            "anio": "s. V-IV a. C.",
+            "texto": "Tratados hipocráticos sobre la generación"
+          },
+          {
+            "anio": "s. IV a. C.",
+            "texto": "Platón, Timeo; Aristóteles, Historia de los animales"
+          },
+          {
+            "anio": "s. II",
+            "texto": "Galeno, Sobre la semilla"
+          },
+          {
+            "anio": "m. 536",
+            "texto": "Sergio de Resaina: Hipócrates y Galeno en siríaco"
+          },
+          {
+            "anio": "s. VII",
+            "texto": "Corán"
+          },
+          {
+            "anio": "s. IX",
+            "texto": "Hunayn: Galeno en árabe · al-Bujari (m. 870), Muslim (m. 875)"
+          },
+          {
+            "anio": "m. 923",
+            "texto": "al-Tabari, comentario del Corán"
+          }
+        ]
+      },
+      "claims": [
+        "GA-TR-02",
+        "GA-TR-05"
+      ],
+      "inicio_frame": 3623,
+      "duracion_frames": 798,
+      "inicio_s": 120.77,
+      "duracion_s": 26.6
+    },
+    {
+      "id": "c2-00",
+      "narracion": "Empecemos por lo que decían los griegos.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "II",
+        "titulo": "La embriología griega",
+        "subtitulo": "Hipócrates, Platón, Aristóteles, Galeno"
+      },
+      "inicio_frame": 4421,
+      "duracion_frames": 124,
+      "inicio_s": 147.37,
+      "duracion_s": 4.13
+    },
+    {
+      "id": "c2-01",
+      "narracion": "El tratado hipocrático Sobre la generación sostiene que el esperma procede de todo el humor del cuerpo. Su parte más activa y grasa, dice, va a la médula dorsal, y desde allí, pasando junto a los riñones, llega a los genitales. Platón, en el Timeo, une igualmente el conducto del semen con la médula espinal. Retened esta idea: el semen viene de la espalda.",
+      "visual": {
+        "k": "papel",
+        "autor": "Corpus hipocrático",
+        "obra": "Corpus hipocrático, Sobre la generación — trad. francesa de É. Littré, Œuvres complètes d'Hippocrate, t. VII, París, 1851",
+        "localizador": "cap. 1",
+        "original": "De cette façon, dans l'homme, se sépare, de l'humide devenu écumeux, la partie la plus active et la plus grasse, qui va dans la moelle dorsale […] Le sperme, une fois arrivé dans cette moelle, passe le long des reins",
+        "traduccion": "De este modo, en el hombre, del humor que se ha vuelto espumoso se separa la parte más activa y más grasa, que va a la médula dorsal […] El esperma, una vez llegado a esta médula, pasa a lo largo de los riñones",
+        "etiquetaTrad": "TRADUCCIÓN PROPIA DESDE EL FRANCÉS DE LITTRÉ",
+        "ref": "HIP-GEN1"
+      },
+      "claims": [
+        "GA-GR-01",
+        "GA-GR-02"
+      ],
+      "inicio_frame": 4545,
+      "duracion_frames": 719,
+      "inicio_s": 151.5,
+      "duracion_s": 23.97
+    },
+    {
+      "id": "c2-01b",
+      "narracion": "Platón lo dice con su lenguaje mítico en el Timeo: los dioses unieron el conducto de los líquidos con el principio vivo de la médula espinal, que el varón desea emitir en el seno fértil de la mujer, como en un campo donde la semilla germina.",
+      "visual": {
+        "k": "papel",
+        "autor": "Platón",
+        "obra": "Timeo, trad. inglesa de B. Jowett (Project Gutenberg)",
+        "localizador": "91a-b",
+        "original": "The outlet for liquids they connected with the living principle of the spinal marrow, which the man has the desire to emit into the fruitful womb of the woman; this is like a fertile field in which the seed is quickened and matured",
+        "traduccion": "Unieron el conducto de los líquidos con el principio vivo de la médula espinal, que el varón desea emitir en el seno fecundo de la mujer; este es como un campo fértil en el que la semilla cobra vida y madura",
+        "ref": "PLAT-TIM"
+      },
+      "claims": [
+        "GA-GR-02"
+      ],
+      "inicio_frame": 5264,
+      "duracion_frames": 453,
+      "inicio_s": 175.47,
+      "duracion_s": 15.1
+    },
+    {
+      "id": "c2-02",
+      "narracion": "El mismo tratado afirma que la mujer también tiene semilla. Hombre y mujer tienen ambos semilla fuerte y semilla débil. Si predomina la fuerte, nace un varón; si la débil, una niña: la que se impone en cantidad, dice, prevalece en el producto. Y el hijo se parece más a aquel de los dos padres que aporta más semilla desde cada parte del cuerpo.",
+      "visual": {
+        "k": "papel",
+        "autor": "Corpus hipocrático",
+        "obra": "Corpus hipocrático, Sobre la generación — trad. francesa de É. Littré, Œuvres complètes d'Hippocrate, t. VII, París, 1851",
+        "localizador": "caps. 6-8",
+        "original": "si la semence plus forte vient des deux côtés, le produit est mâle; si la semence plus faible, le produit est femelle. Celle des deux qui l'emporte en quantité prédomine aussi dans le produit",
+        "traduccion": "si la semilla más fuerte viene de ambos lados, el producto es varón; si la más débil, el producto es hembra. Aquella de las dos que se impone en cantidad predomina también en el producto",
+        "etiquetaTrad": "TRADUCCIÓN PROPIA DESDE EL FRANCÉS DE LITTRÉ",
+        "ref": "HIP-GEN6"
+      },
+      "claims": [
+        "GA-GR-03"
+      ],
+      "inicio_frame": 5717,
+      "duracion_frames": 638,
+      "inicio_s": 190.57,
+      "duracion_s": 21.27
+    },
+    {
+      "id": "c2-03",
+      "narracion": "Aristóteles pensaba otra cosa: la mujer no aporta semen, sino sangre menstrual, que el semen del varón activa y da forma. Pero dejó una observación que importa para los cuarenta días. Un embrión varón abortado hacia el día cuarenta, escribe, ya muestra todos sus miembros; antes era una sustancia carnosa sin partes distintas. Los hipocráticos daban treinta días para el varón y cuarenta y dos para la niña.",
+      "visual": {
+        "k": "papel",
+        "autor": "Aristóteles",
+        "obra": "Historia de los animales, trad. inglesa de D'Arcy W. Thompson (Oxford, 1910)",
+        "localizador": "libro VII, cap. 3 (583b)",
+        "original": "it having hitherto consisted of a fleshlike substance without distinction of parts […] In the case of a male embryo aborted at the fortieth day […] all the limbs are plain to see",
+        "traduccion": "hasta entonces consistía en una sustancia carnosa sin distinción de partes […] En el caso de un embrión varón abortado hacia el día cuarenta […] todos los miembros se ven con claridad",
+        "ref": "ARIST-HA7"
+      },
+      "claims": [
+        "GA-GR-04",
+        "GA-GR-05"
+      ],
+      "inicio_frame": 6355,
+      "duracion_frames": 797,
+      "inicio_s": 211.83,
+      "duracion_s": 26.57
+    },
+    {
+      "id": "c2-04",
+      "narracion": "Y ahora Galeno. En Sobre la semilla divide toda la formación del feto en cuatro tiempos. En el primero domina el aspecto de semilla. En el segundo, el feto está lleno de sangre, y el corazón, el cerebro y el hígado aún no tienen forma definida. En el tercero se ven con claridad esos tres órganos principales y se esbozan los demás. En el cuarto, todas las partes de los miembros están articuladas.",
+      "visual": {
+        "k": "papel",
+        "autor": "Galeno",
+        "obra": "Galeno, De semine (Περὶ σπέρματος), trad. latina de la ed. Kühn, Opera omnia t. IV, Leipzig, 1822",
+        "localizador": "libro I, cap. 9 (Kühn IV, pp. 542-543)",
+        "original": "universam foetuum fabricam quatuor temporibus distinguamus […] Postquam vero expletus quidem sanguine fuerit foetus, cor vero et cerebrum ac hepar adhuc indistincta sunt et informia […] hoc secundum tempus erit […] quando tria […] principia manifeste videre licet […] Quartum denique et postremum tempus hoc est, quum jam omnia in artubus sunt plene articulata",
+        "traduccion": "distingamos toda la formación de los fetos en cuatro tiempos […] Cuando el feto ya se ha llenado de sangre, pero el corazón, el cerebro y el hígado aún están indistintos y sin forma […], ese será el segundo tiempo […] [el tercero,] cuando pueden verse con claridad los tres principios […] El cuarto y último tiempo es cuando todas las partes de los miembros están ya plenamente articuladas",
+        "ref": "GAL-SEM1-9",
+        "nota": "Latín de la ed. Kühn con grafía normalizada (s larga, u/v). Cotejado sobre el OCR del escaneo de archive.org.",
+        "cotejo": [
+          "universam foetuum fabricam quatuor temporibus distinguamus",
+          "Postquam vero expletus quidem sanguine fuerit foetus",
+          "cor vero et cerebrum ac hepar adhuc",
+          "hoc secundum tempus erit",
+          "principia manifeste videre li",
+          "Quartum denique et postremum tempus hoc est, quum jam omnia in artubus sunt plene articulata"
+        ]
+      },
+      "claims": [
+        "GA-GR-06"
+      ],
+      "inicio_frame": 7152,
+      "duracion_frames": 796,
+      "inicio_s": 238.4,
+      "duracion_s": 26.53
+    },
+    {
+      "id": "c2-05",
+      "narracion": "Dos detalles más de Galeno. En el capítulo siguiente describe cómo la naturaleza, una vez formados los huesos, siembra la carne sobre todos ellos y a su alrededor; y en el siguiente explica que todo lo carnoso nace de la sangre. Y en el libro segundo toma partido contra Aristóteles: es mucho mejor, escribe, creer lo que se ve, que existe la semilla femenina; las mujeres, como los varones, tienen emisiones durante el sueño.",
+      "visual": {
+        "k": "papel",
+        "autor": "Galeno",
+        "obra": "Galeno, De semine (Περὶ σπέρματος), trad. latina de la ed. Kühn, Opera omnia t. IV, Leipzig, 1822",
+        "localizador": "libro I, cap. 10 (Kühn IV, p. 550); libro II (Kühn IV, pp. 601-602)",
+        "original": "Simul itaque superseuit et circumseuit omnibus ossibus carnes […] multo sane melius erat, ex apparentibus credere, quod muliebre semen existat […] et effusiones seminis per somnum similiter ut mares patiuntur […] quod ipsum apparens vel maxime redarguit Aristotelem",
+        "traduccion": "Así, a la vez, sembró la carne sobre todos los huesos y alrededor de ellos […] mucho mejor era creer, por lo que se ve, que existe la semilla femenina […] y [las mujeres] sufren emisiones de semilla durante el sueño, igual que los varones […] lo cual, siendo manifiesto, refuta sobre todo a Aristóteles",
+        "ref": "GAL-SEM",
+        "nota": "Latín de la ed. Kühn con grafía normalizada (s larga, u/v). Cotejado sobre el OCR del escaneo de archive.org.",
+        "cotejo": [
+          "Simul itaque superseuit et circumseuit omnibus ossibus carnes",
+          "multo sane melius erat, ex apparentibus credere, quod muliebre semen exi",
+          "effusiones seminis per somnum",
+          "similiter ut mares pa",
+          "quod ipsum apparens vel maxime redarguit Ari"
+        ]
+      },
+      "claims": [
+        "GA-GR-07",
+        "GA-GR-08"
+      ],
+      "inicio_frame": 7948,
+      "duracion_frames": 810,
+      "inicio_s": 264.93,
+      "duracion_s": 27
+    },
+    {
+      "id": "c3-00",
+      "narracion": "Ahora, los textos islámicos. Los leemos en árabe, en ediciones de referencia.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "III",
+        "titulo": "Los textos islámicos",
+        "subtitulo": "Corán y hadiz"
+      },
+      "inicio_frame": 8758,
+      "duracion_frames": 209,
+      "inicio_s": 291.93,
+      "duracion_s": 6.97
+    },
+    {
+      "id": "c3-01",
+      "narracion": "Además de la secuencia de la sura veintitrés, el Corán dice en la sura ochenta y seis: que mire el ser humano de qué fue creado. Fue creado de un agua que brota, que sale de entre el sulb, la espalda o el espinazo, y los taraib, una palabra rara cuyo sentido discutían ya los primeros comentaristas.",
+      "visual": {
+        "k": "papel",
+        "autor": "Corán 86:5-7",
+        "obra": "texto citado como lema en al-Tabari, Ŷāmiʿ al-bayān (Tafsir), ed. A. M. Šākir, Muʾassasat al-Risāla; texto OpenITI",
+        "localizador": "sura del astro nocturno (al-Ṭāriq), vv. 5-7",
+        "original": "فلينظر الإنسان مم خلق خلق من ماء دافق يخرج من بين الصلب والترائب",
+        "traduccion": "Que mire, pues, el ser humano de qué fue creado: fue creado de un agua que brota, que sale de entre el ṣulb [espalda, espinazo] y los tarāʾib.",
+        "ref": "TAB-86"
+      },
+      "claims": [
+        "GA-IS-02"
+      ],
+      "inicio_frame": 8967,
+      "duracion_frames": 573,
+      "inicio_s": 298.9,
+      "duracion_s": 19.1
+    },
+    {
+      "id": "c3-02",
+      "narracion": "En el hadiz aparecen los plazos. Según al-Bujari, el Profeta dijo: cada uno de vosotros es reunido en el vientre de su madre cuarenta días; luego es una alaqa otro tanto, luego una mudga otro tanto; luego Dios envía un ángel que escribe su destino, y se le insufla el espíritu.",
+      "visual": {
+        "k": "papel",
+        "autor": "al-Bujari, Ṣaḥīḥ",
+        "obra": "ed. M. Z. al-Nāṣir, Dār Ṭawq al-Naŷāt (numeración de ʿAbd al-Bāqī); texto OpenITI",
+        "localizador": "Kitāb badʾ al-jalq, nº 3208 (de ʿAbd Allāh ibn Masʿūd)",
+        "original": "إن أحدكم يجمع خلقه في بطن أمه أربعين يوما، ثم يكون علقة مثل ذلك، ثم يكون مضغة مثل ذلك، ثم يبعث الله ملكا",
+        "traduccion": "Cada uno de vosotros es reunido en su creación en el vientre de su madre cuarenta días; luego es una ʿalaqa otro tanto, luego una muḍga otro tanto; luego Dios envía un ángel",
+        "ref": "BUJ-3208"
+      },
+      "claims": [
+        "GA-IS-03"
+      ],
+      "inicio_frame": 9540,
+      "duracion_frames": 543,
+      "inicio_s": 318,
+      "duracion_s": 18.1
+    },
+    {
+      "id": "c3-03",
+      "narracion": "También en al-Bujari, el parecido de los hijos. Cuando el hombre se une a la mujer y su agua se adelanta, el parecido es para él; si se adelanta el agua de ella, el parecido es para ella.",
+      "visual": {
+        "k": "papel",
+        "autor": "al-Bujari, Ṣaḥīḥ",
+        "obra": "ed. M. Z. al-Nāṣir, Dār Ṭawq al-Naŷāt; texto OpenITI",
+        "localizador": "Kitāb aḥādīṯ al-anbiyāʾ, nº 3329 (pregunta de ʿAbd Allāh ibn Salām)",
+        "original": "وأما الشبه في الولد: فإن الرجل إذا غشي المرأة فسبقها ماؤه كان الشبه له، وإذا سبق ماؤها كان الشبه لها",
+        "traduccion": "En cuanto al parecido del hijo: cuando el hombre cubre a la mujer y su agua se le adelanta, el parecido es para él; y si se adelanta el agua de ella, el parecido es para ella",
+        "ref": "BUJ-3329"
+      },
+      "claims": [
+        "GA-IS-04"
+      ],
+      "inicio_frame": 10083,
+      "duracion_frames": 380,
+      "inicio_s": 336.1,
+      "duracion_s": 12.67
+    },
+    {
+      "id": "c3-04",
+      "narracion": "Y en Muslim, dos hadices más. En uno, Umm Sulaym pregunta si la mujer tiene sueños como el hombre, y el Profeta responde: ¿de dónde vendría, si no, el parecido? El agua del hombre es espesa y blanca; la de la mujer, fina y amarilla. En el otro, ante un judío que le pregunta por el hijo: cuando se juntan las dos aguas, si la del hombre domina a la de la mujer, sale varón; si domina la de la mujer, sale hembra.",
+      "visual": {
+        "k": "papel",
+        "autor": "Muslim, Ṣaḥīḥ",
+        "obra": "ed. M. F. ʿAbd al-Bāqī, Dār Iḥyāʾ al-Turāṯ al-ʿArabī; texto OpenITI",
+        "localizador": "Kitāb al-ḥayḍ, nº 315 (de Ṯawbān); véase también nº 311 (Umm Sulaym)",
+        "original": "ماء الرجل أبيض وماء المرأة أصفر فإذا اجتمعا فعلا مني الرجل مني المرأة أذكرا بإذن الله وإذا علا مني المرأة مني الرجل آنثا بإذن الله",
+        "traduccion": "El agua del hombre es blanca y el agua de la mujer amarilla. Cuando se juntan, si el semen del hombre domina al de la mujer, engendran varón, con el permiso de Dios; y si el semen de la mujer domina al del hombre, engendran hembra, con el permiso de Dios",
+        "ref": "MUS-315"
+      },
+      "claims": [
+        "GA-IS-05",
+        "GA-IS-06"
+      ],
+      "inicio_frame": 10463,
+      "duracion_frames": 772,
+      "inicio_s": 348.77,
+      "duracion_s": 25.73
+    },
+    {
+      "id": "c4-00",
+      "narracion": "Pongamos ahora los dos grupos de textos uno junto a otro.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IV",
+        "titulo": "Frente a frente",
+        "subtitulo": "Siete paralelos"
+      },
+      "inicio_frame": 11235,
+      "duracion_frames": 147,
+      "inicio_s": 374.5,
+      "duracion_s": 4.9
+    },
+    {
+      "id": "c4-01",
+      "narracion": "Primero, las etapas: gota, alaqa, mudga, huesos y carne, frente a los cuatro tiempos de Galeno: semilla, feto lleno de sangre, esbozo carnoso y miembros articulados. Segundo, una fase de sangre en ambos. Tercero, la carne que reviste los huesos, en el Corán y en Galeno. Cuarto, los cuarenta días del hadiz y de Aristóteles. Quinto, la semilla de la mujer, en el hadiz de Umm Sulaym, en los hipocráticos y en Galeno. Sexto, el sexo decidido por el agua que domina, en Muslim y en Sobre la generación. Séptimo, el agua que sale de la espalda, en el Corán y en la fisiología hipocrática y platónica.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Siete paralelos",
+        "columnas": [
+          "Tema",
+          "Corán y hadiz",
+          "Medicina griega"
+        ],
+        "filas": [
+          [
+            "Etapas",
+            "gota → ʿalaqa → muḍga → huesos → carne (23:14)",
+            "Galeno: semilla → lleno de sangre → esbozo → articulado"
+          ],
+          [
+            "Fase de sangre",
+            "ʿalaqa (al-Tabari: «trozo de sangre»)",
+            "Galeno: «expletus sanguine»"
+          ],
+          [
+            "Carne sobre los huesos",
+            "«revestimos los huesos de carne»",
+            "Galeno: «sembró la carne sobre todos los huesos»"
+          ],
+          [
+            "Cuarenta días",
+            "Ibn Masʿud (al-Bujari 3208)",
+            "Aristóteles: varón articulado hacia el día 40"
+          ],
+          [
+            "Semilla femenina",
+            "Umm Sulaym (Muslim 311)",
+            "Hipocráticos; Galeno contra Aristóteles"
+          ],
+          [
+            "Sexo por predominio",
+            "Ṯawbān (Muslim 315)",
+            "Sobre la generación, 6"
+          ],
+          [
+            "Agua de la espalda",
+            "Corán 86:7",
+            "Hipocráticos y Platón: semen por la médula"
+          ]
+        ],
+        "nota": "Paralelos de contenido. La relación histórica se discute en los caps. V-VIII."
+      },
+      "claims": [
+        "GA-PA-01"
+      ],
+      "inicio_frame": 11382,
+      "duracion_frames": 1101,
+      "inicio_s": 379.4,
+      "duracion_s": 36.7
+    },
+    {
+      "id": "c4-02",
+      "narracion": "Pero miremos el cuadro con honradez. Los paralelos más estrechos con el hadiz no son de Galeno, sino de los tratados hipocráticos, seis siglos anteriores. Las etapas no coinciden una a una: Galeno cuenta cuatro tiempos y habla de los huesos y la carne en otro capítulo. Y los cuarenta días de Aristóteles se refieren a cuándo el embrión está articulado, no a tres fases iguales. Lo que el cuadro muestra es un parentesco, no una copia.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Qué muestra el cuadro",
+        "items": [
+          {
+            "texto": "Coincidencias de contenido numerosas y específicas",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Paralelos del hadiz: sobre todo hipocráticos, no galénicos",
+            "estado": "comparacion"
+          },
+          {
+            "texto": "Correspondencia exacta etapa por etapa",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Copia literal de un texto griego",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "GA-PA-02"
+      ],
+      "inicio_frame": 12483,
+      "duracion_frames": 869,
+      "inicio_s": 416.1,
+      "duracion_s": 28.97
+    },
+    {
+      "id": "c5-00",
+      "narracion": "¿Es esto solo una impresión, o lo han señalado los historiadores?",
+      "visual": {
+        "k": "capitulo",
+        "numero": "V",
+        "titulo": "Lo que dicen los especialistas",
+        "subtitulo": "Musallam, Edis y la lectura del «milagro científico»"
+      },
+      "inicio_frame": 13352,
+      "duracion_frames": 159,
+      "inicio_s": 445.07,
+      "duracion_s": 5.3
+    },
+    {
+      "id": "c5-01",
+      "narracion": "El historiador Basim Musallam, en un libro publicado por Cambridge en mil novecientos ochenta y tres, lo dice sin rodeos. Lo que el hadiz afirma sobre la aportación de cada progenitor es paralelo a los escritos hipocráticos, y la visión del desarrollo fetal del Corán coincide en detalle con los escritos científicos de Galeno.",
+      "visual": {
+        "k": "papel",
+        "autor": "Basim F. Musallam",
+        "obra": "Basim F. Musallam, Sex and Society in Islam (Cambridge University Press, 1983)",
+        "localizador": "capítulo «Conception theory in Muslim thought»",
+        "original": "the statements about parental contribution to generation in the hadith paralleled the Hippocratic writings, and the view of foetal development in the Quran agreed in detail with Galen's scientific writings.",
+        "traduccion": "las afirmaciones del hadiz sobre la aportación de los progenitores a la generación eran paralelas a los escritos hipocráticos, y la visión del desarrollo fetal del Corán coincidía en detalle con los escritos científicos de Galeno.",
+        "ref": "MUSALLAM"
+      },
+      "claims": [
+        "GA-AC-01"
+      ],
+      "inicio_frame": 13511,
+      "duracion_frames": 634,
+      "inicio_s": 450.37,
+      "duracion_s": 21.13
+    },
+    {
+      "id": "c5-02",
+      "narracion": "Y añade un dato muy revelador: los propios sabios medievales vieron esa coincidencia. La ciencia árabe usaba los mismos términos coránicos para nombrar las etapas de Galeno, como hace Avicena: nutfa para la primera, alaqa para la segunda, y mudga, sin formar y formada, para la tercera y la cuarta.",
+      "visual": {
+        "k": "papel",
+        "autor": "Basim F. Musallam",
+        "obra": "Basim F. Musallam, Sex and Society in Islam (Cambridge University Press, 1983)",
+        "localizador": "capítulo «Conception theory in Muslim thought»",
+        "original": "There is no doubt that medieval thought appreciated this agreement between the Quran and Galen, for Arabic science employed the same Quranic terms to describe the Galenic stages (as in Ibn Sina's account of Galen)",
+        "traduccion": "No cabe duda de que el pensamiento medieval apreció esta coincidencia entre el Corán y Galeno, pues la ciencia árabe empleó los mismos términos coránicos para describir las etapas galénicas (como en la exposición de Galeno por Ibn Sina)",
+        "ref": "MUSALLAM"
+      },
+      "claims": [
+        "GA-AC-02"
+      ],
+      "inicio_frame": 14145,
+      "duracion_frames": 585,
+      "inicio_s": 471.5,
+      "duracion_s": 19.5
+    },
+    {
+      "id": "c5-03",
+      "narracion": "El físico Taner Edis, en An Illusion of Harmony, de dos mil siete, critica la lectura de Moore y Bucaille: consiste en proyectar detalles médicos modernos sobre afirmaciones muy vagas y generales. Y concluye que, como era de esperar, estos versículos encajan mejor con las creencias médicas antiguas que con las concepciones modernas.",
+      "visual": {
+        "k": "papel",
+        "autor": "Taner Edis",
+        "obra": "An Illusion of Harmony: Science and Religion in Islam (Prometheus, 2007)",
+        "localizador": "capítulo «Finding Science in the Quran»",
+        "original": "Bucaille and Moore's procedure consists of reading modern medical details into some very vague and general statements in the Quran. […] So, unsurprisingly, these verses fit ancient medical beliefs better than modern conceptions.",
+        "traduccion": "el procedimiento de Bucaille y Moore consiste en leer detalles médicos modernos en algunas afirmaciones muy vagas y generales del Corán. […] Así que, como era de esperar, estos versículos encajan mejor con las creencias médicas antiguas que con las concepciones modernas.",
+        "ref": "EDIS"
+      },
+      "claims": [
+        "GA-AC-03"
+      ],
+      "inicio_frame": 14730,
+      "duracion_frames": 682,
+      "inicio_s": 491,
+      "duracion_s": 22.73
+    },
+    {
+      "id": "c5-04",
+      "narracion": "Fijémonos en las palabras. Musallam dice que los textos coinciden; Edis, que encajan. Ninguno de los dos habla de plagio ni demuestra que alguien leyera a Galeno. Lo que establecen es otra cosa, y es importante: la embriología del Corán y del hadiz es la de la Antigüedad tardía, no la del microscopio.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que sostienen los especialistas citados",
+        "items": [
+          {
+            "texto": "Coincidencia detallada con Galeno (Corán) y con los hipocráticos (hadiz)",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Los sabios medievales ya lo advirtieron",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Descripción exacta de la embriología moderna",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Copia demostrada de un texto concreto",
+            "estado": "abierto"
+          }
+        ]
+      },
+      "claims": [
+        "GA-AC-05"
+      ],
+      "inicio_frame": 15412,
+      "duracion_frames": 601,
+      "inicio_s": 513.73,
+      "duracion_s": 20.03
+    },
+    {
+      "id": "c6-00",
+      "narracion": "Y ahora, la prueba que más pesa: cómo entendieron estos versículos los primeros comentaristas musulmanes, antes de cualquier ciencia moderna.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VI",
+        "titulo": "El tafsir temprano",
+        "subtitulo": "al-Tabari y las autoridades que recoge"
+      },
+      "inicio_frame": 16013,
+      "duracion_frames": 291,
+      "inicio_s": 533.77,
+      "duracion_s": 9.7
+    },
+    {
+      "id": "c6-01",
+      "narracion": "Al-Tabari, muerto en novecientos veintitrés, reunió en su gran comentario las interpretaciones de las primeras generaciones. Sobre la sura veintitrés, catorce, escribe: hicimos de la gota una alaqa, y esta es el trozo de sangre; e hicimos de esa sangre una mudga, que es el trozo de carne. No hay sanguijuelas ni embriones adheridos: hay una fase de sangre seguida de una de carne, exactamente como en Galeno.",
+      "visual": {
+        "k": "papel",
+        "autor": "al-Tabari",
+        "obra": "al-Tabari (m. 923), Ŷāmiʿ al-bayān, ed. A. M. Šākir, Muʾassasat al-Risāla; texto OpenITI",
+        "localizador": "comentario a Corán 23:14 (vol. 19, p. 16)",
+        "original": "«ثم خلقنا النطفة علقة» يقول: ثم صيرنا النطفة التي جعلناها في قرار مكين علقة، وهي القطعة من الدم، «فخلقنا العلقة مضغة» يقول: فجعلنا ذلك الدم مضغة، وهي القطعة من اللحم",
+        "traduccion": "«Luego hicimos de la gota una ʿalaqa»: es decir, luego convertimos la gota que habíamos puesto en un receptáculo seguro en una ʿalaqa, que es el trozo de sangre. «E hicimos de la ʿalaqa una muḍga»: es decir, convertimos esa sangre en una muḍga, que es el trozo de carne",
+        "ref": "TAB-23-14"
+      },
+      "claims": [
+        "GA-TF-01"
+      ],
+      "inicio_frame": 16304,
+      "duracion_frames": 767,
+      "inicio_s": 543.47,
+      "duracion_s": 25.57
+    },
+    {
+      "id": "c6-02",
+      "narracion": "El propio Keith Moore lo reconoció en mil novecientos ochenta y tres: la idea de que alaqa significa coágulo de sangre era la de los antiguos sabios, que se fiaban del aspecto externo de los abortos. Es decir, la lectura de la sanguijuela es una reinterpretación moderna; la lectura antigua es la que coincide con la medicina griega.",
+      "visual": {
+        "k": "papel",
+        "autor": "Keith L. Moore",
+        "obra": "The Developing Human, 3.ª ed. con «Islamic Additions» (1983)",
+        "localizador": "glosario de términos coránicos, «ʿAlaqah»",
+        "original": "The concept of this term meaning blood clot was used by ancient scholars who depended on the outside appearance of the aborted conceptus.",
+        "traduccion": "La idea de que este término significa coágulo de sangre la usaron los sabios antiguos, que se basaban en el aspecto externo del producto abortado.",
+        "ref": "MOORE83"
+      },
+      "claims": [
+        "GA-TF-02"
+      ],
+      "inicio_frame": 17071,
+      "duracion_frames": 655,
+      "inicio_s": 569.03,
+      "duracion_s": 21.83
+    },
+    {
+      "id": "c6-02b",
+      "narracion": "Lo mismo ocurre con la mudga. Moore la relacionaba con las somitas del embrión, que recuerdan, decía, las marcas de dientes de algo masticado. Para al-Tabari, la mudga es simplemente el trozo de carne que sigue al trozo de sangre. Una lectura nace del microscopio; la otra, del aspecto de un aborto.",
+      "visual": {
+        "k": "papel",
+        "autor": "Keith L. Moore",
+        "obra": "The Developing Human, 3.ª ed. con «Islamic Additions» (1983)",
+        "localizador": "cap. 1, historia de la embriología",
+        "original": "The embryo is also said to resemble \"a chewed piece of substance\" like gum or wood. (The somites shown in Figure 5-10 somewhat resemble the teethmarks in a chewed substance.)",
+        "traduccion": "También se dice que el embrión se parece a «una sustancia masticada», como goma o madera. (Las somitas de la figura 5-10 se parecen algo a las marcas de dientes de una sustancia masticada.)",
+        "ref": "MOORE83"
+      },
+      "claims": [
+        "GA-TF-06"
+      ],
+      "inicio_frame": 17726,
+      "duracion_frames": 616,
+      "inicio_s": 590.87,
+      "duracion_s": 20.53
+    },
+    {
+      "id": "c6-03",
+      "narracion": "Sobre el agua que sale de entre el sulb y los taraib, al-Tabari recoge muchas opiniones. Una, atribuida a Ikrima, es tajante: el sulb del hombre y los taraib de la mujer. La que al-Tabari da por correcta es que los taraib son el lugar del collar en el pecho de la mujer. Y en el versículo doce recoge a quienes entienden la gota como la que se extrae de la espalda del varón. Es decir: dos aguas, la del varón desde la espalda y la de la mujer desde el pecho. Es la fisiología de las dos semillas y del semen que baja por la médula.",
+      "visual": {
+        "k": "papel",
+        "autor": "al-Tabari",
+        "obra": "al-Tabari (m. 923), Ŷāmiʿ al-bayān, ed. A. M. Šākir, Muʾassasat al-Risāla; texto OpenITI",
+        "localizador": "comentario a Corán 86:7 (vol. 24, pp. 353-355)",
+        "original": "عن عكرمة: «يخرج من بين الصلب والترائب» قال: صلب الرجل، وترائب المرأة […] والصواب من القول في ذلك عندنا، قول من قال: هو موضع القلادة من المرأة، حيث تقع عليه من صدرها",
+        "traduccion": "De ʿIkrima: «sale de entre el ṣulb y los tarāʾib»: dijo: el ṣulb del hombre y los tarāʾib de la mujer […] Y lo correcto, a nuestro juicio, es la opinión de quien dijo: es el lugar del collar en la mujer, donde se apoya sobre su pecho",
+        "ref": "TAB-86-7",
+        "cotejo": [
+          "قال صلب الرجل وترائب المرأة",
+          "والصواب من القول في ذلك عندنا قول من قال هو موضع القلادة من المرأة حيث تقع عليه من صدرها"
+        ]
+      },
+      "claims": [
+        "GA-TF-03",
+        "GA-TF-04"
+      ],
+      "inicio_frame": 18342,
+      "duracion_frames": 1009,
+      "inicio_s": 611.4,
+      "duracion_s": 33.63
+    },
+    {
+      "id": "c6-04",
+      "narracion": "Para ser justos, al-Tabari también recoge otras opiniones: que los taraib son las costillas, el espacio entre los hombros y el pecho, o incluso las manos, los pies y los ojos. La exégesis temprana no era unánime. Pero ninguna de sus lecturas anticipa la ciencia moderna, y las más repetidas encajan con la medicina antigua.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Lo que muestra el tafsir temprano",
+        "items": [
+          {
+            "texto": "ʿAlaqa = trozo de sangre; muḍga = trozo de carne (al-Tabari)",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Agua del varón desde la espalda y de la mujer desde el pecho (ʿIkrima; al-Tabari)",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Unanimidad de los exegetas",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "«Sanguijuela» y somitas: lectura moderna, no antigua",
+            "estado": "premisa"
+          }
+        ]
+      },
+      "claims": [
+        "GA-TF-05"
+      ],
+      "inicio_frame": 19351,
+      "duracion_frames": 680,
+      "inicio_s": 645.03,
+      "duracion_s": 22.67
+    },
+    {
+      "id": "c7-00",
+      "narracion": "Siglos después, un gran ulema hizo explícito lo que estaba implícito.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VII",
+        "titulo": "Galeno dentro del comentario",
+        "subtitulo": "Ibn Qayyim al-Ŷawziyya (m. 1350)"
+      },
+      "inicio_frame": 20031,
+      "duracion_frames": 168,
+      "inicio_s": 667.7,
+      "duracion_s": 5.6
+    },
+    {
+      "id": "c7-01",
+      "narracion": "Ibn Qayyim al-Yawziyya, teólogo hanbalí del siglo catorce, comentó el Corán con Hipócrates y Galeno en la mano. Musallam lo resume así: en su obra, las palabras de Hipócrates explican el Corán y al Profeta, y estos explican a Hipócrates, en un único discurso continuo.",
+      "visual": {
+        "k": "papel",
+        "autor": "Basim F. Musallam",
+        "obra": "Basim F. Musallam, Sex and Society in Islam (Cambridge University Press, 1983)",
+        "localizador": "capítulo «Conception theory in Muslim thought», sobre la Tuḥfat al-mawdūd de Ibn Qayyim",
+        "original": "Here, the words of Hippocrates explain the Quran and the Prophet, and the latter explain Hippocrates, in one continuous discourse.",
+        "traduccion": "Aquí, las palabras de Hipócrates explican el Corán y al Profeta, y estos explican a Hipócrates, en un único discurso continuo.",
+        "ref": "MUSALLAM"
+      },
+      "claims": [
+        "GA-RE-01"
+      ],
+      "inicio_frame": 20199,
+      "duracion_frames": 516,
+      "inicio_s": 673.3,
+      "duracion_s": 17.2
+    },
+    {
+      "id": "c7-02",
+      "narracion": "Y en su comentario sobre los juramentos del Corán, tras citar el hadiz de Umm Sulaym, escribe: Galeno reprochó a Aristóteles que dijera que la mujer no tiene semen; establezcamos esta cuestión por la naturaleza, como ha quedado establecida por la ley revelada. Es exactamente la polémica que vimos en el libro segundo de Sobre la semilla.",
+      "visual": {
+        "k": "papel",
+        "autor": "Ibn Qayyim al-Ŷawziyya",
+        "obra": "al-Tibyān fī aqsām al-Qurʾān, Dār al-Fikr; texto OpenITI",
+        "localizador": "sección sobre la creación del ser humano (vol. 1, pp. 210-211)",
+        "original": "وقد ذكر جالينوس التشنيع على أرسطاليس حيث قال إن المرأة لا مني لها فلنحرر هذه المسألة طبعا كما حررت شرعا",
+        "traduccion": "Galeno mencionó su reproche a Aristóteles por decir que la mujer no tiene semen. Establezcamos, pues, esta cuestión por la naturaleza, como ha quedado establecida por la ley revelada",
+        "ref": "IQ-TIB"
+      },
+      "claims": [
+        "GA-RE-02"
+      ],
+      "inicio_frame": 20715,
+      "duracion_frames": 635,
+      "inicio_s": 690.5,
+      "duracion_s": 21.17
+    },
+    {
+      "id": "c7-03",
+      "narracion": "En su medicina del Profeta hace lo mismo con el hadiz de la fiebre: el más excelente de los médicos, Galeno, reconoció que el agua fría la alivia. Para estos sabios, Galeno no era un rival de la revelación, sino un testigo a favor.",
+      "visual": {
+        "k": "papel",
+        "autor": "Ibn Qayyim al-Ŷawziyya",
+        "obra": "al-Ṭibb al-nabawī (parte de Zād al-maʿād), Dār al-Hilāl; texto OpenITI",
+        "localizador": "sobre el hadiz de la fiebre (vol. 1, p. 22)",
+        "original": "وقد اعترف فاضل الأطباء جالينوس: بأن الماء البارد ينفع فيها",
+        "traduccion": "Y el más excelente de los médicos, Galeno, reconoció que el agua fría es provechosa en ella [la fiebre]",
+        "ref": "IQ-TN"
+      },
+      "claims": [
+        "GA-RE-03"
+      ],
+      "inicio_frame": 21350,
+      "duracion_frames": 476,
+      "inicio_s": 711.67,
+      "duracion_s": 15.87
+    },
+    {
+      "id": "c7-04",
+      "narracion": "Esto no prueba de dónde salieron el Corán y el hadiz: Ibn Qayyim escribe siete siglos después y lo hace para confirmar la revelación, no para cuestionarla. Incluso se aparta de los médicos cuando le conviene: la causa de que nazca varón o hembra, dice, es la voluntad de Dios, no una causa natural. Pero muestra algo que los apologistas modernos suelen omitir: para la tradición clásica, la coincidencia con la medicina griega era evidente, y se veía como una virtud.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Ibn Qayyim: qué prueba y qué no",
+        "items": [
+          {
+            "texto": "Un comentarista clásico lee el Corán y el hadiz con Hipócrates y Galeno",
+            "estado": "concedido"
+          },
+          {
+            "texto": "La coincidencia se veía como confirmación de la revelación",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Prueba del origen de los textos",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Recepción medieval, no fuente del s. VII",
+            "estado": "premisa"
+          }
+        ]
+      },
+      "claims": [
+        "GA-RE-04"
+      ],
+      "inicio_frame": 21826,
+      "duracion_frames": 914,
+      "inicio_s": 727.53,
+      "duracion_s": 30.47
+    },
+    {
+      "id": "c8-00",
+      "narracion": "Si hay influencia, tuvo que haber un camino. ¿Lo hubo?",
+      "visual": {
+        "k": "capitulo",
+        "numero": "VIII",
+        "titulo": "¿Cómo pudo llegar?",
+        "subtitulo": "Siríaco, Gundishapur y médicos árabes"
+      },
+      "inicio_frame": 22740,
+      "duracion_frames": 158,
+      "inicio_s": 758,
+      "duracion_s": 5.27
+    },
+    {
+      "id": "c8-01",
+      "narracion": "Sí, al menos hasta las puertas de Arabia. En el siglo sexto, Sergio de Resaina, sacerdote y médico, tradujo a Hipócrates y a Galeno al siríaco; murió en Constantinopla hacia el quinientos treinta y seis. Y la escuela persa de Gundishapur, dice el historiador Edward Browne, estaba en su apogeo cuando nació Mahoma: allí confluían el saber griego y el oriental.",
+      "visual": {
+        "k": "papel",
+        "autor": "Edward G. Browne",
+        "obra": "Edward G. Browne, Arabian Medicine (Cambridge, 1921)",
+        "localizador": "lección I",
+        "original": "The school of Jundi-Shipur was, then, at the time of the Prophet Muhammad's birth, at the height of its glory. There converged Greek and Oriental learning […] Sergius of Ra'su'l-'Ayn, who flourished a little before this time, was one of those who translated Hippocrates and Galen into Syriac.",
+        "traduccion": "La escuela de Gundishapur estaba, pues, en el apogeo de su gloria cuando nació el profeta Mahoma. Allí confluían el saber griego y el oriental […] Sergio de Resaina, que floreció poco antes, fue uno de los que tradujeron a Hipócrates y a Galeno al siríaco.",
+        "ref": "BROWNE"
+      },
+      "claims": [
+        "GA-TR-03"
+      ],
+      "inicio_frame": 22898,
+      "duracion_frames": 710,
+      "inicio_s": 763.27,
+      "duracion_s": 23.67
+    },
+    {
+      "id": "c8-02",
+      "narracion": "Browne menciona además al primer médico árabe del que hablan los biógrafos medievales: al-Hariz ibn Kalada, algo mayor que Mahoma, que habría estudiado en Gundishapur. El propio Browne advierte que parte de su biografía puede ser auténtica o no. Y propone, como hipótesis, que las ideas médicas del Profeta procedían en parte, muy probablemente, de este al-Hariz.",
+      "visual": {
+        "k": "papel",
+        "autor": "Edward G. Browne",
+        "obra": "Edward G. Browne, Arabian Medicine (Cambridge, 1921)",
+        "localizador": "lección I",
+        "original": "al-Harith ibn Kalada, an elder contemporary of the Prophet Muhammad, who had completed his studies at the great Persian medical school of Jundi-Shapur […] Of the Prophet's own ideas about medicine and hygiene (partly derived, very likely, from the above-mentioned al-Harith)",
+        "traduccion": "al-Hariz ibn Kalada, contemporáneo algo mayor del profeta Mahoma, que había completado sus estudios en la gran escuela persa de medicina de Gundishapur […] De las ideas del propio Profeta sobre medicina e higiene (derivadas en parte, muy probablemente, del citado al-Hariz)",
+        "ref": "BROWNE",
+        "cotejo": [
+          "an elder contemporary of the Prophet Muhammad, who had completed his studies at the great Persian medical school of Jundi-Shapur",
+          "Of the Prophet's own ideas about medicine and",
+          "partly derived, very likely, from the above"
+        ]
+      },
+      "claims": [
+        "GA-TR-04"
+      ],
+      "inicio_frame": 23608,
+      "duracion_frames": 733,
+      "inicio_s": 786.93,
+      "duracion_s": 24.43
+    },
+    {
+      "id": "c8-03",
+      "narracion": "Estas ideas circulaban por todo el Oriente Próximo. El manual de Moore, en su edición de dos mil siete, recuerda que los sabios del Talmud creían que los huesos y los tendones venían del padre, que siembra lo blanco, y la carne y la sangre de la madre, que siembra lo rojo; y añade, siguiendo al historiador Joseph Needham, que eso respondía a las enseñanzas de Aristóteles y de Galeno.",
+      "visual": {
+        "k": "papel",
+        "autor": "K. L. Moore y T. V. N. Persaud",
+        "obra": "K. L. Moore y T. V. N. Persaud, The Developing Human, 8.ª ed. (2007)",
+        "localizador": "cap. 1, historia de la embriología (resume a J. Needham, 1959)",
+        "original": "Talmud scholars believed that the bones and tendons, the nails, the marrow in the head, and the white of the eye, were derived from the father, \"who sows the white,\" but the skin, flesh, blood, hair from the mother, \"who sows the red.\" These views were according to the teachings of both Aristotle and Galen",
+        "traduccion": "Los sabios del Talmud creían que los huesos y los tendones, las uñas, la médula de la cabeza y el blanco del ojo procedían del padre, «que siembra lo blanco», y la piel, la carne, la sangre y el pelo de la madre, «que siembra lo rojo». Estas ideas seguían las enseñanzas de Aristóteles y de Galeno",
+        "ref": "MOORE07"
+      },
+      "claims": [
+        "GA-TR-06"
+      ],
+      "inicio_frame": 24341,
+      "duracion_frames": 765,
+      "inicio_s": 811.37,
+      "duracion_s": 25.5
+    },
+    {
+      "id": "c8-04",
+      "narracion": "Ahora, el límite. Las traducciones árabes de Galeno llegan en el siglo noveno, con Hunayn ibn Ishaq, muerto hacia ochocientos setenta y tres; es decir, después del Corán, aunque a la vez que se compilaban las grandes colecciones de hadiz. No hay ningún documento que muestre a Mahoma, o a sus compañeros, leyendo a Galeno. Lo que sí hay es un camino plausible: medicina griega en siríaco, escuelas como Gundishapur y médicos que viajaban.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "La vía de transmisión: nivel de evidencia",
+        "items": [
+          {
+            "texto": "Hipócrates y Galeno en siríaco antes del islam (Sergio, m. h. 536)",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Gundishapur en su apogeo en el s. VI (Browne, O'Leary)",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Al-Hariz ibn Kalada, formado en Gundishapur: tradición biográfica tardía",
+            "estado": "abierto"
+          },
+          {
+            "texto": "Lectura directa de Galeno por Mahoma",
+            "estado": "rechazado"
+          }
+        ]
+      },
+      "claims": [
+        "GA-TR-05"
+      ],
+      "inicio_frame": 25106,
+      "duracion_frames": 839,
+      "inicio_s": 836.87,
+      "duracion_s": 27.97
+    },
+    {
+      "id": "c8-05",
+      "narracion": "Hay además una explicación alternativa que no conviene esconder. Parte de los paralelos pudo nacer de la simple observación. Los abortos eran frecuentes, y Aristóteles describe precisamente embriones abortados; Moore reconoce que la lectura del coágulo se basaba en su aspecto. Una fase de sangre, luego algo carnoso, luego miembros: cualquiera pudo verlo, sin libros. Pero otras coincidencias no se ven, se aprenden: que la mujer tiene semilla, que el semen baja por la espalda, que el sexo lo decide el agua que domina. Esas son teoría médica, y apuntan a la tradición hipocrática.",
+      "visual": {
+        "k": "distincion",
+        "titulo": "Dos orígenes posibles de los paralelos",
+        "izquierda": "Observación de abortos",
+        "derecha": "Teoría médica aprendida",
+        "pares": [
+          [
+            "Fase de sangre, luego carne",
+            "Semilla femenina"
+          ],
+          [
+            "Miembros visibles hacia el día 40",
+            "Semen que baja por la médula y la espalda"
+          ],
+          [
+            "Aspecto de «coágulo» o de «carne masticada»",
+            "El sexo lo decide la semilla que domina"
+          ]
+        ]
+      },
+      "claims": [
+        "GA-TR-07"
+      ],
+      "inicio_frame": 25945,
+      "duracion_frames": 1078,
+      "inicio_s": 864.83,
+      "duracion_s": 35.93
+    },
+    {
+      "id": "c9-00",
+      "narracion": "Y queda la otra mitad de la pregunta: ¿acertaba el médico de Pérgamo?",
+      "visual": {
+        "k": "capitulo",
+        "numero": "IX",
+        "titulo": "En qué se equivocaba Galeno",
+        "subtitulo": "Y la tradición que lo sigue"
+      },
+      "inicio_frame": 27023,
+      "duracion_frames": 154,
+      "inicio_s": 900.77,
+      "duracion_s": 5.13
+    },
+    {
+      "id": "c9-01",
+      "narracion": "En lo esencial, no. Primero: no existe semilla femenina. Lo que aporta la mujer es un óvulo, que Karl Ernst von Baer describió en mil ochocientos veintisiete. Y el sexo no lo decide qué agua domina, ni cuál se adelanta: lo decide en la fecundación el tipo de espermatozoide, con cromosoma X o Y, que fecunda el ovocito.",
+      "visual": {
+        "k": "papel",
+        "autor": "K. L. Moore y T. V. N. Persaud",
+        "obra": "K. L. Moore y T. V. N. Persaud, The Developing Human, 8.ª ed. (2007)",
+        "localizador": "cap. 1 (historia) y desarrollo del aparato genital",
+        "original": "von Baer described the oocyte in the ovarian follicle of a dog in 1827 […] the chromosomal or genetic sex of an embryo is determined at fertilization by the kind of sperm that fertilizes the secondary oocyte",
+        "traduccion": "von Baer describió el ovocito en el folículo ovárico de una perra en 1827 […] el sexo cromosómico o genético de un embrión se determina en la fecundación por el tipo de espermatozoide que fecunda el ovocito secundario",
+        "ref": "MOORE07"
+      },
+      "claims": [
+        "GA-ER-01",
+        "GA-ER-02"
+      ],
+      "inicio_frame": 27177,
+      "duracion_frames": 677,
+      "inicio_s": 905.9,
+      "duracion_s": 22.57
+    },
+    {
+      "id": "c9-02",
+      "narracion": "Segundo: el semen no baja del cerebro por la médula espinal, ni sale de la espalda. Los espermatozoides se producen en los túbulos seminíferos de los testículos. Tercero: el embrión no es primero un coágulo de sangre que luego se hace carne. Todos sus tejidos proceden de tres capas germinales, ectodermo, mesodermo y endodermo.",
+      "visual": {
+        "k": "papel",
+        "autor": "K. L. Moore y T. V. N. Persaud",
+        "obra": "K. L. Moore y T. V. N. Persaud, The Developing Human, 8.ª ed. (2007)",
+        "localizador": "gametogénesis y tercera semana",
+        "original": "Spermatogonia, which have been dormant in the seminiferous tubules of the testes since the fetal period, begin to increase in number at puberty. […] The three germ layers of the gastrula (ectoderm, mesoderm, and endoderm) subsequently differentiate into the tissues and organs of the embryo.",
+        "traduccion": "Las espermatogonias, latentes en los túbulos seminíferos de los testículos desde el periodo fetal, empiezan a multiplicarse en la pubertad. […] Las tres capas germinales de la gástrula (ectodermo, mesodermo y endodermo) se diferencian después en los tejidos y órganos del embrión.",
+        "ref": "MOORE07"
+      },
+      "claims": [
+        "GA-ER-03",
+        "GA-ER-04"
+      ],
+      "inicio_frame": 27854,
+      "duracion_frames": 667,
+      "inicio_s": 928.47,
+      "duracion_s": 22.23
+    },
+    {
+      "id": "c9-03",
+      "narracion": "Cuarto: Galeno pensaba que el hígado es el principio de las venas, como el corazón lo es de la aorta y el cerebro de la médula espinal. Hoy sabemos que el aparato circulatorio es el primero que funciona: el corazón empieza a latir hacia el día veintidós. Quinto: los plazos. Los rasgos de varón y de mujer no empiezan a desarrollarse hasta la séptima semana, en ambos sexos por igual; no a los treinta días para el varón y a los cuarenta y dos para la niña.",
+      "visual": {
+        "k": "papel",
+        "autor": "Galeno",
+        "obra": "Galeno, De semine, trad. latina de la ed. Kühn, Opera omnia t. IV, Leipzig, 1822",
+        "localizador": "libro I, cap. 8",
+        "original": "Spinalem namque medullam cerebrum velut truncum quendam producit, cor vero maximam arteriam, quam aortam Aristoteles appellat, hepar vero venam cavam",
+        "traduccion": "Pues el cerebro produce la médula espinal como si fuera un tronco; el corazón, la arteria mayor, que Aristóteles llama aorta; y el hígado, la vena cava",
+        "ref": "GAL-SEM1-8",
+        "nota": "Latín de la ed. Kühn con grafía normalizada (s larga, u/v). Cotejado sobre el OCR del escaneo de archive.org.",
+        "cotejo": [
+          "velut truncum quendam producit",
+          "maximam arteriam, quam aortam Aristoteles appel",
+          "hepar vero ve"
+        ]
+      },
+      "claims": [
+        "GA-ER-05",
+        "GA-ER-06"
+      ],
+      "inicio_frame": 28521,
+      "duracion_frames": 893,
+      "inicio_s": 950.7,
+      "duracion_s": 29.77
+    },
+    {
+      "id": "c9-04",
+      "narracion": "Sexto, y aquí hay que ser preciso, porque es el argumento favorito de los apologistas: huesos y después carne. En el embrión, los esbozos de los huesos de los miembros aparecen en la quinta semana, a la vez que las masas musculares; se convierten en cartílago en la sexta, y la osificación empieza hacia la octava. No hay una secuencia limpia de huesos primero y carne después. Es la imagen de Galeno, no la del embrión.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Galeno y la tradición frente a la embriología actual",
+        "columnas": [
+          "Galeno y la tradición",
+          "Embriología actual (Moore y Persaud, 2007)"
+        ],
+        "filas": [
+          [
+            "La mujer tiene semilla",
+            "Óvulo (von Baer, 1827)"
+          ],
+          [
+            "El sexo lo decide la semilla que domina",
+            "Lo decide el espermatozoide, X o Y"
+          ],
+          [
+            "El semen viene por la médula espinal",
+            "Se produce en los testículos"
+          ],
+          [
+            "Fase de sangre, luego carne",
+            "Tres capas germinales"
+          ],
+          [
+            "El hígado, principio de las venas",
+            "El corazón late hacia el día 22"
+          ],
+          [
+            "Varón a los 30-40 días, mujer a los 42-90",
+            "Rasgos sexuales desde la 7.ª semana en ambos"
+          ],
+          [
+            "Huesos y después carne",
+            "Esbozos óseos y masas musculares a la vez, en la 5.ª semana"
+          ]
+        ],
+        "nota": "Moore y Persaud, The Developing Human, 8.ª ed. (2007): pasajes registrados en research/claims.json."
+      },
+      "claims": [
+        "GA-ER-07"
+      ],
+      "inicio_frame": 29414,
+      "duracion_frames": 800,
+      "inicio_s": 980.47,
+      "duracion_s": 26.67
+    },
+    {
+      "id": "c10-00",
+      "narracion": "Recapitulemos, separando lo que está probado de lo que no.",
+      "visual": {
+        "k": "capitulo",
+        "numero": "X",
+        "titulo": "Veredicto",
+        "subtitulo": "Qué se puede afirmar y qué no"
+      },
+      "inicio_frame": 30214,
+      "duracion_frames": 136,
+      "inicio_s": 1007.13,
+      "duracion_s": 4.53
+    },
+    {
+      "id": "c10-01",
+      "narracion": "Está probado que la embriología del Corán y del hadiz coincide en contenido con la medicina griega: con Galeno en las etapas y con los hipocráticos en las dos semillas, el predominio y el parecido. Está probado que los primeros comentaristas la entendieron en esos términos, sangre y carne, espalda y pecho, y que la tradición clásica vio en Galeno un aliado. Y está probado que esa embriología es errónea.",
+      "visual": {
+        "k": "tabla",
+        "titulo": "Nivel de evidencia",
+        "columnas": [
+          "Afirmación",
+          "Nivel"
+        ],
+        "filas": [
+          [
+            "Coincidencia de contenido con la medicina griega",
+            "Probada (textos; Musallam, Edis)"
+          ],
+          [
+            "El tafsir temprano lee en clave de medicina antigua",
+            "Probada (al-Tabari)"
+          ],
+          [
+            "La tradición clásica lee el Corán con Galeno",
+            "Probada (Ibn Qayyim, Avicena según Musallam)"
+          ],
+          [
+            "Esa embriología es errónea",
+            "Probada (embriología actual)"
+          ],
+          [
+            "Hubo vías de transmisión antes del islam",
+            "Documentada (siríaco, Gundishapur)"
+          ],
+          [
+            "Mahoma o sus fuentes conocían esa medicina",
+            "Hipótesis plausible (Browne)"
+          ],
+          [
+            "Copia directa de los libros de Galeno",
+            "No demostrada"
+          ]
+        ],
+        "nota": "Criterio de todo el vídeo: semejanza ≠ préstamo; préstamo plausible ≠ préstamo demostrado."
+      },
+      "claims": [
+        "GA-VE-01"
+      ],
+      "inicio_frame": 30350,
+      "duracion_frames": 829,
+      "inicio_s": 1011.67,
+      "duracion_s": 27.63
+    },
+    {
+      "id": "c10-02",
+      "narracion": "Lo que no está probado es que el Corán copiara a Galeno. La explicación más sencilla es otra: el Corán y el hadiz hablan con la medicina de su mundo, una medicina griega que llevaba siglos circulando en siríaco por todo el Oriente Próximo. Por eso coinciden con ella, y por eso se equivocan donde ella se equivocaba. Y eso basta para desmontar el argumento del milagro científico: un texto que repite los errores de su época no anticipa la ciencia moderna.",
+      "visual": {
+        "k": "veredicto",
+        "titulo": "Conclusión",
+        "items": [
+          {
+            "texto": "Embriología de la Antigüedad tardía, de raíz griega",
+            "estado": "concedido"
+          },
+          {
+            "texto": "Repite errores de Galeno y de los hipocráticos",
+            "estado": "concedido"
+          },
+          {
+            "texto": "«Milagro científico» en la embriología",
+            "estado": "rechazado"
+          },
+          {
+            "texto": "Copia directa de Galeno",
+            "estado": "abierto"
+          }
+        ]
+      },
+      "claims": [
+        "GA-VE-02"
+      ],
+      "inicio_frame": 31179,
+      "duracion_frames": 863,
+      "inicio_s": 1039.3,
+      "duracion_s": 28.77
+    },
+    {
+      "id": "ci-01",
+      "narracion": "Hay una ironía en toda esta historia. Los sabios musulmanes que mejor conocían la medicina no necesitaban esconder el parecido con Galeno: Avicena nombraba sus etapas con palabras del Corán, e Ibn Qayyim lo celebraba como una confirmación. Fue en el siglo veinte, cuando Galeno ya estaba refutado, cuando hizo falta leer en el Corán sanguijuelas y somitas para salvar su embriología.",
+      "visual": {
+        "k": "puntos",
+        "titulo": "En cinco tesis",
+        "estilo": "tesis",
+        "puntos": [
+          "El Corán y el hadiz coinciden con la embriología griega",
+          "El tafsir temprano los lee como medicina antigua: sangre, carne, espalda y pecho",
+          "La tradición clásica celebró esa coincidencia con Galeno",
+          "Esa embriología es errónea",
+          "La influencia es plausible; la copia directa, no demostrada"
+        ]
+      },
+      "claims": [
+        "GA-VE-03"
+      ],
+      "inicio_frame": 32042,
+      "duracion_frames": 768,
+      "inicio_s": 1068.07,
+      "duracion_s": 25.6
+    },
+    {
+      "id": "ci-02",
+      "narracion": "Quizá la pregunta honrada no sea si el Corán copió a Galeno, sino por qué, durante mil años, a nadie le pareció un problema que se parecieran.",
+      "visual": {
+        "k": "gancho",
+        "pregunta": "¿Por qué, durante mil años, a nadie le pareció un problema que se parecieran?"
+      },
+      "inicio_frame": 32810,
+      "duracion_frames": 274,
+      "inicio_s": 1093.67,
+      "duracion_s": 9.13
+    }
+  ]
+}

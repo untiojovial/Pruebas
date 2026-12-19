@@ -1,0 +1,28 @@
+{
+  "name": "juan-de-mariana",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Documental 'Antes de Adam Smith' — producción en Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Documental output/antes-de-adam-smith.mp4",
+    "render:apertura": "remotion render src/index.ts Apertura output/apertura.mp4",
+    "stills": "node scripts/stills.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@remotion/cli": "^4.0.550",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.550"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.33",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,62 @@
+import type {Evidencia} from './types';
+
+/** Columnas por época (eje no lineal). */
+export const EPOCAS = ['Antigüedad', 's. XIII', 's. XV', 's. XVI', 's. XVII', 's. XVIII', 's. XIX', 's. XX'];
+
+export const NODOS: {id: string; nombre: string; col: number; fila: number}[] = [
+  {id: 'aristoteles', nombre: 'Aristóteles', col: 0, fila: 2},
+  {id: 'tomas', nombre: 'Tomás de Aquino', col: 1, fila: 1.5},
+  {id: 'olivi', nombre: 'Olivi', col: 1, fila: 3.5},
+  {id: 'bernardino', nombre: 'Bernardino · Antonino', col: 2, fila: 3.5},
+  {id: 'vitoria', nombre: 'Vitoria', col: 3, fila: 0},
+  {id: 'soto', nombre: 'Soto', col: 3, fila: 1},
+  {id: 'azpilcueta', nombre: 'Azpilcueta', col: 3, fila: 2},
+  {id: 'covarrubias', nombre: 'Covarrubias', col: 3, fila: 3},
+  {id: 'mercado', nombre: 'Mercado', col: 3, fila: 4},
+  {id: 'molina', nombre: 'Molina', col: 3, fila: 5},
+  {id: 'lessius', nombre: 'Lessius', col: 4, fila: 0},
+  {id: 'mariana', nombre: 'Mariana', col: 4, fila: 1},
+  {id: 'suarez', nombre: 'Suárez', col: 4, fila: 2},
+  {id: 'grocio', nombre: 'Grocio', col: 4, fila: 3.2},
+  {id: 'lugo', nombre: 'Lugo', col: 4, fila: 4.4},
+  {id: 'pufendorf', nombre: 'Pufendorf', col: 4, fila: 5.5},
+  {id: 'carmichael', nombre: 'Carmichael', col: 5, fila: 5.5},
+  {id: 'hutcheson', nombre: 'Hutcheson', col: 5, fila: 4.5},
+  {id: 'smith', nombre: 'Adam Smith', col: 5, fila: 3.3},
+  {id: 'cantillon', nombre: 'Cantillon · Turgot', col: 5, fila: 1.6},
+  {id: 'say', nombre: 'J.-B. Say', col: 6, fila: 1},
+  {id: 'menger', nombre: 'Menger', col: 6, fila: 3},
+  {id: 'bohm', nombre: 'Böhm-Bawerk', col: 6, fila: 4.5},
+  {id: 'mises', nombre: 'Mises', col: 7, fila: 4.4},
+  {id: 'hayek', nombre: 'Hayek', col: 7, fila: 3.3},
+  {id: 'grice', nombre: 'Grice-Hutchinson', col: 7, fila: 2.2},
+  {id: 'schumpeter', nombre: 'Schumpeter (HEA)', col: 7, fila: 1},
+];
+
+/** Cada arista lleva su nivel de evidencia y el claim que la sustenta. */
+export const ARISTAS: {de: string; a: string; ev: Evidencia; claim: string}[] = [
+  {de: 'aristoteles', a: 'tomas', ev: 'directa', claim: 'C-GEN-07'},
+  {de: 'olivi', a: 'bernardino', ev: 'directa', claim: 'C-TRA-04'},
+  {de: 'tomas', a: 'vitoria', ev: 'directa', claim: 'C-SAL-03'},
+  {de: 'tomas', a: 'soto', ev: 'directa', claim: 'C-SAL-03'},
+  {de: 'tomas', a: 'molina', ev: 'directa', claim: 'C-SAL-03'},
+  {de: 'vitoria', a: 'grocio', ev: 'directa', claim: 'C-GEN-01'},
+  {de: 'covarrubias', a: 'grocio', ev: 'directa', claim: 'C-GEN-01'},
+  {de: 'molina', a: 'grocio', ev: 'directa', claim: 'C-GEN-01'},
+  {de: 'lessius', a: 'grocio', ev: 'directa', claim: 'C-GEN-01'},
+  {de: 'grocio', a: 'pufendorf', ev: 'directa', claim: 'C-GEN-02'},
+  {de: 'pufendorf', a: 'carmichael', ev: 'directa', claim: 'C-GEN-02'},
+  {de: 'carmichael', a: 'hutcheson', ev: 'directa', claim: 'C-GEN-02'},
+  {de: 'hutcheson', a: 'smith', ev: 'directa', claim: 'C-GEN-02'},
+  {de: 'grocio', a: 'smith', ev: 'indirecta', claim: 'C-GEN-02'},
+  {de: 'molina', a: 'cantillon', ev: 'semejanza', claim: 'C-GEN-03'},
+  {de: 'mercado', a: 'say', ev: 'semejanza', claim: 'C-GEN-03'},
+  {de: 'covarrubias', a: 'menger', ev: 'semejanza', claim: 'C-GEN-03'},
+  {de: 'molina', a: 'menger', ev: 'hipotesis', claim: 'C-GEN-05'},
+  {de: 'menger', a: 'bohm', ev: 'directa', claim: 'C-GEN-04'},
+  {de: 'menger', a: 'mises', ev: 'directa', claim: 'C-GEN-04'},
+  {de: 'mises', a: 'hayek', ev: 'directa', claim: 'C-GEN-04'},
+  {de: 'azpilcueta', a: 'grice', ev: 'directa', claim: 'C-HIS-01'},
+  {de: 'grice', a: 'hayek', ev: 'directa', claim: 'C-GEN-04'},
+  {de: 'soto', a: 'schumpeter', ev: 'directa', claim: 'C-HIS-01'},
+];
